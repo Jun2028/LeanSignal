@@ -1,0 +1,61 @@
+{
+ "scripts": {
+  "scripts/reformalise_f1.py": "fcc9bea9232f5027bd6bbe4d2227c2e762e966c17b6a659f75c1d5af731a42c4",
+  "scripts/reformalise.py": "1cd1713ee1ec0a159092321b99781db4d81550b4875d0b298a881f5902e84791",
+  "scripts/rollouts.py": "0596fb3fbc618b47001fa3c6af8de835a3a14c175a0c4b1c9f96abfdeb0da931",
+  "scripts/splice.py": "5a5d81716aeb387e3030b93df1aef5d92c79485e391228b9accc88fd3c04f6cf",
+  "scripts/lean_slots.py": "a72dd78494eb1b7a87f118519f51c35d04895fb80ebd73f1248e063b7b990aa8",
+  "scripts/qualification.py": "01168861679abcd2f567ed8314856e76e97b2b7ebf0b85769ed5ccc0bb81a4a4"
+ },
+ "work_files": {
+  "boundary-deepseek-minif2f-test.jsonl": "d6fac5246f9f40821dfaeb8a9f8c5ab58257e120770494ecc12d38a46ceffd3e",
+  "boundary-goedel-minif2f-test.jsonl": "9f290617ce66567b4f38a064adc84e80da2b8d8cd577fb6c4e8fad13cfc96955",
+  "boundary-goedel-proofnet-test-cut.jsonl": "58557882aa6f5ac3b5da04ef672cc3c2435ec7996ca8c578aab0014761b71850",
+  "boundary-goedel-proofnet-test.jsonl": "6b77c680f3060b4e30b7c10e6c9d72b782938c0e8cc602004628204213255dd2",
+  "sample.jsonl": "88380e252e3029bb7ab345876b39967ae543c60e6b3969b140852c0931ef6a1c"
+ },
+ "banks": {
+  "goedel-proofnet-test": {
+   "gen": {
+    "files": 156,
+    "manifest_sha256": "7650b6457ca3716fd87eb60f636df83f933bb1d55334158c4a323aa1d4f2329d"
+   },
+   "verify": {
+    "files": 156,
+    "manifest_sha256": "2755eb24a68b3e5bc39a655cf53338f118f4047083c0578eb30243dce7ded043"
+   },
+   "bank_json_sha256": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+   "run": "data/145-proofnet-test"
+  },
+  "goedel-minif2f-test": {
+   "gen": {
+    "files": 244,
+    "manifest_sha256": "d6f500e0ba6b3fc8b109c3a7920eccc8bcf4d411c17357b66dfa11cda6b64c01"
+   },
+   "verify": {
+    "files": 244,
+    "manifest_sha256": "8de289d193ab6e2eb4a21bf08939b1e7968cf2c32cadf18f361e444467c405c7"
+   },
+   "bank_json_sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "run": "data/002-rollouts-v2-20261114"
+  },
+  "deepseek-minif2f-test": {
+   "gen": {
+    "files": 244,
+    "manifest_sha256": "08d4a9ee2bacdbcecacce2b478c0ec97190c147178da5e2201cbca14e670d46c"
+   },
+   "verify": {
+    "files": 244,
+    "manifest_sha256": "0b015fa3d9ac4946ccc31a65ac8226b59baee5807d39adb7816a21e87618f137"
+   },
+   "bank_json_sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "run": "data/054-second-prover-test-20261114"
+  }
+ },
+ "lean_archive_sha256": "d48db361bccb3696799de620aec8588fb0afc33308ee34ec76541deb5406985e",
+ "models": {
+  "goedel": "models/Goedel-LM__Goedel-Prover-V2-8B",
+  "deepseek": "models/DeepSeek-Prover-V2-7B"
+ },
+ "work": "work/f1/work"
+}

@@ -1,0 +1,54 @@
+{
+  "power": {
+    "0.50": {
+      "go_rate": 0.0,
+      "equivalent_rate": 1.0,
+      "reps": 200
+    },
+    "0.55": {
+      "go_rate": 0.0,
+      "equivalent_rate": 0.975,
+      "reps": 200
+    },
+    "0.60": {
+      "go_rate": 0.495,
+      "equivalent_rate": 0.055,
+      "reps": 200
+    },
+    "0.65": {
+      "go_rate": 1.0,
+      "equivalent_rate": 0.0,
+      "reps": 200
+    }
+  },
+  "stats": {
+    "goedel-minif2f": {
+      "theorems": 244,
+      "attempts": 3816,
+      "mixed_theorems": 97,
+      "nontrivial_lemmas": 21550,
+      "pairs": 3430
+    },
+    "goedel-proofnet": {
+      "theorems": 154,
+      "attempts": 2151,
+      "mixed_theorems": 27,
+      "nontrivial_lemmas": 19185,
+      "pairs": 968
+    },
+    "goedel-leanworkbook": {
+      "theorems": 202,
+      "attempts": 1546,
+      "mixed_theorems": 37,
+      "nontrivial_lemmas": 13098,
+      "pairs": 409
+    },
+    "deepseek-minif2f": {
+      "theorems": 244,
+      "attempts": 3888,
+      "mixed_theorems": 92,
+      "nontrivial_lemmas": 13610,
+      "pairs": 2832
+    }
+  }
+}

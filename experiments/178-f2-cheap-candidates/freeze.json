@@ -1,0 +1,90 @@
+{
+ "code": {
+  "leansignal/studies/reformalise_f2.py": "8d84a3d3cf726f00e3caacd469c9a08ac20c8dd83c5f2d38e27bfcb8cc9527e3",
+  "leansignal/studies/reformalise.py": "4528e899b5df85c0e9dca446002753d6afb1f649e6c0b870c2d8fa4265fd8bbe",
+  "leansignal/harness/rollouts.py": "708d2c51575a94f505301242177a3bd6174a2bcd9575a3de5070d1fcf7802467",
+  "leansignal/studies/splice.py": "0f19980707a9e55c632fc57fbf119e426dcb0a1fcdc56f337e364c22b48c576c",
+  "leansignal/harness/lean.py": "a016f393b383d31aa8b1fcb6d1e06c88bfdbc13068540af8cf4c643afee9d8c6",
+  "leansignal/harness/engine.py": "cbd5dd71455c4f4f66b99eed059ed1e5b04bc778ae1f85016a18cae41568561f",
+  "leansignal/harness/submit.py": "adfb4d92ed8cc4113b4ac7fede80f48563e1a840f4c7c722945c4fa2e599f485",
+  "leansignal/harness/study.pbs": "70229477b215eb35d0fc2905a211f84b350bc0d5e55a379759ed5cad5eedadd7"
+ },
+ "r1_inputs": {
+  "work/r1/work/boundary-deepseek-minif2f.jsonl": "3333535749b881eeaed30a0f4022eac409ad90d0e8257e65da8775ba7c3fa9e1",
+  "work/r1/work/boundary-goedel-minif2f.jsonl": "b13e157e226ae6c706e34dba040e099e897fd8b0990f72e296c4fa24c314fcbc",
+  "work/r1/work/boundary-goedel-proofnet.jsonl": "f93e7201111a5fda77e778172c0bca229d9c87f807b9da5a90f1dd06765f917a",
+  "work/r1/work/sample.jsonl": "ec4852c52cc5f0f215a4ee5180705b6c3d305d2a4d8e744d75b456ff498cc0cc",
+  "work/r1/work/verify-deepseek-minif2f.jsonl": "0643d0cdea0cca5048c4f1f7ceed1e3aee06f3ea30db0ad8f8ad4596626cc025",
+  "work/r1/work/verify-goedel-minif2f.jsonl": "a63083abfa5e48942b380d6dca469deadb39ce4dc426f9f5ea289e9cafa749ef",
+  "work/r1/work/verify-goedel-proofnet.jsonl": "d875ae20a7ff574d080140f63e4718c8259b6bf919d561e86eed2a7327a196e3",
+  "work/r1/blocks/blocks-deepseek-minif2f.jsonl": "f308242d31cb2f227475515cd108dd1b69542f8b3670d15bcd4ec052785075fd",
+  "work/r1/blocks/blocks-goedel-minif2f.jsonl": "621bb8ae46c2fc1a0977705292650cc7217fd68cd2a5938cbd81bdbc3263395c",
+  "work/r1/blocks/blocks-goedel-proofnet.jsonl": "bddd43131fc98794347b9112d34bdee9e73029ed87c2d93bc3b6d5d6c3661cdb",
+  "experiments/166-reformalise/analysis.json": "a60e5afecfc3435a9c9dbf81892dcf7609b11a4f3fae1079c60e788ac28635f9"
+ },
+ "f2_cut_rows": {
+  "boundary-deepseek-minif2f-c25.jsonl": "66f875c459224cf50635476553db0ca1c4255d1eac359818c31a602b4f95d5cf",
+  "boundary-deepseek-minif2f-c50.jsonl": "6010b21971d3c94a9527e0ed011ac1a359553446ebf5a12c85d687a1654dafd4",
+  "boundary-goedel-minif2f-c25.jsonl": "d9553247ad61d1eee5b3f05e56e1a4fc6e885005ba061290f9bf13bc5faaec5a",
+  "boundary-goedel-minif2f-c50.jsonl": "4f25a7f580b633f50c17fdd53877e9d1984b5147550abd49796ed4bfed2f24e1",
+  "boundary-goedel-proofnet-c25.jsonl": "4be84157d1c425ef0bb33bd57a3be8aad935ee65b524580064b4212f456ee930",
+  "boundary-goedel-proofnet-c50.jsonl": "5a805e5c44f62aa064f1d7df255ce0bb59b0aa432ae7f6b73a4fb049732158e4"
+ },
+ "banks": {
+  "goedel-minif2f": {
+   "run": "data/002-rollouts-v2-20261114",
+   "bank_json_sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "protocol_sha256": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67"
+  },
+  "goedel-proofnet": {
+   "run": "data/038-proofnet-valid-20261114",
+   "bank_json_sha256": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+   "protocol_sha256": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb"
+  },
+  "deepseek-minif2f": {
+   "run": "data/054-second-prover-valid-20261114",
+   "bank_json_sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "protocol_sha256": "309a4b37b84c96a03036185e7ed89f2fb18544666ff642ef0d78569552097a41"
+  }
+ },
+ "prompt_sources": {
+  "Goedel-Prover-V2@2e9036e src/utils.py (DeepSeekCoTHandler, DeepSeekNonCoTHandler)": "594e183de3aa382e455aac19c40f76e0cf6a399367a43a8883ee11cbb1f4a2a4",
+  "DeepSeek-Prover-V2@e598a57 DeepSeek_Prover_V2.pdf (appendix A.1, A.2)": "c583fda9ddf5a74da91cfc1f7e50e56627303b40f9f6571927aeb8fa25eb1131",
+  "DeepSeek-Prover-V2@e598a57 README.md (CoT prompt only)": "08d0b515c693c84d2aca9160efe72e15405f85d8990c547f7a779a555753fb54"
+ },
+ "models": {
+  "goedel": "models/Goedel-LM__Goedel-Prover-V2-8B (as 166, 176)",
+  "deepseek": "models/DeepSeek-Prover-V2-7B (as 176)"
+ },
+ "constants": {
+  "fractions": {
+   "c50": 0.5,
+   "c25": 0.25
+  },
+  "cut_attempts": 4,
+  "cut_m": 2,
+  "draws": 64,
+  "draw_pass": 16,
+  "noncot_max_model_len": 8192,
+  "noncot_max_num_seqs": 28,
+  "budgets": [
+   4,
+   16
+  ],
+  "charges": [
+   0,
+   0.1,
+   0.3,
+   1.0
+  ],
+  "primary": [
+   16,
+   0.3
+  ],
+  "replicates": 200,
+  "bootstrap": 2000,
+  "gpu_cap_hours": 10,
+  "lean_workers": 2,
+  "lean_wall_hours": 30
+ }
+}

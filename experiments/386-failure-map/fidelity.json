@@ -1,0 +1,8040 @@
+{
+ "banks": {
+  "deepseek-minif2f": {
+   "agree_rows": 285,
+   "class_changes": {
+    "column_only": 1,
+    "line_move": 76,
+    "text_tie": 1
+   },
+   "class_changes_printpos": {
+    "column_only": 1,
+    "line_move": 76
+   },
+   "class_changes_printpos_total": 77,
+   "class_changes_total": 78,
+   "classes_new": {
+    "other": 49,
+    "parse": 1,
+    "tactic-failed": 257,
+    "type-mismatch": 21,
+    "unknown-name": 15,
+    "unsolved-goals": 42
+   },
+   "classes_old_map": {
+    "other": 40,
+    "tactic-failed": 169,
+    "type-mismatch": 22,
+    "unknown-name": 15,
+    "unsolved-goals": 118
+   },
+   "classes_old_printed": {
+    "other": 44,
+    "tactic-failed": 242,
+    "type-mismatch": 21,
+    "unknown-name": 15,
+    "unsolved-goals": 42
+   },
+   "classes_old_printpos": {
+    "other": 39,
+    "tactic-failed": 170,
+    "type-mismatch": 22,
+    "unknown-name": 15,
+    "unsolved-goals": 118
+   },
+   "gained": {
+    "old_row_dropped_by_grid_or_sibling": 5,
+    "rows": [
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 34,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 16,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 5,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 5,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 13,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 24,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 5,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 19,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "aime_1988_p4",
+      "new_line": 6,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": 14,
+      "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+      "new_line": 7,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": 14,
+      "name": "amc12a_2003_p24",
+      "new_line": 8,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": 31,
+      "name": "amc12a_2017_p7",
+      "new_line": 23,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "amc12a_2017_p7",
+      "new_line": 53,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "amc12b_2002_p11",
+      "new_line": 105,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "amc12b_2002_p11",
+      "new_line": 64,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": 12,
+      "name": "imo_1964_p1_1",
+      "new_line": 10,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "imo_1973_p3",
+      "new_line": 60,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "imo_1973_p3",
+      "new_line": 15,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "mathd_algebra_182",
+      "new_line": 5,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": 22,
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 58,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "earliest_line": null,
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 18,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "8"
+     }
+    ],
+    "statement_line": 16
+   },
+   "gained_statement_header": {
+    "deterministic_timeout": 14,
+    "unsolved_goals_summary": 2
+   },
+   "lost": {
+    "rows": []
+   },
+   "matched": 285,
+   "mismatched": [],
+   "moved": {
+    "count": 79,
+    "rows": [
+     {
+      "bank": "deepseek-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 94,
+      "old_header": [
+       59,
+       "unsolved-goals"
+      ],
+      "old_line": 45,
+      "printed_header": [
+       108,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 20,
+      "old_header": [
+       26,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       30,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 33,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       43,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 61,
+      "old_header": [
+       67,
+       "unsolved-goals"
+      ],
+      "old_line": 53,
+      "printed_header": [
+       75,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 45,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       55,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 7,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       17,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+      "new_line": 8,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       18,
+       "other"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+      "new_line": 59,
+      "old_header": [
+       63,
+       "unsolved-goals"
+      ],
+      "old_line": 53,
+      "printed_header": [
+       69,
+       "other"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+      "new_line": 6,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+      "new_line": 31,
+      "old_header": [
+       17,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       42,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+      "new_line": 7,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       17,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+      "new_line": 16,
+      "old_header": [
+       17,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       27,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+      "new_line": 36,
+      "old_header": [
+       27,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       47,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2002_p12",
+      "new_line": 30,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2003_p24",
+      "new_line": 94,
+      "old_header": [
+       26,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       98,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2008_p4",
+      "new_line": 4,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       14,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2008_p4",
+      "new_line": 38,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       48,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2008_p4",
+      "new_line": 5,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2008_p4",
+      "new_line": 21,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2008_p4",
+      "new_line": 4,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       14,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 28,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 25,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 49,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 42,
+      "printed_header": [
+       59,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 13,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 27,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       39,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 25,
+      "old_header": [
+       36,
+       "unsolved-goals"
+      ],
+      "old_line": 24,
+      "printed_header": [
+       37,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 37,
+      "old_header": [
+       43,
+       "unsolved-goals"
+      ],
+      "old_line": 31,
+      "printed_header": [
+       49,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p11",
+      "new_line": 57,
+      "old_header": [
+       50,
+       "unsolved-goals"
+      ],
+      "old_line": 40,
+      "printed_header": [
+       67,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p11",
+      "new_line": 58,
+      "old_header": [
+       66,
+       "unsolved-goals"
+      ],
+      "old_line": 56,
+      "printed_header": [
+       68,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2010_p11",
+      "new_line": 55,
+      "old_header": [
+       39,
+       "unsolved-goals"
+      ],
+      "old_line": 29,
+      "printed_header": [
+       65,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2016_p2",
+      "new_line": 29,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 27,
+      "printed_header": [
+       39,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2016_p2",
+      "new_line": 33,
+      "old_header": [
+       38,
+       "unsolved-goals"
+      ],
+      "old_line": 28,
+      "printed_header": [
+       43,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2017_p7",
+      "new_line": 23,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 21,
+      "printed_header": [
+       33,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2017_p7",
+      "new_line": 10,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2017_p7",
+      "new_line": 49,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       59,
+       "other"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12a_2017_p7",
+      "new_line": 15,
+      "old_header": [
+       21,
+       "unsolved-goals"
+      ],
+      "old_line": 11,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12b_2002_p11",
+      "new_line": 82,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       92,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12b_2002_p3",
+      "new_line": 51,
+      "old_header": [
+       21,
+       "unsolved-goals"
+      ],
+      "old_line": 11,
+      "printed_header": [
+       61,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12b_2002_p3",
+      "new_line": 68,
+      "old_header": [
+       71,
+       "unsolved-goals"
+      ],
+      "old_line": 61,
+      "printed_header": [
+       78,
+       "unsolved-goals"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12b_2002_p3",
+      "new_line": 63,
+      "old_header": [
+       62,
+       "unsolved-goals"
+      ],
+      "old_line": 52,
+      "printed_header": [
+       73,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12b_2003_p6",
+      "new_line": 63,
+      "old_header": [
+       70,
+       "unsolved-goals"
+      ],
+      "old_line": 60,
+      "printed_header": [
+       73,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "amc12b_2003_p6",
+      "new_line": 57,
+      "old_header": [
+       63,
+       "unsolved-goals"
+      ],
+      "old_line": 53,
+      "printed_header": [
+       67,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 5,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 5,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 8,
+      "old_header": [
+       15,
+       "unsolved-goals"
+      ],
+      "old_line": 5,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 5,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 16,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       26,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 5,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "imo_1974_p5",
+      "new_line": 49,
+      "old_header": [
+       57,
+       "unsolved-goals"
+      ],
+      "old_line": 46,
+      "printed_header": [
+       60,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "induction_ineq_nsqlefactn",
+      "new_line": 21,
+      "old_header": [
+       28,
+       "unsolved-goals"
+      ],
+      "old_line": 18,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "induction_seq_mul2pnp1",
+      "new_line": 16,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       26,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "induction_seq_mul2pnp1",
+      "new_line": 22,
+      "old_header": [
+       29,
+       "unsolved-goals"
+      ],
+      "old_line": 19,
+      "printed_header": [
+       32,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "induction_sum_1oktkp1",
+      "new_line": 43,
+      "old_header": [
+       49,
+       "unsolved-goals"
+      ],
+      "old_line": 39,
+      "printed_header": [
+       53,
+       "other"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_11",
+      "new_line": 23,
+      "old_header": [
+       29,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_116",
+      "new_line": 8,
+      "old_header": [
+       15,
+       "unsolved-goals"
+      ],
+      "old_line": 5,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_13",
+      "new_line": 38,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       48,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_206",
+      "new_line": 54,
+      "old_header": [
+       63,
+       "unsolved-goals"
+      ],
+      "old_line": 50,
+      "printed_header": [
+       67,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_31",
+      "new_line": 15,
+      "old_header": [
+       24,
+       "unsolved-goals"
+      ],
+      "old_line": 14,
+      "printed_header": [
+       25,
+       "other"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_422",
+      "new_line": 13,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_437",
+      "new_line": 7,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       17,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_451",
+      "new_line": 5,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_451",
+      "new_line": 6,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_509",
+      "new_line": 45,
+      "old_header": [
+       53,
+       "unsolved-goals"
+      ],
+      "old_line": 40,
+      "printed_header": [
+       58,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_algebra_73",
+      "new_line": 21,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_156",
+      "new_line": 9,
+      "old_header": [
+       15,
+       "unsolved-goals"
+      ],
+      "old_line": 5,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_156",
+      "new_line": 18,
+      "old_header": [
+       21,
+       "unsolved-goals"
+      ],
+      "old_line": 11,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_156",
+      "new_line": 21,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_156",
+      "new_line": 32,
+      "old_header": [
+       19,
+       "unsolved-goals"
+      ],
+      "old_line": 9,
+      "printed_header": [
+       42,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_169",
+      "new_line": 3,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_198",
+      "new_line": 7,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       17,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_232",
+      "new_line": 4,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       14,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_257",
+      "new_line": 11,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       22,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_30",
+      "new_line": 3,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       13,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_412",
+      "new_line": 48,
+      "old_header": [
+       43,
+       "unsolved-goals"
+      ],
+      "old_line": 31,
+      "printed_header": [
+       60,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "mathd_numbertheory_412",
+      "new_line": 19,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       29,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 18,
+      "old_header": [
+       20,
+       "unsolved-goals"
+      ],
+      "old_line": 10,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 44,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 41,
+      "printed_header": [
+       55,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 19,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       29,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 60,
+      "old_header": [
+       49,
+       "unsolved-goals"
+      ],
+      "old_line": 39,
+      "printed_header": [
+       70,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f",
+      "name": "numbertheory_nckeqnm1ckpnm1ckm1",
+      "new_line": 24,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     }
+    ]
+   },
+   "new_plants": 659,
+   "new_rows": 385,
+   "old_plants": 629,
+   "old_rows": 364,
+   "transitions": {
+    "other->tactic-failed/text_tie": 1,
+    "type-mismatch->tactic-failed/column_only": 1,
+    "unsolved-goals->other/line_move": 5,
+    "unsolved-goals->tactic-failed/line_move": 71
+   },
+   "unsolved_goal_rows_left": 76
+  },
+  "deepseek-minif2f-test": {
+   "agree_rows": 333,
+   "class_changes": {
+    "column_only": 1,
+    "line_move": 133,
+    "text_tie": 1
+   },
+   "class_changes_printpos": {
+    "column_only": 1,
+    "line_move": 133
+   },
+   "class_changes_printpos_total": 134,
+   "class_changes_total": 135,
+   "classes_new": {
+    "other": 80,
+    "parse": 2,
+    "tactic-failed": 353,
+    "type-mismatch": 25,
+    "unknown-name": 6,
+    "unsolved-goals": 67
+   },
+   "classes_old_map": {
+    "other": 40,
+    "tactic-failed": 214,
+    "type-mismatch": 17,
+    "unknown-name": 4,
+    "unsolved-goals": 194
+   },
+   "classes_old_printed": {
+    "other": 46,
+    "tactic-failed": 331,
+    "type-mismatch": 25,
+    "unknown-name": 6,
+    "unsolved-goals": 61
+   },
+   "classes_old_printpos": {
+    "other": 39,
+    "tactic-failed": 215,
+    "type-mismatch": 17,
+    "unknown-name": 4,
+    "unsolved-goals": 194
+   },
+   "gained": {
+    "old_row_dropped_by_grid_or_sibling": 3,
+    "rows": [
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+      "new_line": 16,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 13,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 16,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 51,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 48,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 31,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 31,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 38,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 82,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 91,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 27,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2002_p13",
+      "new_line": 146,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 43,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 58,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 51,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 7,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 46,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 139,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 96,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 124,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 56,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2020_p15",
+      "new_line": 126,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2021_p9",
+      "new_line": 8,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": 29,
+      "name": "amc12b_2020_p6",
+      "new_line": 30,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12b_2020_p6",
+      "new_line": 50,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12b_2021_p1",
+      "new_line": 7,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": 11,
+      "name": "imo_1959_p1",
+      "new_line": 3,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": 38,
+      "name": "mathd_algebra_293",
+      "new_line": 87,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_algebra_362",
+      "new_line": 21,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 29,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 32,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 31,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 28,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 21,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 37,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 36,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 22,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_296",
+      "new_line": 63,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_495",
+      "new_line": 49,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_495",
+      "new_line": 63,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_495",
+      "new_line": 34,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_5",
+      "new_line": 10,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 25,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 18,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 21,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 17,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 21,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 13,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 20,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 22,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 18,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 20,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 14,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 10,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 12,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 12,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 11,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 15,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 10,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 10,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 13,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_4x3m7y3neq2003",
+      "new_line": 14,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_notequiv2i2jasqbsqdiv8",
+      "new_line": 26,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "earliest_line": null,
+      "name": "numbertheory_x5neqy2p4",
+      "new_line": 14,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     }
+    ],
+    "statement_line": 61
+   },
+   "gained_statement_header": {
+    "deterministic_timeout": 57,
+    "unsolved_goals_summary": 4
+   },
+   "lost": {
+    "rows": []
+   },
+   "matched": 333,
+   "mismatched": [],
+   "moved": {
+    "count": 136,
+    "rows": [
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1983_p1",
+      "new_line": 115,
+      "old_header": [
+       125,
+       "unsolved-goals"
+      ],
+      "old_line": 108,
+      "printed_header": [
+       132,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1983_p1",
+      "new_line": 124,
+      "old_header": [
+       120,
+       "unsolved-goals"
+      ],
+      "old_line": 104,
+      "printed_header": [
+       140,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1984_p1",
+      "new_line": 17,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1984_p1",
+      "new_line": 55,
+      "old_header": [
+       54,
+       "unsolved-goals"
+      ],
+      "old_line": 43,
+      "printed_header": [
+       66,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1984_p1",
+      "new_line": 21,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1987_p5",
+      "new_line": 7,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       17,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1994_p3",
+      "new_line": 77,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       87,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1994_p3",
+      "new_line": 60,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       70,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "aime_1994_p3",
+      "new_line": 55,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       65,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7",
+      "new_line": 56,
+      "old_header": [
+       55,
+       "unsolved-goals"
+      ],
+      "old_line": 44,
+      "printed_header": [
+       67,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7",
+      "new_line": 8,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+      "new_line": 70,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       80,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+      "new_line": 21,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+      "new_line": 36,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "algebra_absapbon1pabsapbleqsumabsaon1pabsa",
+      "new_line": 7,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       17,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12_2001_p5",
+      "new_line": 9,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2002_p13",
+      "new_line": 80,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       90,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 21,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 16,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       26,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 20,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       30,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 13,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 10,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 25,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 18,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 14,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       24,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 13,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 14,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       24,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 9,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 12,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       22,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 49,
+      "old_header": [
+       54,
+       "unsolved-goals"
+      ],
+      "old_line": 43,
+      "printed_header": [
+       60,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 28,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 25,
+      "printed_header": [
+       38,
+       "other"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 45,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 32,
+      "printed_header": [
+       55,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 22,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       32,
+       "other"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 30,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 27,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 43,
+      "old_header": [
+       51,
+       "unsolved-goals"
+      ],
+      "old_line": 38,
+      "printed_header": [
+       56,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 34,
+      "old_header": [
+       39,
+       "unsolved-goals"
+      ],
+      "old_line": 29,
+      "printed_header": [
+       44,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 38,
+      "old_header": [
+       46,
+       "unsolved-goals"
+      ],
+      "old_line": 33,
+      "printed_header": [
+       51,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 28,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 19,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 14,
+      "old_header": [
+       20,
+       "unsolved-goals"
+      ],
+      "old_line": 9,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 33,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 25,
+      "printed_header": [
+       45,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 43,
+      "old_header": [
+       41,
+       "unsolved-goals"
+      ],
+      "old_line": 28,
+      "printed_header": [
+       56,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 22,
+      "old_header": [
+       27,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       33,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2020_p7",
+      "new_line": 85,
+      "old_header": [
+       97,
+       "unsolved-goals"
+      ],
+      "old_line": 80,
+      "printed_header": [
+       102,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2020_p7",
+      "new_line": 146,
+      "old_header": [
+       160,
+       "unsolved-goals"
+      ],
+      "old_line": 143,
+      "printed_header": [
+       163,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2021_p18",
+      "new_line": 47,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 32,
+      "printed_header": [
+       57,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2021_p18",
+      "new_line": 7,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       17,
+       "type-mismatch"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12a_2021_p18",
+      "new_line": 55,
+      "old_header": [
+       36,
+       "unsolved-goals"
+      ],
+      "old_line": 26,
+      "printed_header": [
+       65,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2020_p22",
+      "new_line": 53,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 42,
+      "printed_header": [
+       63,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 27,
+      "old_header": [
+       33,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       37,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 70,
+      "old_header": [
+       77,
+       "unsolved-goals"
+      ],
+      "old_line": 67,
+      "printed_header": [
+       80,
+       "other"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 23,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 21,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 27,
+      "old_header": [
+       24,
+       "unsolved-goals"
+      ],
+      "old_line": 14,
+      "printed_header": [
+       37,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 30,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 25,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 21,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p1",
+      "new_line": 15,
+      "old_header": [
+       24,
+       "unsolved-goals"
+      ],
+      "old_line": 14,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p1",
+      "new_line": 18,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p1",
+      "new_line": 26,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p3",
+      "new_line": 13,
+      "old_header": [
+       19,
+       "unsolved-goals"
+      ],
+      "old_line": 9,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p3",
+      "new_line": 25,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 21,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p3",
+      "new_line": 11,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       21,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p3",
+      "new_line": 25,
+      "old_header": [
+       29,
+       "unsolved-goals"
+      ],
+      "old_line": 19,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "amc12b_2021_p4",
+      "new_line": 47,
+      "old_header": [
+       50,
+       "unsolved-goals"
+      ],
+      "old_line": 39,
+      "printed_header": [
+       58,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "imo_1959_p1",
+      "new_line": 38,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       48,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "imo_1959_p1",
+      "new_line": 25,
+      "old_header": [
+       24,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "imo_1959_p1",
+      "new_line": 16,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       26,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "imo_1960_p2",
+      "new_line": 28,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 26,
+      "printed_header": [
+       39,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "imo_1983_p6",
+      "new_line": 6,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "imo_1983_p6",
+      "new_line": 12,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       22,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "induction_12dvd4expnp1p20",
+      "new_line": 5,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "induction_12dvd4expnp1p20",
+      "new_line": 8,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "induction_12dvd4expnp1p20",
+      "new_line": 14,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       24,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "induction_12dvd4expnp1p20",
+      "new_line": 11,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       21,
+       "unsolved-goals"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "induction_1pxpownlt1pnx",
+      "new_line": 17,
+      "old_header": [
+       24,
+       "unsolved-goals"
+      ],
+      "old_line": 14,
+      "printed_header": [
+       27,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "induction_prod1p1onk3le3m1onn",
+      "new_line": 35,
+      "old_header": [
+       21,
+       "unsolved-goals"
+      ],
+      "old_line": 11,
+      "printed_header": [
+       45,
+       "other"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_137",
+      "new_line": 52,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       62,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_156",
+      "new_line": 64,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 40,
+      "printed_header": [
+       76,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_158",
+      "new_line": 34,
+      "old_header": [
+       28,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_17",
+      "new_line": 8,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_17",
+      "new_line": 29,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 27,
+      "printed_header": [
+       39,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_17",
+      "new_line": 12,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       22,
+       "other"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_17",
+      "new_line": 15,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_170",
+      "new_line": 10,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_208",
+      "new_line": 27,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       38,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_209",
+      "new_line": 17,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       27,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_276",
+      "new_line": 86,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       96,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_276",
+      "new_line": 36,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_276",
+      "new_line": 35,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       45,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_288",
+      "new_line": 77,
+      "old_header": [
+       90,
+       "unsolved-goals"
+      ],
+      "old_line": 76,
+      "printed_header": [
+       91,
+       "type-mismatch"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_288",
+      "new_line": 71,
+      "old_header": [
+       83,
+       "unsolved-goals"
+      ],
+      "old_line": 70,
+      "printed_header": [
+       84,
+       "type-mismatch"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_288",
+      "new_line": 93,
+      "old_header": [
+       105,
+       "unsolved-goals"
+      ],
+      "old_line": 92,
+      "printed_header": [
+       106,
+       "type-mismatch"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_288",
+      "new_line": 102,
+      "old_header": [
+       114,
+       "unsolved-goals"
+      ],
+      "old_line": 101,
+      "printed_header": [
+       115,
+       "type-mismatch"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_288",
+      "new_line": 74,
+      "old_header": [
+       86,
+       "unsolved-goals"
+      ],
+      "old_line": 73,
+      "printed_header": [
+       87,
+       "type-mismatch"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_293",
+      "new_line": 33,
+      "old_header": [
+       41,
+       "unsolved-goals"
+      ],
+      "old_line": 30,
+      "printed_header": [
+       44,
+       "other"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_293",
+      "new_line": 37,
+      "old_header": [
+       41,
+       "unsolved-goals"
+      ],
+      "old_line": 31,
+      "printed_header": [
+       47,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_293",
+      "new_line": 58,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 42,
+      "printed_header": [
+       68,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_313",
+      "new_line": 34,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       44,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_362",
+      "new_line": 47,
+      "old_header": [
+       58,
+       "unsolved-goals"
+      ],
+      "old_line": 45,
+      "printed_header": [
+       60,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_362",
+      "new_line": 32,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 30,
+      "printed_header": [
+       44,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_362",
+      "new_line": 32,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 30,
+      "printed_header": [
+       44,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_392",
+      "new_line": 5,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_392",
+      "new_line": 5,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_392",
+      "new_line": 7,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       17,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_398",
+      "new_line": 25,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_452",
+      "new_line": 27,
+      "old_header": [
+       36,
+       "unsolved-goals"
+      ],
+      "old_line": 26,
+      "printed_header": [
+       37,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_452",
+      "new_line": 21,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_459",
+      "new_line": 23,
+      "old_header": [
+       28,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       35,
+       "unknown-name"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_algebra_459",
+      "new_line": 30,
+      "old_header": [
+       43,
+       "unsolved-goals"
+      ],
+      "old_line": 29,
+      "printed_header": [
+       44,
+       "unknown-name"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 50,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       60,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 61,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       71,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 6,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 54,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       64,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_277",
+      "new_line": 39,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       50,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_277",
+      "new_line": 41,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       52,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_296",
+      "new_line": 18,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_314",
+      "new_line": 4,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       14,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_321",
+      "new_line": 4,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       14,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_341",
+      "new_line": 35,
+      "old_header": [
+       15,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_341",
+      "new_line": 15,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       26,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_341",
+      "new_line": 32,
+      "old_header": [
+       15,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       43,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_427",
+      "new_line": 9,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_427",
+      "new_line": 20,
+      "old_header": [
+       28,
+       "other"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       31,
+       "other"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_483",
+      "new_line": 8,
+      "old_header": [
+       15,
+       "unsolved-goals"
+      ],
+      "old_line": 5,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_483",
+      "new_line": 13,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_483",
+      "new_line": 4,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       14,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_495",
+      "new_line": 76,
+      "old_header": [
+       83,
+       "unsolved-goals"
+      ],
+      "old_line": 73,
+      "printed_header": [
+       86,
+       "other"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_495",
+      "new_line": 43,
+      "old_header": [
+       46,
+       "unsolved-goals"
+      ],
+      "old_line": 36,
+      "printed_header": [
+       53,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_495",
+      "new_line": 31,
+      "old_header": [
+       36,
+       "unsolved-goals"
+      ],
+      "old_line": 26,
+      "printed_header": [
+       41,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_495",
+      "new_line": 78,
+      "old_header": [
+       54,
+       "unsolved-goals"
+      ],
+      "old_line": 44,
+      "printed_header": [
+       88,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_495",
+      "new_line": 69,
+      "old_header": [
+       74,
+       "unsolved-goals"
+      ],
+      "old_line": 64,
+      "printed_header": [
+       79,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_5",
+      "new_line": 49,
+      "old_header": [
+       45,
+       "unsolved-goals"
+      ],
+      "old_line": 35,
+      "printed_header": [
+       59,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "mathd_numbertheory_99",
+      "new_line": 8,
+      "old_header": [
+       17,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+      "new_line": 40,
+      "old_header": [
+       48,
+       "unsolved-goals"
+      ],
+      "old_line": 38,
+      "printed_header": [
+       50,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "numbertheory_notequiv2i2jasqbsqdiv8",
+      "new_line": 47,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       57,
+       "type-mismatch"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "numbertheory_x5neqy2p4",
+      "new_line": 33,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       43,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "numbertheory_x5neqy2p4",
+      "new_line": 42,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       52,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "deepseek-minif2f-test",
+      "name": "numbertheory_x5neqy2p4",
+      "new_line": 8,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     }
+    ]
+   },
+   "new_plants": 975,
+   "new_rows": 533,
+   "old_plants": 868,
+   "old_rows": 469,
+   "transitions": {
+    "other->tactic-failed/text_tie": 1,
+    "tactic-failed->type-mismatch/column_only": 1,
+    "unsolved-goals->other/line_move": 7,
+    "unsolved-goals->tactic-failed/line_move": 117,
+    "unsolved-goals->type-mismatch/line_move": 7,
+    "unsolved-goals->unknown-name/line_move": 2
+   },
+   "unsolved_goal_rows_left": 133
+  },
+  "goedel-minif2f": {
+   "agree_rows": 313,
+   "class_changes": {
+    "column_only": 4,
+    "line_move": 79,
+    "text_tie": 6
+   },
+   "class_changes_printpos": {
+    "column_only": 4,
+    "line_move": 79
+   },
+   "class_changes_printpos_total": 83,
+   "class_changes_total": 89,
+   "classes_new": {
+    "other": 51,
+    "parse": 2,
+    "tactic-failed": 231,
+    "type-mismatch": 54,
+    "unknown-name": 22,
+    "unsolved-goals": 56
+   },
+   "classes_old_map": {
+    "other": 34,
+    "tactic-failed": 162,
+    "type-mismatch": 51,
+    "unknown-name": 12,
+    "unsolved-goals": 134
+   },
+   "classes_old_printed": {
+    "other": 44,
+    "tactic-failed": 220,
+    "type-mismatch": 52,
+    "unknown-name": 22,
+    "unsolved-goals": 55
+   },
+   "classes_old_printpos": {
+    "other": 34,
+    "tactic-failed": 156,
+    "type-mismatch": 51,
+    "unknown-name": 18,
+    "unsolved-goals": 134
+   },
+   "gained": {
+    "old_row_dropped_by_grid_or_sibling": 4,
+    "rows": [
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "aime_1990_p2",
+      "new_line": 84,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "aime_1996_p5",
+      "new_line": 179,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "aime_1996_p5",
+      "new_line": 30,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+      "new_line": 36,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "amc12a_2011_p18",
+      "new_line": 7,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "amc12a_2011_p18",
+      "new_line": 8,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": 17,
+      "name": "amc12a_2013_p8",
+      "new_line": 27,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "amc12a_2017_p7",
+      "new_line": 96,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": 35,
+      "name": "amc12b_2004_p3",
+      "new_line": 34,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "imo_1961_p1",
+      "new_line": 36,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "imo_1964_p1_1",
+      "new_line": 3,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": 16,
+      "name": "imo_1964_p1_2",
+      "new_line": 9,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "imo_1964_p1_2",
+      "new_line": 21,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "imo_1965_p1",
+      "new_line": 67,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "imo_1965_p1",
+      "new_line": 123,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "mathd_algebra_224",
+      "new_line": 16,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "mathd_algebra_31",
+      "new_line": 39,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "mathd_algebra_31",
+      "new_line": 14,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "mathd_algebra_31",
+      "new_line": 62,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "mathd_algebra_31",
+      "new_line": 23,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "mathd_algebra_422",
+      "new_line": 10,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_211",
+      "new_line": 2,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "earliest_line": 15,
+      "name": "mathd_numbertheory_42",
+      "new_line": 35,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "9"
+     }
+    ],
+    "statement_line": 19
+   },
+   "gained_statement_header": {
+    "deterministic_timeout": 11,
+    "unsolved_goals_summary": 8
+   },
+   "lost": {
+    "rows": []
+   },
+   "matched": 313,
+   "mismatched": [],
+   "moved": {
+    "count": 80,
+    "rows": [
+     {
+      "bank": "goedel-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 69,
+      "old_header": [
+       54,
+       "unsolved-goals"
+      ],
+      "old_line": 40,
+      "printed_header": [
+       83,
+       "other"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 95,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 39,
+      "printed_header": [
+       108,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "aimeI_2000_p7",
+      "new_line": 51,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       61,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "aime_1990_p2",
+      "new_line": 46,
+      "old_header": [
+       48,
+       "unsolved-goals"
+      ],
+      "old_line": 33,
+      "printed_header": [
+       61,
+       "unsolved-goals"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "aime_1990_p2",
+      "new_line": 52,
+      "old_header": [
+       58,
+       "unsolved-goals"
+      ],
+      "old_line": 48,
+      "printed_header": [
+       62,
+       "other"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "aime_1990_p2",
+      "new_line": 65,
+      "old_header": [
+       76,
+       "unsolved-goals"
+      ],
+      "old_line": 60,
+      "printed_header": [
+       81,
+       "other"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "aime_1990_p2",
+      "new_line": 58,
+      "old_header": [
+       55,
+       "unsolved-goals"
+      ],
+      "old_line": 43,
+      "printed_header": [
+       70,
+       "other"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+      "new_line": 27,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 25,
+      "printed_header": [
+       37,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+      "new_line": 34,
+      "old_header": [
+       25,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12_2000_p11",
+      "new_line": 9,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       19,
+       "type-mismatch"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12_2000_p11",
+      "new_line": 9,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2002_p1",
+      "new_line": 48,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       58,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2002_p12",
+      "new_line": 30,
+      "old_header": [
+       38,
+       "unsolved-goals"
+      ],
+      "old_line": 26,
+      "printed_header": [
+       42,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2002_p12",
+      "new_line": 26,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2008_p15",
+      "new_line": 25,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 24,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2008_p15",
+      "new_line": 23,
+      "old_header": [
+       36,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       37,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2008_p15",
+      "new_line": 25,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 18,
+      "printed_header": [
+       37,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2008_p15",
+      "new_line": 28,
+      "old_header": [
+       40,
+       "unsolved-goals"
+      ],
+      "old_line": 27,
+      "printed_header": [
+       41,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2008_p15",
+      "new_line": 57,
+      "old_header": [
+       70,
+       "unsolved-goals"
+      ],
+      "old_line": 55,
+      "printed_header": [
+       72,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2008_p15",
+      "new_line": 16,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 10,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2009_p2",
+      "new_line": 3,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       13,
+       "other"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2009_p2",
+      "new_line": 3,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       13,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 62,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 40,
+      "printed_header": [
+       74,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2010_p10",
+      "new_line": 15,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2010_p11",
+      "new_line": 71,
+      "old_header": [
+       74,
+       "unsolved-goals"
+      ],
+      "old_line": 60,
+      "printed_header": [
+       85,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2010_p11",
+      "new_line": 94,
+      "old_header": [
+       85,
+       "unsolved-goals"
+      ],
+      "old_line": 75,
+      "printed_header": [
+       104,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2013_p8",
+      "new_line": 23,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2017_p7",
+      "new_line": 42,
+      "old_header": [
+       34,
+       "unsolved-goals"
+      ],
+      "old_line": 24,
+      "printed_header": [
+       52,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12a_2017_p7",
+      "new_line": 8,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12b_2002_p11",
+      "new_line": 47,
+      "old_header": [
+       47,
+       "unsolved-goals"
+      ],
+      "old_line": 37,
+      "printed_header": [
+       57,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12b_2002_p3",
+      "new_line": 22,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       32,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "amc12b_2002_p3",
+      "new_line": 70,
+      "old_header": [
+       69,
+       "unsolved-goals"
+      ],
+      "old_line": 59,
+      "printed_header": [
+       80,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 21,
+      "old_header": [
+       20,
+       "unsolved-goals"
+      ],
+      "old_line": 10,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 32,
+      "old_header": [
+       20,
+       "unsolved-goals"
+      ],
+      "old_line": 10,
+      "printed_header": [
+       42,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "imo_1964_p1_1",
+      "new_line": 18,
+      "old_header": [
+       25,
+       "unsolved-goals"
+      ],
+      "old_line": 15,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "imo_1964_p1_2",
+      "new_line": 44,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       54,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "imo_1965_p1",
+      "new_line": 72,
+      "old_header": [
+       80,
+       "unsolved-goals"
+      ],
+      "old_line": 69,
+      "printed_header": [
+       83,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "induction_seq_mul2pnp1",
+      "new_line": 21,
+      "old_header": [
+       27,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "induction_seq_mul2pnp1",
+      "new_line": 19,
+      "old_header": [
+       25,
+       "unsolved-goals"
+      ],
+      "old_line": 15,
+      "printed_header": [
+       29,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "induction_seq_mul2pnp1",
+      "new_line": 26,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "induction_seq_mul2pnp1",
+      "new_line": 28,
+      "old_header": [
+       33,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       38,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_131",
+      "new_line": 72,
+      "old_header": [
+       83,
+       "unsolved-goals"
+      ],
+      "old_line": 69,
+      "printed_header": [
+       86,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_149",
+      "new_line": 52,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       62,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_31",
+      "new_line": 18,
+      "old_header": [
+       24,
+       "unsolved-goals"
+      ],
+      "old_line": 14,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_31",
+      "new_line": 78,
+      "old_header": [
+       89,
+       "unsolved-goals"
+      ],
+      "old_line": 76,
+      "printed_header": [
+       91,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_422",
+      "new_line": 15,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 11,
+      "printed_header": [
+       27,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_482",
+      "new_line": 23,
+      "old_header": [
+       29,
+       "unsolved-goals"
+      ],
+      "old_line": 19,
+      "printed_header": [
+       33,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_482",
+      "new_line": 26,
+      "old_header": [
+       33,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_69",
+      "new_line": 34,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 31,
+      "printed_header": [
+       45,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_69",
+      "new_line": 76,
+      "old_header": [
+       86,
+       "unsolved-goals"
+      ],
+      "old_line": 73,
+      "printed_header": [
+       89,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_algebra_89",
+      "new_line": 27,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 24,
+      "printed_header": [
+       40,
+       "other"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_13",
+      "new_line": 26,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_13",
+      "new_line": 107,
+      "old_header": [
+       94,
+       "unsolved-goals"
+      ],
+      "old_line": 83,
+      "printed_header": [
+       118,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_13",
+      "new_line": 25,
+      "old_header": [
+       20,
+       "unsolved-goals"
+      ],
+      "old_line": 10,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_156",
+      "new_line": 11,
+      "old_header": [
+       15,
+       "unsolved-goals"
+      ],
+      "old_line": 5,
+      "printed_header": [
+       21,
+       "other"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_156",
+      "new_line": 13,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       23,
+       "other"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_202",
+      "new_line": 10,
+      "old_header": [
+       19,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       21,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_303",
+      "new_line": 19,
+      "old_header": [
+       26,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       29,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_303",
+      "new_line": 26,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_303",
+      "new_line": 24,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 21,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_37",
+      "new_line": 2,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       12,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_37",
+      "new_line": 3,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       13,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_37",
+      "new_line": 2,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       12,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_412",
+      "new_line": 20,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 18,
+      "printed_header": [
+       32,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_412",
+      "new_line": 10,
+      "old_header": [
+       17,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_780",
+      "new_line": 31,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 25,
+      "printed_header": [
+       41,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_780",
+      "new_line": 14,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       24,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_780",
+      "new_line": 26,
+      "old_header": [
+       29,
+       "unsolved-goals"
+      ],
+      "old_line": 19,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "mathd_numbertheory_780",
+      "new_line": 48,
+      "old_header": [
+       55,
+       "unsolved-goals"
+      ],
+      "old_line": 45,
+      "printed_header": [
+       58,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 24,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 35,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 32,
+      "printed_header": [
+       45,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+      "new_line": 85,
+      "old_header": [
+       90,
+       "unsolved-goals"
+      ],
+      "old_line": 76,
+      "printed_header": [
+       99,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_nckeqnm1ckpnm1ckm1",
+      "new_line": 10,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+      "new_line": 34,
+      "old_header": [
+       41,
+       "unsolved-goals"
+      ],
+      "old_line": 31,
+      "printed_header": [
+       44,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+      "new_line": 29,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 25,
+      "printed_header": [
+       39,
+       "other"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+      "new_line": 49,
+      "old_header": [
+       56,
+       "unsolved-goals"
+      ],
+      "old_line": 44,
+      "printed_header": [
+       61,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+      "new_line": 25,
+      "old_header": [
+       33,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       35,
+       "other"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+      "new_line": 84,
+      "old_header": [
+       92,
+       "unsolved-goals"
+      ],
+      "old_line": 80,
+      "printed_header": [
+       96,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+      "new_line": 8,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f",
+      "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+      "new_line": 58,
+      "old_header": [
+       65,
+       "unsolved-goals"
+      ],
+      "old_line": 53,
+      "printed_header": [
+       70,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     }
+    ]
+   },
+   "new_plants": 787,
+   "new_rows": 416,
+   "old_plants": 744,
+   "old_rows": 393,
+   "transitions": {
+    "tactic-failed->unknown-name/column_only": 4,
+    "tactic-failed->unknown-name/text_tie": 6,
+    "unsolved-goals->other/line_move": 10,
+    "unsolved-goals->tactic-failed/line_move": 68,
+    "unsolved-goals->type-mismatch/line_move": 1
+   },
+   "unsolved_goal_rows_left": 79
+  },
+  "goedel-minif2f-test": {
+   "agree_rows": 465,
+   "class_changes": {
+    "line_move": 126,
+    "text_tie": 2
+   },
+   "class_changes_printpos": {
+    "line_move": 126
+   },
+   "class_changes_printpos_total": 126,
+   "class_changes_total": 128,
+   "classes_new": {
+    "other": 69,
+    "parse": 5,
+    "tactic-failed": 393,
+    "type-mismatch": 47,
+    "unknown-name": 18,
+    "unsolved-goals": 103
+   },
+   "classes_old_map": {
+    "other": 44,
+    "tactic-failed": 268,
+    "type-mismatch": 43,
+    "unknown-name": 13,
+    "unsolved-goals": 225
+   },
+   "classes_old_printed": {
+    "other": 53,
+    "tactic-failed": 377,
+    "type-mismatch": 46,
+    "unknown-name": 17,
+    "unsolved-goals": 100
+   },
+   "classes_old_printpos": {
+    "other": 43,
+    "tactic-failed": 268,
+    "type-mismatch": 43,
+    "unknown-name": 14,
+    "unsolved-goals": 225
+   },
+   "gained": {
+    "old_row_dropped_by_grid_or_sibling": 3,
+    "rows": [
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "aime_1991_p9",
+      "new_line": 64,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "aime_1991_p9",
+      "new_line": 228,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "aime_1997_p9",
+      "new_line": 92,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "aime_1997_p9",
+      "new_line": 38,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbon2pownleqapownpbpowon2",
+      "new_line": 19,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 46,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 87,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 72,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 88,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+      "new_line": 57,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 161,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2000_p1",
+      "new_line": 79,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": 65,
+      "name": "amc12_2001_p21",
+      "new_line": 74,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12_2001_p5",
+      "new_line": 60,
+      "printed_header_kind": "max_recursion_depth",
+      "reason": "statement_line",
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12a_2021_p18",
+      "new_line": 17,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12b_2020_p6",
+      "new_line": 29,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12b_2020_p6",
+      "new_line": 39,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "amc12b_2020_p6",
+      "new_line": 45,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "imo_1960_p2",
+      "new_line": 51,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "imo_1960_p2",
+      "new_line": 120,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "imo_1962_p2",
+      "new_line": 65,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "imo_1962_p2",
+      "new_line": 30,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "imo_1962_p2",
+      "new_line": 31,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "imo_1962_p2",
+      "new_line": 104,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "imo_1964_p2",
+      "new_line": 6,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "induction_nfactltnexpnm1ngt3",
+      "new_line": 1,
+      "printed_header_kind": "unsolved_goals_summary",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_algebra_289",
+      "new_line": 84,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_algebra_289",
+      "new_line": 60,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": 12,
+      "name": "mathd_numbertheory_175",
+      "new_line": 7,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_222",
+      "new_line": 29,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 15,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 21,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 27,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_277",
+      "new_line": 29,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_296",
+      "new_line": 24,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_314",
+      "new_line": 46,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": 21,
+      "name": "mathd_numbertheory_435",
+      "new_line": 14,
+      "reason": "old_row_dropped_by_grid_or_sibling",
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_5",
+      "new_line": 21,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 38,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 36,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 17,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "earliest_line": null,
+      "name": "mathd_numbertheory_711",
+      "new_line": 38,
+      "printed_header_kind": "deterministic_timeout",
+      "reason": "statement_line",
+      "sample": "8"
+     }
+    ],
+    "statement_line": 39
+   },
+   "gained_statement_header": {
+    "deterministic_timeout": 32,
+    "max_recursion_depth": 1,
+    "unsolved_goals_summary": 6
+   },
+   "lost": {
+    "rows": []
+   },
+   "matched": 465,
+   "mismatched": [],
+   "moved": {
+    "count": 128,
+    "rows": [
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1983_p1",
+      "new_line": 107,
+      "old_header": [
+       116,
+       "unsolved-goals"
+      ],
+      "old_line": 103,
+      "printed_header": [
+       120,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1984_p1",
+      "new_line": 85,
+      "old_header": [
+       64,
+       "unsolved-goals"
+      ],
+      "old_line": 53,
+      "printed_header": [
+       96,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1984_p1",
+      "new_line": 84,
+      "old_header": [
+       72,
+       "unsolved-goals"
+      ],
+      "old_line": 61,
+      "printed_header": [
+       95,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1990_p4",
+      "new_line": 29,
+      "old_header": [
+       34,
+       "unsolved-goals"
+      ],
+      "old_line": 24,
+      "printed_header": [
+       39,
+       "other"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1991_p9",
+      "new_line": 25,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1991_p9",
+      "new_line": 43,
+      "old_header": [
+       48,
+       "unsolved-goals"
+      ],
+      "old_line": 37,
+      "printed_header": [
+       54,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1994_p3",
+      "new_line": 66,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       76,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1994_p3",
+      "new_line": 75,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       85,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1997_p9",
+      "new_line": 119,
+      "old_header": [
+       126,
+       "unsolved-goals"
+      ],
+      "old_line": 112,
+      "printed_header": [
+       133,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1997_p9",
+      "new_line": 106,
+      "old_header": [
+       116,
+       "unsolved-goals"
+      ],
+      "old_line": 98,
+      "printed_header": [
+       124,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "aime_1997_p9",
+      "new_line": 110,
+      "old_header": [
+       111,
+       "unsolved-goals"
+      ],
+      "old_line": 94,
+      "printed_header": [
+       127,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "algebra_amgm_sum1toneqn_prod1tonleq1",
+      "new_line": 65,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       75,
+       "type-mismatch"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "algebra_apbon2pownleqapownpbpowon2",
+      "new_line": 26,
+      "old_header": [
+       33,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "algebra_apbon2pownleqapownpbpowon2",
+      "new_line": 26,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 21,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "algebra_bleqa_apbon2msqrtableqambsqon8b",
+      "new_line": 65,
+      "old_header": [
+       62,
+       "unsolved-goals"
+      ],
+      "old_line": 49,
+      "printed_header": [
+       78,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "algebra_cubrtrp1oncubrtreq3_rcubp1onrcubeq5778",
+      "new_line": 24,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "algebra_cubrtrp1oncubrtreq3_rcubp1onrcubeq5778",
+      "new_line": 93,
+      "old_header": [
+       105,
+       "unsolved-goals"
+      ],
+      "old_line": 89,
+      "printed_header": [
+       109,
+       "other"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12_2000_p12",
+      "new_line": 29,
+      "old_header": [
+       38,
+       "unsolved-goals"
+      ],
+      "old_line": 27,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12_2000_p12",
+      "new_line": 23,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       33,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12_2001_p21",
+      "new_line": 25,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12_2001_p21",
+      "new_line": 78,
+      "old_header": [
+       87,
+       "unsolved-goals"
+      ],
+      "old_line": 74,
+      "printed_header": [
+       91,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 12,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       22,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 6,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 9,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 22,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       32,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 25,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 14,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       24,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2003_p5",
+      "new_line": 10,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 22,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 21,
+      "printed_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 21,
+      "old_header": [
+       26,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p6",
+      "new_line": 50,
+      "old_header": [
+       48,
+       "unsolved-goals"
+      ],
+      "old_line": 38,
+      "printed_header": [
+       60,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 28,
+      "old_header": [
+       36,
+       "unsolved-goals"
+      ],
+      "old_line": 24,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 22,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 11,
+      "printed_header": [
+       33,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 28,
+      "old_header": [
+       29,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 40,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 30,
+      "printed_header": [
+       52,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2009_p7",
+      "new_line": 25,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       36,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2019_p12",
+      "new_line": 23,
+      "old_header": [
+       26,
+       "unsolved-goals"
+      ],
+      "old_line": 15,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2019_p12",
+      "new_line": 31,
+      "old_header": [
+       36,
+       "unsolved-goals"
+      ],
+      "old_line": 26,
+      "printed_header": [
+       41,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2020_p10",
+      "new_line": 288,
+      "old_header": [
+       301,
+       "unsolved-goals"
+      ],
+      "old_line": 283,
+      "printed_header": [
+       306,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2020_p10",
+      "new_line": 141,
+      "old_header": [
+       65,
+       "unsolved-goals"
+      ],
+      "old_line": 55,
+      "printed_header": [
+       151,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2020_p10",
+      "new_line": 187,
+      "old_header": [
+       196,
+       "unsolved-goals"
+      ],
+      "old_line": 183,
+      "printed_header": [
+       200,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2021_p18",
+      "new_line": 20,
+      "old_header": [
+       28,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       31,
+       "other"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2021_p18",
+      "new_line": 50,
+      "old_header": [
+       46,
+       "unsolved-goals"
+      ],
+      "old_line": 34,
+      "printed_header": [
+       62,
+       "other"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2021_p18",
+      "new_line": 21,
+      "old_header": [
+       27,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       32,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2021_p3",
+      "new_line": 27,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       39,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2021_p8",
+      "new_line": 31,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       41,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12a_2021_p9",
+      "new_line": 2,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       12,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2002_p7",
+      "new_line": 8,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2020_p13",
+      "new_line": 54,
+      "old_header": [
+       62,
+       "unsolved-goals"
+      ],
+      "old_line": 51,
+      "printed_header": [
+       65,
+       "other"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 20,
+      "old_header": [
+       27,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       30,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 67,
+      "old_header": [
+       71,
+       "unsolved-goals"
+      ],
+      "old_line": 58,
+      "printed_header": [
+       80,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2020_p6",
+      "new_line": 20,
+      "old_header": [
+       26,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       30,
+       "type-mismatch"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2021_p18",
+      "new_line": 48,
+      "old_header": [
+       12,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       58,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2021_p18",
+      "new_line": 29,
+      "old_header": [
+       27,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       39,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "amc12b_2021_p4",
+      "new_line": 49,
+      "old_header": [
+       54,
+       "unsolved-goals"
+      ],
+      "old_line": 41,
+      "printed_header": [
+       62,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "imo_1964_p2",
+      "new_line": 10,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 2,
+      "printed_header": [
+       21,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "imo_1968_p5_1",
+      "new_line": 47,
+      "old_header": [
+       52,
+       "unsolved-goals"
+      ],
+      "old_line": 42,
+      "printed_header": [
+       57,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "imo_1981_p6",
+      "new_line": 8,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "imo_1981_p6",
+      "new_line": 38,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       48,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_12dvd4expnp1p20",
+      "new_line": 8,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       18,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_nfactltnexpnm1ngt3",
+      "new_line": 40,
+      "old_header": [
+       47,
+       "unsolved-goals"
+      ],
+      "old_line": 36,
+      "printed_header": [
+       51,
+       "other"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_nfactltnexpnm1ngt3",
+      "new_line": 23,
+      "old_header": [
+       28,
+       "unsolved-goals"
+      ],
+      "old_line": 18,
+      "printed_header": [
+       33,
+       "unknown-name"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 15,
+      "old_header": [
+       21,
+       "unsolved-goals"
+      ],
+      "old_line": 11,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 18,
+      "old_header": [
+       24,
+       "unsolved-goals"
+      ],
+      "old_line": 14,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 27,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 24,
+      "printed_header": [
+       38,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 50,
+      "old_header": [
+       30,
+       "unsolved-goals"
+      ],
+      "old_line": 20,
+      "printed_header": [
+       60,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 12,
+      "old_header": [
+       19,
+       "unsolved-goals"
+      ],
+      "old_line": 9,
+      "printed_header": [
+       22,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 15,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 103,
+      "old_header": [
+       112,
+       "unsolved-goals"
+      ],
+      "old_line": 101,
+      "printed_header": [
+       114,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "induction_sumkexp3eqsumksq",
+      "new_line": 21,
+      "old_header": [
+       27,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       31,
+       "tactic-failed"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_114",
+      "new_line": 27,
+      "old_header": [
+       35,
+       "unsolved-goals"
+      ],
+      "old_line": 23,
+      "printed_header": [
+       39,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_158",
+      "new_line": 23,
+      "old_header": [
+       29,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_17",
+      "new_line": 33,
+      "old_header": [
+       42,
+       "unsolved-goals"
+      ],
+      "old_line": 32,
+      "printed_header": [
+       43,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_17",
+      "new_line": 15,
+      "old_header": [
+       23,
+       "unsolved-goals"
+      ],
+      "old_line": 13,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_184",
+      "new_line": 13,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 10,
+      "printed_header": [
+       25,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_184",
+      "new_line": 27,
+      "old_header": [
+       33,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       38,
+       "tactic-failed"
+      ],
+      "sample": "14"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_184",
+      "new_line": 72,
+      "old_header": [
+       82,
+       "unsolved-goals"
+      ],
+      "old_line": 70,
+      "printed_header": [
+       84,
+       "other"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_184",
+      "new_line": 82,
+      "old_header": [
+       93,
+       "unsolved-goals"
+      ],
+      "old_line": 80,
+      "printed_header": [
+       95,
+       "unknown-name"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_184",
+      "new_line": 53,
+      "old_header": [
+       65,
+       "unsolved-goals"
+      ],
+      "old_line": 51,
+      "printed_header": [
+       67,
+       "other"
+      ],
+      "sample": "7"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_209",
+      "new_line": 4,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       14,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 21,
+      "old_header": [
+       26,
+       "unsolved-goals"
+      ],
+      "old_line": 16,
+      "printed_header": [
+       31,
+       "other"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 18,
+      "old_header": [
+       20,
+       "unsolved-goals"
+      ],
+      "old_line": 10,
+      "printed_header": [
+       28,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 9,
+      "old_header": [
+       17,
+       "unsolved-goals"
+      ],
+      "old_line": 7,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 61,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       71,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 51,
+      "old_header": [
+       57,
+       "unsolved-goals"
+      ],
+      "old_line": 46,
+      "printed_header": [
+       62,
+       "tactic-failed"
+      ],
+      "sample": "2"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 46,
+      "old_header": [
+       44,
+       "unsolved-goals"
+      ],
+      "old_line": 31,
+      "printed_header": [
+       59,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 24,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       34,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 6,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       16,
+       "other"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_275",
+      "new_line": 30,
+      "old_header": [
+       25,
+       "unsolved-goals"
+      ],
+      "old_line": 15,
+      "printed_header": [
+       40,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_276",
+      "new_line": 52,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       62,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_276",
+      "new_line": 33,
+      "old_header": [
+       22,
+       "unsolved-goals"
+      ],
+      "old_line": 12,
+      "printed_header": [
+       43,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_289",
+      "new_line": 5,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_313",
+      "new_line": 28,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       38,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_313",
+      "new_line": 6,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_313",
+      "new_line": 36,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_362",
+      "new_line": 52,
+      "old_header": [
+       62,
+       "unsolved-goals"
+      ],
+      "old_line": 50,
+      "printed_header": [
+       64,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_362",
+      "new_line": 61,
+      "old_header": [
+       69,
+       "unsolved-goals"
+      ],
+      "old_line": 57,
+      "printed_header": [
+       73,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_392",
+      "new_line": 34,
+      "old_header": [
+       39,
+       "unsolved-goals"
+      ],
+      "old_line": 27,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_459",
+      "new_line": 42,
+      "old_header": [
+       46,
+       "unsolved-goals"
+      ],
+      "old_line": 32,
+      "printed_header": [
+       56,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_algebra_756",
+      "new_line": 13,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_1124",
+      "new_line": 19,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 18,
+      "printed_header": [
+       33,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 11,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 8,
+      "printed_header": [
+       21,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 9,
+      "old_header": [
+       16,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       19,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 5,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       15,
+       "tactic-failed"
+      ],
+      "sample": "12"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 6,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 6,
+      "old_header": [
+       13,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "6"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_135",
+      "new_line": 6,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 4,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_175",
+      "new_line": 20,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       30,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_175",
+      "new_line": 13,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       23,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_175",
+      "new_line": 11,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       21,
+       "tactic-failed"
+      ],
+      "sample": "11"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_175",
+      "new_line": 6,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "15"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_175",
+      "new_line": 6,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_212",
+      "new_line": 5,
+      "old_header": [
+       14,
+       "unsolved-goals"
+      ],
+      "old_line": 3,
+      "printed_header": [
+       16,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_212",
+      "new_line": 8,
+      "old_header": [
+       18,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_227",
+      "new_line": 120,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       130,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_277",
+      "new_line": 60,
+      "old_header": [
+       11,
+       "unsolved-goals"
+      ],
+      "old_line": 1,
+      "printed_header": [
+       70,
+       "tactic-failed"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_296",
+      "new_line": 10,
+      "old_header": [
+       21,
+       "unsolved-goals"
+      ],
+      "old_line": 9,
+      "printed_header": [
+       22,
+       "unknown-name"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_341",
+      "new_line": 9,
+      "old_header": [
+       17,
+       "unsolved-goals"
+      ],
+      "old_line": 6,
+      "printed_header": [
+       20,
+       "tactic-failed"
+      ],
+      "sample": "10"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_427",
+      "new_line": 19,
+      "old_header": [
+       26,
+       "other"
+      ],
+      "old_line": 15,
+      "printed_header": [
+       30,
+       "tactic-failed"
+      ],
+      "sample": "9"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_430",
+      "new_line": 34,
+      "old_header": [
+       44,
+       "unsolved-goals"
+      ],
+      "old_line": 32,
+      "printed_header": [
+       46,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_457",
+      "new_line": 3,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       13,
+       "other"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_483",
+      "new_line": 31,
+      "old_header": [
+       37,
+       "unsolved-goals"
+      ],
+      "old_line": 27,
+      "printed_header": [
+       41,
+       "tactic-failed"
+      ],
+      "sample": "8"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_618",
+      "new_line": 25,
+      "old_header": [
+       32,
+       "unsolved-goals"
+      ],
+      "old_line": 22,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "5"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_711",
+      "new_line": 52,
+      "old_header": [
+       60,
+       "unsolved-goals"
+      ],
+      "old_line": 46,
+      "printed_header": [
+       66,
+       "type-mismatch"
+      ],
+      "sample": "0"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_728",
+      "new_line": 21,
+      "old_header": [
+       31,
+       "unsolved-goals"
+      ],
+      "old_line": 17,
+      "printed_header": [
+       35,
+       "tactic-failed"
+      ],
+      "sample": "4"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "mathd_numbertheory_765",
+      "new_line": 59,
+      "old_header": [
+       68,
+       "unsolved-goals"
+      ],
+      "old_line": 56,
+      "printed_header": [
+       71,
+       "tactic-failed"
+      ],
+      "sample": "13"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "numbertheory_aoddbdiv4asqpbsqmod8eq1",
+      "new_line": 66,
+      "old_header": [
+       73,
+       "unsolved-goals"
+      ],
+      "old_line": 61,
+      "printed_header": [
+       78,
+       "tactic-failed"
+      ],
+      "sample": "3"
+     },
+     {
+      "bank": "goedel-minif2f-test",
+      "name": "numbertheory_x5neqy2p4",
+      "new_line": 70,
+      "old_header": [
+       10,
+       "unsolved-goals"
+      ],
+      "old_line": 0,
+      "printed_header": [
+       80,
+       "tactic-failed"
+      ],
+      "sample": "1"
+     }
+    ]
+   },
+   "new_plants": 1158,
+   "new_rows": 635,
+   "old_plants": 1079,
+   "old_rows": 593,
+   "transitions": {
+    "other->tactic-failed/line_move": 1,
+    "other->tactic-failed/text_tie": 1,
+    "tactic-failed->unknown-name/text_tie": 1,
+    "unsolved-goals->other/line_move": 11,
+    "unsolved-goals->tactic-failed/line_move": 108,
+    "unsolved-goals->type-mismatch/line_move": 3,
+    "unsolved-goals->unknown-name/line_move": 3
+   },
+   "unsolved_goal_rows_left": 125
+  }
+ },
+ "frozen_pairs": "work/leansignal-386/data/pairs.json",
+ "frozen_pairs_sha256": "1e47ffaa7298b8c66be57fd745258214e306f61ab6dd63034e507390b480573e",
+ "new_pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+ "total": {
+  "agree": 1396,
+  "class_change_column_only": 6,
+  "class_change_line_move": 414,
+  "class_change_printpos_column_only": 6,
+  "class_change_printpos_line_move": 414,
+  "class_change_text_tie": 10,
+  "class_new_other": 249,
+  "class_new_parse": 10,
+  "class_new_tactic-failed": 1234,
+  "class_new_type-mismatch": 147,
+  "class_new_unknown-name": 61,
+  "class_new_unsolved-goals": 268,
+  "class_old_map_other": 158,
+  "class_old_map_tactic-failed": 813,
+  "class_old_map_type-mismatch": 133,
+  "class_old_map_unknown-name": 44,
+  "class_old_map_unsolved-goals": 671,
+  "class_old_printed_other": 187,
+  "class_old_printed_tactic-failed": 1170,
+  "class_old_printed_type-mismatch": 144,
+  "class_old_printed_unknown-name": 60,
+  "class_old_printed_unsolved-goals": 258,
+  "class_old_printpos_other": 155,
+  "class_old_printpos_tactic-failed": 809,
+  "class_old_printpos_type-mismatch": 133,
+  "class_old_printpos_unknown-name": 51,
+  "class_old_printpos_unsolved-goals": 671,
+  "gained": 150,
+  "gained_statement_deterministic_timeout": 114,
+  "gained_statement_max_recursion_depth": 1,
+  "gained_statement_unsolved_goals_summary": 20,
+  "lost": 0,
+  "matched": 1396,
+  "mismatched": 0,
+  "moved": 423,
+  "new_plants": 3579,
+  "new_rows": 1969,
+  "old_plants": 3320,
+  "old_rows": 1819,
+  "transition_other->tactic-failed/line_move": 1,
+  "transition_other->tactic-failed/text_tie": 3,
+  "transition_tactic-failed->type-mismatch/column_only": 1,
+  "transition_tactic-failed->unknown-name/column_only": 4,
+  "transition_tactic-failed->unknown-name/text_tie": 7,
+  "transition_type-mismatch->tactic-failed/column_only": 1,
+  "transition_unsolved-goals->other/line_move": 33,
+  "transition_unsolved-goals->tactic-failed/line_move": 364,
+  "transition_unsolved-goals->type-mismatch/line_move": 11,
+  "transition_unsolved-goals->unknown-name/line_move": 5,
+  "unsolved_goal_rows_left": 413
+ }
+}

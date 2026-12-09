@@ -1,0 +1,68 @@
+{
+ "banks": [
+  {
+   "family": "miniF2F",
+   "split": "test",
+   "bank": "002-rollouts-v2-20261114",
+   "theorems": 244,
+   "attempt_lengths_n": 3904,
+   "median_output_tokens": 3285,
+   "mean_output_tokens": 5662,
+   "p10_output_tokens": 1003,
+   "p90_output_tokens": 12338,
+   "verify_rows": 3904,
+   "verify_passes": 2415,
+   "solved": 199,
+   "mixed": 123,
+   "pass_at_16": 0.816
+  },
+  {
+   "family": "miniF2F",
+   "split": "valid",
+   "bank": "002-rollouts-v2-20261114",
+   "theorems": 244,
+   "attempt_lengths_n": 3904,
+   "median_output_tokens": 2206,
+   "mean_output_tokens": 4748,
+   "p10_output_tokens": 964,
+   "p90_output_tokens": 10770,
+   "verify_rows": 3904,
+   "verify_passes": 2765,
+   "solved": 202,
+   "mixed": 97,
+   "pass_at_16": 0.828
+  },
+  {
+   "family": "ProofNet#",
+   "split": "valid",
+   "bank": "038-proofnet-valid-20261114",
+   "theorems": 154,
+   "attempt_lengths_n": 2464,
+   "median_output_tokens": 6738,
+   "mean_output_tokens": 11198,
+   "p10_output_tokens": 1692,
+   "p90_output_tokens": 40680,
+   "verify_rows": 2464,
+   "verify_passes": 233,
+   "solved": 28,
+   "mixed": 27,
+   "pass_at_16": 0.182
+  },
+  {
+   "family": "ProofNet#",
+   "split": "test",
+   "bank": "145-proofnet-test",
+   "theorems": 156,
+   "attempt_lengths_n": 2496,
+   "median_output_tokens": 5878,
+   "mean_output_tokens": 10555,
+   "p10_output_tokens": 1578,
+   "p90_output_tokens": 40678,
+   "verify_rows": 2496,
+   "verify_passes": 247,
+   "solved": 30,
+   "mixed": 26,
+   "pass_at_16": 0.192
+  }
+ ]
+}

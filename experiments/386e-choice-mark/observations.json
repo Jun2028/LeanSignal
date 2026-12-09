@@ -1,0 +1,335 @@
+{
+ "anchor": "experiments/386c-class-gap/class-gap.csv",
+ "banks": [
+  "goedel-minif2f",
+  "goedel-minif2f-test",
+  "deepseek-minif2f",
+  "deepseek-minif2f-test"
+ ],
+ "boot": 2000,
+ "cells": 432,
+ "classes": [
+  "all",
+  "tactic-failed",
+  "unsolved-goals",
+  "type-mismatch",
+  "unknown-name",
+  "parse",
+  "other"
+ ],
+ "definition": "Within the line Lean names, the paired failure-minus-matched-plants gap of the 386 token signals on the tokens of its first whitespace-delimited word (leading indentation excluded) and on the line's remaining tokens, per bank and the error class at the aligned line under the map's own convention. Averaged over failures with a 95% theorem-clustered bootstrap (2,000 replicates, seed 386). The word_minus_rest row compares the two windows inside the same role instance. Descriptive; no threshold, bar or verdict.",
+ "first_words": {
+  "deepseek-minif2f": {
+   "other": {
+    "<;>": 3,
+    "aesop": 4,
+    "cases'": 3,
+    "congr": 3,
+    "convert": 1,
+    "exact_mod_cast": 1,
+    "field_simp": 2,
+    "have": 6,
+    "interval_cases": 5,
+    "intro": 2,
+    "nlinarith": 1,
+    "norm_num": 2,
+    "omega": 1,
+    "positivity": 1,
+    "rcases": 1,
+    "simp": 8,
+    "simp_all": 2,
+    "try": 3
+   },
+   "parse": {
+    "_": 1
+   },
+   "tactic-failed": {
+    "<;>": 38,
+    "Nat.mod_mod]": 1,
+    "aesop": 3,
+    "apply": 6,
+    "calc": 1,
+    "constructor": 1,
+    "exact": 4,
+    "gcongr": 1,
+    "have": 15,
+    "induction": 1,
+    "interval_cases": 8,
+    "linarith": 11,
+    "nlinarith": 66,
+    "nlinarith)]": 1,
+    "norm_num": 4,
+    "omega": 34,
+    "rfl": 7,
+    "rw": 51,
+    "simp": 1,
+    "simp_all": 3
+   },
+   "type-mismatch": {
+    "apply": 3,
+    "constructor": 1,
+    "convert": 1,
+    "exact": 4,
+    "have": 7,
+    "linarith": 1,
+    "mul_pos": 1,
+    "rw": 1,
+    "simpa": 2
+   },
+   "unknown-name": {
+    "Filter.Tendsto.add": 1,
+    "convert": 5,
+    "exact": 2,
+    "field_simp": 2,
+    "interval_cases": 1,
+    "norm_num": 1,
+    "rw": 2,
+    "sq_nonneg": 1
+   },
+   "unsolved-goals": {
+    "have": 28,
+    "rw": 1,
+    "|": 11,
+    "\u00b7": 2
+   }
+  },
+  "deepseek-minif2f-test": {
+   "other": {
+    "<;>": 6,
+    "aesop": 3,
+    "apply": 1,
+    "decide": 2,
+    "exact": 1,
+    "field_simp": 5,
+    "have": 6,
+    "interval_cases": 10,
+    "linarith": 1,
+    "nlinarith": 15,
+    "norm_num": 1,
+    "omega": 3,
+    "positivity": 2,
+    "ring_nf": 1,
+    "rw": 1,
+    "simp": 5,
+    "simp_all": 2,
+    "simpa": 1,
+    "try": 13,
+    "}": 1
+   },
+   "parse": {
+    "apply": 1,
+    "{": 1
+   },
+   "tactic-failed": {
+    "<;>": 57,
+    "aesop": 2,
+    "apply": 6,
+    "cases'": 1,
+    "constructor": 1,
+    "exact": 1,
+    "field_simp": 1,
+    "have": 6,
+    "induction": 3,
+    "interval_cases": 6,
+    "linarith": 8,
+    "linear_combination": 1,
+    "nlinarith": 151,
+    "norm_num": 4,
+    "omega": 32,
+    "positivity": 1,
+    "rcases": 2,
+    "rfl": 1,
+    "rw": 44,
+    "simp": 15,
+    "simp_all": 5,
+    "\u00b7": 5
+   },
+   "type-mismatch": {
+    "apply_fun": 7,
+    "exact": 3,
+    "have": 7,
+    "omega": 1,
+    "simpa": 7
+   },
+   "unknown-name": {
+    "<;>": 2,
+    "norm_num": 3,
+    "refine'": 1
+   },
+   "unsolved-goals": {
+    "_": 1,
+    "exact": 4,
+    "have": 55,
+    "x": 1,
+    "|": 6
+   }
+  },
+  "goedel-minif2f": {
+   "other": {
+    "<;>": 9,
+    "aesop": 2,
+    "exact_mod_cast": 1,
+    "field_simp": 2,
+    "have": 8,
+    "nlinarith": 9,
+    "norm_num": 4,
+    "omega": 2,
+    "positivity": 1,
+    "rw": 2,
+    "simp": 3,
+    "simp_all": 2,
+    "try": 5,
+    "\u00b7": 1
+   },
+   "parse": {
+    "Real.sqrt_nonneg": 1,
+    "]": 1
+   },
+   "tactic-failed": {
+    "<;>": 50,
+    "aesop": 3,
+    "apply": 13,
+    "contradiction": 1,
+    "exact": 1,
+    "have": 9,
+    "interval_cases": 1,
+    "linarith": 11,
+    "nlinarith": 50,
+    "norm_cast": 1,
+    "norm_num": 1,
+    "omega": 33,
+    "rfl": 4,
+    "ring_nf": 1,
+    "rw": 43,
+    "simp_all": 6,
+    "simpa": 1,
+    "\u00b7": 2
+   },
+   "type-mismatch": {
+    "<;>": 1,
+    "apply": 4,
+    "exact": 17,
+    "have": 20,
+    "linarith": 1,
+    "nlinarith": 1,
+    "simpa": 10
+   },
+   "unknown-name": {
+    "apply": 4,
+    "have": 2,
+    "nlinarith": 1,
+    "norm_num": 4,
+    "rw": 10,
+    "simp": 1
+   },
+   "unsolved-goals": {
+    "_": 3,
+    "exact": 1,
+    "have": 41,
+    "rw": 1,
+    "|": 8,
+    "\u00b7": 2
+   }
+  },
+  "goedel-minif2f-test": {
+   "other": {
+    "<;>": 11,
+    "aesop": 1,
+    "contradiction": 1,
+    "decide": 2,
+    "exact_mod_cast": 3,
+    "field_simp": 3,
+    "have": 3,
+    "interval_cases": 3,
+    "linarith": 1,
+    "nlinarith": 22,
+    "norm_num": 2,
+    "positivity": 2,
+    "rw": 7,
+    "simp": 3,
+    "simpa": 1,
+    "try": 2,
+    "\u00b7": 2
+   },
+   "parse": {
+    "apply": 3,
+    "have": 2
+   },
+   "tactic-failed": {
+    "<;>": 74,
+    "Real.sq_sqrt": 2,
+    "_": 1,
+    "apply": 18,
+    "exact": 3,
+    "have": 20,
+    "interval_cases": 6,
+    "intro": 1,
+    "linarith": 20,
+    "linarith]": 2,
+    "nlinarith": 131,
+    "norm_num": 8,
+    "omega": 41,
+    "rfl]": 1,
+    "rw": 47,
+    "simp": 7,
+    "simp_all": 4,
+    "simpa": 1,
+    "tauto": 3,
+    "try": 1,
+    "\u00b7": 2
+   },
+   "type-mismatch": {
+    "<;>": 1,
+    "apply": 1,
+    "exact": 24,
+    "have": 16,
+    "nlinarith": 1,
+    "refine'": 1,
+    "simpa": 2,
+    "|": 1
+   },
+   "unknown-name": {
+    "<;>": 1,
+    "Nat.prime_seven": 1,
+    "apply": 2,
+    "exact": 1,
+    "have": 2,
+    "norm_num": 3,
+    "pow_pos": 1,
+    "refine'": 1,
+    "rw": 1,
+    "simp": 1,
+    "simp_all": 4
+   },
+   "unsolved-goals": {
+    "_": 1,
+    "exact": 1,
+    "have": 80,
+    "rw": 1,
+    "|": 19,
+    "\u00b7": 1
+   }
+  }
+ },
+ "min_word": 15,
+ "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+ "population": {
+  "failures": 1969,
+  "plants": 3579,
+  "unique_attempts": 2897
+ },
+ "seed": 386,
+ "signals": [
+  "logprob",
+  "logprob_norm",
+  "entropy",
+  "mass_above"
+ ],
+ "table_sha256": "825ce2ed43c8d74476734484dbd9382a96c486e1262bcdc302c5ca24f282ec3e",
+ "windows": [
+  "line",
+  "word",
+  "rest"
+ ],
+ "words": 32
+}

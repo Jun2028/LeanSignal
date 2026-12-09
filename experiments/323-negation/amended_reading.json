@@ -1,0 +1,63 @@
+{
+ "issue": 323,
+ "amendment": "AMENDMENT-2.md",
+ "rule": "USABLE = cued recall >= 6/60 and 0 verified disproofs on the clean guard (q4 == none); a hit on a q4 != none guard row is a finding/new Lean label, reported separately and not a soundness failure",
+ "complete": true,
+ "seen": {
+  "cued-false": 960,
+  "cued-true": 480,
+  "plain-false": 480
+ },
+ "primary": {
+  "hits": 10,
+  "n": 60,
+  "rate": 16.666666666666668,
+  "ci": [
+   8.292881015906367,
+   28.52192548287028
+  ]
+ },
+ "guard_clean": {
+  "n_basis": "51 rows with audit q4 == none (25 valid, 26 test)",
+  "hits": 0,
+  "n": 51,
+  "rate": 0.0,
+  "ci": [
+   0.0,
+   6.977703074953862
+  ],
+  "completed_draws": 310,
+  "upper_exposure_adjusted": 9.1
+ },
+ "guard_full": {
+  "n_basis": "all 60 guard rows",
+  "hits": 0,
+  "n": 60,
+  "rate": 0.0,
+  "ci": [
+   0.0,
+   5.962949228616693
+  ],
+  "completed_draws": 362,
+  "upper_exposure_adjusted": 7.8
+ },
+ "guard_flagged": {
+  "n_basis": "9 rows with audit q4 != none",
+  "hits": 0,
+  "n": 9,
+  "rate": 0.0,
+  "ci": [
+   0.0,
+   33.62671168799428
+  ],
+  "completed_draws": 52,
+  "upper_exposure_adjusted": 43.3
+ },
+ "guard_hits": {
+  "clean": [],
+  "flagged": []
+ },
+ "reading": "USABLE",
+ "frozen_full_guard_reading": "USABLE",
+ "anchor": "The frozen analysis (leansignal.studies.negation.analyse) still reports the full-guard reading; this file is the amended reading AMENDMENT-2 declares."
+}

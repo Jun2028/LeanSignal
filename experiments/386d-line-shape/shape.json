@@ -1,0 +1,16 @@
+{
+ "cells": 3888,
+ "definition": "Paired failure-minus-matched-plants gap of the 386 token signals at the line Lean names: the mean over the 20 tokens before the line, the line mean, or the raw +3 token, averaged over failures with a 95% theorem-clustered bootstrap (2,000 replicates, seed 386). Failure lines are labelled by their class (the header at the aligned line under the map's convention), block-opening shape and first word; the same-shape and same-word controls keep only plants carrying the failure line's label. Descriptive; no threshold, bar or verdict.",
+ "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+ "population": {
+  "failures": 1969,
+  "plants": 3579,
+  "unique_attempts": 2897
+ },
+ "provenance": {
+  "boot": 2000,
+  "seed": 386,
+  "table": "work/leansignal-386-printed/token-table.csv"
+ },
+ "table_sha256": "825ce2ed43c8d74476734484dbd9382a96c486e1262bcdc302c5ca24f282ec3e"
+}

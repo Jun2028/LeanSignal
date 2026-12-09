@@ -1,0 +1,156 @@
+{
+ "code": {
+  "allocation": "44462e8af6ab2c319d8a6778708f2428068c13bdddef330396fb246aba544038",
+  "check_allocation": "1807714a786ae4bacd36454330da87c1b15ef72b664e63e28fdff823104655fb",
+  "early_abort": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+  "internal_signals": "ba55e5adcc2f5172d0420d0bf24ce5c7759a8414afef8e3e3733ad232b6928e4",
+  "sealed_ranking": "8369c19bf63ec4859e6afa420a7ed1de9027ca3c04d70008b5edba00b82c320d"
+ },
+ "frozen": {
+  "attempt_permutations": 20,
+  "boot": 2000,
+  "budgets": [
+   0.1,
+   0.25,
+   0.5,
+   0.75,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "controls": 40,
+  "date": "2026-11-24",
+  "decision": "POSITIVE iff (real RANK-RR) - mean(shuffled RANK-RR) >= 5 theorems and one-sided p <= 0.05; NULL otherwise; each co-primary decided separately",
+  "dev_for": {
+   "deepseek-minif2f-test": "deepseek-minif2f",
+   "goedel-minif2f-test": "goedel-minif2f",
+   "goedel-proofnet-test": "goedel-proofnet"
+  },
+  "folds": 5,
+  "l2": 1.0,
+  "mde_z": 2.801585,
+  "min_gain": 5.0,
+  "modes": {
+   "transfer": "the same pipeline fitted on the valid counterpart bank, applied to the sealed bank",
+   "within": "236 pipeline out of fold on the sealed bank itself"
+  },
+  "orders": 200,
+  "pca_dim": 32,
+  "policies": [
+   "RR",
+   "RANK",
+   "ORACLE",
+   "PERFECT"
+  ],
+  "primary": 0.5,
+  "primary_interval": "statement-clustered paired bootstrap: one shared draw of the 400 unique statements per replicate, each bank replaying at its own fixed budget",
+  "primary_reading": "pooled RANK - RR solved theorems at b=0.5, separately for the within-bank and the cross-bank-transfer score, each against its 40-shuffle score placebo",
+  "prompt": "prompt_last hidden, layer 27 (Goedel) / 23 (DeepSeek), mean over 16 attempts; PCA-32 + L2=1.0 logistic on s/16; within mode also 5 outer folds with inner cross-fit",
+  "seeds": "sha256 of a labelled tuple; new labels here are 'sealed-null'; all replay, bootstrap and attempt seeds come from check_allocation unchanged",
+  "split": "test",
+  "task": "268",
+  "test_banks": [
+   "goedel-minif2f-test",
+   "goedel-proofnet-test",
+   "deepseek-minif2f-test"
+  ]
+ },
+ "inputs": {
+  "dev": {
+   "deepseek-minif2f": {
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+    "feature_files": 3904,
+    "features_dir": "data/054-features-20261114/valid/bank/valid",
+    "features_hash": "025d7bea884110f0378c6a9a71584bb878cf537ae891062912c6298c16140c19",
+    "features_json_sha": "a536f3e293bbf87fc78c387806eef9893e497accfa2e7b752eb437aef57aa22f",
+    "files": 490,
+    "gen_manifest": "662a8e309e204496bae9f80c68c9580a2f7ca94eb12c5b5d12a1948c10099fc3",
+    "index_sha": "524784897dce99c409dd8373bbeacf8d37ac91c0ddb2e9c46cea84c5ce2e62f5",
+    "layer": 23,
+    "npz_manifest_sha256": "9d3227805428641f212a83c4214ea7598a14e339b66a54f5333d6d9db2ddb567",
+    "protocol_json": "309a4b37b84c96a03036185e7ed89f2fb18544666ff642ef0d78569552097a41",
+    "theorems": 244,
+    "verify_manifest": "115ff8da524e7a91a836533ee03e7ec4b96590c5d3e07ea2aab88132b89f0825"
+   },
+   "goedel-minif2f": {
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+    "feature_files": 3904,
+    "features_dir": "data/002-features-v2-20261114/bank/valid",
+    "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+    "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+    "files": 490,
+    "gen_manifest": "555ab77ab6cec3631854142da6251c591065d10cb2e37c469790f950d17b9c2d",
+    "index_sha": "e0dc29bedd977befc956a3aa0d908a6929c5177225e5b60631a8bd159285b0f2",
+    "layer": 27,
+    "npz_manifest_sha256": "226dafaf620a308c4b6e620b6c738802c67e5c600607856cbf6f4facf2ff8214",
+    "protocol_json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+    "theorems": 244,
+    "verify_manifest": "df29a726a062017baa7cce4f1dc1e8debbdab3bbd3af2affee7030e0e2af26f3"
+   },
+   "goedel-proofnet": {
+    "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+    "feature_files": 2464,
+    "features_dir": "data/038-features-20261114/bank/valid",
+    "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+    "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+    "files": 310,
+    "gen_manifest": "e196bd4ede623b88c9de3f2fbee823efd325a73a569abc63228add0f195ec46d",
+    "index_sha": "01f7d9e9bb9e8af92913e57eef5943c8cac0717215dfc6d4d8e1a7c6338ca01f",
+    "layer": 27,
+    "npz_manifest_sha256": "1917fcc47bfcef425d997992be2c63a89eedecf806459f5029cad5622f27f968",
+    "protocol_json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+    "theorems": 154,
+    "verify_manifest": "8e51846d3c6cb48516df5f7d3f0b985e6efeeaabc8d612c637cad8011e19c8f3"
+   }
+  },
+  "test": {
+   "deepseek-minif2f-test": {
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+    "feature_files": 3904,
+    "features_dir": "data/054-features-20261114/test/bank/test",
+    "features_hash": "025d7bea884110f0378c6a9a71584bb878cf537ae891062912c6298c16140c19",
+    "features_json_sha": "a536f3e293bbf87fc78c387806eef9893e497accfa2e7b752eb437aef57aa22f",
+    "files": 490,
+    "gen_manifest": "08ac4124245441a425ab5ae096755e548703f62dd71e0efa5be896fe0b2fd574",
+    "index_sha": "5d5763ddd7a1988cae6bef00a081a872fffe80828921ea3609c31057030bbb35",
+    "layer": 23,
+    "npz_manifest_sha256": "1f595ba9f1834b409ff1d224fb959b4821661f34e114fefe5d923d1d16e8f899",
+    "protocol_json": "941a036ef5462598c0714d676b5e43614b1ce47499116924e35e8972843216d6",
+    "theorems": 244,
+    "verify_manifest": "ecc0682447b000aacea83ed76475b90ce3123ab9ed1bc8b778b6b8ae0071bf6d"
+   },
+   "goedel-minif2f-test": {
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+    "feature_files": 3904,
+    "features_dir": "data/002-features-v2-20261114/bank/test",
+    "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+    "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+    "files": 490,
+    "gen_manifest": "800b955675273b445e99559691df420873123aecfe920d30a84f2f87ff0e924d",
+    "index_sha": "70776332c2ce96bdba56ac8d7a58dc700bf35bf918df2b440f84b89f096c5094",
+    "layer": 27,
+    "npz_manifest_sha256": "460e10c863de67d70f3d2f6c289f0bd72cba4bd6835dacec00d19b0f4c73db04",
+    "protocol_json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+    "theorems": 244,
+    "verify_manifest": "b02ed6f911a133f6f025ced64a6efa957a4c17807019cddfc307e4f9ee0f575c"
+   },
+   "goedel-proofnet-test": {
+    "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+    "feature_files": 2496,
+    "features_dir": "data/145-features/bank/test",
+    "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+    "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+    "files": 314,
+    "gen_manifest": "63e5a8e3a570acf35eef38ff64eb0effe23a9d61ee030174c4a6a6a853f18825",
+    "index_sha": "e41a7c954a81e324002cca771e8ead4d3f6b84b709bfbc3e0a07e8ea1f0c1859",
+    "layer": 27,
+    "npz_manifest_sha256": "32dbe5d77e7b4790433054af96d61b2ee1577bed0f40ec96572fca20d9162967",
+    "protocol_json": "30c55a1289c1730e4d80bd3b2db93ed6e564cf3144ddfb4a32a11dff6e508322",
+    "theorems": 156,
+    "verify_manifest": "51fe522fa970835ac51869fad7a2d541730ad44710880f73eb4c24b8be684446"
+   }
+  }
+ },
+ "inputs_json_sha256": "88876854748c4642a1a905db24734e91e5064f9664e50d30f9eaff31de6a8787",
+ "output": "experiments/268-sealed-ranking/analysis.json"
+}

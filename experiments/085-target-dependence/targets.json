@@ -1,0 +1,1949 @@
+{
+ "scores_sha256": "47162c9bfb1605b16f839f232cc47e1cb12adb613070f4d1d8f20c2a144e8201",
+ "valid_bank_input_sha256": {
+  "bank.json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+  "protocol.json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+  "gen/valid/aimeII_2001_p3.jsonl": "0d7d2fccc132f2a6e78dd8190e33f63b14a74257fe2e8e8f2687db02e96bbe93",
+  "verify/valid/aimeII_2001_p3.jsonl": "584d10ae9ad1ebd61465c9a54b14d4838d49da87fb5710844281ccc2fa9c5e67",
+  "gen/valid/aimeII_2020_p6.jsonl": "efb17731e795f298c7b467ea2933fc8a23a21d7419bbfbe6e1a71d00bc39a59b",
+  "verify/valid/aimeII_2020_p6.jsonl": "d0569ae86627760b27962f911de49ee48d1722fd233d624b708bd181809c677a",
+  "gen/valid/aimeI_2000_p7.jsonl": "8a8feffa6db0073b57107d2232a760a9a669a03d9bef36c1df6ea24f42ba18ff",
+  "verify/valid/aimeI_2000_p7.jsonl": "fe90a93eafee256494857dd190d05565986213c267b44eb932e97ecd3624e5b4",
+  "gen/valid/aime_1983_p9.jsonl": "ac696a613e9df9db4bab473c9219d7814d3c56d47a4473df1a0a6fe38b34fbfc",
+  "verify/valid/aime_1983_p9.jsonl": "20698c3c9d97d69148971a168c1009ca0a28903f0c9b0a14f7d2a7fe22f508e5",
+  "gen/valid/aime_1984_p15.jsonl": "92fe6b3eae141173873eddf1d6285becb51419c00d40d03d6d3d28fb6c97201e",
+  "verify/valid/aime_1984_p15.jsonl": "fba96599e8ab62554c3128aea878bd1c18bf0e65606edfecbea9a314956f61de",
+  "gen/valid/aime_1984_p5.jsonl": "523ef120902aa89037cd6c70f3ae33dc4102ba49e0b4e00155969807bed14422",
+  "verify/valid/aime_1984_p5.jsonl": "0c6f150b3130b3ac64caee8bb84f8db778e761e0df68735c9874f0124970afe3",
+  "gen/valid/aime_1987_p8.jsonl": "2c8666ecb2d7617f65d32e43006ab2cb1a758f487e4c312ee999c60e3e5e9719",
+  "verify/valid/aime_1987_p8.jsonl": "0cbaf9db763dc863c43ca18a38511b8e424161c6768610e9420af1ac133fcc43",
+  "gen/valid/aime_1988_p3.jsonl": "e6525a0e5b54287fae4b36d961e4e749c2d1c7f2daa1dcc1808ac0d50de62488",
+  "verify/valid/aime_1988_p3.jsonl": "bdc2e1ebd115b838997b69b923f5126b243a9e3d4ece534c90fc8f7f3fd233d2",
+  "gen/valid/aime_1988_p4.jsonl": "6be9bbd0ed8d5ef7795c1d23dea0a2ef4ced485eeca1405eef41e95f362f264f",
+  "verify/valid/aime_1988_p4.jsonl": "796d9e9c5006d43efde0c096ef8a68101dffa9e86ff47d66bb0d2b8c74383771",
+  "gen/valid/aime_1990_p2.jsonl": "edbc45e3961178b33efdf384af4b797a489aefbd2465fc4e7c608bb047c1507f",
+  "verify/valid/aime_1990_p2.jsonl": "2128a7c7b5fa6d51d2bd0c58ffe209bf4e9a003d77ed3f7dbddacb51654deba8",
+  "gen/valid/aime_1991_p1.jsonl": "9efd4ad8838fd1e3cea35452c5229df9ac3b3f8957ded26e05803fd45fcc97f1",
+  "verify/valid/aime_1991_p1.jsonl": "bdf5644eb02bbbb4111d3fe1ccda6793bc8a381e809851ea107633d1f4c475d9",
+  "gen/valid/aime_1991_p6.jsonl": "7aed1da0d3c1b3782cf22c13031738615831a9be39e78d816a1683f44424b7c3",
+  "verify/valid/aime_1991_p6.jsonl": "7852c9fcf9b28add0a03e38d7d80f4a899a355d77ee4d55606c5576bb3b341db",
+  "gen/valid/aime_1994_p4.jsonl": "d19d3d64b3d8bf361ba3dc0e88fee6d9e1cf3e1629657ead390f0ec0d5cdaced",
+  "verify/valid/aime_1994_p4.jsonl": "d7fe69e6f2a2ef8f6fc1fff36ced2abb0013560b000a6ae9268c93566b311347",
+  "gen/valid/aime_1996_p5.jsonl": "7eb1831791e99420d7b103268507b0dfe8d7c787f73deb0af3833f6286f45a49",
+  "verify/valid/aime_1996_p5.jsonl": "3e07edaa95f8e93e29ac289efee7abfa709b1425db5ed5f7a023b0c6813a7810",
+  "gen/valid/aime_1997_p11.jsonl": "5f5c7c066a3ee36c31464e425a54a1287edab0bab3f006eb4367ba0bbfd44f46",
+  "verify/valid/aime_1997_p11.jsonl": "7dddabd512d380965bfc2ba7a3c6d18470f2a770984909a9b52f0deffa20b738",
+  "gen/valid/algebra_2complexrootspoly_xsqp49eqxp7itxpn7i.jsonl": "2cb98cf013e2351b9add6cc6fe3db2271e3e23c3a9ef25ae8b3d43ba215ddd2f",
+  "verify/valid/algebra_2complexrootspoly_xsqp49eqxp7itxpn7i.jsonl": "7d3896dcb22a486f8d8223c6c31f95435e794cc59fb48282a4c2a097c35f348b",
+  "gen/valid/algebra_2rootsintpoly_am10tap11eqasqpam110.jsonl": "d3a1e5bde41227f4ceee8f056719939c6272a6ead0c5a6fea3b71f54fec5c62e",
+  "verify/valid/algebra_2rootsintpoly_am10tap11eqasqpam110.jsonl": "790743e548b7965612b82e84fa2aadb7ec63420a1d8e58fc33f5ffd2abc0f944",
+  "gen/valid/algebra_2rootspoly_apatapbeq2asqp2ab.jsonl": "03d87c72bf24a09d9dfbfd50db84e5c423daeb1e5856bfbb696488476b0fe48b",
+  "verify/valid/algebra_2rootspoly_apatapbeq2asqp2ab.jsonl": "9261a412ba09b2ef87ec73fcc8eb7f7d3138f569ddbdc375f4f5d0ef8e1cb74b",
+  "gen/valid/algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4.jsonl": "223cdd3045d864e638cdab290370fd53f37b5b15ea654b3a379bf64670afc439",
+  "verify/valid/algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4.jsonl": "a8b468df9d4c6b9aceb7a516bcc5d4e178c8fa31d78026639a1a81fefbed38bd",
+  "gen/valid/algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta.jsonl": "db45d454b76f4028efb85f84f94af33fb65f1fb6d60b458ab0c454a0b836995b",
+  "verify/valid/algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta.jsonl": "b6ac4be132d52bab121bb59f03596e53ee5b57da01cd27d87a0cc4e31e1f4ffd",
+  "gen/valid/algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x.jsonl": "5994cc961be5de91e81eabec81984ab4f22a9a6eaaada5e5807c92a5d66d249d",
+  "verify/valid/algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x.jsonl": "548a473d3f8b7e2827409dbdfb2b6d8524a6c3fbdbdad3ae082c41ee90b59c09",
+  "gen/valid/algebra_amgm_prod1toneq1_sum1tongeqn.jsonl": "1e530da5c8361c8600258dfb87e5ab3429ad78ea04008cd645d05b61f2601af0",
+  "verify/valid/algebra_amgm_prod1toneq1_sum1tongeqn.jsonl": "025cb3678224baea914c4b29d035e9c2bace01d9cf848db50340eba69eaa619c",
+  "gen/valid/algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4.jsonl": "db8048f4033b1f0dbb9ea3b4c8340b072611cdfdacf8442ec434046eab0d3d4c",
+  "verify/valid/algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4.jsonl": "025763447e6ae2b03e15d1255c854ae0c4d32d1c1d036240aa074c737743c3ee",
+  "gen/valid/algebra_amgm_sumasqdivbsqgeqsumbdiva.jsonl": "43b4ec99581b37fba8c6f25ddfb5dc6671fe4ed4ca617c17a74767b8c8771fc5",
+  "verify/valid/algebra_amgm_sumasqdivbsqgeqsumbdiva.jsonl": "90044b94abaa97fc5f0f7a5d2334226a3b9aaf235da45f1177928d8c02ba0e01",
+  "gen/valid/algebra_apb4leq8ta4pb4.jsonl": "18e284771c8e7e5e7b6b0a4a58e8a25faf56d14650d3e69d770fec256ea4d5de",
+  "verify/valid/algebra_apb4leq8ta4pb4.jsonl": "74fe1046c32b38b033107d597c3174a0a739c886796eeeb6849ab31ab913eb02",
+  "gen/valid/algebra_binomnegdiscrineq_10alt28asqp1.jsonl": "bac4f0f381a68eec423f15741de6d1e4428a48238e75ff2f1bca06f688a24c72",
+  "verify/valid/algebra_binomnegdiscrineq_10alt28asqp1.jsonl": "92ae2183e631e35f2ad7063ae3d66ec737de50b0c8bbc1e5453a361e04492545",
+  "gen/valid/algebra_manipexpr_2erprsqpesqeqnrpnesq.jsonl": "637070d3465ea20b48a0f48e25e78c8100e62f83284e28a125559ec70b91c5a7",
+  "verify/valid/algebra_manipexpr_2erprsqpesqeqnrpnesq.jsonl": "ecf6ef94890b16b1c8536c282512b883b2815922792eae3c8bfa700615a9c2dd",
+  "gen/valid/algebra_manipexpr_apbeq2cceqiacpbceqm2.jsonl": "38d9b9ab33b38e3db1f8324d70675f5ed89a1bbd820f00f55be64a899f501f8c",
+  "verify/valid/algebra_manipexpr_apbeq2cceqiacpbceqm2.jsonl": "3028abea3b05f91232a4c0bdbdc19f4a0f938657641e10a14426b9969f1279ca",
+  "gen/valid/algebra_sqineq_2at2pclta2c2p41pc.jsonl": "ce1a09f1aec6f9d4ffbf8eefbf0023937969144db5df0d137091caf7c54cf724",
+  "verify/valid/algebra_sqineq_2at2pclta2c2p41pc.jsonl": "5a3a62a20c872a14cd71486bccbe8dff4f25abee27bdd3aef53878482675a9c8",
+  "gen/valid/algebra_sqineq_2unitcircatblt1.jsonl": "0319556759c1f0de90d26d1718015618d4c9b5829ed39b60c59754d59e0ebc6e",
+  "verify/valid/algebra_sqineq_2unitcircatblt1.jsonl": "9cf25bf5c88e2c0913085e99369332141398d7433c0c66193c29a552b1158305",
+  "gen/valid/algebra_sqineq_36azm9asqle36zsq.jsonl": "55f7ed54efc1bcf4b0bff0ea59df0eba366673b4c64753a38e2c5faa55b60d82",
+  "verify/valid/algebra_sqineq_36azm9asqle36zsq.jsonl": "801825bae60c0b462c4b81d76889bc58bf654d36c91b27fc92be0e4d04c7bead",
+  "gen/valid/algebra_sqineq_4bap1lt4bsqpap1sq.jsonl": "fadcf28199dc36dc1e02bca52c5ca637b3e4687ed7640cc13c23d4203c3fe087",
+  "verify/valid/algebra_sqineq_4bap1lt4bsqpap1sq.jsonl": "b8aadf492e69d1b103898a4d5c34e00b570133b748063bb37a6df9b3f601423f",
+  "gen/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "6330ad7d84500848d42253b22bbe714d1341aeae09d5f33e73ee0b02b315d42c",
+  "verify/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "67a976b82964de1e7ae827d8a5a31dc1deb061ea81074c1284dcc0851e77b4bf",
+  "gen/valid/amc12_2000_p11.jsonl": "5f4c156f816f243402253820fd4c1db18186a39e849d15c7ef20b5780851575c",
+  "verify/valid/amc12_2000_p11.jsonl": "657cca0e326b04301ec38cce7c7f1b53ab8f150f4d173fa684f9cc94c9b885e1",
+  "gen/valid/amc12_2000_p15.jsonl": "547983adb9926887e4a1c78a2566c8a8f8ebf9da2b7b422d1ab85731264018d7",
+  "verify/valid/amc12_2000_p15.jsonl": "278bc885b91a01b0fc1b31b8aefcb00402108702f6ba6b890b093a7b619a93ac",
+  "gen/valid/amc12_2000_p5.jsonl": "12fc6bef748cee589b348d72b0ee87dd11e8396a4570f8655bfd9e747fdae2cd",
+  "verify/valid/amc12_2000_p5.jsonl": "6f9721e0e5562bafe054b67c6b46cbfe85af79a93d8272fbe78ee63e23b4a880",
+  "gen/valid/amc12_2001_p2.jsonl": "6152abb15b57a8f5c2ad80c947b13699bc25fd07e3ff8459d12fdc5cf42c1ffb",
+  "verify/valid/amc12_2001_p2.jsonl": "206496452ee3fdd4cf60c933ed4c1aad41350cff313a0548ad079b2f6d78076d",
+  "gen/valid/amc12_2001_p9.jsonl": "be8b3bbab515bed2d83ad28bca7f5f4ee783831412ad820918a78e6f9c330f16",
+  "verify/valid/amc12_2001_p9.jsonl": "969796dd42cb75cda2c7d09e6bcdbb9cb59fe2aabcd15bbe9f941345138b77c7",
+  "gen/valid/amc12a_2002_p1.jsonl": "b65c2b00b1ad1debd241f875b8c6908515a537baaeed583e807b8d26e5d18793",
+  "verify/valid/amc12a_2002_p1.jsonl": "b549232515c71032304e91ce8e184a4f22a976d21af6fdda757e47807171d675",
+  "gen/valid/amc12a_2002_p12.jsonl": "97def6d7e2ab3292efae59eb777819a03c21530a3603e136040eb2f20aa411cf",
+  "verify/valid/amc12a_2002_p12.jsonl": "3ed8e98257746674fe5dd3f9c25ec07ef56ae5ac1fe4e4e248e4de6b6492a7f8",
+  "gen/valid/amc12a_2002_p21.jsonl": "c6ce2d276033a4e2b1a6027b92a8d0896fff1a134b569edb0b4335b0f422829c",
+  "verify/valid/amc12a_2002_p21.jsonl": "e77c63cdfcf1875e12c493525af9dbb6e36a4557d3388439d361634b34bfb8b4",
+  "gen/valid/amc12a_2003_p1.jsonl": "7947939c5ddce305ce4ec07b20b6efb5752644bbb19e53ec0017b89517a81226",
+  "verify/valid/amc12a_2003_p1.jsonl": "184bf326ed4a82c05538729e054634bab88eb330010167d34c9a50b0537fb9e5",
+  "gen/valid/amc12a_2003_p24.jsonl": "6c015639899c580ba3d73a4a91af3d2bd0c8db13ccc17f78997f9e04ae6d7d61",
+  "verify/valid/amc12a_2003_p24.jsonl": "d9f7a6d0c78c9ca625fd99cb450d67a2cdf7dac24d134739ba47036b673f046b",
+  "gen/valid/amc12a_2003_p25.jsonl": "056f0b3848912376aaa3a3247fd5e029549ae36dacf5718e467650a5a39ee907",
+  "verify/valid/amc12a_2003_p25.jsonl": "029e6210e3f6ecfa637a03fdcc7f38010fa52115230081a0d9a0fea74bc37eea",
+  "gen/valid/amc12a_2008_p15.jsonl": "04f9aff91cd8b6967d81501e69ee6b146056ea965ccafaf87fc996282a34d580",
+  "verify/valid/amc12a_2008_p15.jsonl": "c0e71eebc9dda1760763696115d7ec25b2ea8e70bc21e7a875c6fccea154066d",
+  "gen/valid/amc12a_2008_p2.jsonl": "bc1db7afdb560f6f3bba0152922e7129f0e3a55806fae8d071f082ad96b36fbf",
+  "verify/valid/amc12a_2008_p2.jsonl": "e6e635f12eb81eecb19239eecb9fdd1488c87d0f343b00666b7a7a61bae6300e",
+  "gen/valid/amc12a_2008_p4.jsonl": "7e1affc2f3c0f31fd67bbee48e49f3b5bef1b7744bd11b9add777f6bceaef206",
+  "verify/valid/amc12a_2008_p4.jsonl": "021e40d348a1d5c35e48aca302db064fa7f9069ef2a3aec09c7809a4c3b02c06",
+  "gen/valid/amc12a_2008_p8.jsonl": "75629b112c7fccc1c66ea917b78691a1d68d0cd1c6836e6f44165cfce26e020e",
+  "verify/valid/amc12a_2008_p8.jsonl": "293858b9421918bea7e1867f4f9481ed695cd5824ea35094dbf1c44960a3b52e",
+  "gen/valid/amc12a_2009_p15.jsonl": "f535914c825094664085c55e845ce799fbc7cd4431a0245ca73a058792729634",
+  "verify/valid/amc12a_2009_p15.jsonl": "8ed8e9773b915fd9a7a823d2bdfe49fc2e416f5bb1fd5aa35bcabaacbb2d7c47",
+  "gen/valid/amc12a_2009_p2.jsonl": "dead94f64c11b130db2049a4e5732463a24a8225e3dc9027347eefb8b69b978b",
+  "verify/valid/amc12a_2009_p2.jsonl": "47420eec9df75c99a83ebaf0ea2b7a4dd89f545e0a09e657a2e0260132c552ba",
+  "gen/valid/amc12a_2009_p25.jsonl": "77b15e7af13dd52ec4da9857cbc4bd56fd4d064ef663c01004263021ee0a50ca",
+  "verify/valid/amc12a_2009_p25.jsonl": "15225da72eb2b2c14dce478746465f2f34a8296422c3b9493555dc5bad4bfac3",
+  "gen/valid/amc12a_2009_p5.jsonl": "f6fd20716407b2f0d79b5a5ece75082fe9349b2c47f9e5554e5e8257f5005863",
+  "verify/valid/amc12a_2009_p5.jsonl": "c5de94012f1ec521af2a813371bb99f1d04d1e20946f5baa82a97d104ea9b905",
+  "gen/valid/amc12a_2009_p9.jsonl": "845a559d372ba7c653ff60a2059e0d3b0bea1207dad06975d37258aba972c45c",
+  "verify/valid/amc12a_2009_p9.jsonl": "40d303e1546b20eaaae538108dd23c2e4e4c44e22564388ac6c68bada7f9513d",
+  "gen/valid/amc12a_2010_p10.jsonl": "3e4d7eb272c192d4bd15ce8d7e989286a16d7713cdf9705f57c13e336394fa7f",
+  "verify/valid/amc12a_2010_p10.jsonl": "08f5c062a33153cb2d2b9113a7b42d3e9ba2c6d7cedf509eedf202b0034d6e52",
+  "gen/valid/amc12a_2010_p11.jsonl": "e0502677692e88f061656ff783ee173de699a4d45aefadbd9c383365fc21d867",
+  "verify/valid/amc12a_2010_p11.jsonl": "8c48db6ed5ec1db3c1bd9c23a8d49a6cee8a20c7e990a7e05930419ebb5fd81b",
+  "gen/valid/amc12a_2010_p22.jsonl": "8ffc35be6002cf500c68d11d055e9383cb144d2dd1d0671e646a5bb5be94ad4e",
+  "verify/valid/amc12a_2010_p22.jsonl": "345b32e9fbe88fa02075a120846b4b0d40d8adb8997e2b0205697659a4682bcd",
+  "gen/valid/amc12a_2011_p18.jsonl": "7776c3fb686769f8205ea876645d814d358bd95db4ac1c0084f422f11ee3160f",
+  "verify/valid/amc12a_2011_p18.jsonl": "51583d32aac1a3d40f50882011e30c7da0d30f46581acb61c705b6ea418a8c8a",
+  "gen/valid/amc12a_2013_p7.jsonl": "c7410de9c63ec59fee1b252e73596835df2dec9e66a166a16cbd1af235081001",
+  "verify/valid/amc12a_2013_p7.jsonl": "4aff2a87fa8210c7ebb7779ed6b4910fd0591e3bb573cdef969b7b549cc062ff",
+  "gen/valid/amc12a_2013_p8.jsonl": "fb492f646a455738905ab6174b5113a7ba30f8a47896847fcbeb8018eccef19b",
+  "verify/valid/amc12a_2013_p8.jsonl": "4493fc38d30c2b65cac8d0105df8b1b239381eac2950480e402c46afcaa83831",
+  "gen/valid/amc12a_2015_p10.jsonl": "37190c5e639d75b6f3e5bc40796a192b55c66e5944b7657aeb31ed73bbf6417e",
+  "verify/valid/amc12a_2015_p10.jsonl": "82461dd1fb8e182da178ec04211f66e5dec13ac7f57ed98e4441e2a3a10f3fa3",
+  "gen/valid/amc12a_2016_p2.jsonl": "6e05c0fbec7b76c35c02ad451aa9e4ae2f4021c42e13cd71a67f3c252ae94119",
+  "verify/valid/amc12a_2016_p2.jsonl": "4976fdd95d1b306932b6ae4ca993f3d216d9260e49933cc8895c6514312e408a",
+  "gen/valid/amc12a_2016_p3.jsonl": "c59c195a8d41fa9242b03e08e5f3adcd47b558c12921affa1ef42e3277c25ef0",
+  "verify/valid/amc12a_2016_p3.jsonl": "03fff03079427c65d4b83912b013cb889e336b7cfd945e51d87181a8f0005233",
+  "gen/valid/amc12a_2017_p2.jsonl": "f99cb8196528f24bea2e890f8c49876db691668e40de38cd6d8be3ec3d9c42b7",
+  "verify/valid/amc12a_2017_p2.jsonl": "b028bd49991450c53cbc071cbc97d34af1396b6b05bcc45faa31b09a17e3be21",
+  "gen/valid/amc12a_2017_p7.jsonl": "d059d621590b0c1042cbc400103f49644e6f1a9f9e666b69361a92fcb52dd728",
+  "verify/valid/amc12a_2017_p7.jsonl": "efef983396e071ff509f02dcb1cf99ea5e75489144b797b2f3354827276b6638",
+  "gen/valid/amc12a_2019_p21.jsonl": "7f1da29415a43937898f32f4bbc9c4a17166288a4c5b2fbdf8f367fee2c5c0f9",
+  "verify/valid/amc12a_2019_p21.jsonl": "9b5a9d7d437ad98f45d954fbdb7f0b03d3473458579c233132a2e2d1993320c4",
+  "gen/valid/amc12a_2019_p9.jsonl": "54497073f1875b354ec17b7d548408770adfedab032e8f1cbe78b06781c8f28d",
+  "verify/valid/amc12a_2019_p9.jsonl": "ddc9c87065f90b7bab5f4ac52125e36adb34d151d7e50d155df4def178df433f",
+  "gen/valid/amc12a_2020_p13.jsonl": "1e6ee34944b9304125e7fff7dc60c2650e3c3072d1d8f6b7e3f0d405c33d717e",
+  "verify/valid/amc12a_2020_p13.jsonl": "1c0409b256cefb330874613651aef7daa66b94ec8587699edb6734a6a8fef3e6",
+  "gen/valid/amc12a_2020_p21.jsonl": "1463800587413afb38d5c7fad35e05b01d003194397bae7def65e18f69b84163",
+  "verify/valid/amc12a_2020_p21.jsonl": "a6955141a5c495f455ccf5e7d0371e60776130ea4767d45818505b700888837f",
+  "gen/valid/amc12a_2021_p7.jsonl": "50156fd15f3b2a199e3adbb28f199e76c65546944bfd82e8810ce1c0693f242b",
+  "verify/valid/amc12a_2021_p7.jsonl": "5f656d465f8fed1f811001fbb885ec293a3c6f9c1b0523fc5fcbfab7a83de4e9",
+  "gen/valid/amc12b_2002_p11.jsonl": "114295affad78fa1fedb4043b5b42f7d8c42b6919dca0dd7f23441aa392439d1",
+  "verify/valid/amc12b_2002_p11.jsonl": "e7c259a2177acdc40ef230c82379f201b347898f7336ed237513fe3adec86456",
+  "gen/valid/amc12b_2002_p3.jsonl": "aafb04ce22797814f7b99a5a24b60e564487635736b6262feb0ea72ace370ba0",
+  "verify/valid/amc12b_2002_p3.jsonl": "3ed56c1065f7ea7e8ae2e6a8157f1d5198993d0c9dafd79a17d6cc7591434bfe",
+  "gen/valid/amc12b_2002_p6.jsonl": "2e93c74eba50390dd359bc6c15b733ecacdd4581b6b969d590c3180a4afea1f2",
+  "verify/valid/amc12b_2002_p6.jsonl": "4d363d15e61ed897467dde1a2ab7a665b8022fecb78100c0381e63e9326c775a",
+  "gen/valid/amc12b_2003_p17.jsonl": "4fe678f3dd2f5f38f23c5e089e6346f1872ddc47e105ebabfca482d06d555220",
+  "verify/valid/amc12b_2003_p17.jsonl": "6fc44d93349b6aa230c23e3ba1f007530aebcd3c82b52af42406f96e072dbcae",
+  "gen/valid/amc12b_2003_p6.jsonl": "73546b0cbc477178aad240ba79f0d81bb01214f2b742be678ee9e2145c2b96d7",
+  "verify/valid/amc12b_2003_p6.jsonl": "745c1dd4e71f2b253fa2215c4e07d3f708fab4e278ab8c652841421f97706612",
+  "gen/valid/amc12b_2003_p9.jsonl": "0055a4b5a173d4b42ed19c27b763f97726ca520fd9e82e18dc18ab6331547082",
+  "verify/valid/amc12b_2003_p9.jsonl": "3b06abe600d6d9d6554f5db2396079bdb9b9ca50043f0e9f30dc56526e92375a",
+  "gen/valid/amc12b_2004_p3.jsonl": "c20fb339d0125c405fc99401797a454dc9ba43d9462f614df49dd9721638b3d7",
+  "verify/valid/amc12b_2004_p3.jsonl": "0ab2f4e6639e174f9723bf79701b6980c32f25ef3964666f3342458fe95074e9",
+  "gen/valid/amc12b_2020_p5.jsonl": "e1e7d63af650b5eb50ba7b3e76f2bcb6270e87e171ea8453de39d2e78739dca5",
+  "verify/valid/amc12b_2020_p5.jsonl": "534721cf06327f5e184c50b6df0976004941628f3bb1c32c2052e3ec616b1799",
+  "gen/valid/amc12b_2021_p21.jsonl": "233e24ef9da7c2eac1f3c81a0dd74d55ffbb10c4091ec36233119c034604f980",
+  "verify/valid/amc12b_2021_p21.jsonl": "db750eb3c8e9e61d6fbfabe4cbb259559e78e6a9b9076b1d3f024335512f7d1e",
+  "gen/valid/imo_1961_p1.jsonl": "1ba5a5efda3d363a2e48015d55f32f5432916e6000a5f632d87a97915895c1b5",
+  "verify/valid/imo_1961_p1.jsonl": "568d99b8856c6362c4d789b99adadc3a3c573e4138376166bfdc1251be2d55a8",
+  "gen/valid/imo_1962_p4.jsonl": "e9cd6479ed91a789d08c287a93b8be2a03d309d1edd94a109b865e6b65cc191f",
+  "verify/valid/imo_1962_p4.jsonl": "c6ff50ec693f540b84c699016dce8405b080d916f1c6ba3b6d96521f57e5f2ab",
+  "gen/valid/imo_1964_p1_1.jsonl": "5689b12e07928964471e17f3726fc3e314466075b31a876de5f2bdcaae06babd",
+  "verify/valid/imo_1964_p1_1.jsonl": "96c23526ccefc45ee2ceb24fc8131f7d5588d178efabe15defd216bf556d96e1",
+  "gen/valid/imo_1964_p1_2.jsonl": "2194a3cb8ab30caaaefab2303b50c5833843292fbba768f711c2410aef8b4ca3",
+  "verify/valid/imo_1964_p1_2.jsonl": "50f26e047048a3480cc4afe06cb8ba9df887bd78a05eb87ee87fdf78b51311bf",
+  "gen/valid/imo_1965_p1.jsonl": "dad7c148c2897561e74fc9dfb42d0b6206228b7b441bb7f15e04c5b1922ed5af",
+  "verify/valid/imo_1965_p1.jsonl": "dcf03f00a5c7a748716b9a5c71f8fb7c46eb17ffcc02aef3c6d2f364b09e8bf4",
+  "gen/valid/imo_1966_p4.jsonl": "d054788526fa751b57b0d69d9a038086417dbfa332e6ff27b5e331cebc8fa17f",
+  "verify/valid/imo_1966_p4.jsonl": "a912b3db6f6d3fffe15436e584552405e743c394e9d948fcc78fde5f4a40b56d",
+  "gen/valid/imo_1966_p5.jsonl": "d2694194878e8b5cedf274e2b6ed9ee142c39e8cd2908d3f69b86a61ed5db13b",
+  "verify/valid/imo_1966_p5.jsonl": "145b3536401c51591384a79b4877733b10c44914a365211459a4a5e5f9d10324",
+  "gen/valid/imo_1967_p3.jsonl": "86f372687342b1c9e7a1904a79e854a50f50dc4697dcc54068acd565e243a865",
+  "verify/valid/imo_1967_p3.jsonl": "04c8fdc332cef1c7594dfbd3dfaf7974713beda1215095e3fd49e71e9cb564bb",
+  "gen/valid/imo_1973_p3.jsonl": "04ee29ea32da7e41666af5938ec4e556119a4cb3f02e92615624b44161f726f3",
+  "verify/valid/imo_1973_p3.jsonl": "c82a28053c761a4bb538694214d9ac98e61019091fcb8f293d19088191f342fd",
+  "gen/valid/imo_1974_p5.jsonl": "6f2e99675b25fbb478b927c7abc9ec50e7841173c81c8e284c8b937a773371cf",
+  "verify/valid/imo_1974_p5.jsonl": "c0e6daf44c969f2fa9e17212586b1bf09ef70b59ca3bdafec44c05dd87829225",
+  "gen/valid/imo_1977_p5.jsonl": "2888e0e487e7a0d6ca1d3f00aa4c3cdcd941b36a5797ca02d9858e723759f50e",
+  "verify/valid/imo_1977_p5.jsonl": "29d6d7ee18ff7a75cb27d952401a9645efd784572b9e7b68c656d370a8f3fa00",
+  "gen/valid/imo_1978_p5.jsonl": "a262c8a291212ead6b4da71ad7b7d1424204187eb665c3ecc66f8c4fccac2973",
+  "verify/valid/imo_1978_p5.jsonl": "9a4c34ba943c31ee721e032546d31938a57450d1c70bff163e69a5a461544984",
+  "gen/valid/imo_1979_p1.jsonl": "10108d87c4b26ccc213187797f6ffcdf3527b8f99d7519b4862c9ef0f7df94d6",
+  "verify/valid/imo_1979_p1.jsonl": "276da9e2ec7a50f069d7157c0a5698b4664c26e9932c66801b924d598760dc42",
+  "gen/valid/imo_1984_p2.jsonl": "ad79da402b2d30be2107a3f81755fcc8b19dd44c099c9a2009a0db5f153847aa",
+  "verify/valid/imo_1984_p2.jsonl": "e2822de544aec2b9f13c05e80c94ca9104a3ea83a1170c230ed799b2b2de4482",
+  "gen/valid/imo_1987_p4.jsonl": "7e246ef29c6c99723b83b4ac6591d29211bffcb8afe0e788ac69af07df39ab96",
+  "verify/valid/imo_1987_p4.jsonl": "d704e696f2c5b496ebb14b6ce1aa0ab24febf3e7e885300840b902a7260bdecd",
+  "gen/valid/imo_1987_p6.jsonl": "d29753054be11ff385600278a532c24df6aa57298e2b0917cbee05e884f686e6",
+  "verify/valid/imo_1987_p6.jsonl": "ed7002460c2c26f72e3879de7fdb0ee39589cb25a1e03a6ed6bcf14eda94a8d2",
+  "gen/valid/imo_1988_p6.jsonl": "aee1e5940532d0979d29a69545c751b2d1184a5bee807473a2a1ef0ca27017a8",
+  "verify/valid/imo_1988_p6.jsonl": "d113a5350afe1ff2d92ff0a078dd1838d40123d46ffd88c03a7aeffd5e06b4bb",
+  "gen/valid/imo_1990_p3.jsonl": "9375049503067f4aa08dd77bcb8720d65fad79d4ffb205a8df856220803417a6",
+  "verify/valid/imo_1990_p3.jsonl": "80882b6e182f82862bf44cc0adda73d11298dcee40835d5a595684e789e17126",
+  "gen/valid/imo_1993_p5.jsonl": "1c5c2c825fa8e007a788402dd305883e81da3b4a3d9e0cde8687a2b5c8b3d7ad",
+  "verify/valid/imo_1993_p5.jsonl": "2942daa01c9ed3f239e45c0d23bc23e182af9efe0a325bb14c734b5ca7c0cdcc",
+  "gen/valid/imo_2006_p3.jsonl": "41fa3f19f0d85f331b041d6be77be44b112471a14e93c06b2749ae65d48ed2f0",
+  "verify/valid/imo_2006_p3.jsonl": "2d8f083b9c00caa81a29b6a204d8bc689f5124c73b5fa5e1d3d787dace336ce5",
+  "gen/valid/induction_divisibility_3div2tooddnp1.jsonl": "31ab97e66287f6f3fa8e0c664803efecf38a5e8e0093e30fb195510b50f3580f",
+  "verify/valid/induction_divisibility_3div2tooddnp1.jsonl": "52aa43db4f8c35363bb28a13559e6f43127259869da07dbdfaf7dff3878e47a8",
+  "gen/valid/induction_divisibility_3divnto3m2n.jsonl": "bcb3907b40d4682ccfb3aa3f3b65409541d2cb764db9f5701b143ac3950af10b",
+  "verify/valid/induction_divisibility_3divnto3m2n.jsonl": "c0f80cc8a471da730bfeec09518acd0eb9933d7d90b7e7473fd545e7a4695d0f",
+  "gen/valid/induction_divisibility_9div10tonm1.jsonl": "b2b2c354c8e18e11d271108b2444ba14edb4215d606a06ba2d6283ad2acffcef",
+  "verify/valid/induction_divisibility_9div10tonm1.jsonl": "ddb1d40bc5de1867f448b814b6f9ea2f6a4536152b63f7c6ebaa5c53456cc4f4",
+  "gen/valid/induction_ineq_nsqlefactn.jsonl": "6cc7b6d74dd46246acd193533b5150ce05b76cddfa3dad62d19d392320d1d396",
+  "verify/valid/induction_ineq_nsqlefactn.jsonl": "a443b37456dae0f5c87b2578b4cfdf6bf70c1bc5b5a8fef257cfbca4e0e619fc",
+  "gen/valid/induction_seq_mul2pnp1.jsonl": "5bc4fee745847cddd0723cfadfe3d773533565ca819afb192203592e9595ce04",
+  "verify/valid/induction_seq_mul2pnp1.jsonl": "d268709fc9cd4a63296605410e62758cde0ab4f7b08c6321c88ef9fca9c97f0b",
+  "gen/valid/induction_sum2kp1npqsqm1.jsonl": "6a34b6723ac9b714326e8af45972ae56c980fcef98f5cf1444b1d0ec97918d52",
+  "verify/valid/induction_sum2kp1npqsqm1.jsonl": "4f29dac154612c29a6ed358e51dbb05e359285030cb6aff63108932ec6b5a9ce",
+  "gen/valid/induction_sum_1oktkp1.jsonl": "de6e4c084493ff57ba12940b146302792bc09bf7cb65471e882c51383b2de139",
+  "verify/valid/induction_sum_1oktkp1.jsonl": "b4016682ab8c33473629f73d408f801171f555238d7312803fc935a4ae420910",
+  "gen/valid/induction_sum_odd.jsonl": "79761c4059da118a7c7c23d28fb35edee9018f4a5b1dc37c4be7244b8f1613c7",
+  "verify/valid/induction_sum_odd.jsonl": "3895749c3f114cb22a43ea1ab053f6534354dbca20bbd24b6c435780e1f2d303",
+  "gen/valid/mathd_algebra_10.jsonl": "bf47bfa69b918c9883828ff0b7014135a4e4275231486b7e1aed48bbc133ef35",
+  "verify/valid/mathd_algebra_10.jsonl": "92be3d569eb2d35c9ccad94e09f61940954ed9ce4a9c6cf631ad05884728e0d6",
+  "gen/valid/mathd_algebra_101.jsonl": "695f80b653a0d47371946032ab923ada82c477219180efaa0adadc98d1005cd0",
+  "verify/valid/mathd_algebra_101.jsonl": "0eb98a813e6683abb8e411cc5410438d354734f08fe5c5246e7f99c83937155b",
+  "gen/valid/mathd_algebra_104.jsonl": "1dd3cbabefab7a393e7a8d825fae67d59e15b2127f12fd3abb63f7c836c23111",
+  "verify/valid/mathd_algebra_104.jsonl": "07aa5fbc908c1d9a3eabf875010600c26a927b8a5545382acd54e9fdddfa51c1",
+  "gen/valid/mathd_algebra_109.jsonl": "321567364522a69c29d12f334f29047fb9f7a61b63074b35045740e8455aaec3",
+  "verify/valid/mathd_algebra_109.jsonl": "5ed1e1750c1163c9a11a7a090eedae0a13adec640f1fcb90132c5b90285988b5",
+  "gen/valid/mathd_algebra_11.jsonl": "441cb89ff3efae51f7c35d4c6a75bb54bf1ef1ec3eb275d3c29bf43886a95098",
+  "verify/valid/mathd_algebra_11.jsonl": "996bb69e0d66f5c12a3b851cca94eb76adc3f3f6eb1ef57815e1a3bb377ccb2e",
+  "gen/valid/mathd_algebra_110.jsonl": "ded063a0c5c0df8ee4e2efb93931dbc1d925fa29220e9711e774645a5d352aa4",
+  "verify/valid/mathd_algebra_110.jsonl": "111d5aba5700a3d1c3f7b3ec386ddb79956fa8ddf99c7836d42832bbcf44f0df",
+  "gen/valid/mathd_algebra_116.jsonl": "ad0f9fc67ee065f331ffeb348884632e77741e01729a20b6d04f3c8e16de6866",
+  "verify/valid/mathd_algebra_116.jsonl": "289921ce28314e4635c250e7e8ed1c10d04dee0d54819100f20ac0b08246b741",
+  "gen/valid/mathd_algebra_119.jsonl": "f5eba4126482cd672ab6d8d84070896df58bf483149bbb8a425bb8b066874a74",
+  "verify/valid/mathd_algebra_119.jsonl": "44e6ca1d989263fe759515332194eff85249daacfdbba7fbc85b128e6d170b03",
+  "gen/valid/mathd_algebra_123.jsonl": "ff67fbe1f2eb817f6199f2b20c0c17d7ddb6c8e59ecdedeecf8d5ed90ea74f84",
+  "verify/valid/mathd_algebra_123.jsonl": "a1a3ee9fda9ef8e5f368cba9697940f96bde00b2c0ddc1d6919aed6e2af75e4d",
+  "gen/valid/mathd_algebra_126.jsonl": "87be4ff1451ddee636647968e2be4d7957def0d927188f0533a331c7e83c7ef6",
+  "verify/valid/mathd_algebra_126.jsonl": "1c113ed17c8eca09e99658faadbfdee176b59269bde55dd7356c8a9c187e0065",
+  "gen/valid/mathd_algebra_13.jsonl": "42e5283647f0dc54195480459d9e2b91d951298a7f10f783e0d68938c3261f48",
+  "verify/valid/mathd_algebra_13.jsonl": "51bb3703ce24719ddbaff30423ae7324e475b8a4bdacfb17aa51514e5464dc4c",
+  "gen/valid/mathd_algebra_131.jsonl": "08997c8f8a56f8c240f301bac770bce4a98217e35e5347322d08cb88110ec6af",
+  "verify/valid/mathd_algebra_131.jsonl": "3be4a8a4155e194c8c140985f1d08a870df6ed668cc7a3b708aa87bbf7449468",
+  "gen/valid/mathd_algebra_132.jsonl": "dbb4b3077290fff7ae0a1c338eb1a412c06e771d85cde90de8a2ff091a13802b",
+  "verify/valid/mathd_algebra_132.jsonl": "c54b714593b794880456c3f9b88ad3bbe0518995a6bfd9980c137fff31f36378",
+  "gen/valid/mathd_algebra_140.jsonl": "7bcbe8caebd8863213daf3c1fbb5d43d986bc94e2bb86e85d7051f379ea5ad07",
+  "verify/valid/mathd_algebra_140.jsonl": "93241732e91964e3a9592c4fd748f7606c668cd781b040fe627267ff67c7f373",
+  "gen/valid/mathd_algebra_144.jsonl": "116ad490a84f08d9b35edd61dd1a2fe301cc2bc90db0687c93881eac75cb39b7",
+  "verify/valid/mathd_algebra_144.jsonl": "77b27ace82d0f1bfd3be36cd95bbf5d3897c1d039f582bf1eaa00aa784a4aada",
+  "gen/valid/mathd_algebra_149.jsonl": "6230ab84387869c90514ae4e07d3940d5975961a6e1cf7afb3cdb53c6ae1a3fe",
+  "verify/valid/mathd_algebra_149.jsonl": "fd69b426492aab5c52c4a260130df41873c28dab4e5e34a7a2890c6333e9a779",
+  "gen/valid/mathd_algebra_15.jsonl": "690a72ab8a0cc3be8ab266e62f04b14dcc44a5c247a1caab58c8065c7c62953c",
+  "verify/valid/mathd_algebra_15.jsonl": "e5c76a09b2b84425a7d01217d4073bcf5817b866d048a3d949afef101db1fa87",
+  "gen/valid/mathd_algebra_151.jsonl": "0e1e9c8d3eb66d459e8189f9dc4e9307b5a111a97892b624a17659398d8a6477",
+  "verify/valid/mathd_algebra_151.jsonl": "4e58fac1882b97539ff4623e1495d502736ff18c0c690ea71e36a4b3c5e00962",
+  "gen/valid/mathd_algebra_159.jsonl": "05681f1159e8701525f232b8df4ee881e266aeaa05643d71105fd5898fc0f555",
+  "verify/valid/mathd_algebra_159.jsonl": "a87d228846b19b7b2c7030b69c155ec254254f065d4c49f5bc24e67b6c45d576",
+  "gen/valid/mathd_algebra_181.jsonl": "aeb6c39bd25ac4419cbf9ce4aea810df03518f5632cc3ffd20217f2e93be33cb",
+  "verify/valid/mathd_algebra_181.jsonl": "eed4e1cb4894c87d11976ea05ca125fd4334083baf2608415524a4746a914921",
+  "gen/valid/mathd_algebra_182.jsonl": "9dbcae4f0853cb5c5152f21d7846199ae557284571693c29e78615e52ad62957",
+  "verify/valid/mathd_algebra_182.jsonl": "ca516c2353f9dd2ba5ea26bce17b606798016ceeffc0b77a05412fa65ff743b0",
+  "gen/valid/mathd_algebra_185.jsonl": "b8d9235a92ffca7452876c06a24f53e34e82e1d6515bd3791381b36b1a1e3b67",
+  "verify/valid/mathd_algebra_185.jsonl": "9e7fcf181cadc1be5668eccaedd9ff4ac0c3e663234aa7dbdfb00d1d818917b1",
+  "gen/valid/mathd_algebra_190.jsonl": "b50a83cad63e95eb9e262678e9205a814a06c8a4f162e3c5dd0724cb27aaaee8",
+  "verify/valid/mathd_algebra_190.jsonl": "2f91cb7adf2abbbfa4e0b5e990d156b8ef23e501bfc5fb3ccff3065a4ccb284d",
+  "gen/valid/mathd_algebra_192.jsonl": "8fdbaebed4f99ae7828740cb2da48f13f0121d5e4abfaf87efbd14a64241e67e",
+  "verify/valid/mathd_algebra_192.jsonl": "7a47478d631b1af38f324554e6cd4b7da8c4a1980579b6b2d6f314f7117b575c",
+  "gen/valid/mathd_algebra_206.jsonl": "1e0ce94ff2c48c124283324ebeb76b6019f4993fce96297481f8ca27907f7dee",
+  "verify/valid/mathd_algebra_206.jsonl": "822dc3aa4ece7bdfed1be69fd0f3cc4decbed5ab57b549f9e42cfca6d228df2d",
+  "gen/valid/mathd_algebra_214.jsonl": "b6642b88bb7f2a82785ce9462f9504f9d9b7c520bc82b7156d461cdf3c38694c",
+  "verify/valid/mathd_algebra_214.jsonl": "8b2917fb8d2383553d981422f17e63297c59c33166bf8dd41d36f6968be6b37c",
+  "gen/valid/mathd_algebra_22.jsonl": "f4977a306b735cd80053211b11d7d40c1c662f44e40300a4eba5f1c042938259",
+  "verify/valid/mathd_algebra_22.jsonl": "1bcc043cb3265a58dab5539d5537c9661b8e4a90eeff2e44e72d8e82ddd497d3",
+  "gen/valid/mathd_algebra_224.jsonl": "ce346b53d9ca39bc24d708155daa83164edb494f8558e7313f311b42ac3447d5",
+  "verify/valid/mathd_algebra_224.jsonl": "8925d0bc1f542b8678408d38101a08e40dc31f1c52a9eedf65b84e162283b20b",
+  "gen/valid/mathd_algebra_234.jsonl": "98b402d755349a30190a89e89cafc949d0bcc9a8dde0154dbe5a3c45fc8c2d2d",
+  "verify/valid/mathd_algebra_234.jsonl": "8cdc539a98ea9bf5fdd37017760ad842b3c684f6ccf2c58edf2f5979b27f110a",
+  "gen/valid/mathd_algebra_245.jsonl": "9cc2719ff5dcec77b1a2941e32a27eee420081f7b1dfa7509fdd4ebe5171d982",
+  "verify/valid/mathd_algebra_245.jsonl": "5f9f6721d2115d015288ed8368f87728ebba748d0b78dae5854946c3cedfb401",
+  "gen/valid/mathd_algebra_247.jsonl": "270555bd04eaac1ad15c6ddc2c3db679b7ace09ea3d9a0d15fb0a60d188eeacd",
+  "verify/valid/mathd_algebra_247.jsonl": "c12d2276df1a25a5facdae92c9eef7055971beadd297127a3d99da95a42c2c37",
+  "gen/valid/mathd_algebra_251.jsonl": "ab3b9f9dfef77e238757b9ede886a3b318a3a2b476141b56a2ae50050201cabe",
+  "verify/valid/mathd_algebra_251.jsonl": "083ddf2c96a005516cf7a61674ebd6a2cfd7030cbe0652bbd862e1b097979082",
+  "gen/valid/mathd_algebra_267.jsonl": "67107f36e36adaec2ffe30d7838f939cfbf5d068095793638f7d21ef1f26366c",
+  "verify/valid/mathd_algebra_267.jsonl": "607ebe4ae0d67353b6c4ebf9a09b6ff1f1c8502e8f39fd6ec4c4d30ecc74a25e",
+  "gen/valid/mathd_algebra_28.jsonl": "d8bef2efa325e845b20078e77b75c650ab660f988b57c71130ab949e46c1a04b",
+  "verify/valid/mathd_algebra_28.jsonl": "c0c6e83aa4cf6a379b7fb83fb0140fcddbfc85f02c8e047e81c946c1bcc85104",
+  "gen/valid/mathd_algebra_282.jsonl": "6f57ba00a3ce07e63f69fcb16f24ca6fdedfcb0e69bc218162ccec5c2b656101",
+  "verify/valid/mathd_algebra_282.jsonl": "fe34c7f4c7e5eb889e3d0e75b842f3fc9adb02979734c81f17c0fc5b32fce492",
+  "gen/valid/mathd_algebra_31.jsonl": "2f2480203c6451bac391c728965f668bb634f77be1ad526717296283ba846210",
+  "verify/valid/mathd_algebra_31.jsonl": "b8db54b6060193c1b78f41a0355e4c02a74800bcae34ed78a95ff82c98aa37d1",
+  "gen/valid/mathd_algebra_323.jsonl": "5a0da9f2a8ab835ccc718f401991056119266bca0074b279275b2afab8e204a3",
+  "verify/valid/mathd_algebra_323.jsonl": "f1b22489e35e56c8296dc79234b8a9d265b7641658f9196e6b73d160e38f3d74",
+  "gen/valid/mathd_algebra_327.jsonl": "736ff28eddb0e04caadfce4d09a112fc4c3ae333e7356cb3f527cd3f5e116018",
+  "verify/valid/mathd_algebra_327.jsonl": "fe59a9f9d2a2e517b1e908f7da73f1ce7a550e2476303454fe3715fc48b66f6c",
+  "gen/valid/mathd_algebra_35.jsonl": "e6b8547aaa193965ec19efb70a33bcf3972ec90a149d5c83fe6a5fdcf5eb52fc",
+  "verify/valid/mathd_algebra_35.jsonl": "ee1542ed464653e368aee04a6819cd951438bab75b582f4ab3126161a7fdd83f",
+  "gen/valid/mathd_algebra_37.jsonl": "95b07e49e31d525ecdc2df1443ca6529c98c1ffb4e849ec21d70a864ff77a97a",
+  "verify/valid/mathd_algebra_37.jsonl": "98205483e70b1b3c69bf530908ce1a46004e34527cf36db2f3a75e12072d56e8",
+  "gen/valid/mathd_algebra_393.jsonl": "61a0f3780ffdef35809f7b3c8f6c86df4b7c8c6fb4ac6a8cd120c46abd8f15cc",
+  "verify/valid/mathd_algebra_393.jsonl": "1c3e745eff726997cf7634888928cf94e6aaf82f50aeae7f1af74b68f02eb172",
+  "gen/valid/mathd_algebra_405.jsonl": "8613a87f2cecd10c1b40b10b225d2d31cf93a3224f5ff7c1a2f81fe9bd09e93e",
+  "verify/valid/mathd_algebra_405.jsonl": "50280063716f68856fdf01ac4847b657582966532286a33169d1443b123ed0c3",
+  "gen/valid/mathd_algebra_410.jsonl": "ebbdf2ce2d3fd1a04043e84927577a666e03324ee9176b29d77dc7c5e47d93be",
+  "verify/valid/mathd_algebra_410.jsonl": "dfa7de85bf2f636b04e81b9f4d1d22fe1c4a231e1f658c6e18f799246b92fd47",
+  "gen/valid/mathd_algebra_421.jsonl": "cf2b7b262733fe8bddf34e50d0d3999833d4f86974c06c325c4fbd01e9bec543",
+  "verify/valid/mathd_algebra_421.jsonl": "db329da5ffe11957f76539a7d2ec150fde146036e5a89af14b6d075d753f13da",
+  "gen/valid/mathd_algebra_422.jsonl": "4aa8668156674020c0cf134968474d0561f9f0242c88d5eaf3f6787406b8223e",
+  "verify/valid/mathd_algebra_422.jsonl": "753798e3cd4f3ce57537c2d3a124aaa18672a7533dca31e8bab5f32592e55939",
+  "gen/valid/mathd_algebra_43.jsonl": "d325006e837f0971e3c3b8cbd46004ded9e06539e09927ca34c7fae23b3af66a",
+  "verify/valid/mathd_algebra_43.jsonl": "6f74ea1c2dc2f1967a96486d3c55c90ed7b76411e1ff662025a424182cd24231",
+  "gen/valid/mathd_algebra_433.jsonl": "c845ecca8d1ac40e3325318a0a116bb5a43ee90a4210ae7c587cade5b3c45934",
+  "verify/valid/mathd_algebra_433.jsonl": "9ab3f1565267cf97f44c0913772d9d1037d2727dd88415e67fe377afdfae69c4",
+  "gen/valid/mathd_algebra_437.jsonl": "06cbfe9d5e249d3729e44a09c102aab61f8ae6c35faed30b5b1d7b14c3c82c78",
+  "verify/valid/mathd_algebra_437.jsonl": "c38473c47d809063bd5f89b1727b03d39ba734bf9332b1ecb877be0d64a9bd80",
+  "gen/valid/mathd_algebra_451.jsonl": "a920356138f6ad87d25931f5117229547cf774fed9950d1be076774818deb9bb",
+  "verify/valid/mathd_algebra_451.jsonl": "1be5df6be9869f9f771f94eade95886969aca880b26d445a963cb8b0fcd7d2c6",
+  "gen/valid/mathd_algebra_455.jsonl": "5b1d92e3b7c7c5142fd5d67212b77e87686beb42f493acb0cb7def2552f5efea",
+  "verify/valid/mathd_algebra_455.jsonl": "cac9fe6b56c241ba9775509fdc84871ce774d7dd5acc3be5df2853452aef31e5",
+  "gen/valid/mathd_algebra_462.jsonl": "b65b32c2d939279383915908fa8a97f67a606f44b1ad0a87aade2c93d8096f9f",
+  "verify/valid/mathd_algebra_462.jsonl": "21c0bb26b2d19d7ca514adb23250d96859578bc2c42a64cab565c64660ae51fd",
+  "gen/valid/mathd_algebra_48.jsonl": "2dde0f4e822bf735cf44001a9813628b125e8989650e7a1e3acf44b9cf5ac57a",
+  "verify/valid/mathd_algebra_48.jsonl": "dca7ad76eed40faddaa578919ebea874085244aa2fcd9449ac08108812dcc451",
+  "gen/valid/mathd_algebra_480.jsonl": "6857024feb752f874f6739e47e274e2e274023abebd7c5f4ab45b0cbddf02cb4",
+  "verify/valid/mathd_algebra_480.jsonl": "32d3ff8717b315a5d39f016f07f95859727ee83640e7a733b2fd1cbcaaf72289",
+  "gen/valid/mathd_algebra_482.jsonl": "46a16391f6dad538aaadd1e64a92ea066ac39c992a53b5991858ba8f3b2c604e",
+  "verify/valid/mathd_algebra_482.jsonl": "19a193294dad95526827d109e4812c8e73ca339b11340acf513c90726a45ef66",
+  "gen/valid/mathd_algebra_493.jsonl": "b3d177a51ff6ff87533ef62b5d920304c50908f5c8718a3b6987a075127cae61",
+  "verify/valid/mathd_algebra_493.jsonl": "df945218837a3ede1c88c14bbaff6b0dfeed3dc3e6c9e161c75a8d9489ca7aa8",
+  "gen/valid/mathd_algebra_509.jsonl": "5a11770b1f4e8e35c79b562f435d1fb6b040390d74fa12bb7edf9985e33954db",
+  "verify/valid/mathd_algebra_509.jsonl": "2e92fc64d4c29aef527593fd39c3dd2e7cf06c0144c706929f609ecd41d033c7",
+  "gen/valid/mathd_algebra_51.jsonl": "25c2886ff2fd0629ac87d0b0adf207094903d9e597c81a787a42795dbfbcfdc5",
+  "verify/valid/mathd_algebra_51.jsonl": "bb680c79c608fa8334fa1162147d1cee96c8529e605b652b723da8581839dd3b",
+  "gen/valid/mathd_algebra_510.jsonl": "f54fecb27f3cde1f457b22daca3a7d949be20bdd6db8555691224b9a1776f9b3",
+  "verify/valid/mathd_algebra_510.jsonl": "4f993bca54412378d0c3facb814295b23bf74902468dcb2fefd23f21e0a62848",
+  "gen/valid/mathd_algebra_536.jsonl": "89c2e1d7c14fb681662d4a48f25d42663fa07d7cf00be2fb2886dbb6879a514f",
+  "verify/valid/mathd_algebra_536.jsonl": "4de0eb226cdb842360943d51f43a2a29faf138bae6f8661aba7667264cb50593",
+  "gen/valid/mathd_algebra_547.jsonl": "42a7de92121da1c1db02852802f2f7cf93fed3ee1a09e14eb93da815a658e139",
+  "verify/valid/mathd_algebra_547.jsonl": "011676b5182da9d983d905a4cf57b4dad0d12590690db57aa63c1da3b7b36870",
+  "gen/valid/mathd_algebra_55.jsonl": "438830efe5c2a941e69b26cb6b9c840755687fc37646bba2550a761afbb79b0d",
+  "verify/valid/mathd_algebra_55.jsonl": "d289fc222899b618576c8fbbdb578917deb957fa899922565cc1cb0188516ac5",
+  "gen/valid/mathd_algebra_568.jsonl": "f92cf23dd3ab846efe744ddb53f2f2a27e93d39a1cf6147420f47a9d558ad611",
+  "verify/valid/mathd_algebra_568.jsonl": "2394b764dc6e648830f984f2ed47abdfa8b19c5bb712c6374e72b3d3bf9361d0",
+  "gen/valid/mathd_algebra_59.jsonl": "4c88dc44b34d2af2451ba2cb083670aa28a31fde67fd17a92947a7dd4225875b",
+  "verify/valid/mathd_algebra_59.jsonl": "82c2c5c8441510a12556b10de605f67d07e1feefe2811618246ab0921c91888a",
+  "gen/valid/mathd_algebra_616.jsonl": "8f5811b4a380b83cbb1419f5183d5d5462f1996d40f754517bf7338f1e558dd9",
+  "verify/valid/mathd_algebra_616.jsonl": "71102f43ac26b0442bb28c92bcbc8540dbfd1b1e7fb5ec79acdd114b4f4bc1eb",
+  "gen/valid/mathd_algebra_67.jsonl": "cdb5a4561e7532c1271b163c885a6ccd6ccd0a0d20e0568cc0b88e2d9093f3ed",
+  "verify/valid/mathd_algebra_67.jsonl": "c44ac31215c5aabd30ed8fc9c4ac85ae0ca6959eefdbde9f36fc0d79f20ad623",
+  "gen/valid/mathd_algebra_69.jsonl": "6773f633ae5e5840cacf8ddcfd793fbbf2af666de19451045598598066ecbef1",
+  "verify/valid/mathd_algebra_69.jsonl": "6542b5b7dab4635a17974fff11f21f0ab5ea15e18677f7a4eb81f8428c24f5ed",
+  "gen/valid/mathd_algebra_73.jsonl": "7b5ad056fb189e008c9643125e8f387fcff59a4f05dd29206e4c8c367d227eaa",
+  "verify/valid/mathd_algebra_73.jsonl": "5fbd29344f0375e0586aa74ffcae1861a332fe1fca3357254fdd9fe629e0be7a",
+  "gen/valid/mathd_algebra_77.jsonl": "f98bb79dc3c4e65268009fac72cf7c74cdbecfbdf0cb593f0de4e9b2321ee01c",
+  "verify/valid/mathd_algebra_77.jsonl": "c459d7be15b8512bae9c815dd1fff26b705f61dfaba84d62d69540a8707a1452",
+  "gen/valid/mathd_algebra_89.jsonl": "2230e2e929ef1dc2bccd5d9455ea1e5b5ab1bbd346bbd9b111b5edb3182b7bba",
+  "verify/valid/mathd_algebra_89.jsonl": "0ec983f5a44068f89bdbc9f17db4b0961556bf1bf729662c4d42cf02df804f4e",
+  "gen/valid/mathd_algebra_96.jsonl": "4893587ec0f98beec6d83d4d3795b07d005eb93138c4cea37812b3ac7026df4d",
+  "verify/valid/mathd_algebra_96.jsonl": "7a5c215292a9eddb2521509639d5b8c4d36ef5abcb007e61ae45d38418fc0537",
+  "gen/valid/mathd_numbertheory_101.jsonl": "a2c3a73dbcf66bfa58367f13a59154a5d70fc1e5d678ce47095369cb3324a27d",
+  "verify/valid/mathd_numbertheory_101.jsonl": "d176d72372a937ce4eb02889ab5d54b0706ba752ede9099ddba90ffb915b42ae",
+  "gen/valid/mathd_numbertheory_102.jsonl": "79bbbbfe537bc2f2c6fd66be4f651e069e97e41ba9176fce4fc4e67bbc968544",
+  "verify/valid/mathd_numbertheory_102.jsonl": "49d16118d79204bce4dd76360823e913c088da8b4a879fd2dfc3135eebf37af5",
+  "gen/valid/mathd_numbertheory_109.jsonl": "626cbc784d82c35f4bbf0a9c514a9914dbfdf02217ad0325dc1544aec37a0e41",
+  "verify/valid/mathd_numbertheory_109.jsonl": "535125deb3d386b315c62762f81734412179e8c6f7171a58f11f7bb0d1c50142",
+  "gen/valid/mathd_numbertheory_110.jsonl": "c75f47692658f8227e6a11459776573b3307c013f23e3201fdc1b02c1bd8478e",
+  "verify/valid/mathd_numbertheory_110.jsonl": "7080b08983cf8e13404792ce34649d1e23cacd90fc16c60e54f71119323e7077",
+  "gen/valid/mathd_numbertheory_126.jsonl": "12e1d00fcc6ee86165f07bffdde4079fb9fb643d09b1ece3279c5956f9b1f2fc",
+  "verify/valid/mathd_numbertheory_126.jsonl": "9d6d16c23c57ef7696ce15fd6f94e1c9bda5cbeaa66f0221ce6629945485c0bc",
+  "gen/valid/mathd_numbertheory_13.jsonl": "a057138f034b54aef68db84f4433673cdc57f7e380e582be02e5a08ec22aa396",
+  "verify/valid/mathd_numbertheory_13.jsonl": "ad38e491d2cf2186d5a2dfb05d3a79545a8f03632f90cc0b903c9435ab267c44",
+  "gen/valid/mathd_numbertheory_132.jsonl": "672c4253a1c0950468571d9ea1ce3f07cfc05f79021da7e51db519882fa67844",
+  "verify/valid/mathd_numbertheory_132.jsonl": "8c23cd9eadd15ec56a465b314a0a8e32b85e60f93f1388720e219fc8fbaf84da",
+  "gen/valid/mathd_numbertheory_136.jsonl": "43b9fa0cce06d9b3d49746b1703cfe035ef4dac9da922791adeb581b4c0ff666",
+  "verify/valid/mathd_numbertheory_136.jsonl": "239f9387c78655beec7fc3e22154ce0fb55779e89feaf1c3b3e1530a08883d7f",
+  "gen/valid/mathd_numbertheory_149.jsonl": "1a54f013e0ba8c8e86d27b705a252169340f09fd9b0d33975874bec60e411e15",
+  "verify/valid/mathd_numbertheory_149.jsonl": "05f7b4120ef7f17598263489a61801d3747c6d7ddae0e3dcb72759cc9147ab79",
+  "gen/valid/mathd_numbertheory_155.jsonl": "6293f1a7f10d0d7e20a4fae3a1006f7d4fcf12181b3aa67b344720d3015ff1b6",
+  "verify/valid/mathd_numbertheory_155.jsonl": "70e28b35037f1fce5febc3993e1b4b39d674415ce837abe000fdd4d464526226",
+  "gen/valid/mathd_numbertheory_156.jsonl": "0549df04d38d62a1e06a462e55412452d7e8d31d77a597e9e3877c470d97c78b",
+  "verify/valid/mathd_numbertheory_156.jsonl": "47da96b894859aee416ad38bb576a71136968ffd641b265c55fceacb3ba7ec63",
+  "gen/valid/mathd_numbertheory_169.jsonl": "c8bc3c86d6de027ce644dbe97b0e7968445de47e575f7798b4c3038e0ed91562",
+  "verify/valid/mathd_numbertheory_169.jsonl": "926b3c0e82858255289d87869bf1314f9a1242adfc0ff9c7466a0aefa9bfad48",
+  "gen/valid/mathd_numbertheory_188.jsonl": "a8c27be911c5aafc379ccd9639b05a62f1632389c4a0c26208f3c6b6d5898902",
+  "verify/valid/mathd_numbertheory_188.jsonl": "2b7ca43474ef258bd1ca2f54a4210c0a3fc6d15673ee952aa47249b82324c7fc",
+  "gen/valid/mathd_numbertheory_198.jsonl": "0d7be9471f89dba2a7b882d5298e1ddfb6aa6644a3e64205a062f12d51c79e6f",
+  "verify/valid/mathd_numbertheory_198.jsonl": "671cb5dc7617d4c87db90ebf71de3f4e9d82b022b4cb98f06b8bcec9ed7f21b8",
+  "gen/valid/mathd_numbertheory_200.jsonl": "8316dbe5fb5b133e4e9cb1889db9a5d859072ca5a1eb46cc2c035bedc1adb419",
+  "verify/valid/mathd_numbertheory_200.jsonl": "23ee678324b9efd23c03117f2e8b8a44e712afe1992ae31a26ffaaa1d54feff2",
+  "gen/valid/mathd_numbertheory_202.jsonl": "9926c621d27d0a6a4ee1a7c0e8bbeeb86b7c69ce34666c85694ec817e30bc3d4",
+  "verify/valid/mathd_numbertheory_202.jsonl": "b9ec12c89db49de05365e5975821bbc48cd8c44b9c4e117fb06d34308e68ffdf",
+  "gen/valid/mathd_numbertheory_211.jsonl": "e240efdabc1cfc9b7d0a10483f344b916fec053d84663ea1da0c52630caf834c",
+  "verify/valid/mathd_numbertheory_211.jsonl": "037950f01c2905442192cbb8b1cdde616eb9911c715b05462a20b8f1ee799751",
+  "gen/valid/mathd_numbertheory_22.jsonl": "b39a6d52a566239297ad9f286ded6a040d88ae90eec55d26277e50e10f184d8f",
+  "verify/valid/mathd_numbertheory_22.jsonl": "38610a51a550bd047bd5cd3aa7f0b4299f7b330d54bb975336f1ae7cc4c981b2",
+  "gen/valid/mathd_numbertheory_221.jsonl": "8b7153492f37ff0a91ef5d46be24c6e331b5336693850625d49a6c8f92308e0e",
+  "verify/valid/mathd_numbertheory_221.jsonl": "e8b8a6ad551509c5ede2c2fd4decb901def9437bf3a2da5d75485b98c6190aea",
+  "gen/valid/mathd_numbertheory_232.jsonl": "77fa5127f17914f432a573690f15f7409de9d4617c238c631402490a3f5c136d",
+  "verify/valid/mathd_numbertheory_232.jsonl": "c2e074e243ced65ed3c322a52ba977ef581798fd8674e5aa4b2f60d16b2c5554",
+  "gen/valid/mathd_numbertheory_236.jsonl": "c3fc78a353fd4923bd47c5f75e3b84ea01441190e892842274e3967e65ea0697",
+  "verify/valid/mathd_numbertheory_236.jsonl": "e6f577de31f8c58f9e0940a28b926cb6506f20843863a0c3ff97c88df237282a",
+  "gen/valid/mathd_numbertheory_24.jsonl": "8dfb628c7bc1b1f74c95ea0d100aeba2369b3b81246c2801c35fd86e01f7ddfd",
+  "verify/valid/mathd_numbertheory_24.jsonl": "b8d288ce6380488c86f0c50abd8dfc39ef2918402b6b09058e84124d952dc8c7",
+  "gen/valid/mathd_numbertheory_252.jsonl": "06d1cd466111c0143fab146ea4607208bff98597fed6c774f92a2c3a18bf3969",
+  "verify/valid/mathd_numbertheory_252.jsonl": "e31fe3cc8441ad5986e230934aca6e95c078ab690641208fd6b6d84edfae0e23",
+  "gen/valid/mathd_numbertheory_257.jsonl": "f9f9bd40f1f1d03e4a15c0eb6717a7372a0a8cd92af0da7f936cf5ff2ef7ef8f",
+  "verify/valid/mathd_numbertheory_257.jsonl": "8fc978f7f7e93e74f9804a21a7062f489b6466e21a1ebc0ff8758fa46a4aa999",
+  "gen/valid/mathd_numbertheory_269.jsonl": "d525ab675307daceaf443af165120aba15b495df02d2fc7b5091589d485ca5c7",
+  "verify/valid/mathd_numbertheory_269.jsonl": "bbdcf40546b3bed1d112236566218608936f2d6b9491ec981ec4e9bfb3df535c",
+  "gen/valid/mathd_numbertheory_284.jsonl": "e7f27ce64485676d81bd5cf2563097611d4394f596182b4e09ef6ee3cba4115f",
+  "verify/valid/mathd_numbertheory_284.jsonl": "5223adc6d479f00f107c2129fdecec635641b758f1501e8ca29216273ff14073",
+  "gen/valid/mathd_numbertheory_30.jsonl": "3e5fb70e2fa0b8c3141be37249b3ad74b8379af1e52b89c7a9dc9370e099082e",
+  "verify/valid/mathd_numbertheory_30.jsonl": "6c3efadfd0dcb208475ce47b878d75fcf915a72b71f080fc44787ef81e007999",
+  "gen/valid/mathd_numbertheory_301.jsonl": "de663e3b0a56b433ec3a04ae014f524a844ad3ded0142f0bbbaf0508e82fb053",
+  "verify/valid/mathd_numbertheory_301.jsonl": "15c99010e0e16fff413e1113efe8499af7788d709217c57a17cd97b81ba2b4fd",
+  "gen/valid/mathd_numbertheory_303.jsonl": "f757257e029a9f361f1378dc6d729fe785d9876e7640937e5040db5b915b4fce",
+  "verify/valid/mathd_numbertheory_303.jsonl": "e5f5fcf4c1b37d7feb11b3d1bc12830eba0825186926a9721788783e51cae79b",
+  "gen/valid/mathd_numbertheory_32.jsonl": "dd83460a38d507d9d44ce0d3303af013053273567c4134fd99fa37f440ea4b13",
+  "verify/valid/mathd_numbertheory_32.jsonl": "ca8c3935a32a93a0b83ce7d49836c296a1a1a543b2c63835cc0de57d3cd6a00e",
+  "gen/valid/mathd_numbertheory_326.jsonl": "4f3738d99b3b86c1d407451d6f0afe2d38ed45880831b5023e1c06b174e25ec6",
+  "verify/valid/mathd_numbertheory_326.jsonl": "081d6958fbdc4054f6f04d3513ccbbdcc51e1f40b951a1e3bdc6367294b539b1",
+  "gen/valid/mathd_numbertheory_33.jsonl": "ab4141cdca34e41e9bea88b1cce3f42526f08297dae656f4c9e697e99a278706",
+  "verify/valid/mathd_numbertheory_33.jsonl": "d4a48eb25bef66927e223d9842b0470cb48480a79d38c0020d95c3b65b4fb8e7",
+  "gen/valid/mathd_numbertheory_335.jsonl": "a9be853eeb984abf32ab6bfa4e15b2d4a0efe094e3ff32133762db2d292b664a",
+  "verify/valid/mathd_numbertheory_335.jsonl": "dc4c8fd4375d42c1cf5ba6502c66a3a69ae9f37b66951557c66e0743e0e8c600",
+  "gen/valid/mathd_numbertheory_35.jsonl": "1bf37280c418d9ed3a18e120d45848aa4679679da3aa957944aa0c7ac0ba68f9",
+  "verify/valid/mathd_numbertheory_35.jsonl": "dc6c9d35bbee7c2b36320a437262bf583e484f718734e2f8266282cae29373e8",
+  "gen/valid/mathd_numbertheory_37.jsonl": "423a44e82f5ff3bf2b896e39531fa793188aaaccab07d5a6dad89ef888ad3244",
+  "verify/valid/mathd_numbertheory_37.jsonl": "c49f23487c881b3740037154d3473fc7112b94347a315ec0cac10534d1a379b9",
+  "gen/valid/mathd_numbertheory_370.jsonl": "cf79a26e34c45957e565e835e8ca3341163b55a169c5d34c520e59d5508dee22",
+  "verify/valid/mathd_numbertheory_370.jsonl": "ac36479ae9a4929a8adb1ebd9fbd10eed722abe087daa3dcd876fa39428e6f1d",
+  "gen/valid/mathd_numbertheory_403.jsonl": "0b973e83c66175f6c61f190e37df1380a6caf637c3542bc79748f3ffd1726288",
+  "verify/valid/mathd_numbertheory_403.jsonl": "4052b62f4225333e2aea5a066e14624cfbd63370ca6cdc3bad6447b1003562c8",
+  "gen/valid/mathd_numbertheory_405.jsonl": "62910f3dfa06960374318c3d64a241cb07c0a34c3b2a9b39463089a0c9597b74",
+  "verify/valid/mathd_numbertheory_405.jsonl": "2a0818d5d4c5b1e7d638101a2eb14303152ce6d13cd8ae27e8fe4a733430ea45",
+  "gen/valid/mathd_numbertheory_412.jsonl": "fc8e509b4cdf270d089c5262d7f60bf9a36035376176eb22084a8dac2064e44d",
+  "verify/valid/mathd_numbertheory_412.jsonl": "2194d86259108a73978505d6d24417823bf81516a897623d3b74a4bcccb86b7f",
+  "gen/valid/mathd_numbertheory_42.jsonl": "80bd4b7fcf45e96252544c32447199fb508223efb40f53d1517f94aec18fcb16",
+  "verify/valid/mathd_numbertheory_42.jsonl": "03ad6a95838036e890b0e80a65c0a95660624cc62b219480238a15eef476785a",
+  "gen/valid/mathd_numbertheory_43.jsonl": "84e7247f6cec76637629b4061a733fe4fe73ac21c7ab0632a4a285b664f95133",
+  "verify/valid/mathd_numbertheory_43.jsonl": "9bc6f2c6113c7eaf70f5002730357d7f2ae87e4ac8b6355b9dc23cff3fc9be9e",
+  "gen/valid/mathd_numbertheory_45.jsonl": "2ed3cf8afe94bff354ac0b2058effb5016bf76b819c8ead66767baaa325719b2",
+  "verify/valid/mathd_numbertheory_45.jsonl": "750521e64d9cfd30317513686574915da05eb700cb384e4763ebe049d953a27b",
+  "gen/valid/mathd_numbertheory_458.jsonl": "fa346f470c626e3f86e2f2137aa48f74e10072f783e462d89b1423858b6c7ae6",
+  "verify/valid/mathd_numbertheory_458.jsonl": "80329df93900866f3d0c6e0f1827fa015eb4e99be82a331f7e9629272e0fc4f7",
+  "gen/valid/mathd_numbertheory_461.jsonl": "f56634c2ae011f418811710a67dae2ad81dcf72681edd2941f8bac25e9a03473",
+  "verify/valid/mathd_numbertheory_461.jsonl": "43db3c6c435b761c60c2b2ff73621f3df93181eb47fa806bd6339e99c54dc477",
+  "gen/valid/mathd_numbertheory_466.jsonl": "209c583cb4add57bd82e17f292f9e0e11b2f959135bb71856c36d36a86ca0618",
+  "verify/valid/mathd_numbertheory_466.jsonl": "7760a293cb14c65f2d2f3d0fa9b4343c71bc8df519a296344dd66356000fda4c",
+  "gen/valid/mathd_numbertheory_48.jsonl": "73a8b5bf239a48ef49b969fb0f8d9353a9ac65ed8130b5e5839241dab7be94b9",
+  "verify/valid/mathd_numbertheory_48.jsonl": "7e335d886da112be7a072a7285ea15f5e740fc320c13b8038185e4e300235447",
+  "gen/valid/mathd_numbertheory_530.jsonl": "9feeccb8bbb73a86641b9034d7e9d88f582dcdd03c3bfb33eae79b68a58e0528",
+  "verify/valid/mathd_numbertheory_530.jsonl": "e42eb5dc21f57b33d4f40b96062541c8f0c10b0c61614a2ffe276577fe57b407",
+  "gen/valid/mathd_numbertheory_543.jsonl": "5cd3183ec35be57a15c69696e0d99fc628d1b0ec964221c9dc880aa41d6c7701",
+  "verify/valid/mathd_numbertheory_543.jsonl": "9ea25c56a15916d6fa7ed3763b2e36d12fb2d5bfd688ce635560d52e9cba738a",
+  "gen/valid/mathd_numbertheory_629.jsonl": "40ac0e9271d6328b608f8a919aebd664e36c391f43aa6db7c3abdf487bc4234a",
+  "verify/valid/mathd_numbertheory_629.jsonl": "3001edde54044ddf96c000feaef493fdbd55b79f264abfa38bd8bc499511a753",
+  "gen/valid/mathd_numbertheory_64.jsonl": "10f08da64c3eda222dae17e8c9894216ac7ccb1e06cee118d3f261da7fd29475",
+  "verify/valid/mathd_numbertheory_64.jsonl": "09a56c7094ecb50ed01abdc0a722027db545af369a7eb7db4574edca7fb8c4b0",
+  "gen/valid/mathd_numbertheory_640.jsonl": "fd5fd235708299ad1d4cf14e8f0bf2ebac0b4fbfd861b3e3b4ee6609ad85f62c",
+  "verify/valid/mathd_numbertheory_640.jsonl": "5715ea765cae0abb8e6f2779d22a088eecbb2f6f2d28952333ebe9c68f334d1e",
+  "gen/valid/mathd_numbertheory_668.jsonl": "cde8a60bd5c7d343315bff1b9ababb5e4ef86dedbf480afca19d0e2b1022fe61",
+  "verify/valid/mathd_numbertheory_668.jsonl": "12565c7ca9e895b7202b7437f2b91f8533558c1fdf24a56422b1d41a4159f60d",
+  "gen/valid/mathd_numbertheory_690.jsonl": "9668523861d47e10a5fb38703f51d5463e23aeebb3e7b2632c3479c08466aa8f",
+  "verify/valid/mathd_numbertheory_690.jsonl": "217e70bc13d23595c47221b9d4dc7ef38ee0a960e55de4c4e1348112ab54b1d2",
+  "gen/valid/mathd_numbertheory_709.jsonl": "4a87118fa3110393933eecb555ed24815c2dd891186fad993f9ac683cd5a6446",
+  "verify/valid/mathd_numbertheory_709.jsonl": "8bd4a5789fab7150f67dbe3d7182a56ed0f096e0df66240a8093b71dd246fd40",
+  "gen/valid/mathd_numbertheory_739.jsonl": "e374bb1fcf18dda4cdc285067062755054ced71bd64dff0c8f8eb5b14cf132c9",
+  "verify/valid/mathd_numbertheory_739.jsonl": "675cf12aaefe656f1bc7d0794fe6a9bb770a73b2881a63294a8b97faaf39cb8d",
+  "gen/valid/mathd_numbertheory_780.jsonl": "d2968f1493206e9f579b45a47c4f300c2105f0f7ecdca0c2e9638b2f0b1288ec",
+  "verify/valid/mathd_numbertheory_780.jsonl": "96b9efe5f00b18f72334541484dde244144b64382666dc563ee06d49b3949eed",
+  "gen/valid/mathd_numbertheory_81.jsonl": "81ee4675e3a760932ce2c75dfad2960a3347948e1864c00dead30102c64809f1",
+  "verify/valid/mathd_numbertheory_81.jsonl": "645c9a8b8dfb0d7ac1d00b8d051122073b685ff9b3d482ad6e4bd90b2ef53c90",
+  "gen/valid/mathd_numbertheory_84.jsonl": "ae5dd154b43a35d6f57e128096c5faf9cd6db157419707ca931b842d03d50323",
+  "verify/valid/mathd_numbertheory_84.jsonl": "2fa1c8b8aa80368ffc299c8c8357391afb049c31854efd0caa9fd002678a86f5",
+  "gen/valid/mathd_numbertheory_92.jsonl": "ce2ddf16bd77ce880cb0a1285e1648722326eb9f3c818d7eef4a281052112f71",
+  "verify/valid/mathd_numbertheory_92.jsonl": "4bc089f26a75392df74fdf07cd91c811101a3e05799409245a320a2258e5dc45",
+  "gen/valid/mathd_numbertheory_961.jsonl": "05c4995491297f7199f3780ddef45382b4c3437e6c1251898cab6404af7c1fe9",
+  "verify/valid/mathd_numbertheory_961.jsonl": "977275d41c039f40ebbf316f8399004985102b3ac72a88901ff0da0a076d0f9b",
+  "gen/valid/numbertheory_2dvd4expn.jsonl": "d9189a9380a2bf6771d6e7c2b70aa2cc146d0f44220d028e3fd8e10e9b62d1fc",
+  "verify/valid/numbertheory_2dvd4expn.jsonl": "0cf35b93fe703f047a2457889dfbb9ce85a6a174ff6777b6596edfec40e0156d",
+  "gen/valid/numbertheory_aneqprodakp4_anmsqrtanp1eq2.jsonl": "3204757a385033561e0d56c0c660030dce8845f3596f7d87abe31aad04b2132d",
+  "verify/valid/numbertheory_aneqprodakp4_anmsqrtanp1eq2.jsonl": "1853382aa4aa13d1d2ca8103ab64300013dc14e12a208b5644afbcfccd01daa8",
+  "gen/valid/numbertheory_nckeqnm1ckpnm1ckm1.jsonl": "5e758bad7ba6d3d28e2e3ed70f82c33f9c2deb8fce7b507d8df7422e364018c2",
+  "verify/valid/numbertheory_nckeqnm1ckpnm1ckm1.jsonl": "dd54cac4399588ae91e05f849e375023706c53f67115c07f5c5a464c8dc4b60c",
+  "gen/valid/numbertheory_prmdvsneqnsqmodpeq0.jsonl": "b270d8e0075695bafd30644370484726b0a292f14e8857bea3e46e3367a3a43f",
+  "verify/valid/numbertheory_prmdvsneqnsqmodpeq0.jsonl": "5f01b7d911a0df87025eb7dbbae8e1801dbae9ea0c76feca9454e5382a4c5b43",
+  "gen/valid/numbertheory_sqmod3in01d.jsonl": "d4b58b9907630da337583fbfc83055ff5ccdf2647de680327a69229258059ea3",
+  "verify/valid/numbertheory_sqmod3in01d.jsonl": "34b4d7aba0d2160e8f48eb3095751137ddcbe47c01d5d5ad30e37fd5dc09e01a",
+  "gen/valid/numbertheory_sqmod4in01d.jsonl": "3d2a4409799235561fc6fc9095bfe896dffde8902c004a1fee5dde90ee51227b",
+  "verify/valid/numbertheory_sqmod4in01d.jsonl": "8deb6bd61f9c4ff4a5c2b172941a0402bd69378c52c907017dac9537d022201e",
+  "gen/valid/numbertheory_sumkmulnckeqnmul2pownm1.jsonl": "44e9c00bfe0082b14a5e4487e4b9d70431a96c04819d3831b9d910374132127f",
+  "verify/valid/numbertheory_sumkmulnckeqnmul2pownm1.jsonl": "84dfac08a0ce19fb45ace9f88f877b560b1d82740644dd35730f0c27e8e35c7c",
+  "gen/valid/numbertheory_xsqpysqintdenomeq.jsonl": "7fe2ab144c6620a77151486b8f3f72940e6c38e60e634f511843dca1fd89a50b",
+  "verify/valid/numbertheory_xsqpysqintdenomeq.jsonl": "a28e64627a50e75669b59b1a493040eac04d1db44149c969b5d7c4b1b1b642bd"
+ },
+ "valid": {
+  "counts": {
+   "theorems": 244,
+   "never": 42,
+   "mixed": 97,
+   "always": 105
+  },
+  "expected_never_within_k": {
+   "1": 71.1875,
+   "2": 56.516666666666666,
+   "4": 48.670329670329664,
+   "8": 44.13861693861694,
+   "16": 42.0
+  },
+  "cost": {
+   "mean_all": 44056.88569838631,
+   "mean_solvable": 5239.75797230822
+  },
+  "prefix:": {
+   "bootstrap": {
+    "H:pca": {
+     "auroc_k1": {
+      "point": 0.9112410968989266,
+      "low95": 0.8786215117488572,
+      "high95": 0.9381422660683151
+     },
+     "auroc_k2": {
+      "point": 0.9388903398762778,
+      "low95": 0.9028400684692844,
+      "high95": 0.966739521091415
+     },
+     "auroc_k4": {
+      "point": 0.9430095247149338,
+      "low95": 0.9027744942973158,
+      "high95": 0.9762464227030815
+     },
+     "auroc_k8": {
+      "point": 0.9411198470353753,
+      "low95": 0.8952599250628099,
+      "high95": 0.977804358152014
+     },
+     "auroc_k16": {
+      "point": 0.9385902876001886,
+      "low95": 0.8895495126825671,
+      "high95": 0.9774491021282884
+     },
+     "spearman_pass_rate": {
+      "point": 0.7616289394480072,
+      "low95": 0.6876857696985563,
+      "high95": 0.8199145859064314
+     },
+     "spearman_neg_cost": {
+      "point": 0.8149376551342038,
+      "low95": 0.7563999053261049,
+      "high95": 0.8589535154975857
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.7273768918334573,
+      "low95": 0.64248953412779,
+      "high95": 0.7907470049444937
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "point": 0.8455639780355736,
+      "low95": 0.8068605399650882,
+      "high95": 0.8795688016137856,
+      "ref_minus": {
+       "point": 0.06567711886335303,
+       "low95": 0.03605019535403518,
+       "high95": 0.09631250877651609
+      }
+     },
+     "auroc_k2": {
+      "point": 0.8775188199593511,
+      "low95": 0.8380663454556231,
+      "high95": 0.9122686361935528,
+      "ref_minus": {
+       "point": 0.06137151991692669,
+       "low95": 0.02641308968313292,
+       "high95": 0.09632549850195321
+      }
+     },
+     "auroc_k4": {
+      "point": 0.8882488874045655,
+      "low95": 0.8445258921067864,
+      "high95": 0.9267072886673032,
+      "ref_minus": {
+       "point": 0.05476063731036829,
+       "low95": 0.015351566122907506,
+       "high95": 0.0959361116349041
+      }
+     },
+     "auroc_k8": {
+      "point": 0.8883246405582447,
+      "low95": 0.8422986730572726,
+      "high95": 0.9294408607203737,
+      "ref_minus": {
+       "point": 0.05279520647713065,
+       "low95": 0.009219319163102613,
+       "high95": 0.09737248725762657
+      }
+     },
+     "auroc_k16": {
+      "point": 0.8847241867043847,
+      "low95": 0.837024604472029,
+      "high95": 0.9274546862962555,
+      "ref_minus": {
+       "point": 0.0538661008958039,
+       "low95": 0.008099572551015077,
+       "high95": 0.10146617240646258
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.6245445548453676,
+      "low95": 0.5348717320711132,
+      "high95": 0.6987078163774411,
+      "ref_minus": {
+       "point": 0.1370843846026396,
+       "low95": 0.07143452180979308,
+       "high95": 0.20625842542938247
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.7000600349553521,
+      "low95": 0.630045207176372,
+      "high95": 0.7563135268278588,
+      "ref_minus": {
+       "point": 0.11487762017885172,
+       "low95": 0.05731390206973153,
+       "high95": 0.17717111650427225
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.5706498614509145,
+      "low95": 0.45690079400456945,
+      "high95": 0.6561618799850237,
+      "ref_minus": {
+       "point": 0.15672703038254288,
+       "low95": 0.06969327403956145,
+       "high95": 0.25362557658477736
+      }
+     }
+    },
+    "S:cv": {
+     "auroc_k1": {
+      "point": 0.8094575839512445,
+      "low95": 0.7553159047145507,
+      "high95": 0.8567613248612084,
+      "ref_minus": {
+       "point": 0.10178351294768218,
+       "low95": 0.06349272533869879,
+       "high95": 0.1444695253668288
+      }
+     },
+     "auroc_k2": {
+      "point": 0.8307948690800722,
+      "low95": 0.7667605033931977,
+      "high95": 0.8847237389470448,
+      "ref_minus": {
+       "point": 0.10809547079620563,
+       "low95": 0.06409304834349616,
+       "high95": 0.15519555607950147
+      }
+     },
+     "auroc_k4": {
+      "point": 0.8374474205585435,
+      "low95": 0.7674413666275214,
+      "high95": 0.8955706617219708,
+      "ref_minus": {
+       "point": 0.10556210415639034,
+       "low95": 0.05589149954269546,
+       "high95": 0.15625515742139773
+      }
+     },
+     "auroc_k8": {
+      "point": 0.8373720791555117,
+      "low95": 0.7626676875523062,
+      "high95": 0.9005720428631294,
+      "ref_minus": {
+       "point": 0.10374776787986362,
+       "low95": 0.05098325872780885,
+       "high95": 0.1584726221201879
+      }
+     },
+     "auroc_k16": {
+      "point": 0.8342762847713343,
+      "low95": 0.7550510503600799,
+      "high95": 0.899818999344782,
+      "ref_minus": {
+       "point": 0.10431400282885428,
+       "low95": 0.04956578366938265,
+       "high95": 0.16213732109155057
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.5857350866042965,
+      "low95": 0.4860918120241503,
+      "high95": 0.6685785245356174,
+      "ref_minus": {
+       "point": 0.17589385284371073,
+       "low95": 0.1013431633285629,
+       "high95": 0.25799665864568366
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.6610947892415869,
+      "low95": 0.5773891563227519,
+      "high95": 0.7312510752257781,
+      "ref_minus": {
+       "point": 0.15384286589261686,
+       "low95": 0.07746934721402467,
+       "high95": 0.2301552554940286
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.5732482685428927,
+      "low95": 0.4637096602233879,
+      "high95": 0.665692573032234,
+      "ref_minus": {
+       "point": 0.15412862329056465,
+       "low95": 0.04653934315743854,
+       "high95": 0.25992689799085295
+      }
+     }
+    }
+   }
+  },
+  "prefix:foldseed1:": {
+   "bootstrap": {
+    "H:pca": {
+     "auroc_k1": {
+      "point": 0.9131789101326397,
+      "low95": 0.8796422000268457,
+      "high95": 0.9394954432872139
+     },
+     "auroc_k2": {
+      "point": 0.9404517398854492,
+      "low95": 0.9044342544828566,
+      "high95": 0.9679033179794235
+     },
+     "auroc_k4": {
+      "point": 0.9441846915948814,
+      "low95": 0.9038571635858541,
+      "high95": 0.9760036277112266
+     },
+     "auroc_k8": {
+      "point": 0.9421384870405274,
+      "low95": 0.895608954533134,
+      "high95": 0.9776616289147478
+     },
+     "auroc_k16": {
+      "point": 0.9398868458274399,
+      "low95": 0.8903249457097763,
+      "high95": 0.9778465089597901
+     },
+     "spearman_pass_rate": {
+      "point": 0.7655455126795813,
+      "low95": 0.6896672664356066,
+      "high95": 0.8237467902675762
+     },
+     "spearman_neg_cost": {
+      "point": 0.8223368033276103,
+      "low95": 0.7701563372377439,
+      "high95": 0.8627461547918841
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.7385853029827588,
+      "low95": 0.6584542732357187,
+      "high95": 0.7985498584605836
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "point": 0.8163391096867139,
+      "low95": 0.7642612175421623,
+      "high95": 0.8625933029485312,
+      "ref_minus": {
+       "point": 0.09683980044592588,
+       "low95": 0.062062361282387096,
+       "high95": 0.13709411663240378
+      }
+     },
+     "auroc_k2": {
+      "point": 0.8414374156143569,
+      "low95": 0.7799165374850654,
+      "high95": 0.8930054460745657,
+      "ref_minus": {
+       "point": 0.09901432427109225,
+       "low95": 0.05775531128828404,
+       "high95": 0.14912358603557418
+      }
+     },
+     "auroc_k4": {
+      "point": 0.8494553711388475,
+      "low95": 0.7808113321220251,
+      "high95": 0.9091315382642436,
+      "ref_minus": {
+       "point": 0.09472932045603388,
+       "low95": 0.047832351196114634,
+       "high95": 0.14964374957955462
+      }
+     },
+     "auroc_k8": {
+      "point": 0.8509814694003369,
+      "low95": 0.7776814491689716,
+      "high95": 0.9141944310797994,
+      "ref_minus": {
+       "point": 0.09115701764019046,
+       "low95": 0.040810381929739334,
+       "high95": 0.14882114480490652
+      }
+     },
+     "auroc_k16": {
+      "point": 0.8497171145685997,
+      "low95": 0.7709863974646584,
+      "high95": 0.9153873049707422,
+      "ref_minus": {
+       "point": 0.0901697312588402,
+       "low95": 0.03589800684922828,
+       "high95": 0.15175513955582234
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.5780400553864541,
+      "low95": 0.4790993655566425,
+      "high95": 0.661341325153934,
+      "ref_minus": {
+       "point": 0.18750545729312718,
+       "low95": 0.11306439297725618,
+       "high95": 0.27049213648400167
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.6673830108304689,
+      "low95": 0.5772675934060141,
+      "high95": 0.740218328124337,
+      "ref_minus": {
+       "point": 0.15495379249714136,
+       "low95": 0.08058880356314829,
+       "high95": 0.23066866367958797
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.5669802114799053,
+      "low95": 0.4465077386218531,
+      "high95": 0.6651810396390158,
+      "ref_minus": {
+       "point": 0.17160509150285352,
+       "low95": 0.06137868034111271,
+       "high95": 0.28438159320401235
+      }
+     }
+    }
+   }
+  },
+  "prefix:foldseed2:": {
+   "bootstrap": {
+    "H:pca": {
+     "auroc_k1": {
+      "point": 0.9097610348227836,
+      "low95": 0.8739448456929846,
+      "high95": 0.9383288108443338
+     },
+     "auroc_k2": {
+      "point": 0.9355062571951108,
+      "low95": 0.8972059644557678,
+      "high95": 0.9657482367966604
+     },
+     "auroc_k4": {
+      "point": 0.938920117429083,
+      "low95": 0.8940247896814729,
+      "high95": 0.973556319887163
+     },
+     "auroc_k8": {
+      "point": 0.9370770889573133,
+      "low95": 0.8885696509357547,
+      "high95": 0.975860526153699
+     },
+     "auroc_k16": {
+      "point": 0.9349363507779349,
+      "low95": 0.8821539310032499,
+      "high95": 0.9767059160197747
+     },
+     "spearman_pass_rate": {
+      "point": 0.7628964346800725,
+      "low95": 0.6856058959864179,
+      "high95": 0.823417968763145
+     },
+     "spearman_neg_cost": {
+      "point": 0.8119811349394732,
+      "low95": 0.7522704758535487,
+      "high95": 0.8569651367098452
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.7263162530697675,
+      "low95": 0.6437306151692784,
+      "high95": 0.7869761391218703
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "point": 0.8123261578720166,
+      "low95": 0.7593460092073558,
+      "high95": 0.8606602521163998,
+      "ref_minus": {
+       "point": 0.09743487695076702,
+       "low95": 0.06446199431273493,
+       "high95": 0.1336008744087751
+      }
+     },
+     "auroc_k2": {
+      "point": 0.8382406379746122,
+      "low95": 0.7762449908417121,
+      "high95": 0.8883917877445324,
+      "ref_minus": {
+       "point": 0.09726561922049859,
+       "low95": 0.060911640949407445,
+       "high95": 0.13900796747341024
+      }
+     },
+     "auroc_k4": {
+      "point": 0.8502802139781749,
+      "low95": 0.7860181275400293,
+      "high95": 0.9055248269386083,
+      "ref_minus": {
+       "point": 0.08863990345090811,
+       "low95": 0.049716906526145424,
+       "high95": 0.13272023217727186
+      }
+     },
+     "auroc_k8": {
+      "point": 0.8553315787175974,
+      "low95": 0.785491035033224,
+      "high95": 0.9145678563413913,
+      "ref_minus": {
+       "point": 0.08174551023971599,
+       "low95": 0.0402265101201944,
+       "high95": 0.1286159470433599
+      }
+     },
+     "auroc_k16": {
+      "point": 0.8552569542668552,
+      "low95": 0.7823121796663871,
+      "high95": 0.9166031577579485,
+      "ref_minus": {
+       "point": 0.07967939651107969,
+       "low95": 0.034872231478987006,
+       "high95": 0.13021735075650356
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.5850184096337735,
+      "low95": 0.4865538426573337,
+      "high95": 0.6694408358266988,
+      "ref_minus": {
+       "point": 0.17787802504629902,
+       "low95": 0.1010041098838647,
+       "high95": 0.25348954857249856
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.6377042236563467,
+      "low95": 0.5473305685399921,
+      "high95": 0.7096459581470256,
+      "ref_minus": {
+       "point": 0.1742769112831265,
+       "low95": 0.10426603545388005,
+       "high95": 0.24927172389160338
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.5043755898757014,
+      "low95": 0.37462898425290414,
+      "high95": 0.6112718758478188,
+      "ref_minus": {
+       "point": 0.22194066319406613,
+       "low95": 0.11079488919673396,
+       "high95": 0.33875297933397225
+      }
+     }
+    }
+   }
+  },
+  "prefix:foldseed3:": {
+   "bootstrap": {
+    "H:pca": {
+     "auroc_k1": {
+      "point": 0.9091049248302665,
+      "low95": 0.8770546857425456,
+      "high95": 0.9354458650130972
+     },
+     "auroc_k2": {
+      "point": 0.9400055131691183,
+      "low95": 0.9060729095237416,
+      "high95": 0.9659153999210213
+     },
+     "auroc_k4": {
+      "point": 0.946015639176052,
+      "low95": 0.9073156852025748,
+      "high95": 0.9758540453117839
+     },
+     "auroc_k8": {
+      "point": 0.9442567518867959,
+      "low95": 0.9006729753315865,
+      "high95": 0.9780156258370011
+     },
+     "auroc_k16": {
+      "point": 0.9422442244224423,
+      "low95": 0.8961253568291612,
+      "high95": 0.9786132532281205
+     },
+     "spearman_pass_rate": {
+      "point": 0.7528381491272882,
+      "low95": 0.6726072531711194,
+      "high95": 0.813086320240783
+     },
+     "spearman_neg_cost": {
+      "point": 0.813893497121871,
+      "low95": 0.7544957702133032,
+      "high95": 0.857015245480438
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.7186253481017627,
+      "low95": 0.6319624014277204,
+      "high95": 0.7866142587772419
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "point": 0.8233223579016432,
+      "low95": 0.773213921302314,
+      "high95": 0.8672423188939314,
+      "ref_minus": {
+       "point": 0.0857825669286233,
+       "low95": 0.05395648365066099,
+       "high95": 0.12539629442297287
+      }
+     },
+     "auroc_k2": {
+      "point": 0.8436386433490602,
+      "low95": 0.7848219301870571,
+      "high95": 0.8931739690712079,
+      "ref_minus": {
+       "point": 0.09636686982005804,
+       "low95": 0.05845652609853138,
+       "high95": 0.1444550658835963
+      }
+     },
+     "auroc_k4": {
+      "point": 0.8478946685759732,
+      "low95": 0.7825730288470616,
+      "high95": 0.905009332015644,
+      "ref_minus": {
+       "point": 0.09812097060007885,
+       "low95": 0.054131917391782323,
+       "high95": 0.14973008627783765
+      }
+     },
+     "auroc_k8": {
+      "point": 0.846402905851481,
+      "low95": 0.7758000893176934,
+      "high95": 0.9073130228827438,
+      "ref_minus": {
+       "point": 0.09785384603531488,
+       "low95": 0.049897841878738046,
+       "high95": 0.15236023698098353
+      }
+     },
+     "auroc_k16": {
+      "point": 0.8427628477133428,
+      "low95": 0.7677534250212404,
+      "high95": 0.9067406529674988,
+      "ref_minus": {
+       "point": 0.09948137670909951,
+       "low95": 0.04901879962531532,
+       "high95": 0.15587508753004392
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.6101042707746357,
+      "low95": 0.5178275523456319,
+      "high95": 0.6847508318729121,
+      "ref_minus": {
+       "point": 0.1427338783526525,
+       "low95": 0.07679128238167007,
+       "high95": 0.21348376925533033
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.696688825423445,
+      "low95": 0.6153901481280915,
+      "high95": 0.7581678117735731,
+      "ref_minus": {
+       "point": 0.11720467169842597,
+       "low95": 0.05672581815277067,
+       "high95": 0.18470358915881313
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.6227602013685346,
+      "low95": 0.5172843413896462,
+      "high95": 0.7034070933121207,
+      "ref_minus": {
+       "point": 0.0958651467332281,
+       "low95": 0.008926790928772996,
+       "high95": 0.1859919192898492
+      }
+     }
+    }
+   }
+  },
+  "prefix:foldseed4:": {
+   "bootstrap": {
+    "H:pca": {
+     "auroc_k1": {
+      "point": 0.9135501971826688,
+      "low95": 0.8834041890416175,
+      "high95": 0.9376912905634952
+     },
+     "auroc_k2": {
+      "point": 0.9412898905960172,
+      "low95": 0.9101478650803752,
+      "high95": 0.9655683419462201
+     },
+     "auroc_k4": {
+      "point": 0.9448423803161312,
+      "low95": 0.9077677835497616,
+      "high95": 0.9733046936196176
+     },
+     "auroc_k8": {
+      "point": 0.9434676937167423,
+      "low95": 0.9027590325545024,
+      "high95": 0.9749044447414019
+     },
+     "auroc_k16": {
+      "point": 0.9423620933521923,
+      "low95": 0.8994488836681799,
+      "high95": 0.9757703081232493
+     },
+     "spearman_pass_rate": {
+      "point": 0.761756855775553,
+      "low95": 0.6896613920198548,
+      "high95": 0.8185350457459106
+     },
+     "spearman_neg_cost": {
+      "point": 0.8367133887450435,
+      "low95": 0.7878557347320063,
+      "high95": 0.8735450118959566
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.7568709482162006,
+      "low95": 0.6808289859731912,
+      "high95": 0.814990675976164
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "point": 0.8135264831296447,
+      "low95": 0.7625506647878374,
+      "high95": 0.8606508487454081,
+      "ref_minus": {
+       "point": 0.10002371405302413,
+       "low95": 0.0651131574800479,
+       "high95": 0.13991461058124943
+      }
+     },
+     "auroc_k2": {
+      "point": 0.8320036948936241,
+      "low95": 0.7699752721866434,
+      "high95": 0.8870915949994984,
+      "ref_minus": {
+       "point": 0.10928619570239306,
+       "low95": 0.06652671137428771,
+       "high95": 0.15689222380562626
+      }
+     },
+     "auroc_k4": {
+      "point": 0.8346687363027031,
+      "low95": 0.7650745972575906,
+      "high95": 0.8971152643957271,
+      "ref_minus": {
+       "point": 0.11017364401342811,
+       "low95": 0.061463107562301486,
+       "high95": 0.165336609382666
+      }
+     },
+     "auroc_k8": {
+      "point": 0.8327398134898237,
+      "low95": 0.7583651098055235,
+      "high95": 0.9000181928765203,
+      "ref_minus": {
+       "point": 0.1107278802269186,
+       "low95": 0.05959261426801484,
+       "high95": 0.1708021244350647
+      }
+     },
+     "auroc_k16": {
+      "point": 0.8275577557755776,
+      "low95": 0.7497688280995959,
+      "high95": 0.8978716682829351,
+      "ref_minus": {
+       "point": 0.11480433757661479,
+       "low95": 0.061154032705099705,
+       "high95": 0.17771841876781022
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.5877725000238012,
+      "low95": 0.4939958731082614,
+      "high95": 0.6687152317065754,
+      "ref_minus": {
+       "point": 0.17398435575175175,
+       "low95": 0.10292167812314908,
+       "high95": 0.24969974717207793
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.6715831859995405,
+      "low95": 0.5888465831560795,
+      "high95": 0.7383475435295351,
+      "ref_minus": {
+       "point": 0.16513020274550305,
+       "low95": 0.09934969472198794,
+       "high95": 0.2384982604228565
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.5910145624901888,
+      "low95": 0.4866149482209335,
+      "high95": 0.6778410928263316,
+      "ref_minus": {
+       "point": 0.1658563857260118,
+       "low95": 0.07399532994992508,
+       "high95": 0.25926460602808193
+      }
+     }
+    }
+   }
+  },
+  "prefix:foldseed5:": {
+   "bootstrap": {
+    "H:pca": {
+     "auroc_k1": {
+      "point": 0.9162305845164399,
+      "low95": 0.8863369994624926,
+      "high95": 0.940221024988814
+     },
+     "auroc_k2": {
+      "point": 0.9426694945355721,
+      "low95": 0.9104230428799964,
+      "high95": 0.967620678983064
+     },
+     "auroc_k4": {
+      "point": 0.9459712343463447,
+      "low95": 0.9086174481799647,
+      "high95": 0.9761414015651009
+     },
+     "auroc_k8": {
+      "point": 0.9444935045754216,
+      "low95": 0.9031793010104391,
+      "high95": 0.9776602321867189
+     },
+     "auroc_k16": {
+      "point": 0.9431871758604432,
+      "low95": 0.8985637527381711,
+      "high95": 0.9775389336282669
+     },
+     "spearman_pass_rate": {
+      "point": 0.7734724356396122,
+      "low95": 0.700254927967691,
+      "high95": 0.8288182086694322
+     },
+     "spearman_neg_cost": {
+      "point": 0.8273064667787137,
+      "low95": 0.770983553488424,
+      "high95": 0.8690757571424584
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.7396859795858467,
+      "low95": 0.6498837550765648,
+      "high95": 0.8065193412168977
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "point": 0.8145437079242447,
+      "low95": 0.7579344838797168,
+      "high95": 0.8612003022327258,
+      "ref_minus": {
+       "point": 0.10168687659219522,
+       "low95": 0.06521669836288517,
+       "high95": 0.14532525405564142
+      }
+     },
+     "auroc_k2": {
+      "point": 0.8324074238274468,
+      "low95": 0.7681546991647328,
+      "high95": 0.8867562969761725,
+      "ref_minus": {
+       "point": 0.11026207070812533,
+       "low95": 0.0685681125501506,
+       "high95": 0.1587481951967132
+      }
+     },
+     "auroc_k4": {
+      "point": 0.8364163091905954,
+      "low95": 0.7663154358283499,
+      "high95": 0.8974290455952657,
+      "ref_minus": {
+       "point": 0.10955492515574927,
+       "low95": 0.06205372557430119,
+       "high95": 0.16402883309280603
+      }
+     },
+     "auroc_k8": {
+      "point": 0.8364951471968426,
+      "low95": 0.7612327333776788,
+      "high95": 0.901799711013927,
+      "ref_minus": {
+       "point": 0.10799835737857899,
+       "low95": 0.05745632268905703,
+       "high95": 0.16511918827181607
+      }
+     },
+     "auroc_k16": {
+      "point": 0.8338048090523338,
+      "low95": 0.7570381016042781,
+      "high95": 0.9023719647046886,
+      "ref_minus": {
+       "point": 0.10938236680810942,
+       "low95": 0.05577796467619856,
+       "high95": 0.16841399809540056
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.596011002957347,
+      "low95": 0.49873963118606224,
+      "high95": 0.6807067186180655,
+      "ref_minus": {
+       "point": 0.17746143268226522,
+       "low95": 0.10455957378791958,
+       "high95": 0.25851523797215203
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.6559270113723733,
+      "low95": 0.5668286312543687,
+      "high95": 0.7251712130553444,
+      "ref_minus": {
+       "point": 0.17137945540634036,
+       "low95": 0.10324011697946718,
+       "high95": 0.2517877517308472
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.5615430728896518,
+      "low95": 0.44353504276277966,
+      "high95": 0.6528112672852354,
+      "ref_minus": {
+       "point": 0.17814290669619492,
+       "low95": 0.0815028344599965,
+       "high95": 0.2905600572630139
+      }
+     }
+    }
+   }
+  },
+  "seeded_draws_check_053_folds": {
+   "H:pca": {
+    "auroc_k1": {
+     "mean": 0.9113065508693542,
+     "draws": 200
+    },
+    "auroc_k2": {
+     "mean": 0.9393017721190481,
+     "draws": 200
+    },
+    "auroc_k4": {
+     "mean": 0.9427412843415246,
+     "draws": 200
+    },
+    "auroc_k8": {
+     "mean": 0.9412126852360327,
+     "draws": 200
+    },
+    "auroc_k16": {
+     "mean": 0.9385902876001886,
+     "draws": 200
+    }
+   },
+   "STE:cv": {
+    "auroc_k1": {
+     "mean": 0.8456952271437058,
+     "draws": 200
+    },
+    "auroc_k2": {
+     "mean": 0.8777276671261418,
+     "draws": 200
+    },
+    "auroc_k4": {
+     "mean": 0.8885160544295349,
+     "draws": 200
+    },
+    "auroc_k8": {
+     "mean": 0.8883894949377595,
+     "draws": 200
+    },
+    "auroc_k16": {
+     "mean": 0.8847241867043847,
+     "draws": 200
+    }
+   },
+   "S:cv": {
+    "auroc_k1": {
+     "mean": 0.8083492413906722,
+     "draws": 200
+    },
+    "auroc_k2": {
+     "mean": 0.831683295139565,
+     "draws": 200
+    },
+    "auroc_k4": {
+     "mean": 0.8376429933588745,
+     "draws": 200
+    },
+    "auroc_k8": {
+     "mean": 0.8372143472224185,
+     "draws": 200
+    },
+    "auroc_k16": {
+     "mean": 0.8342762847713344,
+     "draws": 200
+    }
+   }
+  }
+ },
+ "proofnet": {
+  "counts": {
+   "theorems": 154,
+   "never": 126,
+   "mixed": 27,
+   "always": 1
+  },
+  "expected_never_within_k": {
+   "1": 139.4375,
+   "2": 135.09166666666667,
+   "4": 131.67857142857144,
+   "8": 128.74514374514376,
+   "16": 126.0
+  },
+  "cost": {
+   "mean_all": 170305.24455166946,
+   "mean_solvable": 16344.3807484678
+  },
+  "prefix:": {
+   "bootstrap": {
+    "H:pca": {
+     "auroc_k1": {
+      "point": 0.8327961756428544,
+      "low95": 0.7434283146911569,
+      "high95": 0.9091378871949868
+     },
+     "auroc_k2": {
+      "point": 0.8220945062712461,
+      "low95": 0.7261941687820966,
+      "high95": 0.9042301146435855
+     },
+     "auroc_k4": {
+      "point": 0.8097582098012129,
+      "low95": 0.7065350230701389,
+      "high95": 0.8957762809691555
+     },
+     "auroc_k8": {
+      "point": 0.7976599484929602,
+      "low95": 0.691545321706483,
+      "high95": 0.8888141179627176
+     },
+     "auroc_k16": {
+      "point": 0.7749433106575964,
+      "low95": 0.6625335743801652,
+      "high95": 0.8747111290732362
+     },
+     "spearman_pass_rate": {
+      "point": 0.3863775004344459,
+      "low95": 0.22932047633349606,
+      "high95": 0.5163067894514428
+     },
+     "spearman_neg_cost": {
+      "point": 0.5976178154546277,
+      "low95": 0.4706650657370315,
+      "high95": 0.706206002165524
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.6245210727969349,
+      "low95": 0.297720939486041,
+      "high95": 0.8515565146978399
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "point": 0.6619029260958402,
+      "low95": 0.5438540391309211,
+      "high95": 0.7764127491671114,
+      "ref_minus": {
+       "point": 0.17089324954701413,
+       "low95": 0.05708448739440534,
+       "high95": 0.2856233935668185
+      }
+     },
+     "auroc_k2": {
+      "point": 0.6630078681552134,
+      "low95": 0.5499329287798141,
+      "high95": 0.7709837550254971,
+      "ref_minus": {
+       "point": 0.15908663811603274,
+       "low95": 0.0520853996333075,
+       "high95": 0.26644565665772574
+      }
+     },
+     "auroc_k4": {
+      "point": 0.6683309529429251,
+      "low95": 0.5589371191263458,
+      "high95": 0.7764478282370931,
+      "ref_minus": {
+       "point": 0.14142725685828783,
+       "low95": 0.037815583177748795,
+       "high95": 0.24462986858321673
+      }
+     },
+     "auroc_k8": {
+      "point": 0.6748237807423152,
+      "low95": 0.56251690074871,
+      "high95": 0.7818109899580962,
+      "ref_minus": {
+       "point": 0.12283616775064499,
+       "low95": 0.02095937621272737,
+       "high95": 0.2278233902985149
+      }
+     },
+     "auroc_k16": {
+      "point": 0.6802721088435374,
+      "low95": 0.5634473531364089,
+      "high95": 0.7892571063463169,
+      "ref_minus": {
+       "point": 0.09467120181405897,
+       "low95": -0.017200556698894046,
+       "high95": 0.20843843345502816
+      }
+     },
+     "spearman_pass_rate": {
+      "point": 0.2394885306750086,
+      "low95": 0.0827203344615833,
+      "high95": 0.3859268774968732,
+      "ref_minus": {
+       "point": 0.1468889697594373,
+       "low95": -0.0024131754327108763,
+       "high95": 0.2965808645801151
+      }
+     },
+     "spearman_neg_cost": {
+      "point": 0.2702596581154456,
+      "low95": 0.11823159307432211,
+      "high95": 0.4178889126163807,
+      "ref_minus": {
+       "point": 0.32735815733918205,
+       "low95": 0.1720415867581741,
+       "high95": 0.48883232078782873
+      }
+     },
+     "spearman_neg_cost_solvable": {
+      "point": 0.09359605911330049,
+      "low95": -0.2987999750902977,
+      "high95": 0.49635082271078657,
+      "ref_minus": {
+       "point": 0.5309250136836344,
+       "low95": 0.14950935677171,
+       "high95": 0.9056600612890541
+      }
+     }
+    }
+   },
+   "seeded_draws_check": {
+    "H:pca": {
+     "auroc_k1": {
+      "mean": 0.8329547525380687,
+      "draws": 200
+     },
+     "auroc_k2": {
+      "mean": 0.8232689314872192,
+      "draws": 200
+     },
+     "auroc_k4": {
+      "mean": 0.8107154708970864,
+      "draws": 200
+     },
+     "auroc_k8": {
+      "mean": 0.7967988994709522,
+      "draws": 200
+     },
+     "auroc_k16": {
+      "mean": 0.7749433106575961,
+      "draws": 200
+     }
+    },
+    "STE:cv": {
+     "auroc_k1": {
+      "mean": 0.6636643030117305,
+      "draws": 200
+     },
+     "auroc_k2": {
+      "mean": 0.6630614483218185,
+      "draws": 200
+     },
+     "auroc_k4": {
+      "mean": 0.6666058921893494,
+      "draws": 200
+     },
+     "auroc_k8": {
+      "mean": 0.6739728335216126,
+      "draws": 200
+     },
+     "auroc_k16": {
+      "mean": 0.6802721088435374,
+      "draws": 200
+     }
+    }
+   }
+  }
+ },
+ "proofnet_bank_input_sha256": {
+  "bank.json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+  "protocol.json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+  "gen/valid/proofnet_Artin_exercise_10_2_4.jsonl": "7e11df19fe91ba6dc5341d339216d8d5bac029f569fe4d44dda6e98ee8584b34",
+  "verify/valid/proofnet_Artin_exercise_10_2_4.jsonl": "d23cfd2541db85e341e23a724e3674e35d89126c12ab9f889ef3dd1331bbdf35",
+  "gen/valid/proofnet_Artin_exercise_10_4_6.jsonl": "74bee4d6ff633b902d1a67e1bb68f4d06383ac48c8c9b9344b85938811f92a56",
+  "verify/valid/proofnet_Artin_exercise_10_4_6.jsonl": "dfa5f290583f7297798adde52834d7c7da97cf42c1eaef4003721d17fa8e67e0",
+  "gen/valid/proofnet_Artin_exercise_10_7_10.jsonl": "832dedc7913c6f13831f9d35aa750eaff91abe70e05a561a5fed9142b7cd228d",
+  "verify/valid/proofnet_Artin_exercise_10_7_10.jsonl": "d696535ec32d0f664100f3a26f8a46318f36502c15cf57481559911a890a4c1a",
+  "gen/valid/proofnet_Artin_exercise_11_4_1b.jsonl": "d787454a26ffad52f4c0ee83ee38e336edfc0f832585ee8518b5da7ee81a2f01",
+  "verify/valid/proofnet_Artin_exercise_11_4_1b.jsonl": "d84384d7be1cbccc00b5268f7467aca5eb056638b9dc1c957af4a99bee981401",
+  "gen/valid/proofnet_Artin_exercise_11_4_6b.jsonl": "12181b68d9612f36972f95b0f6cae2a4087fd4effb02ed0dcaa89710ed0d70b2",
+  "verify/valid/proofnet_Artin_exercise_11_4_6b.jsonl": "73b569d39fb62b21eafd8e04495805fd399512308bd7b062eb2724b64c3f5364",
+  "gen/valid/proofnet_Artin_exercise_11_4_8.jsonl": "5d3ab3b39203b5f337623d0679c28039691ea299d59cf7cd8ffe9fab2c20f9c8",
+  "verify/valid/proofnet_Artin_exercise_11_4_8.jsonl": "df2e9750c036c7570a661f049b2840592f7cd318c61423e18de0f5236c7acd78",
+  "gen/valid/proofnet_Artin_exercise_2_11_3.jsonl": "8c0b9bca6f0df16c0b8139d70d021cdd9014fffe20d3d28b4db6de1623d928b8",
+  "verify/valid/proofnet_Artin_exercise_2_11_3.jsonl": "757c76d364c6758e48998ac20ec27901e7bb2488d2a08ad5a45c50fafb428a6d",
+  "gen/valid/proofnet_Artin_exercise_2_2_9.jsonl": "326739b7fb7c91328f4e21cec133c08a53dad297e62691075a027897d2f40047",
+  "verify/valid/proofnet_Artin_exercise_2_2_9.jsonl": "32672e1e9bba03309c9610c9a386d9ba5e2a46d8651ad0f248baf8909c27c776",
+  "gen/valid/proofnet_Artin_exercise_2_4_19.jsonl": "ecd00c7dad862cdd83a95a315893ec85038263b32a9f6c8d0e750ce808d77e2c",
+  "verify/valid/proofnet_Artin_exercise_2_4_19.jsonl": "a7b0170f2695c13a5cb95ed6ac5f8818cbacb0127fafedc5eecc7cd560a0269f",
+  "gen/valid/proofnet_Artin_exercise_3_5_6.jsonl": "412c81de976cae11891709b7bd6687141879fcae63680385ee6d0840878665bb",
+  "verify/valid/proofnet_Artin_exercise_3_5_6.jsonl": "c1884ecdc33ee82be2a06c3aab9f231917f1c773f107e3f6e5528fae1bfd05a8",
+  "gen/valid/proofnet_Artin_exercise_6_1_14.jsonl": "2ac55c172be7169ad8a257abb34f467b1516e365109d4295f53c904725c452ff",
+  "verify/valid/proofnet_Artin_exercise_6_1_14.jsonl": "eeea20688fde7de9d125ff0008466ba4b11f235a95bfb0b5fdd9d0f0ac9d683e",
+  "gen/valid/proofnet_Artin_exercise_6_4_3.jsonl": "e59b754855af12fada5a6591c16032cf7d92b428d30647ab74b7e0cc74475d87",
+  "verify/valid/proofnet_Artin_exercise_6_4_3.jsonl": "cd4b0a7b1329c0b487449535d57229e88dd5cb2825b61ee68d0bdb2e5c3a48e7",
+  "gen/valid/proofnet_Artin_exercise_6_8_1.jsonl": "c4e99ef858c587315a261d71b1c12102678f33456dc8656b05ee0ae99811f711",
+  "verify/valid/proofnet_Artin_exercise_6_8_1.jsonl": "a80dd05dc10d0ddb6163633a3bbedbcaffd9bd397d7cd18033b70fb706decc7c",
+  "gen/valid/proofnet_Axler_exercise_1_3.jsonl": "d95db46d07fba5ee96e36313456d5aa39b6ea7223893d17103bd923485b13f9d",
+  "verify/valid/proofnet_Axler_exercise_1_3.jsonl": "575f92f3edacb227d1d81265e89734637e2afa6695b09cec7daaecc0380367f4",
+  "gen/valid/proofnet_Axler_exercise_1_6.jsonl": "eeb42b9593798d8bafa3b91650dc34db79800f786c01c8e51d2c0aaebaf879fc",
+  "verify/valid/proofnet_Axler_exercise_1_6.jsonl": "b4af16c581114d2e0ace76ab6c7bd1d56394a53959ff7f6d5fbd1e80bcfb3874",
+  "gen/valid/proofnet_Axler_exercise_1_8.jsonl": "b75d1ecd0e022e682d99f5b1113cd3f2f8ef42258356d67516e064a51ab336aa",
+  "verify/valid/proofnet_Axler_exercise_1_8.jsonl": "e78e73bd9612baa3ce818b780b887ec21d7e3e26266043953950841954f2a137",
+  "gen/valid/proofnet_Axler_exercise_3_1.jsonl": "cd3aeaf03d202c1a317fdd06d8adb71c17679d85d040bd80654dcd7baf8a632b",
+  "verify/valid/proofnet_Axler_exercise_3_1.jsonl": "7701f347a2eb95d50587203cdbece7efd917091cab26a9ddf7d04f52c0bdd287",
+  "gen/valid/proofnet_Axler_exercise_5_12.jsonl": "a136eb6eb59a5d830cb8bf28be1a04df9dbf2e346b34884abec73e8d396624c9",
+  "verify/valid/proofnet_Axler_exercise_5_12.jsonl": "00a4fd4bc0ce49acfb74dcb15a4ee05c2e8cc485479b168457495fc98874f5cb",
+  "gen/valid/proofnet_Axler_exercise_5_20.jsonl": "9aa824325e5458436b889f0d41f1bdb09807b31b8844f039710665055b099276",
+  "verify/valid/proofnet_Axler_exercise_5_20.jsonl": "428d5737cb94795bfb6841bdbeed00aefa3f969c4d7e13fa968f244f5580659f",
+  "gen/valid/proofnet_Axler_exercise_7_10.jsonl": "bf609f9c9136c63f18e963badfa2f27c38904fc47d8de39ceb27a5b31a28f918",
+  "verify/valid/proofnet_Axler_exercise_7_10.jsonl": "7e47168e7ba4b57b2a5e824f48c75568423c5a8699c2f8c2edd7a5add91f9005",
+  "gen/valid/proofnet_Axler_exercise_7_14.jsonl": "c411f2131d385276240d9dddbef3197471e36a7eae4c03ec97ae6957b2486b55",
+  "verify/valid/proofnet_Axler_exercise_7_14.jsonl": "fac18a90a963934d96a8c4bcd04207488ac51e52711a94e1dcf73a683ae53299",
+  "gen/valid/proofnet_Axler_exercise_7_6.jsonl": "ed7cddf256fbcf6c0d6c89796d2c5b77a3aa9e6b22261a8de942179a3dbfb6ab",
+  "verify/valid/proofnet_Axler_exercise_7_6.jsonl": "d254d5e29290696d00f4f769fb695f7d6fbeb7d59e5942a549f67f5bf0f17694",
+  "gen/valid/proofnet_Dummit_Foote_exercise_1_1_16.jsonl": "2051e0f07ee6009922e5401f927ee222a96027dc1bfc54c7130e770a817298c1",
+  "verify/valid/proofnet_Dummit_Foote_exercise_1_1_16.jsonl": "d89549a815e07ebc25de5a185957d3353a93c43519a725e08b5a526cf0574aef",
+  "gen/valid/proofnet_Dummit_Foote_exercise_1_1_18.jsonl": "52f4eff9b8f5963c8f2dc97fe0d1343c91dcc3308597bce8bbc0bd83655bdaad",
+  "verify/valid/proofnet_Dummit_Foote_exercise_1_1_18.jsonl": "c327b4deb19e753f9cb81435e7362f40b5444fbcbcb6025d22196793147d29fd",
+  "gen/valid/proofnet_Dummit_Foote_exercise_1_1_22a.jsonl": "432b21bec29ac801ee5bf04377149b736e52b672c937730601fbdb37fc6c3280",
+  "verify/valid/proofnet_Dummit_Foote_exercise_1_1_22a.jsonl": "19874d4b12efe9e318f1324621b5e8ec1b52cd0acdb3c17daef9eea27cebd81c",
+  "gen/valid/proofnet_Dummit_Foote_exercise_1_1_25.jsonl": "39590b053939a3f6e1d74fa9dcc1730fa9f5acb543ac8f6b08778e3fb31f8e98",
+  "verify/valid/proofnet_Dummit_Foote_exercise_1_1_25.jsonl": "3bb6c97c94413bebbb01add63093d1e41d984b4a07aafe98a98e1b06c4984af2",
+  "gen/valid/proofnet_Dummit_Foote_exercise_1_1_3.jsonl": "fccb8549a1707e8835eac230a304a60ae65f39b4aee902af6131b782d0772bca",
+  "verify/valid/proofnet_Dummit_Foote_exercise_1_1_3.jsonl": "4dd54d87ba0c9c0c15194f461327af6cc3f6f0725d1cfaf76eff7b8a5818c1c7",
+  "gen/valid/proofnet_Dummit_Foote_exercise_1_1_34.jsonl": "059641ee4b37891da0c4f33d6f6c9b5be4cb89f7fd08f567faac4a957876e596",
+  "verify/valid/proofnet_Dummit_Foote_exercise_1_1_34.jsonl": "643f43ab4dbfbd74e38f7b5c8b6d09729d693bfdb74828cdbc45b9b6306013e1",
+  "gen/valid/proofnet_Dummit_Foote_exercise_1_6_17.jsonl": "adabb2b6e02c537fe61ba000624e4876d8686ab3669528a5af52b9048dca022e",
+  "verify/valid/proofnet_Dummit_Foote_exercise_1_6_17.jsonl": "bd2921bd10cb47528992cf66554a5676cdc4beac740e9b94067f3f032d50b202",
+  "gen/valid/proofnet_Dummit_Foote_exercise_2_1_5.jsonl": "993ca43f59703aac173364fc6e39472730ac3e7e685b579ec90a79bcd9cf6767",
+  "verify/valid/proofnet_Dummit_Foote_exercise_2_1_5.jsonl": "29d264d94408dd167f90a7850bbc9982ab06eb8cf666e2ec78ed1c0ab807ebad",
+  "gen/valid/proofnet_Dummit_Foote_exercise_2_4_16b.jsonl": "ce4932346d27a181f9aabe79ef14ec4be8b59f402fe5b987562322498baf119c",
+  "verify/valid/proofnet_Dummit_Foote_exercise_2_4_16b.jsonl": "421e2ccb99309a094fbf5ced0fcc1e48445d575fa761c6333f2f39f6bec7a3e9",
+  "gen/valid/proofnet_Dummit_Foote_exercise_3_1_22b.jsonl": "8962d593395eafe95b709555b52b8b4699c5430ac8392462282e05a8d0eb9d5d",
+  "verify/valid/proofnet_Dummit_Foote_exercise_3_1_22b.jsonl": "29e037a8f7cf929f3cc7b7cfdb3fa28b375507ea02b16a45d103e026777feb5b",
+  "gen/valid/proofnet_Dummit_Foote_exercise_3_1_3a.jsonl": "7711058bccf75fe3b0c6c522ea08e930c49adb08ffcbb6fb05b16581b591eeff",
+  "verify/valid/proofnet_Dummit_Foote_exercise_3_1_3a.jsonl": "964ac7c9041c1c79ac798dd56192d122f9cd95b4867af7c63efb566245a32be6",
+  "gen/valid/proofnet_Dummit_Foote_exercise_3_2_11.jsonl": "1443df829b3081aaa5662c021b20ca22b8b1b4a3d121597d4cb23deb56b81ca0",
+  "verify/valid/proofnet_Dummit_Foote_exercise_3_2_11.jsonl": "96eae7f44012514136ca9c95be422ea5690fe2d15775b504b68930cf9ec3c8a6",
+  "gen/valid/proofnet_Dummit_Foote_exercise_3_2_21a.jsonl": "07a84f62599cbd7ca87105d1775080c3246c07cc6b7afe7d305d9d11d28f10e3",
+  "verify/valid/proofnet_Dummit_Foote_exercise_3_2_21a.jsonl": "d90ef449621b84763ef557e4c27bde0db8fe325057ddffef923e413531fee8f3",
+  "gen/valid/proofnet_Dummit_Foote_exercise_3_4_1.jsonl": "683eb4c060305273b295fb9d534d2534a88999cb19c0d5b71d326b275ee6d8d2",
+  "verify/valid/proofnet_Dummit_Foote_exercise_3_4_1.jsonl": "c32eb59b09eedfe31f876446035036ff04f38fa964a6e6d4cb5fa4ee2011e39d",
+  "gen/valid/proofnet_Dummit_Foote_exercise_3_4_11.jsonl": "ecda71668d798c2cd18db2d5e1b50ce0e7db2c5d927cf9197b3c9d50c5410d61",
+  "verify/valid/proofnet_Dummit_Foote_exercise_3_4_11.jsonl": "2eec4a5a9c03bec642f389e767d730ac907b4c9309aaf5e318da9c1dd93d1507",
+  "gen/valid/proofnet_Dummit_Foote_exercise_3_4_5a.jsonl": "4623f782e1aee84b73f6a60c3565ef938b3f70724ab4f4bdb6c4fd1a7bc79f55",
+  "verify/valid/proofnet_Dummit_Foote_exercise_3_4_5a.jsonl": "ac919f0ff4152119dd9c351b8ea65caef91aa98bd734a4d394e37637df368c72",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_2_14.jsonl": "9ec512c2d435a6185d162758c5f7b9397a2f69a6f2f8ff2c8b594b8f4c3e74a4",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_2_14.jsonl": "d5d58eb2bcfd750cd04707e4ea178d718a3568a9bfc5c24bd83f4e783b086105",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_3_26.jsonl": "56284121a278feccc8a874bd9a44741394d4ee23d19dedddf72044882a48b26f",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_3_26.jsonl": "617d56ca90e1a99a08ed31f528ea84bf9a0fcc5a821b7dd83946bdb56acab29c",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_4_6a.jsonl": "a723e65f63c306f4dffbb2d127515ea9be524caf02470d47bcffad7a57282dc4",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_4_6a.jsonl": "e7407503519437f0b8f897b8f74aa5c42857aa21d4baae74a3e26950c9dacbfe",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_4_7.jsonl": "b98076fdbfe4a5844b80f917a48a84f1abaefbbefd8622f36bde6435b4486ca2",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_4_7.jsonl": "780ac163ebd2a178c03b7df3e348e0407b6a76fa43c7067c637f29451d81cc2c",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_5_14.jsonl": "98e40b5632d82df19d7a28b0dfb31ec9245027d8f32e13d81dc9658d7f86b9d0",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_5_14.jsonl": "ca74954e9bff337b8e4749bd37a41a6fee5ecd7ab997ddb6b88f5264fd43ebf6",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_5_16.jsonl": "928a5eaf9a0f34ac7e7f4994d9b3d22afb78afcdfbbaa23ec7dfc316729f57af",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_5_16.jsonl": "1ead08f5ffdd3e08f74968d97bbfdbcfc3133f796fa67cd8b6e67fec673638ce",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_5_18.jsonl": "3d9598cae49a7577dbdc38b0b45b38d29261d96a4b518ef80eb6fd6d09c1dfbc",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_5_18.jsonl": "aea022ff168d2328fc6a6ea40031c9518f868482b9141360d76795f55662e271",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_5_1a.jsonl": "37b86063244d4b1f4f7475e8aca552716fb0ae087160a3515a0fc10fab2feab5",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_5_1a.jsonl": "4ef877af595b2ee40ce43e04519ff56ea0288e1e5d8edf5eea0a80aa6a6ac809",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_5_20.jsonl": "03836a0c7718bf170e076e439e048d5636f6459889e822e03fa6a7df6090aa6b",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_5_20.jsonl": "dbfd033f4af97119b22edd8db33da60492dad76778da6f19ae3252288bc3fc88",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_5_22.jsonl": "34a258c59c8b6fa921bf8a02c76d26770e1dd42d6d8907d29cf43b869db73836",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_5_22.jsonl": "57c2772733ff3b7ce5f4800267af777907c923028ee4a2514be3c832e7ec5a99",
+  "gen/valid/proofnet_Dummit_Foote_exercise_4_5_28.jsonl": "b313f5c6a57e05de1124b96f560709ec8c0c58e88663ed667ce8524472f331a3",
+  "verify/valid/proofnet_Dummit_Foote_exercise_4_5_28.jsonl": "e31e4184297537052fb10e7fa6b55cdb0568d69b9f48bb2ec400cf6f556fb394",
+  "gen/valid/proofnet_Dummit_Foote_exercise_5_4_2.jsonl": "61b93fa3c0a64ca75e4e0306db97afbc3b29cbf18ef1ac963b2654c38bd01660",
+  "verify/valid/proofnet_Dummit_Foote_exercise_5_4_2.jsonl": "82e1e942644f8359b9024f7042412487abf236d36c1e258d4da2dccbbb7f719c",
+  "gen/valid/proofnet_Dummit_Foote_exercise_7_1_11.jsonl": "86b07405190f26afca1db7b6e585b3a24dcb3b34b6a236d8bf14e6cd6a266517",
+  "verify/valid/proofnet_Dummit_Foote_exercise_7_1_11.jsonl": "6b0fc00b4b67d62225da40fbbcb9a883d605c3a1796cf2527f2327994079158f",
+  "gen/valid/proofnet_Dummit_Foote_exercise_7_1_15.jsonl": "dcc84bfb1af7b4e1a8928b8fea4c8bdbcee894408eede83c56b8932f278dc1d2",
+  "verify/valid/proofnet_Dummit_Foote_exercise_7_1_15.jsonl": "58ba86a54468810a20215373ebc7862943edff3c7fb4c7290331ffd22c0c80e2",
+  "gen/valid/proofnet_Dummit_Foote_exercise_7_2_12.jsonl": "0b5e3108a104015392411e3069656278e9cad2b63253a7b26cf2f3fc4404ce5e",
+  "verify/valid/proofnet_Dummit_Foote_exercise_7_2_12.jsonl": "299a2cd1508e2b522511f0e2b1d55b3db151cfd8efb33f98a525170a546776c0",
+  "gen/valid/proofnet_Dummit_Foote_exercise_7_3_37.jsonl": "2bf7b6d12795cf9281b56a8b387544c5304a318fcfc7c03af00c6022f658f8a4",
+  "verify/valid/proofnet_Dummit_Foote_exercise_7_3_37.jsonl": "361f27e61948b8ad530a638e336556460800e312a788c65da444d4322f178814",
+  "gen/valid/proofnet_Dummit_Foote_exercise_8_1_12.jsonl": "198cb3bcf4aed1ac69bd8c51e0c669f480c87944b5b0d7e9b151bdaedba45dc7",
+  "verify/valid/proofnet_Dummit_Foote_exercise_8_1_12.jsonl": "9a502f4421342e9733b656a8d3615b230715602b4fac74c17d1e7af58c85a327",
+  "gen/valid/proofnet_Dummit_Foote_exercise_8_3_4.jsonl": "6b9148cc2f6e86f9ebbcc0742971831277c12ca757d0d27d1edb6e5313659e9b",
+  "verify/valid/proofnet_Dummit_Foote_exercise_8_3_4.jsonl": "43b8e8450809b42ff902006a9b4a532e390ac6add246a52056b51306b9bcc422",
+  "gen/valid/proofnet_Dummit_Foote_exercise_9_1_6.jsonl": "4dd05cedfd1c22d092877523f3cfc5680b0d7f4657a77a92a9bf1955272478d8",
+  "verify/valid/proofnet_Dummit_Foote_exercise_9_1_6.jsonl": "d8af56a45a7df45b7fcd8bc586338e1b6a07fdb6bbd0ba87b65839a9ac9f2413",
+  "gen/valid/proofnet_Dummit_Foote_exercise_9_3_2.jsonl": "1f571a033fd89203fbb2d42b57f90c40ae08379ac95bd291f5c55726d4786389",
+  "verify/valid/proofnet_Dummit_Foote_exercise_9_3_2.jsonl": "6fd704958d019f499b64500c11cac2fd3e57567d6686830dea5c5bae3613336b",
+  "gen/valid/proofnet_Dummit_Foote_exercise_9_4_11.jsonl": "f2389f1bfafb41f5ca1dc2541412ac4a1a6b95fbad2996da6ce04ca9a198082a",
+  "verify/valid/proofnet_Dummit_Foote_exercise_9_4_11.jsonl": "f711652cc86c10832e311acb6f31d9e6c286fede50e0269c97cfe33d419d0ca2",
+  "gen/valid/proofnet_Dummit_Foote_exercise_9_4_2b.jsonl": "1ab117c23c23f04e0126b00fd88dbaad966897fde6d42f729570da6fd73c783b",
+  "verify/valid/proofnet_Dummit_Foote_exercise_9_4_2b.jsonl": "da22b9c5ecb63284e6721cf74781bda245afa8e0a8385d877c1bbb8a7b79ad0e",
+  "gen/valid/proofnet_Dummit_Foote_exercise_9_4_2d.jsonl": "23fcba34c2cb5d81f8294ef41baca297180e998ee5f5b256352e645d324a3dcd",
+  "verify/valid/proofnet_Dummit_Foote_exercise_9_4_2d.jsonl": "65092f319cff9d9732e556aec3d744bcbda54aed28fcafa458e81358c794a1dd",
+  "gen/valid/proofnet_Herstein_exercise_2_11_22.jsonl": "f5759df71efbe7bc3cf1d3dcaa09af33bbdbb26105ccfe9b56f1050a2bc6f92f",
+  "verify/valid/proofnet_Herstein_exercise_2_11_22.jsonl": "bee335f23e274621c4c817de7f593f9966d9cfcd8b2f7d932b44ff2ea32f8baf",
+  "gen/valid/proofnet_Herstein_exercise_2_11_6.jsonl": "9392d3a0ea19dd101f90774607a819d94eec9993f1b2a8f47425866947be4dc0",
+  "verify/valid/proofnet_Herstein_exercise_2_11_6.jsonl": "000c240cdebd6ef4256f1ec254e797eb37b3e03ceabe31fc4398401a2f9a0693",
+  "gen/valid/proofnet_Herstein_exercise_2_1_21.jsonl": "6eef91cf93103b455c7dd42a94522a0d899900ac4c29f01ebdd66a75a4444005",
+  "verify/valid/proofnet_Herstein_exercise_2_1_21.jsonl": "23fb854c4068c199228f148db5e5d276be5d49fdbbb2221452d34e125eec43fa",
+  "gen/valid/proofnet_Herstein_exercise_2_1_27.jsonl": "5a362717d9b355d03a7f3d22200da8acd19a5da0026d59de344bbd3e2f9526a0",
+  "verify/valid/proofnet_Herstein_exercise_2_1_27.jsonl": "bac90a4926c3743d2d9f31d2e1f64c1e8924a11870c497e3d46bdc773e72a172",
+  "gen/valid/proofnet_Herstein_exercise_2_2_5.jsonl": "7ab239da6654d285b0db3f774d8c5216d0d4619a07a87603ee408a8baaa78220",
+  "verify/valid/proofnet_Herstein_exercise_2_2_5.jsonl": "7ac524c0fbb6d7d3355280bfcdf86c97eb74c2f3d2d13a7e9dca075ce3fe7900",
+  "gen/valid/proofnet_Herstein_exercise_2_4_36.jsonl": "678cc3c8e5215337ab384a40609b3dbc0704b4e9279b7e65196fc5f89ac3b163",
+  "verify/valid/proofnet_Herstein_exercise_2_4_36.jsonl": "92268028da083f3004a2b16dc1baae94694707e0a6acf76845881e4c2c72fe77",
+  "gen/valid/proofnet_Herstein_exercise_2_5_30.jsonl": "8a7d6ee9cc816c9640e6b02e6903d7675f86605bf47315e144b290695775c4e4",
+  "verify/valid/proofnet_Herstein_exercise_2_5_30.jsonl": "16f2c6a312ad4ff0c3e67c6065c438a7479a3fff82baa04df0d5e8b493172729",
+  "gen/valid/proofnet_Herstein_exercise_2_5_37.jsonl": "6ac7f5160c65f68b79fd68789f08d1ad04b57def2aa0698edfb9b613f99e5396",
+  "verify/valid/proofnet_Herstein_exercise_2_5_37.jsonl": "4246bb192244f52cff40b0fa21740b8d3f46d1a9ef50efbc665425ee44bc7eb8",
+  "gen/valid/proofnet_Herstein_exercise_2_5_44.jsonl": "32c7588ea4da3cff28cdf50c364ccd4cf9ce03e1e60256709f8594325c6a2fc2",
+  "verify/valid/proofnet_Herstein_exercise_2_5_44.jsonl": "f28a44be17b1028600a7061e6c82c557424d30f3aa7261fecbee5ac756f4b9f8",
+  "gen/valid/proofnet_Herstein_exercise_2_6_15.jsonl": "8ff0df6f9561a8c22d20f9bb791a664ecd913b5f23485cb24898b7477f29cdb2",
+  "verify/valid/proofnet_Herstein_exercise_2_6_15.jsonl": "d95d05c218890aded1d450b1d7e9d411757a741be6bf4a3c8e441ae03b5add3a",
+  "gen/valid/proofnet_Herstein_exercise_2_8_12.jsonl": "3821f54712132e28d0047b9a4d8d17deb6bfbc4844ba665a8bc9ddb8e3d27ebd",
+  "verify/valid/proofnet_Herstein_exercise_2_8_12.jsonl": "f5ca4435efe8daced14fc2323a074f07b27c42233075a0edf9f3f275e6e7695a",
+  "gen/valid/proofnet_Herstein_exercise_2_9_2.jsonl": "dc1204abde5288f0fe86aa0ebae601668f57f78f544bb6a0079ed95f446253c9",
+  "verify/valid/proofnet_Herstein_exercise_2_9_2.jsonl": "4c88db373d21a89a9b4c4e77e3ee30d478ed3305f7dbd693e96f2afc3091e9f3",
+  "gen/valid/proofnet_Herstein_exercise_4_1_19.jsonl": "f1118f43a3d4cbcbea3e17cec051eac606f4e4966c595e3dcc8ea8499aac867b",
+  "verify/valid/proofnet_Herstein_exercise_4_1_19.jsonl": "3422295608d0a7d4e754dd02530c40eca7f8fdfec28b88b09b04f85e4e1581be",
+  "gen/valid/proofnet_Herstein_exercise_4_2_5.jsonl": "52db58615d4c4c1de98ba890f4ac404b234705806afbe7dbe73e8021034a235f",
+  "verify/valid/proofnet_Herstein_exercise_4_2_5.jsonl": "6a4b33fde3fb2bc96e463b285bece84b4c691420803e4e40c8cce9d0e5bcd2f3",
+  "gen/valid/proofnet_Herstein_exercise_4_2_9.jsonl": "27232c67a39a170a2a4f463bfad61d5ac58bc920f0991d3b6447b43674a50698",
+  "verify/valid/proofnet_Herstein_exercise_4_2_9.jsonl": "50b8a18dbcfb5019fd3a469095e1ec2e0e8894991afc782ef5713fad3a3af5a8",
+  "gen/valid/proofnet_Herstein_exercise_4_5_16.jsonl": "758031cb76d29945c2cdafd5b7c112f2210ff86348b3f4d2152259fc2da11a0d",
+  "verify/valid/proofnet_Herstein_exercise_4_5_16.jsonl": "8eaa86c39ee7f27b72caaa473eecac63597e7bd52194178f7eff83c3ae4d60ee",
+  "gen/valid/proofnet_Herstein_exercise_4_5_25.jsonl": "67415d05a38f4e5e0a97973a9c8ff921810108ed8ab7ca1ced818c62a3ea49a8",
+  "verify/valid/proofnet_Herstein_exercise_4_5_25.jsonl": "68ad40114dedccd13d6ae4a5086ac09811da9ce5f88a827262ebc14773088c07",
+  "gen/valid/proofnet_Herstein_exercise_4_6_3.jsonl": "6b0668667b8e3889b753121511f8fb58d2e045b3b2d8604c695a1aa4fce4ed6f",
+  "verify/valid/proofnet_Herstein_exercise_4_6_3.jsonl": "2128bf9e079675292c5e67758897fd6ae71cbb8bce74aac5ae22a557c662f73a",
+  "gen/valid/proofnet_Herstein_exercise_5_2_20.jsonl": "dbc56fb7865e09f215f2da83ecaa9860cfac2313a1cab81cf20149d26005e6d0",
+  "verify/valid/proofnet_Herstein_exercise_5_2_20.jsonl": "6c6a04d6dae2b824f1932b532af265d70a9bfc5ff216f5897c7969ebaf70381b",
+  "gen/valid/proofnet_Herstein_exercise_5_3_10.jsonl": "363a3b6ddf0f8263b4ccb3cef78c3fa945d4719fe38edd747c79a65ec49a1cbb",
+  "verify/valid/proofnet_Herstein_exercise_5_3_10.jsonl": "16a30772beaecf2cd7755b1c4e3bbc926fb7023fa770f3afff1702d9094f1fce",
+  "gen/valid/proofnet_Herstein_exercise_5_5_2.jsonl": "f3eeee6d912e48d0f775cd1609d25fc64d221cd065d409a69a4f654208508fac",
+  "verify/valid/proofnet_Herstein_exercise_5_5_2.jsonl": "b1b854cbdf26212cbcd0355a04d916619ef5fadd3cf74f0613039b8009c42e7a",
+  "gen/valid/proofnet_Ireland_Rosen_exercise_1_27.jsonl": "b0bae51771c32c1ee71e656220b10649e056c01f2e730502798ef6df2cfd552c",
+  "verify/valid/proofnet_Ireland_Rosen_exercise_1_27.jsonl": "790be30febc5bcf9f96bf8547c4f77f18f273dae95fe4ef28abd8f5cd4a6cc2f",
+  "gen/valid/proofnet_Ireland_Rosen_exercise_1_31.jsonl": "2ec590722bfc93864989200a1d322a6c581dd222b818364e823d7e91f1940d00",
+  "verify/valid/proofnet_Ireland_Rosen_exercise_1_31.jsonl": "cb49af579f0a8e4a9a80834f814c8ae2e2581fd5d1d94b119f855f83f57fd556",
+  "gen/valid/proofnet_Ireland_Rosen_exercise_3_1.jsonl": "986cdb43f790a6cb96b0f25ed9889ff8b4522b6b74aea23420ec8639aa249ede",
+  "verify/valid/proofnet_Ireland_Rosen_exercise_3_1.jsonl": "a5d60276a40d8e47a02b12bf0bd74c4aacee4da3205b1734579983d9ada15c3f",
+  "gen/valid/proofnet_Ireland_Rosen_exercise_3_14.jsonl": "90599a588b0480f52c3c3413eb2820dad446d6fc039341df9b725c02ffca606e",
+  "verify/valid/proofnet_Ireland_Rosen_exercise_3_14.jsonl": "3078a32ebc41c5921ec1fbbade11fc22b1ae980bc43aadbc589ccbb822ff2afe",
+  "gen/valid/proofnet_Ireland_Rosen_exercise_3_5.jsonl": "b5902fc98971c448aaba9a2e699f6f54d72fde479accd40d7d0bc7068802d816",
+  "verify/valid/proofnet_Ireland_Rosen_exercise_3_5.jsonl": "733fd13dc940d3fb00a684a88db3a759e51ef8927ef841dd8dc8bfb87a0a4228",
+  "gen/valid/proofnet_Ireland_Rosen_exercise_5_37.jsonl": "7a4db6d09b93de5413fd72c60ffc7213ed8427f8434e3ff767804666e6f1f4af",
+  "verify/valid/proofnet_Ireland_Rosen_exercise_5_37.jsonl": "3f2b9a587fc25cf6e1944da04050c4cbeb02d366589644293bf7687e446d6e67",
+  "gen/valid/proofnet_Munkres_exercise_13_1.jsonl": "84c257252df9de19e885a172b70b0b83f6ad210cd70897d909c828112dcd6119",
+  "verify/valid/proofnet_Munkres_exercise_13_1.jsonl": "5e4ee8a600c3a4a1a8ca66330d79a07ff3b221a52e77bd48dedcfe6078210422",
+  "gen/valid/proofnet_Munkres_exercise_13_4a1.jsonl": "fb9baacd1f075dca747df552111950c946bd8cc14fa9c18da67723288f31c3bc",
+  "verify/valid/proofnet_Munkres_exercise_13_4a1.jsonl": "d355671b1e1e2d8c914b24712d089c184be5088e484591c9e42f9ed13f86c6b3",
+  "gen/valid/proofnet_Munkres_exercise_13_4b1.jsonl": "8d6a9ff07a9eefdceb619061e0b097b8ff7f7d7b820eeed01c093ebf92bdf563",
+  "verify/valid/proofnet_Munkres_exercise_13_4b1.jsonl": "ed6f442f2b122877d2820bb6615030f384136f2f4b3eae2c3b4bad0a02ab4962",
+  "gen/valid/proofnet_Munkres_exercise_13_5a.jsonl": "f6af9e2fdc7bf4a043d4115ec064f710689f2869f351150344fc9a4a3482985e",
+  "verify/valid/proofnet_Munkres_exercise_13_5a.jsonl": "c67ca97b6a0b933b8cdff99b544069d0bee6bdb918583fb84159f0f5621b11cd",
+  "gen/valid/proofnet_Munkres_exercise_13_6.jsonl": "7fe6e5fdce1bbe3d654f6b81a3e0deb14affd1ebb03c1c8fed6e2d13014e0e66",
+  "verify/valid/proofnet_Munkres_exercise_13_6.jsonl": "3a83e9a048d8e56ca84bb71a29c8a9bd471f28c62179a682c9b6df074db2d479",
+  "gen/valid/proofnet_Munkres_exercise_13_8b.jsonl": "76101d8eae9b9b334cc0f4d6c9afbf41b774f1cdc6bd704ffe2b745872d82f7d",
+  "verify/valid/proofnet_Munkres_exercise_13_8b.jsonl": "1b17d4fde6c8e6647c69a63b727754994ba1abb88be4f73bf2367564f492b641",
+  "gen/valid/proofnet_Munkres_exercise_16_4.jsonl": "82b61c90431f2ca0b5d31462f498147ccd40aaf478662a71a57aef046836ac89",
+  "verify/valid/proofnet_Munkres_exercise_16_4.jsonl": "7a8671c38ce4ad9130a7f6bfd842ec12b8add3839bba3672d37cfc17ce431d8b",
+  "gen/valid/proofnet_Munkres_exercise_17_4.jsonl": "ba0468fa0355f3322072d3c8b8d42a44ecb498acf3b03efa195dedf1baee2895",
+  "verify/valid/proofnet_Munkres_exercise_17_4.jsonl": "0f600d82fc3d43a38f11b5bd538238e5e8dc4bf7d979881f0c5702124b9c8f0a",
+  "gen/valid/proofnet_Munkres_exercise_18_8b.jsonl": "5a48dd3f724df8368c91335d52ffae4d5aa899f8dbc71d676b725749dae7ea86",
+  "verify/valid/proofnet_Munkres_exercise_18_8b.jsonl": "979280a460646705ff54ff70ab0d51c84642362bb893dda1d639f4cd508fce39",
+  "gen/valid/proofnet_Munkres_exercise_19_6a.jsonl": "a7832bbedcc0aec7a22d709916d82b159de13bd4764a3ce08007eaa0699338c0",
+  "verify/valid/proofnet_Munkres_exercise_19_6a.jsonl": "9f0754aa0e8fe07723926dec7d7873f1d06e47168ba8f43221c2bb58229588a6",
+  "gen/valid/proofnet_Munkres_exercise_21_6a.jsonl": "ad6eb192853e3a766c0f501bdd650dd58335b3199cd446fa72cd94d1400dd8be",
+  "verify/valid/proofnet_Munkres_exercise_21_6a.jsonl": "e6334937b1dc2f037c1140d2c026196d3a96b1c7b040d6a8619fee28a9b9bfd4",
+  "gen/valid/proofnet_Munkres_exercise_21_8.jsonl": "e2749e644423710fc1888a6336c809bcf34cd851c8b007d337e5c76e26627468",
+  "verify/valid/proofnet_Munkres_exercise_21_8.jsonl": "e146df6c328508174886e80e288ecd80cb361338ff1a8b106b94c4447a65a7d8",
+  "gen/valid/proofnet_Munkres_exercise_22_2b.jsonl": "1a70b13e1b3e82b50e33437316f54e3cf87bc888a0e3f13e10beb1c8e40fdbad",
+  "verify/valid/proofnet_Munkres_exercise_22_2b.jsonl": "09f749c41f62e86f4f84f3df489b121f87d467220526450d3d38cd3b5092e850",
+  "gen/valid/proofnet_Munkres_exercise_23_2.jsonl": "f35e04855542afd75439a382a76dd004cf2888441e13807a65936ecf0c196bbc",
+  "verify/valid/proofnet_Munkres_exercise_23_2.jsonl": "9659db74ab5fcb978d17a23544eacbdfd495438f17e40559a99472771ec82a83",
+  "gen/valid/proofnet_Munkres_exercise_23_9.jsonl": "6adb7ce623b5e0e5c468d9107be1724f39f79d0b2d50533215e50be35a009679",
+  "verify/valid/proofnet_Munkres_exercise_23_9.jsonl": "ea842afe40e5f58977bb96265007ceca5dbcf6576139bb0cacee8af838f19141",
+  "gen/valid/proofnet_Munkres_exercise_25_4.jsonl": "8bc94fa014a5945d378b641d9b8ae0a32759ab8412fa45417a6c592938208bd3",
+  "verify/valid/proofnet_Munkres_exercise_25_4.jsonl": "de840c8073d5c78017fa92ba3e82744be6d319e0f344cfca6c3642c7a5fbdbb6",
+  "gen/valid/proofnet_Munkres_exercise_27_4.jsonl": "a2fbde065ad6538f38db5765eb7381b3c4be55b150c820b768a57ed9b2ad6de9",
+  "verify/valid/proofnet_Munkres_exercise_27_4.jsonl": "e5650529e9ec1899a517465d24980b4d6a3d3c86008066b4d1b72db02cc51b78",
+  "gen/valid/proofnet_Munkres_exercise_28_5.jsonl": "dbfa04ab66219892bd66245ae306257251e1d89522f77271d2c4c84cadc9f930",
+  "verify/valid/proofnet_Munkres_exercise_28_5.jsonl": "f21aee010e60f5631d09582d0073556c1e606d39d32f1ae608cf62d46af365fd",
+  "gen/valid/proofnet_Munkres_exercise_29_1.jsonl": "b3fe1475e86f681315a3773da5dc2eeec28aae883310220b33f1778a46f9a35c",
+  "verify/valid/proofnet_Munkres_exercise_29_1.jsonl": "b1fbb13d4307519f5912f6cd4b007c387d25c8eec358baa4f3a785cd5fbdeeff",
+  "gen/valid/proofnet_Munkres_exercise_29_10.jsonl": "0964ca8a775aa54bddbb30030718435de00ee5d3723af41bad5b91304446b111",
+  "verify/valid/proofnet_Munkres_exercise_29_10.jsonl": "00b4b5bc5a2d7d85ea362ca3d2c34fe859f71389cc150a1a2477ad22190c0495",
+  "gen/valid/proofnet_Munkres_exercise_30_13.jsonl": "b0a9bc7f067d82841375f24aa9dd00a47d2d4897e7bf4bb2383af4575143b770",
+  "verify/valid/proofnet_Munkres_exercise_30_13.jsonl": "257ac22b5ed1cca80734322206a03970a138c362c416a2dcf3ce8a9fbfb68d52",
+  "gen/valid/proofnet_Munkres_exercise_31_2.jsonl": "1a3d78c19de0387c5c43f94734fd6c6f3531fd2eaa59f158ece641b2304478b7",
+  "verify/valid/proofnet_Munkres_exercise_31_2.jsonl": "2852d879b016fb1e4713ebefc34501a79e9f0de208aafdecc123ef03357e1e95",
+  "gen/valid/proofnet_Munkres_exercise_32_1.jsonl": "da017bb192587aacf8493004c5b953e5b2eea438808647bc6ae971c35e6ff293",
+  "verify/valid/proofnet_Munkres_exercise_32_1.jsonl": "d02cbb5654dc4dc1d4686dce438346a5b3a47897d5ee4ab4f2c4ab4a56b14051",
+  "gen/valid/proofnet_Munkres_exercise_32_2b.jsonl": "77f940ddf40c69e2908e6c7a1493bcaef77d03703076e8cdc68dd875d5333354",
+  "verify/valid/proofnet_Munkres_exercise_32_2b.jsonl": "a3d3a43a04ae4992c0cb1bdee0e1e6718e2b81d824363e250ca92732f06826b9",
+  "gen/valid/proofnet_Munkres_exercise_32_3.jsonl": "2fdc3716c18c6e879cd6025df9bc0a9ec58e4806d71250afacf03a974060ed51",
+  "verify/valid/proofnet_Munkres_exercise_32_3.jsonl": "e8a5ea7389e183002fe287f20cf8c1a1e710d4016607b8658e6bcb72083e4a09",
+  "gen/valid/proofnet_Munkres_exercise_38_6.jsonl": "c7df139c4839275e000af79e823dfc4a3a371f47b3c9303fdfd729790fa3fb14",
+  "verify/valid/proofnet_Munkres_exercise_38_6.jsonl": "87d299804729f9291823b4d1ed1073fac51a469247941d984922c54f2f45ff2d",
+  "gen/valid/proofnet_Pugh_exercise_2_126.jsonl": "785c9c97da93c5175992e2de00ff4c0211e731d24ad3601416f3acc250d22f5a",
+  "verify/valid/proofnet_Pugh_exercise_2_126.jsonl": "bf5534e9704bf56d30e8190bb9958fc584a54c115f88776131adba3366362974",
+  "gen/valid/proofnet_Pugh_exercise_2_12a.jsonl": "677ead5e0809f955cd41bc5767b87f61b2e4b98da3d23ae9650e174d7bfded01",
+  "verify/valid/proofnet_Pugh_exercise_2_12a.jsonl": "755969bebf7c42d7d97f575ea411a2a916486cec34d6db779badc74171851117",
+  "gen/valid/proofnet_Pugh_exercise_2_29.jsonl": "ae8f4622dc1a65e4879cfbae5acdb101c6b7c852519dace92e4d6ea79b75bd77",
+  "verify/valid/proofnet_Pugh_exercise_2_29.jsonl": "bd186947640b99f49ca3343cafb36f107702d7983a68f28e85a0f2d49591dfe2",
+  "gen/valid/proofnet_Pugh_exercise_2_41.jsonl": "4487a74b6255ea4bb1e7532cbb35da537da83416a6ea830d3fbb1b4e44790f7f",
+  "verify/valid/proofnet_Pugh_exercise_2_41.jsonl": "d645a98ca56011d84c1bdabfe5581e51f3023d0184b4b9b5d9b5198b534258a8",
+  "gen/valid/proofnet_Pugh_exercise_3_4.jsonl": "6d270c2c900381524d3025858ef5e41945de80507d81e74ccddd5538885ac942",
+  "verify/valid/proofnet_Pugh_exercise_3_4.jsonl": "970bd8b02ece94c12791d0be4aae74ef0636816549a1994e0cce886fce33032d",
+  "gen/valid/proofnet_Putnam_exercise_1998_a3.jsonl": "bd200bc36296cdf7d2c3ce16c6fe76bc0d9d50396de3f5f52ebec6fe66201be5",
+  "verify/valid/proofnet_Putnam_exercise_1998_a3.jsonl": "a8da5c017ffab2006cd6dc3c606f39d0551e83011cb504f19e05d5d0d81309e8",
+  "gen/valid/proofnet_Putnam_exercise_2000_a2.jsonl": "f6c14fd3ecf2d21f0a5e0f9ab10ad5efc79037ee061dd56fea0f3f04bc995193",
+  "verify/valid/proofnet_Putnam_exercise_2000_a2.jsonl": "f806ffdfb84141617500ea8a77e97629ca9a3478e917f578dab06c90fb53cd3c",
+  "gen/valid/proofnet_Putnam_exercise_2010_a4.jsonl": "fb8968c41e905724afde186a8848bc9d4a2f3809918569ef907c35a1da7d678f",
+  "verify/valid/proofnet_Putnam_exercise_2010_a4.jsonl": "1d56492b4983e52888c3344ade75d05351676cb4a9309fb1e3be61d6c2f92ccc",
+  "gen/valid/proofnet_Putnam_exercise_2017_b3.jsonl": "129fd82c03159cdb23751e02428a5b90e20fdc266d77e1a2c38a75b963bdf648",
+  "verify/valid/proofnet_Putnam_exercise_2017_b3.jsonl": "17a4db5a6d6df000727b18836518644ec0a85a03f4f817d24fbf1d9f8da5543c",
+  "gen/valid/proofnet_Putnam_exercise_2018_b2.jsonl": "4f76fe83fa008b14e252c6903f110c6293ef60f515734a0afb804f670ffa9fe9",
+  "verify/valid/proofnet_Putnam_exercise_2018_b2.jsonl": "fcd22b21325fa6735ddd0a16bfcaddb94eedf5f6174b4471a26d6ad305ec8863",
+  "gen/valid/proofnet_Putnam_exercise_2020_b5.jsonl": "977cfbd4cc09d2e2ed800d1cab25b87f81438e9d2e24e55fd2cd76af361f0c41",
+  "verify/valid/proofnet_Putnam_exercise_2020_b5.jsonl": "5edc61a4e61d8a8505f6fc03086f2379d83cc6fc1c7fcc325c60365d587ce496",
+  "gen/valid/proofnet_Rudin_exercise_1_11a.jsonl": "a93e296574a063fecfb6d1a3de4a3a90163cc24d45082cf1d7cb3f6c347ee4ae",
+  "verify/valid/proofnet_Rudin_exercise_1_11a.jsonl": "d21b1c066a93da896a691d507abcf6b6fe850b8ef47b248613e3b381ecd23774",
+  "gen/valid/proofnet_Rudin_exercise_1_13.jsonl": "8486680bafc9e4fd30f228ddf4f6fa9841cb83a4b96d27bc88b22a9e2dbed405",
+  "verify/valid/proofnet_Rudin_exercise_1_13.jsonl": "7ff8a4899a2b92b3e739ab079551478f634dbe85df16751f7f4b7d2298384ecd",
+  "gen/valid/proofnet_Rudin_exercise_1_16a.jsonl": "7015ac6bc0904ed20df0e33232664690690fb89282890ce0752af97ec01c6e34",
+  "verify/valid/proofnet_Rudin_exercise_1_16a.jsonl": "48e1d36ddbf6a1cabda7f6056c60fec8168ca600e6f551d56c2831c660bffedd",
+  "gen/valid/proofnet_Rudin_exercise_1_18a.jsonl": "e39171ea28951b45a189bec8c315e51d2b73ad11268496594c4db346c3e8e1db",
+  "verify/valid/proofnet_Rudin_exercise_1_18a.jsonl": "8a8d81a2097bc74cc9ec0047c0ec3de52808cefa5acb5218f8412e3e407461a5",
+  "gen/valid/proofnet_Rudin_exercise_1_19.jsonl": "0ad25e9e7d2ae9153419cd736985bbd8ed49bd28bf4c929af880705210d93334",
+  "verify/valid/proofnet_Rudin_exercise_1_19.jsonl": "6a591438c51e2a585b9b274dc0db471571631890c285a2672423b76098cdab26",
+  "gen/valid/proofnet_Rudin_exercise_1_1a.jsonl": "7fa718059cadc916cc55aae9494b5ea304eb7fe3aace828b39d0d1ce81e17f3d",
+  "verify/valid/proofnet_Rudin_exercise_1_1a.jsonl": "ab23bce953075567d787884eb02c99fc8f08495c12b578e845a16cf2f70b0316",
+  "gen/valid/proofnet_Rudin_exercise_1_2.jsonl": "8e24edf2836bdebb72a14db4bb665a447973c0a338541a8ddcaa7ea54a59727a",
+  "verify/valid/proofnet_Rudin_exercise_1_2.jsonl": "2c4b5204784f243dd725467adc4e87a98e9f07ee5c8de311059f3e183738d88a",
+  "gen/valid/proofnet_Rudin_exercise_1_5.jsonl": "291c2693e478ba66b18f040df5a2bd89bb9c1a92774e67d8ed2bb5367b0c7f97",
+  "verify/valid/proofnet_Rudin_exercise_1_5.jsonl": "3d08670b2f8e96f79b5586c9f4f4e0d38e05e716cc57b04b7fa351c3e9f5e6d7",
+  "gen/valid/proofnet_Rudin_exercise_2_27a.jsonl": "aa3a999f74b9c04a28394989a64378f782d9d43971980f9eb1fe926c44107fcd",
+  "verify/valid/proofnet_Rudin_exercise_2_27a.jsonl": "8c49dd2bb50fed4d1a5eddc652af6fce37b77a1b20e77d3b8b20821b17e50cb1",
+  "gen/valid/proofnet_Rudin_exercise_2_28.jsonl": "976097f9f6d7a164297fb68c1a5254e6d0aa2fe397c8f738e01dbcda87ba3c9c",
+  "verify/valid/proofnet_Rudin_exercise_2_28.jsonl": "273915b804612aad1c436e2b82045db38a69d0cf72a47d32281c5146a5da1bcb",
+  "gen/valid/proofnet_Rudin_exercise_3_1a.jsonl": "44ad05827f87c8f0e2c6287dc5a01ff601dc674be7f9d842ea7ceecd300bae54",
+  "verify/valid/proofnet_Rudin_exercise_3_1a.jsonl": "194862153ad6ab5d675afbfef1b43816de3174ce768a1e6de16fe3ce444f7523",
+  "gen/valid/proofnet_Rudin_exercise_3_20.jsonl": "f39ecd0d9f6e6d98f44af3b4e1ab20e2539494dca464ab5044d03996fdaf5206",
+  "verify/valid/proofnet_Rudin_exercise_3_20.jsonl": "0e99f966a82b82407b3059645cd8d07ae13dac5609db7f9034265763cbe7ac36",
+  "gen/valid/proofnet_Rudin_exercise_3_22.jsonl": "2dfc891bfe74eb4c2fa0a13abb642c1cc51881810dffee9401c184a7ad28ebf2",
+  "verify/valid/proofnet_Rudin_exercise_3_22.jsonl": "96c63497c865b92392c589da0da263b1e4dd8e050e229f3b86a24c83459b5f50",
+  "gen/valid/proofnet_Rudin_exercise_3_3.jsonl": "9ae7d685d242b6d9acfa28b7c75b42e683232465876044d168b1bb92c9417063",
+  "verify/valid/proofnet_Rudin_exercise_3_3.jsonl": "d4fae3ea501d4e7cb9e9a0b66e225e4f45478ceaf99727a9f32c794ccc3914d6",
+  "gen/valid/proofnet_Rudin_exercise_3_6a.jsonl": "b2903a7fb8ef8b0af9d58c631628daa60ced19eafbf50558b2ce86a6698467d9",
+  "verify/valid/proofnet_Rudin_exercise_3_6a.jsonl": "78039fc932f2dc1ebe90e003d5010f202a7458f4ef5a632014c7fad64bea98ad",
+  "gen/valid/proofnet_Rudin_exercise_3_8.jsonl": "58cdace1a62bbaf2d83d1ad4f7eca954e64cd3cacbc094b50b73400bc50a874c",
+  "verify/valid/proofnet_Rudin_exercise_3_8.jsonl": "27af13f2dffaab8bdbee34227ee5233d1495c49efdfbac741f228de7abc97514",
+  "gen/valid/proofnet_Rudin_exercise_4_12.jsonl": "1654ec8c414716054843a122d9306e3101f53a76fbbdedf9a230f8319f7653f7",
+  "verify/valid/proofnet_Rudin_exercise_4_12.jsonl": "99524a4381020228d2d51c07a6a915e7ba8658ecb1aab5ef481adb87e5af53f5",
+  "gen/valid/proofnet_Rudin_exercise_4_24.jsonl": "5bf56920b30f00daea30ae0a4b2840a098957552bb0c2fca2bc07d85cac4cb82",
+  "verify/valid/proofnet_Rudin_exercise_4_24.jsonl": "a7feba272b74d31c7d6a85a19f026bffa0d44fcdbceaf93fe276750f62bc04a8",
+  "gen/valid/proofnet_Rudin_exercise_4_2a.jsonl": "c6cf5baede667b3b7255866a4224205eeee042e3ceb28be7b726aa14023990c8",
+  "verify/valid/proofnet_Rudin_exercise_4_2a.jsonl": "4ae5ea9856334d4076564c382715bd818018138f9f48a6f2075167861d753597",
+  "gen/valid/proofnet_Rudin_exercise_4_4a.jsonl": "97cf0f73ac3077ea847005ed24187916022dd55eaa9f92f090ba69104f359493",
+  "verify/valid/proofnet_Rudin_exercise_4_4a.jsonl": "4f1a048650da812062516c024a4425d6f07a1212d326e674cb0931b22840dbb0",
+  "gen/valid/proofnet_Rudin_exercise_4_5a.jsonl": "cf6b91a8a03d0b5c1a87f510de8caf66843f63a1d33a026088dbc42dd52a3eb6",
+  "verify/valid/proofnet_Rudin_exercise_4_5a.jsonl": "3597434576da64a6d9b1494004a0f8b01fd791df1a1d600498e469e62e2c1877",
+  "gen/valid/proofnet_Rudin_exercise_4_6.jsonl": "699b0dba0994385bed561161231e25ce8df5e847469faf12303197387787608a",
+  "verify/valid/proofnet_Rudin_exercise_4_6.jsonl": "ee88d3fff0dad65cf1b90dac732ecf4df716ad4b6a55645f59aa5ad17ac77835",
+  "gen/valid/proofnet_Rudin_exercise_4_8b.jsonl": "eef6b4e2e352d2f602927b273a062e8b27ae199d5735edebf2aae87e43faf0df",
+  "verify/valid/proofnet_Rudin_exercise_4_8b.jsonl": "67bf9e5d725135dbe80e709dba927fc073a17f3a8b8f18866587e4115f57a4d5",
+  "gen/valid/proofnet_Rudin_exercise_5_4.jsonl": "54752ba3f3c813183d215f1ac7929f9f90e8eab0fb6688855eb19ee1192dd0f0",
+  "verify/valid/proofnet_Rudin_exercise_5_4.jsonl": "010c9b11e2740bb53755e860cfa5c89e668151da30bebfae871b18dfd7809253",
+  "gen/valid/proofnet_Rudin_exercise_5_6.jsonl": "9c14a2fe0b69225f5a1204c72cbd16770b4655f92d5d81e8486d896ea4494f9e",
+  "verify/valid/proofnet_Rudin_exercise_5_6.jsonl": "ed694d92eeab0e1f5b1a98c3f4e60c184f49f24791fd42f505eba9a0631ae8e1",
+  "gen/valid/proofnet_Shakarchi_exercise_1_19b.jsonl": "4f86b7653d0bdcca5ae1d06908c20303a9ce5631de6428d12e731c18c3dc69d0",
+  "verify/valid/proofnet_Shakarchi_exercise_1_19b.jsonl": "90633f6efdb6ccec1beedabf0989edfe72ae97399e7ca25d448da47f1b3965eb",
+  "gen/valid/proofnet_Shakarchi_exercise_3_22.jsonl": "21b2e49e1acf847dd1884d43eb9fc3bc6b8447a8bd4d450216e61cbed6206553",
+  "verify/valid/proofnet_Shakarchi_exercise_3_22.jsonl": "6b9dc63f6b8d161ad9ecca01f672fcc30aebd20709ea43bb44539881759f925b",
+  "gen/valid/proofnet_Shakarchi_exercise_3_3.jsonl": "ce65ca38f39a61b787efe104ab0a9b9f2973e2a3d315d38186f5aadce7348a25",
+  "verify/valid/proofnet_Shakarchi_exercise_3_3.jsonl": "33b4c1d5fc6ae7199d2987d165b74afcb968178a2e00f7debc82adc1e186ba4b",
+  "gen/valid/proofnet_Shakarchi_exercise_3_9.jsonl": "4df8ca4f90313d9d228e8e5860a1eabe8b0d988a60f50ab233eea4aca698fbdc",
+  "verify/valid/proofnet_Shakarchi_exercise_3_9.jsonl": "461d09e18903894187f06931eea4a5cd95d68288e2f2249231f1e70d99958f16"
+ },
+ "script": "experiments/085-target-dependence/targets.py",
+ "command": "analyze",
+ "compute": {
+  "host": "login-2",
+  "wall_seconds": 100.41543446003925,
+  "cpu_seconds": 99.374474292,
+  "peak_rss_mb": 73.3125,
+  "gpu_seconds": 0,
+  "api_calls": 0,
+  "lean_processes": 0,
+  "tokens_generated": 0
+ }
+}

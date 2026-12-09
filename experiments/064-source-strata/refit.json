@@ -1,0 +1,184 @@
+{
+ "script": "experiments/064-source-strata/strata.py",
+ "command": "refit",
+ "split": "valid",
+ "statement_sha256": "52f4d07515a747e54735b669f9532dc351fb8c25873f57f5271d7026b39e8507",
+ "encoder_files_sha256": {
+  "REVISION": "9d73db3316b1ee7a5b46683908230341a0e9c5bf26d88af2f26aec590b10fb57",
+  "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+  "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+  "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+  "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+ },
+ "fold_assignments": {
+  "0": {
+   "prefix": "",
+   "measures": {
+    "H:pca": {
+     "pooled": 0.9385902876001886,
+     "within": 0.9057591623036649,
+     "between": 0.9427546818966662,
+     "van_elteren": 0.8835264359843974,
+     "spearman_within": 0.6238806107575017,
+     "spearman_pooled": 0.7616289394480072
+    },
+    "STE:cv": {
+     "pooled": 0.8847241867043847,
+     "within": 0.8136125654450261,
+     "between": 0.8937441891353434,
+     "van_elteren": 0.7544940504752244,
+     "spearman_within": 0.38773584957644996,
+     "spearman_pooled": 0.6245445548453676
+    }
+   },
+   "margin": {
+    "pooled": 0.0538661008958039,
+    "within": 0.0921465968586388,
+    "between": 0.049010492761322855
+   }
+  },
+  "1": {
+   "prefix": "foldseed1:",
+   "measures": {
+    "H:pca": {
+     "pooled": 0.9398868458274399,
+     "within": 0.9151832460732985,
+     "between": 0.9430203214238279,
+     "van_elteren": 0.8727797099801683,
+     "spearman_within": 0.6304720785332346,
+     "spearman_pooled": 0.7655455126795813
+    },
+    "STE:cv": {
+     "pooled": 0.8497171145685997,
+     "within": 0.7979057591623037,
+     "between": 0.8562890158055517,
+     "van_elteren": 0.7116631516702504,
+     "spearman_within": 0.3333240129537564,
+     "spearman_pooled": 0.5780400553864541
+    }
+   },
+   "margin": {
+    "pooled": 0.0901697312588402,
+    "within": 0.11727748691099482,
+    "between": 0.08673130561827613
+   }
+  },
+  "2": {
+   "prefix": "foldseed2:",
+   "measures": {
+    "H:pca": {
+     "pooled": 0.9349363507779349,
+     "within": 0.9183246073298429,
+     "between": 0.9370434320626909,
+     "van_elteren": 0.8791089570330061,
+     "spearman_within": 0.637982438775322,
+     "spearman_pooled": 0.7628964346800725
+    },
+    "STE:cv": {
+     "pooled": 0.8552569542668552,
+     "within": 0.7612565445026178,
+     "between": 0.8671802364191792,
+     "van_elteren": 0.6877195512643173,
+     "spearman_within": 0.3146819565431369,
+     "spearman_pooled": 0.5850184096337735
+    }
+   },
+   "margin": {
+    "pooled": 0.07967939651107969,
+    "within": 0.15706806282722507,
+    "between": 0.06986319564351173
+   }
+  },
+  "3": {
+   "prefix": "foldseed3:",
+   "measures": {
+    "H:pca": {
+     "pooled": 0.9422442244224423,
+     "within": 0.9151832460732985,
+     "between": 0.9456767166954443,
+     "van_elteren": 0.8763181341736668,
+     "spearman_within": 0.6258737741580627,
+     "spearman_pooled": 0.7528381491272882
+    },
+    "STE:cv": {
+     "pooled": 0.8427628477133428,
+     "within": 0.7560209424083769,
+     "between": 0.8537654402975162,
+     "van_elteren": 0.6844397937903356,
+     "spearman_within": 0.38728924119397895,
+     "spearman_pooled": 0.6101042707746357
+    }
+   },
+   "margin": {
+    "pooled": 0.09948137670909951,
+    "within": 0.15916230366492157,
+    "between": 0.09191127639792807
+   }
+  },
+  "4": {
+   "prefix": "foldseed4:",
+   "measures": {
+    "H:pca": {
+     "pooled": 0.9423620933521923,
+     "within": 0.912041884816754,
+     "between": 0.9462079957497675,
+     "van_elteren": 0.882454557789479,
+     "spearman_within": 0.6165950341863587,
+     "spearman_pooled": 0.761756855775553
+    },
+    "STE:cv": {
+     "pooled": 0.8275577557755776,
+     "within": 0.7204188481675393,
+     "between": 0.8411475627573383,
+     "van_elteren": 0.6305055274276643,
+     "spearman_within": 0.32129124785817337,
+     "spearman_pooled": 0.5877725000238012
+    }
+   },
+   "margin": {
+    "pooled": 0.11480433757661479,
+    "within": 0.19162303664921465,
+    "between": 0.10506043299242929
+   }
+  },
+  "5": {
+   "prefix": "foldseed5:",
+   "measures": {
+    "H:pca": {
+     "pooled": 0.9431871758604432,
+     "within": 0.9109947643979057,
+     "between": 0.9472705538584141,
+     "van_elteren": 0.8818689867443449,
+     "spearman_within": 0.6483442491679022,
+     "spearman_pooled": 0.7734724356396122
+    },
+    "STE:cv": {
+     "pooled": 0.8338048090523338,
+     "within": 0.7162303664921466,
+     "between": 0.8487182892814451,
+     "van_elteren": 0.6440054328201448,
+     "spearman_within": 0.31950585842617935,
+     "spearman_pooled": 0.596011002957347
+    }
+   },
+   "margin": {
+    "pooled": 0.10938236680810942,
+    "within": 0.19476439790575917,
+    "between": 0.09855226457696897
+   }
+  }
+ },
+ "reproduces_053": true,
+ "compute": {
+  "host": "login-2",
+  "wall_seconds": 32.296940841013566,
+  "cpu_seconds": 34.741530272,
+  "peak_rss_mb": 1471.921875,
+  "gpu_seconds": 0,
+  "api_calls": 0,
+  "lean_processes": 0,
+  "tokens_generated": 0
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "banks": {
+  "goedel-minif2f": {
+   "theorems": 244,
+   "pass_all": 202,
+   "never_solved": 42,
+   "solved_never": {
+    "F": 1,
+    "X": 2,
+    "FX": 2
+   },
+   "mean_pass_k": 199.93000000000004,
+   "mean_splice_k": {
+    "F": 200.65500000000003,
+    "X": 200.95000000000005,
+    "FX": 201.46000000000004
+   },
+   "splice_k_minus_pass_all": [
+    -0.54,
+    -2.4255,
+    1.5952499999999985
+   ],
+   "splice_k_minus_pass_k": [
+    1.53,
+    0.265,
+    3.350124999999999
+   ],
+   "missing_final_checks": 0,
+   "residual_holes": {
+    "1": 34,
+    "2": 4,
+    "3": 2
+   },
+   "never_without_attempt_in_haves": 0,
+   "sources_in_passing": {
+    "F F:aesop": 1,
+    "FX F:aesop": 1,
+    "FX X": 1,
+    "X X": 2
+   },
+   "lean_seconds": {
+    "stage0_cpu": 4536.807461000002,
+    "stage0_wall": 4630.354078791803,
+    "stage1_cpu_by_kind": {
+     "own": 2903.2211539999985,
+     "F": 884.8309670000003,
+     "X": 15674.65808699999
+    },
+    "stage1_wall": 20291.656099329703,
+    "final_cpu": 2678.179790999999,
+    "final_wall": 2803.7150551548693,
+    "stage1_n": 2811,
+    "final_n": 446,
+    "final_passed": 446,
+    "bank_verify_cpu": 31899.141535999992
+   }
+  },
+  "goedel-proofnet": {
+   "theorems": 154,
+   "pass_all": 28,
+   "never_solved": 126,
+   "solved_never": {
+    "F": 3,
+    "X": 1,
+    "FX": 4
+   },
+   "mean_pass_k": 25.395000000000003,
+   "mean_splice_k": {
+    "F": 27.415000000000003,
+    "X": 26.060000000000002,
+    "FX": 27.890000000000004
+   },
+   "splice_k_minus_pass_all": [
+    -0.10999999999999988,
+    -2.905,
+    2.770624999999997
+   ],
+   "splice_k_minus_pass_k": [
+    2.495,
+    0.575,
+    4.930499999999997
+   ],
+   "missing_final_checks": 0,
+   "residual_holes": {
+    "0": 1,
+    "1": 91,
+    "2": 19,
+    "3": 11
+   },
+   "never_without_attempt_in_haves": 0,
+   "sources_in_passing": {
+    "F F:aesop": 5,
+    "FX F:aesop": 5,
+    "FX X": 1,
+    "X X": 1
+   },
+   "lean_seconds": {
+    "stage0_cpu": 3105.1883080000002,
+    "stage0_wall": 3179.7445191461593,
+    "stage1_cpu_by_kind": {
+     "X": 8400.541371000008,
+     "F": 756.0727299999983,
+     "own": 649.9096420000003
+    },
+    "stage1_wall": 10547.050149425631,
+    "final_cpu": 989.485694,
+    "final_wall": 1077.9103365247138,
+    "stage1_n": 2512,
+    "final_n": 248,
+    "final_passed": 247,
+    "bank_verify_cpu": 14875.875244000012
+   }
+  },
+  "goedel-leanworkbook": {
+   "theorems": 202,
+   "pass_all": 65,
+   "never_solved": 137,
+   "solved_never": {
+    "F": 0,
+    "X": 1,
+    "FX": 1
+   },
+   "mean_pass_k": 60.64999999999999,
+   "mean_splice_k": {
+    "F": 60.84499999999999,
+    "X": 61.05499999999999,
+    "FX": 61.254999999999995
+   },
+   "splice_k_minus_pass_all": [
+    -3.7449999999999997,
+    -6.265,
+    -1.4495000000000027
+   ],
+   "splice_k_minus_pass_k": [
+    0.6050000000000001,
+    0.06500000000000006,
+    1.2850000000000001
+   ],
+   "missing_final_checks": 0,
+   "residual_holes": {
+    "1": 121,
+    "2": 7,
+    "3": 5
+   },
+   "never_without_attempt_in_haves": 3,
+   "sources_in_passing": {
+    "FX X": 1,
+    "X X": 1
+   },
+   "lean_seconds": {
+    "stage0_cpu": 3123.6002030000004,
+    "stage0_wall": 3650.395577284391,
+    "stage1_cpu_by_kind": {
+     "F": 207.9312559999998,
+     "X": 7243.521409000002,
+     "own": 739.023034
+    },
+    "stage1_wall": 8427.433449617936,
+    "final_cpu": 1421.7176259999997,
+    "final_wall": 1438.2491634838516,
+    "stage1_n": 840,
+    "final_n": 55,
+    "final_passed": 54,
+    "bank_verify_cpu": 47433.33268400007
+   }
+  },
+  "deepseek-minif2f": {
+   "theorems": 244,
+   "pass_all": 193,
+   "never_solved": 51,
+   "solved_never": {
+    "F": 1,
+    "X": 1,
+    "FX": 2
+   },
+   "mean_pass_k": 187.86999999999998,
+   "mean_splice_k": {
+    "F": 188.55999999999997,
+    "X": 188.85,
+    "FX": 189.445
+   },
+   "splice_k_minus_pass_all": [
+    -3.555,
+    -6.55525,
+    -0.6698750000000008
+   ],
+   "splice_k_minus_pass_k": [
+    1.575,
+    0.245,
+    3.3899999999999997
+   ],
+   "missing_final_checks": 0,
+   "residual_holes": {
+    "0": 1,
+    "1": 40,
+    "2": 6,
+    "3": 2
+   },
+   "never_without_attempt_in_haves": 0,
+   "sources_in_passing": {
+    "F F:aesop": 1,
+    "FX F:aesop": 1,
+    "FX X": 1,
+    "X X": 1
+   },
+   "lean_seconds": {
+    "stage0_cpu": 3102.814065,
+    "stage0_wall": 3146.7713888683356,
+    "stage1_cpu_by_kind": {
+     "own": 5104.972890000001,
+     "X": 13410.951347999964,
+     "F": 459.2964249999989
+    },
+    "stage1_wall": 19653.988671240048,
+    "final_cpu": 2583.083268000001,
+    "final_wall": 2672.0264582386008,
+    "stage1_n": 2305,
+    "final_n": 310,
+    "final_passed": 307,
+    "bank_verify_cpu": 42638.33006499997
+   }
+  }
+ },
+ "rule": {
+  "never_solved": 305,
+  "fx_solves": 7,
+  "x_adds_over_f": 3,
+  "splice_k_minus_pass_all_pooled": [
+   -0.6499999999999999,
+   -4.085874999999999,
+   2.8101249999999998
+  ],
+  "deepseek_splice_k_minus_pass_all": -3.555,
+  "a": false,
+  "b": false,
+  "c": false,
+  "verdict": "KILL"
+ }
+}

@@ -1,0 +1,234 @@
+{
+  "definition": "descriptive mechanism ablation of text5 on the 340 population: tac5 = mean jaccard of whole-body 5-word shingles computed on the tactic-keyword-only token stream; nostmt5 = the same with statement header tokens deleted from the body; policy = keep the attempt with the highest score, the random reference is the theorem's own pass rate; auroc = within-theorem pass-vs-fail pair AUROC, ties 1/2. No head is selected from this read.",
+  "split": "test",
+  "banks": {
+    "goedel-minif2f-test": {
+      "count": {
+        "loaded_attempts": 3813,
+        "mixed_theorems": 121,
+        "tactic_coverage": 0.957776029373197
+      },
+      "features": {
+        "text5": {
+          "policy": {
+            "point": 0.053311082856537406,
+            "ci95": [
+              -0.019007403581267214,
+              0.12011602034329306
+            ],
+            "solved": 80.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.6230243485689876,
+            "ci95": [
+              0.5746838859981144,
+              0.6739705878376216
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        },
+        "tac5": {
+          "policy": {
+            "point": -0.004540156812884082,
+            "ci95": [
+              -0.07433910786183513,
+              0.07082002278025003
+            ],
+            "solved": 73.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.5323579666809056,
+            "ci95": [
+              0.4890245679083252,
+              0.5773531401510881
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        },
+        "nostmt5": {
+          "policy": {
+            "point": 0.06984000847637212,
+            "ci95": [
+              0.009994636045772418,
+              0.1332592975206611
+            ],
+            "solved": 82.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.5742204186245194,
+            "ci95": [
+              0.5257590580140977,
+              0.6237040606591792
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        },
+        "support": {
+          "policy": {
+            "point": -0.029333545242636153,
+            "ci95": [
+              -0.09959333280356007,
+              0.04153462068234795
+            ],
+            "solved": 70.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.5064075181546348,
+            "ci95": [
+              0.4601694839354877,
+              0.553771136009193
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        },
+        "body": {
+          "policy": {
+            "point": -0.15330048739139648,
+            "ci95": [
+              -0.23411713286713287,
+              -0.07213154269972456
+            ],
+            "solved": 55.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.5774241777018368,
+            "ci95": [
+              0.5304583868207103,
+              0.6255643530488468
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "count": {
+        "loaded_attempts": 3875,
+        "mixed_theorems": 94,
+        "tactic_coverage": 0.944258064516129
+      },
+      "features": {
+        "text5": {
+          "policy": {
+            "point": 0.10671225937183385,
+            "ci95": [
+              0.03416492527862209,
+              0.1740954280648429
+            ],
+            "solved": 67.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.6694033935413246,
+            "ci95": [
+              0.6197082025487309,
+              0.7177715928349124
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        },
+        "tac5": {
+          "policy": {
+            "point": 0.11735055724417427,
+            "ci95": [
+              0.04230575607902736,
+              0.18919991134751762
+            ],
+            "solved": 68.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.6324575807334428,
+            "ci95": [
+              0.597403994243805,
+              0.6680252286726879
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        },
+        "nostmt5": {
+          "policy": {
+            "point": 0.09607396149949342,
+            "ci95": [
+              0.02665669326241135,
+              0.16201399442755826
+            ],
+            "solved": 66.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.6442255062944718,
+            "ci95": [
+              0.6011137281275463,
+              0.6868768538374902
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        },
+        "support": {
+          "policy": {
+            "point": 0.0428824721377913,
+            "ci95": [
+              -0.035713969098277606,
+              0.1196577380952381
+            ],
+            "solved": 61.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.5796387520525451,
+            "ci95": [
+              0.5291399981550926,
+              0.6263578347056454
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        },
+        "body": {
+          "policy": {
+            "point": -0.18052178318135764,
+            "ci95": [
+              -0.271084726443769,
+              -0.09376250633232015
+            ],
+            "solved": 40.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.5617131910235359,
+            "ci95": [
+              0.5149137570026538,
+              0.6082945951027913
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        }
+      }
+    }
+  }
+}

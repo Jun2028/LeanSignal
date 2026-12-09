@@ -1,0 +1,33 @@
+{
+ "record": "375-audit-relabel",
+ "created": "2026-11-26T12:26:25+08:00",
+ "purpose": "label-version sensitivity of the 197/323/paper counts; descriptive, no new sample",
+ "sources": {
+  "labels": {
+   "path": "experiments/197-misformalisation/labels.json",
+   "sha": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e"
+  },
+  "hits": {
+   "path": "experiments/323-negation/analysis.json",
+   "sha": "64a0c6f0d67053c77b5ba64610d29d7227a0a2aa7541ea224b938307485ea4bf"
+  },
+  "taxonomy": {
+   "path": "work/audit-relabel/error_taxonomy_results.jsonl",
+   "sha": "bdba70f88217b34d45ece1f461ee9a8fa8d118e74bab5910ec1a902a2ebb3247",
+   "repository": "marcusm117/ProofNet-Verified",
+   "commit": "57c4e00534b242138713909050dcaf2162e34c4b",
+   "file": "error_taxonomy/proofnet#/results.jsonl"
+  },
+  "index": {
+   "path": "work/audit-relabel/pnv428.jsonl",
+   "sha": "ad946fa920627959308cb07fdb9551991e8e2e275124b777ee22520b66732cb1",
+   "repository": "marcusm117/ProofNet-Verified",
+   "commit": "57c4e00534b242138713909050dcaf2162e34c4b",
+   "file": "data/archive/proofnet-verified-4.28.jsonl"
+  }
+ },
+ "module": {
+  "path": "experiments/375-audit-relabel/audit_relabel.py",
+  "sha": "6e0790efb735d34018e6ea3a3cf7bd036b390bf5c61060258586161729642b3e"
+ }
+}

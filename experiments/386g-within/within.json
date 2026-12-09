@@ -1,0 +1,69 @@
+{
+ "cells": 534,
+ "definition": "Within-attempt gaps of the saved per-token signals aligned on the line Lean rejects: for every failed attempt whose error line aligns and whose reference windows are complete, the mean over the target line and the single +3 token, minus the mean over the 20 tokens immediately before the line start, averaged over attempts with a 95% theorem-clustered bootstrap (2,000 replicates, seed 386). Computed on the control (in-map) and the populations with no plant (never-solved, band) re-derived from the four saved banks with 386's own alignment, and the same statistic on the control plants as a reference. Descriptive; no threshold, bar or verdict.",
+ "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+ "population": {
+  "band": 120,
+  "in_map": 1969,
+  "incomplete_window": 0,
+  "never_solved": 2420,
+  "plant_incomplete_window": 0
+ },
+ "provenance": {
+  "before": 20,
+  "boot": 2000,
+  "seed": 386
+ },
+ "statuses": {
+  "banks": {
+   "deepseek-minif2f": {
+    "band": 23,
+    "failed": 1234,
+    "in_map": 385,
+    "incomplete_window": 0,
+    "never_solved": 665,
+    "no_error_line": 146,
+    "no_error_line_in_grid": 15,
+    "no_sibling": 688,
+    "ok": 385,
+    "unique_samples": 573
+   },
+   "deepseek-minif2f-test": {
+    "band": 20,
+    "failed": 1606,
+    "in_map": 533,
+    "incomplete_window": 0,
+    "never_solved": 871,
+    "no_error_line": 170,
+    "no_error_line_in_grid": 12,
+    "no_sibling": 891,
+    "ok": 533,
+    "unique_samples": 753
+   },
+   "goedel-minif2f": {
+    "band": 18,
+    "failed": 1051,
+    "in_map": 416,
+    "incomplete_window": 0,
+    "never_solved": 438,
+    "no_error_line": 173,
+    "no_error_line_in_grid": 6,
+    "no_sibling": 456,
+    "ok": 416,
+    "unique_samples": 646
+   },
+   "goedel-minif2f-test": {
+    "band": 59,
+    "failed": 1398,
+    "in_map": 635,
+    "incomplete_window": 0,
+    "never_solved": 446,
+    "no_error_line": 245,
+    "no_error_line_in_grid": 13,
+    "no_sibling": 505,
+    "ok": 635,
+    "unique_samples": 925
+   }
+  }
+ }
+}

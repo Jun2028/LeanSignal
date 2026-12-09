@@ -1,0 +1,56 @@
+{
+  "module": "leansignal/analysis/retry_loop.py",
+  "module_sha": "6be4d877fad9066e3df0f18ac339845102b4a01dd92276b688ab94f469fcb448",
+  "plan": "experiments/352-retry-vs-next/PLAN.md",
+  "plan_sha": "fbd6ebe51ed47e62bcb1662ef9fb6656ac6f507ede7a5db364c67aaf5092daa0",
+  "helpers": {
+    "leansignal/analysis/two_level.py": "0cbbbeaa8132a11c046595012362f40a46ebde7c814012206c62d46e932ae75c",
+    "leansignal/analysis/two_level_lw.py": "c97df35da99020bba630382a0ea471c5a28c48e887acb19757c7d8a6f0af7691",
+    "leansignal/analysis/check_allocation.py": "f2adc72216c8afe0555d8f579a55e46c5ec13802942cf476094de9dc6befd56b",
+    "leansignal/analysis/sealed_ranking.py": "41a47654220a970634be778f6621fe026c67cdb518c677eb555671d9a764afeb",
+    "leansignal/analysis/early_abort.py": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+    "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+    "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363"
+  },
+  "orders": {
+    "minif2f_orders": {
+      "file": "experiments/346-two-level-loop/orders-test.json",
+      "sha256": "a524daa78e26d757dba5e2162dc2e0aec85db8f187ec67ba117c911e10d59c16"
+    },
+    "lw_vote": {
+      "file": "experiments/349-twolevel-lw/vote-orders.json",
+      "sha256": "1315c15fbf2841f3e097ad87663629865fbf372129eee9c4e76080d44e408806"
+    },
+    "lw_length": {
+      "file": "experiments/349-twolevel-lw/length-order.json",
+      "sha256": "14bfee7fbe22f0eb27f44ba8a2b4ccc9228fa91279238a31ad5d47494e8a708b"
+    }
+  },
+  "banks": {
+    "goedel-minif2f-test": {
+      "run": "data/002-rollouts-v2-20261114",
+      "files": 488,
+      "digest": "7ef3a6e16f4695aa45cf3746ca9c318056cb9ebd88a6d38e05f42220b1baa70d",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    },
+    "deepseek-minif2f-test": {
+      "run": "data/054-second-prover-test-20261114",
+      "files": 488,
+      "digest": "65ff82f982a424a5d126f2812a3bf62b5aef0ca16b8e91a355ea9c23f5cc645b",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    },
+    "lean-workbook-test": {
+      "run": "data/129-lean-workbook/bank",
+      "files": 896,
+      "digest": "dd8c087335cfe322af4b084964d47f688c6c63f680cb362d6831e083f6c64c97",
+      "bank_json": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1"
+    }
+  },
+  "rule": {
+    "primary": "pooled miniF2F RETRY - ONE at b = 0.5, 95% lower bound > 0",
+    "bootstrap": {
+      "replicates": 2000,
+      "unit": "statement"
+    }
+  }
+}

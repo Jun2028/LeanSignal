@@ -1,0 +1,40 @@
+{
+ "created": "2026-11-24T00:16:03+0800",
+ "module": "ec8d8aab9bd346717b7d3e91b41e778b4866a8846afd0d8876ff8a1266d6ce2f",
+ "code": {
+  "leansignal/studies/e_revision.py": "ec8d8aab9bd346717b7d3e91b41e778b4866a8846afd0d8876ff8a1266d6ce2f",
+  "leansignal/studies/reformalise.py": "4528e899b5df85c0e9dca446002753d6afb1f649e6c0b870c2d8fa4265fd8bbe",
+  "leansignal/studies/splice.py": "0f19980707a9e55c632fc57fbf119e426dcb0a1fcdc56f337e364c22b48c576c",
+  "leansignal/harness/lean.py": "a016f393b383d31aa8b1fcb6d1e06c88bfdbc13068540af8cf4c643afee9d8c6",
+  "leansignal/harness/engine.py": "cbd5dd71455c4f4f66b99eed059ed1e5b04bc778ae1f85016a18cae41568561f",
+  "leansignal/harness/submit.py": "594549b5c05f8316cb6369dd04d38031357e797e531e756f1798a810e05b85b1",
+  "leansignal/harness/rollouts.py": "708d2c51575a94f505301242177a3bd6174a2bcd9575a3de5070d1fcf7802467",
+  "experiments/213-e-revision/PLAN.md": "67eb5a32a4b2c9df74045a86e49db065dbc9c61ee5675943350e8091198c8bf1"
+ },
+ "inputs": {
+  "plan": "67eb5a32a4b2c9df74045a86e49db065dbc9c61ee5675943350e8091198c8bf1",
+  "goedel-minif2f/protocol.json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+  "goedel-minif2f/gen/valid": "88d870089c6a7db5349e4dc789a642c85576cf716b3a96d224cc8f762a140f65",
+  "goedel-minif2f/verify/valid": "80840183aed6480b5a78abce6a58dbd78dd7d3d8a8c40851a813e840220eb278",
+  "goedel-minif2f/r1-blocks": "621bb8ae46c2fc1a0977705292650cc7217fd68cd2a5938cbd81bdbc3263395c",
+  "goedel-proofnet/protocol.json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+  "goedel-proofnet/gen/valid": "2079e99431d36eb3dca6fdceca60bfbd356fb36d694aeb58700dc47f96473854",
+  "goedel-proofnet/verify/valid": "63453683a4a46e0d97509a14553ae137f10d3c053d1f510faeddd5575b2fefef",
+  "goedel-proofnet/r1-blocks": "bddd43131fc98794347b9112d34bdee9e73029ed87c2d93bc3b6d5d6c3661cdb"
+ },
+ "sample_sha256": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+ "commands": [
+  "python3 -m leansignal.studies.e_revision sample --work <work>",
+  "python3 -m leansignal.studies.e_revision boundary --work <work> --model <model>",
+  "python3 -m leansignal.studies.e_revision diagnose --work <work> --project <cache> --workers 3",
+  "python3 -m leansignal.studies.e_revision match --work <work>",
+  "python3 -m leansignal.harness.submit ... -- generate --work <work> --model <model>",
+  "python3 -m leansignal.studies.e_revision verify --work <work> --project <cache> --workers 3 --follow",
+  "python3 -m leansignal.studies.e_revision analyse --work <work> --out <record>/analysis.json"
+ ],
+ "compute": {
+  "gpu_hours_cap": 12,
+  "lean_cpu_hours_cap": 80,
+  "lean_workers": 3
+ }
+}

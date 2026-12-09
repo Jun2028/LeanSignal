@@ -1,0 +1,34 @@
+{
+  "script": "leansignal/analysis/two_level_lw.py",
+  "mode": "freeze",
+  "split": "test",
+  "primary": 0.5,
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "orders": 200,
+  "boot": 2000,
+  "pool": 8,
+  "bank": "129-lean-workbook",
+  "helpers": {
+    "leansignal/analysis/two_level_lw.py": "c97df35da99020bba630382a0ea471c5a28c48e887acb19757c7d8a6f0af7691",
+    "experiments/349-twolevel-lw/PLAN.md": "f1b2120a108d61298dc1e4308f6b1d1dc3adfd155ed6ca117367137b65426ca5",
+    "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+    "leansignal/analysis/check_allocation.py": "f2adc72216c8afe0555d8f579a55e46c5ec13802942cf476094de9dc6befd56b",
+    "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363"
+  },
+  "bank_manifest": {
+    "bank": "129-lean-workbook",
+    "split": "test",
+    "files": 898,
+    "manifest_sha256": "b0fba19fc1fc00ec996cc7404928c12b8729f22b0b4f2a978b9537587a9e8af3"
+  },
+  "order_files": {
+    "vote_sha256": "1315c15fbf2841f3e097ad87663629865fbf372129eee9c4e76080d44e408806",
+    "length_sha256": "14bfee7fbe22f0eb27f44ba8a2b4ccc9228fa91279238a31ad5d47494e8a708b"
+  }
+}

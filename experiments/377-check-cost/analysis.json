@@ -1,0 +1,2622 @@
+{
+ "analysis": "377-check-cost",
+ "bootstrap": {
+  "quantiles": {
+   "5": {
+    "a_false": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "b_false": [
+     0.05084745762711865,
+     0.13559322033898305,
+     0.22413793103448276
+    ],
+    "b_false_m_tokens": [
+     0.04953211861217967,
+     0.11858523887612057,
+     0.20860419942994535
+    ],
+    "margin": [
+     -0.0189873417721519,
+     0.0032051282051282076,
+     0.025477707006369435
+    ],
+    "margin_cost_lean_cpu": [
+     -0.0189873417721519,
+     0.0032051282051282076,
+     0.025477707006369435
+    ],
+    "margin_cost_tokens": [
+     -0.02173889112419444,
+     6.938893903907228e-18,
+     0.021943573667711606
+    ],
+    "p": [
+     0.178125,
+     0.1875,
+     0.19672131147540983
+    ],
+    "price_tolerance_tokens": [
+     1.1428571428571428,
+     1.8461538461538458,
+     6.857142857142858
+    ],
+    "q_true": [
+     0.008064516129032258,
+     0.026923076923076925,
+     0.04780876494023904
+    ],
+    "rho_lean_cpu": [
+     0.8908489161239976,
+     1.1707203196441318,
+     1.5317027033671013
+    ],
+    "rho_tokens": [
+     0.6890904925259524,
+     0.7528082782845097,
+     0.8257173920288212
+    ],
+    "tokens_per_result_ratio": [
+     0.3085394022693842,
+     0.8781572709174388,
+     2.7732369183913
+    ]
+   },
+   "8": {
+    "a_false": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "b_false": [
+     0.05084745762711865,
+     0.13559322033898305,
+     0.22413793103448276
+    ],
+    "b_false_m_tokens": [
+     0.04842990778180527,
+     0.11864406779661017,
+     0.20817002247655728
+    ],
+    "margin": [
+     1.734723475976807e-18,
+     0.019543973941368073,
+     0.03908794788273615
+    ],
+    "margin_cost_lean_cpu": [
+     1.734723475976807e-18,
+     0.019480519480519484,
+     0.03908794788273615
+    ],
+    "margin_cost_tokens": [
+     -0.0008583317440165519,
+     0.0162298510198385,
+     0.03566377705685292
+    ],
+    "p": [
+     0.18125,
+     0.19141914191419143,
+     0.20068027210884354
+    ],
+    "price_tolerance_tokens": [
+     1.3333333333333337,
+     6.222222222222223,
+     20.000000000000004
+    ],
+    "q_true": [
+     0.0,
+     0.007905138339920948,
+     0.020161290322580645
+    ],
+    "rho_lean_cpu": [
+     0.8580637587738275,
+     1.1520713283226374,
+     1.580486541963505
+    ],
+    "rho_tokens": [
+     0.6872697791825985,
+     0.7500418319395918,
+     0.8229789983487299
+    ],
+    "tokens_per_result_ratio": [
+     0.7492863258682904,
+     2.8297181662062907,
+     9.101537188760343
+    ]
+   }
+  },
+  "reps": 2000,
+  "seed": 377,
+  "sign_share": {
+   "5": {
+    "margin": 0.593,
+    "margin_cost_lean_cpu": 0.5925,
+    "margin_cost_tokens": 0.5105,
+    "rho_tokens": 1.0,
+    "tokens_per_result_ratio": 1.0
+   },
+   "8": {
+    "margin": 0.977,
+    "margin_cost_lean_cpu": 0.977,
+    "margin_cost_tokens": 0.9585,
+    "rho_tokens": 1.0,
+    "tokens_per_result_ratio": 1.0
+   }
+  }
+ },
+ "compute": {
+  "cpu_seconds": 29.18,
+  "wall_seconds": 31.13
+ },
+ "created": "2026-11-26T13:03:16+0800",
+ "design": {
+  "a40_source": "323 cued-false test: 2,129,650 output tokens in 26,136 s = 81.5 tok/s at --max-num-seqs 4 (generate-test-1795618591874230510.json)",
+  "a40_tokens_per_second": 81.5,
+  "false": 60,
+  "fresh": 8,
+  "negation_samples": 8,
+  "population": 365,
+  "primary_k": 8,
+  "reps": 2000,
+  "samples": 16,
+  "seed": 377
+ },
+ "integrity": {
+  "counts": {
+   "draws_negation": 960,
+   "draws_original": 5840,
+   "false": 60,
+   "guard": 60,
+   "population": 365,
+   "true": 305
+  },
+  "mismatches": [],
+  "passed": true,
+  "rows": 9
+ },
+ "module": {
+  "sha": "303a2ed61e2fb6bb4bd39eba5f95abab03ef17dba032d214d7d11585337815a9"
+ },
+ "plan": {
+  "path": "experiments/377-check-cost/PLAN.md",
+  "sha": "eeff35455ddd349adadeaef35f53b9ddeb8bb8b194163a49ceddf17f1ebe6553"
+ },
+ "prices": {
+  "prompt_tokens_per_check": {
+   "guard": 269.96666666666664,
+   "refutation_false": 277.6666666666667,
+   "retry_false": 241.26666666666668
+  },
+  "tokens_per_check": {
+   "refutation_false": 13335.452083333334,
+   "refutation_true": 17898.772916666665,
+   "retry_false": 14737.881355932202,
+   "retry_true": 12339.7255
+  }
+ },
+ "primary": {
+  "a_false": 0.0,
+  "b_false": 0.13559322033898305,
+  "k": 8,
+  "lean_cpu": {
+   "b_false_m": 0.13559322033898305,
+   "break_even_m": 1.25,
+   "capped": true,
+   "m": 8.0,
+   "margin_cost": 0.01941747572815534,
+   "price_tolerance": 6.4,
+   "refutation": 5.338399556175836,
+   "refutation_false": 7.03295689166667,
+   "refutation_true": 4.938484024999999,
+   "retry": 6.174046165857607,
+   "retry_false": 6.623430968220338,
+   "retry_true": 6.067991352500003,
+   "rho": 1.1565350440498663
+  },
+  "margin": 0.01941747572815534,
+  "n": 309,
+  "n_false": 59,
+  "n_true": 250,
+  "neg_rate": 0.025889967637540454,
+  "p": 0.19093851132686085,
+  "q_true": 0.008,
+  "resample_rate": 0.006472491909385113,
+  "tokens": {
+   "b_false_m": 0.11885932438305646,
+   "break_even_m": 1.25,
+   "capped": false,
+   "m": 6.012700138600331,
+   "margin_cost": 0.01622233054563214,
+   "price_tolerance": 6.4,
+   "refutation": 17027.459230043147,
+   "refutation_false": 13335.452083333334,
+   "refutation_true": 17898.772916666665,
+   "retry": 12797.625809061488,
+   "retry_false": 14737.881355932202,
+   "retry_true": 12339.7255,
+   "rho": 0.7515875173250414
+  },
+  "tokens_per_result": {
+   "ratio": 3.006350069300166,
+   "tokens_per_disproof": 5261484.902083332,
+   "tokens_per_proof": 15817865.500000002
+  }
+ },
+ "secondary": {
+  "a40_equivalent_gpu_minutes": {
+   "refutation": 3.4820980020538133,
+   "retry": 2.617101392446112
+  },
+  "curve": [
+   {
+    "a_false": 0.016666666666666666,
+    "b_false": 0.13333333333333333,
+    "k": 0,
+    "margin": -0.1315068493150685,
+    "margin_cost_tokens": -0.13585315213274243,
+    "n": 365,
+    "p": 0.1643835616438356,
+    "price_tolerance_tokens": null,
+    "q_true": 0.18032786885245902,
+    "rho_tokens": 0.6766999339436269
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 1,
+    "margin": -0.0621301775147929,
+    "margin_cost_tokens": -0.06563934331465612,
+    "n": 338,
+    "p": 0.17455621301775148,
+    "price_tolerance_tokens": null,
+    "q_true": 0.1039426523297491,
+    "rho_tokens": 0.7267377449557788
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 2,
+    "margin": -0.04229607250755288,
+    "margin_cost_tokens": -0.04573411004293031,
+    "n": 331,
+    "p": 0.1782477341389728,
+    "price_tolerance_tokens": null,
+    "q_true": 0.08088235294117647,
+    "rho_tokens": 0.7327511969737587
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 3,
+    "margin": -0.015527950310559004,
+    "margin_cost_tokens": -0.01859998740881921,
+    "n": 322,
+    "p": 0.18322981366459629,
+    "price_tolerance_tokens": null,
+    "q_true": 0.049429657794676805,
+    "rho_tokens": 0.7513505067950267
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 4,
+    "margin": 0.0,
+    "margin_cost_tokens": -0.0032980395315543934,
+    "n": 316,
+    "p": 0.18670886075949367,
+    "price_tolerance_tokens": 1.1428571428571428,
+    "q_true": 0.0311284046692607,
+    "rho_tokens": 0.7447274385036015
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 5,
+    "margin": 0.0031746031746031737,
+    "margin_cost_tokens": 6.94347272536186e-05,
+    "n": 315,
+    "p": 0.1873015873015873,
+    "price_tolerance_tokens": 1.3333333333333333,
+    "q_true": 0.02734375,
+    "rho_tokens": 0.7527339923856112
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 6,
+    "margin": 0.009615384615384612,
+    "margin_cost_tokens": 0.006467160224815541,
+    "n": 312,
+    "p": 0.1891025641025641,
+    "price_tolerance_tokens": 2.0,
+    "q_true": 0.019762845849802372,
+    "rho_tokens": 0.7522192487678061
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 7,
+    "margin": 0.016129032258064512,
+    "margin_cost_tokens": 0.013072948666530387,
+    "n": 310,
+    "p": 0.19032258064516128,
+    "price_tolerance_tokens": 5.333333333333333,
+    "q_true": 0.01195219123505976,
+    "rho_tokens": 0.7565767608280526
+   },
+   {
+    "a_false": 0.0,
+    "b_false": 0.13559322033898305,
+    "k": 8,
+    "margin": 0.01941747572815534,
+    "margin_cost_tokens": 0.01622233054563214,
+    "n": 309,
+    "p": 0.19093851132686085,
+    "price_tolerance_tokens": 6.4,
+    "q_true": 0.008,
+    "rho_tokens": 0.7515875173250414
+   }
+  ],
+  "excluding_label_error": {
+   "a_false": 0.0,
+   "b_false": 0.13559322033898305,
+   "k": 8,
+   "lean_cpu": {
+    "b_false_m": 0.13559322033898305,
+    "break_even_m": 1.25,
+    "capped": true,
+    "m": 8.0,
+    "margin_cost": 0.01941747572815534,
+    "price_tolerance": 6.4,
+    "refutation": 5.334964430825242,
+    "refutation_false": 7.0149661504237315,
+    "refutation_true": 4.938484024999999,
+    "retry": 6.174046165857607,
+    "retry_false": 6.623430968220338,
+    "retry_true": 6.067991352500003,
+    "rho": 1.157279724337838
+   },
+   "margin": 0.01941747572815534,
+   "n": 309,
+   "n_false": 59,
+   "n_true": 250,
+   "neg_rate": 0.025889967637540454,
+   "p": 0.19093851132686085,
+   "q_true": 0.008,
+   "resample_rate": 0.006472491909385113,
+   "tokens": {
+    "b_false_m": 0.11893479470977612,
+    "break_even_m": 1.25,
+    "capped": false,
+    "m": 6.017152887876791,
+    "margin_cost": 0.016236740737465345,
+    "price_tolerance": 6.4,
+    "refutation": 17014.85875134843,
+    "refutation_false": 13269.459745762711,
+    "refutation_true": 17898.772916666665,
+    "retry": 12797.625809061488,
+    "retry_false": 14737.881355932202,
+    "retry_true": 12339.7255,
+    "rho": 0.7521441109845989
+   },
+   "tokens_per_result": {
+    "ratio": 3.008576443938396,
+    "tokens_per_disproof": 5257591.354166665,
+    "tokens_per_proof": 15817865.500000002
+   }
+  },
+  "k5": {
+   "a_false": 0.0,
+   "b_false": 0.13559322033898305,
+   "k": 5,
+   "lean_cpu": {
+    "b_false_m": 0.13559322033898305,
+    "break_even_m": 6.0,
+    "capped": true,
+    "m": 8.0,
+    "margin_cost": 0.0031746031746031737,
+    "price_tolerance": 1.3333333333333333,
+    "refutation": 5.330782117486772,
+    "refutation_false": 7.03295689166667,
+    "refutation_true": 4.938484024999999,
+    "retry": 6.23889744404763,
+    "retry_false": 7.0017747733050815,
+    "retry_true": 6.063078059570327,
+    "rho": 1.1703531126477542
+   },
+   "margin": 0.0031746031746031737,
+   "n": 315,
+   "n_false": 59,
+   "n_true": 256,
+   "neg_rate": 0.025396825396825397,
+   "p": 0.1873015873015873,
+   "q_true": 0.02734375,
+   "resample_rate": 0.022222222222222223,
+   "tokens": {
+    "b_false_m": 0.11901477862855746,
+    "break_even_m": 6.0,
+    "capped": false,
+    "m": 6.02187193908489,
+    "margin_cost": 6.94347272536186e-05,
+    "price_tolerance": 1.3333333333333333,
+    "refutation": 17044.05568121693,
+    "refutation_false": 13335.452083333334,
+    "refutation_true": 17898.772916666665,
+    "retry": 12829.64007936508,
+    "retry_false": 14567.072033898305,
+    "retry_true": 12429.21630859375,
+    "rho": 0.7527339923856112
+   },
+   "tokens_per_result": {
+    "ratio": 0.86026741986927,
+    "tokens_per_disproof": 5368877.539583333,
+    "tokens_per_proof": 4618670.428571428
+   }
+  }
+ },
+ "sources": {
+  "false": [
+   {
+    "name": "proofnet_Axler_exercise_5_11",
+    "sha": "4a049f085d0319c336a5a66d25c4e566cb626c5449a4b2eacb13719b74de75a0",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+    "sha": "1d7f0a375c3b7a2c22b696c4e38a20823e4cb1e89cb23f255ed1f6713ae6ce44",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+    "sha": "5d7eb7ddaaa12080721596335edd96b9bad5c7a6ce15f8b473ac55d59b046055",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+    "sha": "2f130f0a02eb67f215ac8cf6d0ec662da7d4f6a6691a3c7417ae7d6075a1bd3b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+    "sha": "d460610f0c95c4c206ab90f81eca33befdc360e800b193fc742f64c8b2ff0e59",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_3_16",
+    "sha": "3228fdefb0ff256d7e9bc001acf4dc1729f10200527314032dcd58c27c53e5d0",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_52",
+    "sha": "5a6e201741865214e8f5b3a06d2ac7bcd24971f52c73e300362952859e832519",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_7_7",
+    "sha": "fb81c31371a73c3a7227523308c4070f81ed520b490375dbd7665f3e43cc187a",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_1_30",
+    "sha": "60cc5f31e0402ca52594fb1d3e91b77500d274fd20484e90e7817d55f28cbfd2",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_6",
+    "sha": "3b63c1045b05c546017efb635abe213c9d6d042fb74f3b97c7a1b98e8212aa95",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_16_1",
+    "sha": "a7746048602bf732d105265f150d6ceb4360287f3a5385bb80e321ff5e6418fb",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_16_6",
+    "sha": "618c35b7ad43fffcdeea65898d4b3e561202472d17465d098863bb05454c4ef7",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_28_4",
+    "sha": "d7394c9268e268745586d80f42c5586c8eaa8408d8343e69ac733aeb54fb6714",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_29_4",
+    "sha": "5085c0fa988804b7f35ba222d801e113087aafc450caae6f44b3d3aaa9ac3f87",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_31_1",
+    "sha": "33470785318eeb481e4499282b55a1754869f87410201e4acbdf249c3b864b3b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_31_3",
+    "sha": "aae73ed10dc5237dcad1362dbc30bf2bc732cdcf6b6db4a1a5ce36fdd1a40977",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_43_2",
+    "sha": "dbc6d798dc87da4693a76aeef78a51fb6bad48efd905a7fa11f0affaa7f8c918",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_92",
+    "sha": "20c5fc438d2ecd0e62c28916b805e577fe688bf14deb1f3fa93f5c899d8f4494",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2014_a5",
+    "sha": "b0c5bfe022ace10aba402f2c1481041c7e0a9eb3102bd7fe23cfa1bba987cc8e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_8",
+    "sha": "020841c222889068a406d04f531bf04537109090a1ee60809fe4572af55f6467",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_29",
+    "sha": "703891a1e51b5fe9e3e326f31cf2ae2cf29778f417517ec8e67bb57a773815a5",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_13",
+    "sha": "1f47c3e23205d9f0c8c746cfe7c263ab11a4f29b22e6c7f1aac05a04feb356a5",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_5",
+    "sha": "8891c87200d1a0146416187ead2e4b95a4d35fac63fb7582c9c3166a30d46828",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_15",
+    "sha": "293b4909c8864978056203a84a3cc8f2e693930c9f043ada2722eb3ebdae8039",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_8a",
+    "sha": "13a3907565db0fa2fc07a95050ea6327b4adcdff2698f583fb2e2cdaedc937de",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_3",
+    "sha": "e932b4f2b95205e3e60c1338b155c4edd1ad6242ae9ff2ecc8bac44f9c108ba5",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_7",
+    "sha": "b90670914330276862a89c0ae0bb8c11bc20e65b2c7b8c76cbdfd9a40ab91c5d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_13b",
+    "sha": "f7258f6ba0597a1a6ba7ca0da4a1ffaf27c3dcce96087b8c475c2b5606a5e794",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_2_13",
+    "sha": "15c53e9f1bc495be2080c2c5581773e07db736d6f02d57e65e40e966f42c65e4",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_5_1",
+    "sha": "d1d6a67a41528a41e4b3e04a8f1f677f319f80e1db851e7456eca91958a4bf9f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_13_4_10",
+    "sha": "289d353c27b0a206d59dfd26d7bd1eb1d9e0098cbfa28fe8eee3f54866ad1a35",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_4_4",
+    "sha": "71cf9e92890ed6b58aa4d829ce5f53879885a5d7d6a0b93c8a815f0bc197ed94",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_5_4",
+    "sha": "5332bfcf06a34196ba041044b9eb9d5894c7758ddd60d35c23cbac22ddf5afbd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_16",
+    "sha": "aa18ab25d526d63cb33bed566c5a326c3d8f2d8fec928301a2f92c486219d4b0",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_2",
+    "sha": "2f19e315424a102da69b02b63d4622603026feae384b68f224fc842b91d23038",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_7",
+    "sha": "4de744ea201aa4407fff559d59fc006fc791f26d4f7f503703afeeb6e67f7f33",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+    "sha": "14acd3d3a3ca5917129d2cc071ce04c6eac1e94d40c943d42b4a35f6de116f68",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+    "sha": "ed81a80727832f23d95695b5caf7f44dd0952470f6495827558efadf41031739",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+    "sha": "8795de16c13a96f32adfa3c26c1308c98b3bcb9da6b2e4833cd34c1175d6819a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+    "sha": "82d2a28d27f597b666f6fdf620f8117860921b05084a22d88923721a82749ef0",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_3_17",
+    "sha": "0510dc450b0a927925585c470a62f2d22d591603abde488711fcbf9839a9cfb8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_3_25",
+    "sha": "c69a7c7a681a22772fe339c9c06ed2c57e532e6cbcab94b59cce5681f1d823ff",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_18_4",
+    "sha": "175d04c40d871167fb43512ebcce948046a7f3c35842be4918d80ca571276edf",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_2_21",
+    "sha": "0a514e9901c782efb7080dc7506a376febe5972a9b3b46573955178bdd08d492",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_5",
+    "sha": "c72f70069794ba8724643b1882caea0faf06e64b33a8607ca35e3bf08b6e7764",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_8",
+    "sha": "75c0ae753e52192064439d9fc1546911a131c043ac0f3f0e762e6d5e71a4344b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_5_13",
+    "sha": "3c59ed873f347a881be03d9c8153af2d08ecebf61ba5a14517f667f425ca04dc",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_23_4",
+    "sha": "9f5e8b969ac5a94d8c33ac126629a17358e0028c2a2e9c8e1307be81e173a8ad",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_24_2",
+    "sha": "7d99deda499728d4e0fd4e7d3eb8150441291fc61f4a216d5a887bb4c28f83d8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_26_11",
+    "sha": "3da49c1b09e8a29ce72105a9cb70011b3d3763ab2610a965340d73254f4c34b1",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_33_8",
+    "sha": "7ab478d5af49458222fe2ba8e8859e9e3e42ab43d16d24de01d3ab7950cd185f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_57",
+    "sha": "37e5ce69197ea60b99ea159ee489933b6a40810868c5c9149ce51aed038f1dda",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_3_63b",
+    "sha": "b728789f9c8ab0985171f4ef560794ca278e3cec8cada3c47df199efcedf1b48",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_24",
+    "sha": "43f624c08bc56064bf6194857aa2dc0ca6b56cf4d4e3acbbe48eacccc1302a06",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_19",
+    "sha": "19915721744de33b76424be745e0ec15fa3781ed2993d2c294f9e6f0bfacffc8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_15",
+    "sha": "81809bb1c0718edd23a902346d4cad50afe19ca8be326e50ccc96079ed996a52",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_2",
+    "sha": "fa3b03a7c90902d1d4220b5a610fd41b0b2bc069c9d937b76b9c61ffe711f2e3",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_13a",
+    "sha": "afbdad181f0b7c22b762708029fc3ad581f29047616f94f77f73d7b91521501f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_13c",
+    "sha": "7e8635a1a0c5b25aec8350a94926ef334583e5a15fb2bfbb9e49f19eb7abd33f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_26",
+    "sha": "cbcf70cfd2cfd00f98a21739869ac8d5e420b60637b11fa2b16fb4460d5284b5",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_2_9",
+    "sha": "9b45224ba6de89e99f3eab2d8973faba39b47b1e4690e70d6fc8ccd3ee237677",
+    "split": "valid"
+   }
+  ],
+  "negation": [
+   {
+    "name": "proofnet_Axler_exercise_5_11",
+    "sha": "f035713b5036ef7687fb7c191c964fa3e56aaf0bfb52454f4c4ce0440a9d1fa7",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+    "sha": "d0833c5814cc11c19efbe8fcbaaa39876c63546ef0e76e36da156a5c97803db5",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+    "sha": "14effc1f28402e90a112fd8c42f6e5df4bdf2e167f3359d0e90170df3cf8c27e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+    "sha": "26924bdb02f22634a4a9a9d5724e7c3bd3f1385bf4844b72568cf2953d9a2d7e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+    "sha": "823a4be6e5c0e110d484b6017ca8f9baba8e79fba4edbb7be9873695022e9006",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_3_16",
+    "sha": "78e71c91931bb1e8faf0fb3e34088e46a1e19eeb2b99544ee19985f2f696d625",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_52",
+    "sha": "e42c8b7cc4511c26d0d0cc5463855cc6f23c43541d0c725590c294a709882fa8",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_7_7",
+    "sha": "bb9585d3511e3e86fadc6cdf0d20bbeb7ae1ea166a0f96bc79ed22b05865e39f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_1_30",
+    "sha": "b3f9ab3db5ff459eb7864ef3e83b99e4c16741280ebcbd1a49663811afa8fdeb",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_6",
+    "sha": "010150d9c34ffc9ba070d927339185ea017d1689530375620090ddb9a9788cb9",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_16_1",
+    "sha": "37d6e0a953483fa8ab72ecd985cfe0359a18482ae470f7b74ba49c65ed84191a",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_16_6",
+    "sha": "cf9a0a42e46bd0c1b4fac8477e26106f69c219dc1feba067701728bab31e22fc",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_28_4",
+    "sha": "72129d6345ab30db11abb38100c8fc00db723b7760847b45f305f9321ac540e4",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_29_4",
+    "sha": "6847d1fc7f53a2abbee5996a6a74d76079923de79c8abc5cbe855672195ed452",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_31_1",
+    "sha": "e791e5b749abd030e57e8887407fa5b13b8262abd8b91e823962dc14c13093cd",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_31_3",
+    "sha": "f9dd9f9e14079b77e5501dd461d491fdeac7127122142c8f687c0e4f5155564f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_43_2",
+    "sha": "f615957e488cce1cc6e42dc16346baccd01f721d6a3323ca1214773a38d1fb7b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_92",
+    "sha": "397dae1b1cc502ce0b9814d860b6d11dfaf9338a6f3a410db049103719defd2d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2014_a5",
+    "sha": "54cc5217f3238b3cecadd174b20a9631426ba34a067d79aca641efd3badc6d7f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_8",
+    "sha": "80052029575fbb73ab88fca09df1bad09cc5d8213f0bc0fe9ad6fbf72cd42936",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_29",
+    "sha": "cf31007c8865eb24a9b49ba0205689449d6195317afcb7f18bc5a1120944c035",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_13",
+    "sha": "2e14776bea38cf5afe1e082540afc5971ae69f87b0175704c26f714de1eb88dd",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_5",
+    "sha": "7a2816319bc798cbf12650eb820c19cf794c896f405f2969b06e111811d65868",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_15",
+    "sha": "f2fd0e1bb385eb013003bba7fc4c6636665e289b6a4b09276be794ed00a6bfdf",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_3",
+    "sha": "a1c07a18c49217898f34530ca53f5795c8814a4c53bcc1519fdd569ad00e20dd",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_7",
+    "sha": "b220a6e9886934799a554c4ecbe0a0fc2fb8a8310baab60d458f41a311e29839",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_13b",
+    "sha": "27bf221030939abe5d79ddd3d11b1dca5888ad9c30af2649be3470125e2d6de1",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_2_13",
+    "sha": "7e929cdd37b9d931834037c23c87319a7e8a1a5925f9083ef17e1622decd7baa",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_5_1",
+    "sha": "2d0a5f557db352f54aa878476adceef2ad1858ad790337763b06015136de9130",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_13_4_10",
+    "sha": "6bfa0fab67bd77acd1159f4fe8d0f4f1abc45901a595a1804187c2ab9f9ac499",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_4_4",
+    "sha": "776dda168e13793979a944923e16631162366a7ee29915ee925b635591392c32",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_5_4",
+    "sha": "7862004269c773d92ec0b112207eb97b33a7d2e14fa8a54e26719fd2d31e68dc",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_16",
+    "sha": "96389bc7df2d12599e1419b0cdd3de8627b49d92bc57752fe7987da05c3614ca",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_2",
+    "sha": "2f7a0c6b0cb8ff4b719979155ebc5e95dcb72877a1d4e25e7db58db05e9d0d01",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_7",
+    "sha": "15e8bc3bb459173f9faaca505ea308449f74380e2b4b5a35b22975ded6d3058c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+    "sha": "686671872f0f6cfac2d4e73ecaa9bdb640d475a55af8fcd42506260598f0eaaf",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+    "sha": "1a678beff6b1df69b8709ee1699287eb44a81b45f78b1489dd653cc76fbdab35",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+    "sha": "5819805ce3ab5e81f8d7e190b54e3cc9a1eb88967c339a94c63e0dc1f7d808c2",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+    "sha": "aa2aa6b8698a0d17f995b631748773f3de8be86a19265f47bd5f92c70f947482",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_3_17",
+    "sha": "4e61a313d7c1ddc364b3658db95892c31f3d72ee5f694755dc306e0bd27335cf",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_3_25",
+    "sha": "e29bd64aa2f5219f05c6b24f2c5f721b2570e0c1e0d21c992797c9447ce994a3",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_18_4",
+    "sha": "8cbd208783d0e0be66145b5636f9c7776659648d76ea9828f2e93ab6cfe1e536",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_2_21",
+    "sha": "b5634d994bffd0a642c1d5366aa7c8a98ada7c8c4b3f1af82a3a22782ca9af8d",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_5",
+    "sha": "83cc35aca76cb5b01d8b48638057a036c6973def86332c22427741584526e789",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_8",
+    "sha": "00343893ac061acc2500c52b57ab82897878a0c8e08c153db9e352ea155b42a9",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_5_13",
+    "sha": "0f0f775201beceb15dd6d2a15be587e21bb5bcd3bc15df9bb18e9aae475960bd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_23_4",
+    "sha": "623c6abe749449fec526f62b51e9118f58d70da7fe4a93fe82e2007750bd2773",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_24_2",
+    "sha": "3f897cc1afabafe5bdb5aef76121db93014aa12359345ded8b963579b75a8f2b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_26_11",
+    "sha": "8993261e201ccdd57fd2aecb54651d5388df283d269a2599265421ac56f8d553",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_33_8",
+    "sha": "6b3e7baf7f2f6e68b4a6864069141b62cf8cbe47ded1d570cc99907c381ecd9d",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_57",
+    "sha": "f7755154eb315c8135481bb2ca65ef964083580b16a0b361c71db6338bc9bba3",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_3_63b",
+    "sha": "05e8d2a071a9f1ad29dcccaffd2dace2e38d2296a5f236bac8702d67875eb9de",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_24",
+    "sha": "2d36f3df6c9455bb4acf6c1d5c3f8fc035c752e0c0213281882a4fa1eb869da7",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_19",
+    "sha": "01682c4b6b5c6b334df72ec4a6caeabb87bd6f2be343431cbabba9fd9ada6b5c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_15",
+    "sha": "f273d0a953e0f4b1bc39d0f6612d065b3daf23766d6cc56b09c4b6821e0a0bba",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_2",
+    "sha": "85c9acfecbe71e8ae7e4c2259e7f3cca8074865ea35ab9c20d6126360d2474e9",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_13a",
+    "sha": "a16e9314fb4fad382e7d89b28122e1c09870dffc9eb28f59e0d1387f3e5c9ee2",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_13c",
+    "sha": "61f350e7f799193679bedd544cc19d99517d8a43fc336002ba9b08d898f7053f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_26",
+    "sha": "2b095e7e54b3524f9feb3b2d1eae226f088d9036335daf51b3574deb2a6df89e",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_2_9",
+    "sha": "7ac37968f37cf633a5b630e94673dc8dff55d62d186bd904dedfd015fa3c1844",
+    "split": "valid"
+   }
+  ],
+  "true": [
+   {
+    "name": "proofnet_Artin_exercise_10_1_13",
+    "sha": "ef6cbf30ef882fff861e217ba7acb6a6a139cf10a98cef6a70a15043b5d53758",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_10_4_7a",
+    "sha": "ed7855d8e87e8c6825f97e83645b937933fe7a2130bc36537f1a8173b0f1afd1",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_10_6_7",
+    "sha": "e044f3c3d3eaa65260ae832ef5f35b8e7d9b9b17fb2c52caf0e0482a0690c772",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_11_13_3",
+    "sha": "da609ebfa067008cc8add17ef65062c23121d60f9646c81cd6cabd6d358392ea",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_11_2_13",
+    "sha": "b9919d7ddefe7bc1ab1099bf76cc79dd4220122a69cf139e5705268d6f7ce25c",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_11_4_6a",
+    "sha": "51f6b17b4190d02511fe97ac9a13e05e4ad08d870c3ec8343684ca37aa3da32d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_11_4_6c",
+    "sha": "955bf910a33cb528d85427a98721d661b101beff6a982f05957d6307e2b86913",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_13_6_10",
+    "sha": "33f638bb8b370848b6172a22a73136dfd3fe00f09ec981f98c6899cf9eb9306e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_2_3_2",
+    "sha": "71d2293994efc15c4a9567d5d880d1fc6f9b3ce50777b7756512c7c304158548",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_2_8_6",
+    "sha": "89b8b705be5ecabb6349b76d619ed81aa77f41c65a5f0be0dd8c8c00ca4154b4",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_3_2_7",
+    "sha": "513bf6168338befc191ca164f0297ffb9331b7c064787746a7d17fe73f3597c4",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_3_7_2",
+    "sha": "e38c0cb7ae09104fe43d729ee87ae6083c895cf786758777c64ec2c2c0391407",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_6_4_12",
+    "sha": "f65aa6713b99c7c848df6dbed141860b07f39bcc8e6284bf0de82bd025260584",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_6_4_2",
+    "sha": "ee2368e4dcfe262861c98839122da84664cfb9f9f4e369bc01a545a3e1703be4",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_1_2",
+    "sha": "af9368a10540d23bb2d7a65927d1439b83cc6336c93da7e90cd5ac2dc9094286",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_1_4",
+    "sha": "52524e15c10bf024d818951065ed83754f5a03a789247a4710290c53ce5430c8",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_1_7",
+    "sha": "908c9a58fa76d3f23ce157839f515a3a0a8b77ae4b14985de1435648c6804864",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_1_9",
+    "sha": "f9400c9797670e78727a0c0fd6322be02fc73fa34d06a3638099ce87c6d8fc4e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_3_8",
+    "sha": "46593bad7a239f0de551f01ae6944b72813335af641ca49e38032e108e3f9d7f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_5_1",
+    "sha": "b9730ec4855095c05d7fcb7f63b541e766b1514fa7a1b1b77dcad88f94d0ace3",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_5_13",
+    "sha": "c84db850859436d5eaf078ab650246130012d4be51803f920227de18882726c3",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_5_24",
+    "sha": "d6bf28528ffe08144e5d54698d6921c2429fbbdf8b1c9b957edf55df034a4051",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_13",
+    "sha": "77d3ae534bf98e85407c30de1cd01825801299608f6a2262ec226d5f5863aa61",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_6_3",
+    "sha": "763cfeb966361297359c6c34cceb9a73bb8ffd16e2e82f472a687de769812000",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_7_11",
+    "sha": "a8120bd0cec6ef4b5bfe4e77e97b71fbf70febd030ef06283c108ad5c666bd52",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_7_5",
+    "sha": "f88b812bbaba9975bf55cc2de7ce4b3d7bc9b001cbe9f0e046a6193b79f84580",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Axler_exercise_7_9",
+    "sha": "2dd2d1e3097722c171de348ace30fe14da572e149c91d856a2e6dfeb8f6f4ade",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_11_1_13",
+    "sha": "c2c45e2be266ed5c5ecc804f692c63322391af1d8db244c7e8c85f689a53aba8",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_15",
+    "sha": "fca296c1b0bcc9b55b6c33d19889fdd9e9462070678d177e64332d80e64a1f31",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_17",
+    "sha": "a53a0963e89b6be78ce4c0b0b64f05a0a6ee863093eb21e7bc35f607b0c43a3b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_20",
+    "sha": "354d13e824b1f6c901aeeb30e88f0b3bf5c4d403114c8da08120a47dab58822f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_22b",
+    "sha": "eed9fcaa5584d3e1e60e3235e17ae04117a7db4571e5f1137c32756a58c3781d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_29",
+    "sha": "4df252ecf49c0d95d9718b21cfea7b1f140f4a2ee79038035b9875a5a6fe06c9",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_2a",
+    "sha": "7f217e0085d7a26b2731165a982d12530f7933a9ba05d5550abc377de6ffea90",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_4",
+    "sha": "93dfb9f6ab0e6f8f4e32c9a4bdefca9546e6539e04214ebe1b4533194f473fb2",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_3_8",
+    "sha": "84a27080d8edcafe3a81100ac8b541d1113fb1d7828e9aa9977bb3f59ef48a7d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_6_11",
+    "sha": "b50687a91688dc0bc581ccf28af585bfc5054bf598d8841a5e3fee8ce3183e22",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_4_16a",
+    "sha": "a75708d3c0c4400d6a25a2b8fad4f5a2f0fc55dfedf9e62b44021dc615d9865f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_4_16c",
+    "sha": "7324ead0ac53b91caa5983966a3d4631abd94c4ee059615b63a26188d08eae95",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_1_22a",
+    "sha": "ed602f8a7b9bf316a72b7a15ecee7e361c4deb9f7be6466b7811a57b57e3f9de",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_2_16",
+    "sha": "dac6dc87851947c2f253565fde60acf24b898a428c2b64984b12ebff48b40f3b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_2_8",
+    "sha": "44d3296f568899f8d0ab3140c9d28869e317364890d352ce057e51cd260da021",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_3_3",
+    "sha": "a5ff8d85bd458afa99a77b49aa07db4e3fa2c0360d2496860f5e6ab9516bfc3e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_4_4",
+    "sha": "d4096cad682ca2ef83f3d7d5ce13ab33817d853ace31aff90adfd5d61b591190",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_4_5b",
+    "sha": "6e8691e9d2b5fa6e3b688991bba581b737108d736be59d1e90292219bbc00292",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_2_8",
+    "sha": "66d1ca7194860468849649032c3af9074117343e79e2acc63cef4f915ba9dd89",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_2_9a",
+    "sha": "191d32c84cc2f891ec3bfb26cdc40a5a09a8f30376017225995579510a4e96f9",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_4_2",
+    "sha": "6ed4297dc3590bbaab809d066567d114a08287f06451d37c93cd832bd034bd8a",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_4_6b",
+    "sha": "5f875053466c3ca1ff720dc0c41a4293be1afd5b51c2fa58eaea59e53b55319d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_4_8a",
+    "sha": "20514d1df6ffbb28bbebc4afe310a513571ece1e40563cad9c12f6064db76025",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_13",
+    "sha": "906c86600ca9792a0044c6aaa6fea250051d4ca2fbb9e5ff2e76e823150877c5",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_15",
+    "sha": "41e27a415785705f55a95a02bb3b20bd1283519c9ace682946865692b3c0dc63",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_17",
+    "sha": "69a9bc9a0446564b43ae3a09c73da6b91ccfe1ae70041111c1f20c784fdeaed0",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_19",
+    "sha": "53b9630a84c19b811db1dcd934d3e2100c2c017b3b39eedd1657e2313aada429",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_21",
+    "sha": "26090b31c719d6d1bb6bccad501598db1fd40938a8422f0fe3573385a8e9c6db",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_23",
+    "sha": "f53b0a80950eaeecad138b476cfc3c3a0aa13a9bd8594b708550b1ca4102c922",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_33",
+    "sha": "758c4745bb5ce43535bfbb11fcd699927dfcd57c18a0a7f5fa87a9fb956bd95f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_1_12",
+    "sha": "c4828619e0dcde58884b4baa933110fb634e50311abd9940957459163afaf320",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_1_2",
+    "sha": "b0fc770501e5550d54638a3c970f77d89a4f64aa9d701f5fb91f388656f52795",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_3_16",
+    "sha": "2ad7cd26f6223cc91ba43f3d5bd765cf0200e34c143845643e4fd75bd129c69d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_4_27",
+    "sha": "b9ff2f6a1aa1a6a69f4c68ab1fe6c49af4780e80c7fd097d40251a4710709a85",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_2_4",
+    "sha": "eeb94098bec2b70359e711d8c97431109618ee7c6250619466002e513772e320",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_3_5a",
+    "sha": "422bf0ba0f7d1ef6efed7b1fe8f325b7ff0edc520227f9fc842011d558915800",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_1_10",
+    "sha": "39f4b535595ca6954ac938c880662e2e31fc432c970d08399ef6281c1130c69b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_4_2a",
+    "sha": "2b715abdf1f1b9e4d4caf9a32b4d2387b45cf5b3512dda56ea95bca62e1fbb17",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_4_2c",
+    "sha": "c00f0e71f0a0204e925f1c8a3416f13488de3f0499651bbe28328de2e0e7b9b0",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_4_9",
+    "sha": "b1b22d9778523bfed4a17f9ec73dfd418f26ee227df0ffc7ddd5b1211caae5db",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_10_1",
+    "sha": "e55456b60c6d19aaf24c67535e6ad1d8447f3493827054f901b55a65eb7fd56b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_11_7",
+    "sha": "ff24d40a653a078353030844508b2d96de0c981513e1da17c88035be96b22c1d",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_1_18",
+    "sha": "908cb741f70141fd728f4beac28d9f697d53f884172d9cf6a65a182b258b03dd",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_1_26",
+    "sha": "537c6c2dc5047a624ae6f1b2a8634638392789b3e5f766402dea9cad1c0be305",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_2_3",
+    "sha": "88b647d1673ea8e8126cbfd549180ab0d4203c9ba3c88f6d1606e082b777c312",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_2_6c",
+    "sha": "db4ff5ec02e08934c96d7ef32b9caf766596078dc2aefe12c3036693683e8200",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_23",
+    "sha": "e6994d052bb7e9f36ba3de07dbaa244dbcbf46a022cd9db175899e0062b976a3",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_31",
+    "sha": "2a4a4b322d858602d22242b2fb24adb70dc4eba72053c62ee53bc57b17fc2fb8",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_43",
+    "sha": "64b482b3886c504c03cd08b204db0b12da271f52047bb38d9e1908fafaf6a7b0",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_8_15",
+    "sha": "8ffb8c9a8673cd1f7d355121272da8db735ec5cdbb64d72536eec2a8a24b1aa1",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_3_2_21",
+    "sha": "7f116e5ab3635778af3486b10863ba0588ab0f2a312a80db31ae47298261b556",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_1_34",
+    "sha": "8b83731e529c82383c51564e9b00aa7318fe464318487f5ca480b09017d6b47e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_2_6",
+    "sha": "68f33861fbb4277d13c349e92c5fd1a6ae6254accabe66658aabaa03511f7d2c",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_3_1",
+    "sha": "3017364c149700c0fac6dcd8c93672417f921120fb87c3296217291db230061b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_4_9",
+    "sha": "28b220353a085c36f66bfa4b38a0d1f00a4e33c6f017ca86f4b0ccdb04f5d59a",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_5_23",
+    "sha": "7884d0fa57711d622426ce008b48737d5479b8369c0ff17a3d5e55ac03d77891",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_6_2",
+    "sha": "bf9e0a1cd8742bde818b81c394848dc870088f3d284ec9407cd35997693e1320",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_5_1_8",
+    "sha": "85d195b2fa5c9e611c848e2652989513ec5a6433d08f0e964b6fb87312929be2",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_5_3_7",
+    "sha": "26f8d1742e600379f842fb42f94517e58144e750f2a020681a2924763fad6aca",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_5_4_3",
+    "sha": "54b1b3beb21176447bc21231d99e5e9a9552932031503b42578d064d0790ee2e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_5_6_14",
+    "sha": "f0576e914e229abf319613a0d31136f27318d7e99ff2bb0feb43ed743cff2769",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_12_12",
+    "sha": "853e258d18ffd4f10de0194d48bb29cb8ec98dd623e5d0440f20df10a63dc38a",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_2_27a",
+    "sha": "78e068823a30d10d9034860f1b728a5a9cda28fdd90de49301c35a376ba0dec7",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_2_4",
+    "sha": "ce7c1bbcd522c7395949f53ab0e1267604fc716b3a15309b8eb5f887d7e48d88",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_3_10",
+    "sha": "5765cc9d84b6790b911faee23ed9a8383b130a4f018b2365a6e07d9dd8a70b77",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_3_4",
+    "sha": "6ca533e0e6fcaa650ba385b49a691bf49d5aa5214e437873c9942fd848b9579b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_11",
+    "sha": "511cbadd8c9287a3ae0e2a8729e09bc089b24904b45fc06193853d83178f8d68",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_4_4",
+    "sha": "7adeacb2798a9f9ca034053e99e6ce1aca8fe6d66851b90b2caccb9f74e911cf",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_5_28",
+    "sha": "c0871664d13476e26067ec01d1ad9f43ed6b13cbf71a39ffac7aa18c70fc00ac",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_3b",
+    "sha": "14d2db1fbdfaf159ba6dbe72fe47d5c53d1429c751a2dc2910eb3aa1f86f7553",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_4a2",
+    "sha": "bd669faa6cfe2498d29f235b631e73086f0434f3dd77f689942996cbbc53f828",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_4b2",
+    "sha": "9268325cd74f4f1c5df4b71bf6aab31b5d4fafdc054cd6acd7839f8af5edc852",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_5b",
+    "sha": "3b19def5f09fd204f8344a7303f8c8f10bd87eaa2fdb3f3b78a257b66af0c4ec",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_8a",
+    "sha": "509e4feccd8c223488e08618668b12acdf67b94d9740304d9ef32d606339141b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_18_13",
+    "sha": "fd423e5ae64fb1e04fd4c5d3c42f4d3e3a4df3a0b747da8852ca15fb43bb21ed",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_18_8a",
+    "sha": "4ae77d917b23185c721657a9dce5b3983a0c204bb47297b87523c39ece1dcbfd",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_20_2",
+    "sha": "72aadb1794ee318b28bfdba1f56f63f9699f89776763056d1815195a63ef2bee",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_21_6b",
+    "sha": "a8a5b34d61908935ab82ee67652825c975fa979160001d0a88225c7af71bf744",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_22_2a",
+    "sha": "062cc6c463e1b182502370f911a06e45abecfa3be392f00e639d43e727ed1370",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_22_5",
+    "sha": "7ed102a3be46aaf99374c0033e903d91d192ce1528670ca8275e3d06926b7cc3",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_23_11",
+    "sha": "08193b58e7e27bf98cf81fda12fa4a131bad7f617763081ad19faa800d324dd9",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_23_3",
+    "sha": "03543ab7d0710e377b7991c8f0a1ea4ac81b9917ca4ad19a288ae2363dd29a30",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_23_6",
+    "sha": "739aba04f771e41001529e64987d00a3d56d434aeab8c0c9508c48708649117e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_24_3a",
+    "sha": "826bdafd72e06f6a14c557b80b39864fa5d087e9f2e4e419cfd9bc8ac16932a5",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_25_9",
+    "sha": "a53848c8187e0d1eda065fc23d8df44567a3eff8cf583f903ab81fff7b03579f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_26_12",
+    "sha": "b6e05d2d2907951e9a96d3de3e9be2ac0b629ad8430442680ba780051910b085",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_28_6",
+    "sha": "9936ae06a1cc136b3ee4c3e23b322ce5ff9d0a313dd74de609c9c18225969e90",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_30_10",
+    "sha": "5a75867741e17e4b5d05f8c64ba02564d7c9c53c54ef8c5022abe1b2e3712773",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_32_2a",
+    "sha": "807d7b765e5ac6017d0b78366f9615c7c9d52b56e6191f32a7696459e97e00c5",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_32_2c",
+    "sha": "38cef300575827e691c4a30235ee0131eb9fbd32c0d116ed1102fedcffb2761c",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_33_7",
+    "sha": "cfcfa94401c8b4b1b9e3f278726bd6b6cbbccf6635db2447538870dc16862a38",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_34_9",
+    "sha": "a7a153446923ddabbe403621c275fd3ca81f51b2beef23a42db9702b975f6fff",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_26",
+    "sha": "888ec294be34e60920e4e0d944388f66ec536efd383fe47e47ba692ce4ae2247",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_32a",
+    "sha": "c988a28f4c3d3af4cf443e7c32eb45274264944eb76a9e5d6e3e342aae1bd20b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_46",
+    "sha": "592de87cc24e3cb1b7a2440f35ce0790b48cb151b57a3d0b3c06f95dff1d8758",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_3_1",
+    "sha": "ff4c29326edf5701dea43fd438b5d5278cd39bd3f91a95073c74d2033a7283c7",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_3_63a",
+    "sha": "bd5d6f46c168c4ebf2fbfea16f63d7faa71f26533c554bc12a062bcd8c416141",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_4_15a",
+    "sha": "3f920456e65b55d08fa88d0783a8fa66ad4b252c6fc9209b7faeb77aa3f8b12f",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_1998_b6",
+    "sha": "5da29fd6223197ceede0db5ff5984986b7d7c13a38cabc23c29ac3d570c31e0b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_1999_b4",
+    "sha": "964e39aabf93dfcaee301331e6a9a59b2261e1edaefa2f14867f8c13f1380593",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2001_a5",
+    "sha": "ad5dc51df902d32f0e8e99923eccf5e9f69a0972b6fcca5697ddeba84a12e041",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2018_a5",
+    "sha": "c2eff0e3840c089e2cfd2f648e12df6fac385357e0d59fdb4e26d0b713d63f70",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2018_b4",
+    "sha": "ef7197382a94e131fb0d546d9ca62a297479e45134f8947cf3b23f0d2d3a1fc1",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_12",
+    "sha": "fe6f0731ad1cea901b962f83720f2a4a19d606b3590f230ba4b51714796e1ee1",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_14",
+    "sha": "696505f157bb247a18197da1e93207610fd3f25067f3f0d8dd2a517c5e27a6fc",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_17",
+    "sha": "318ec2d486ec468458686c02be293d4cf106e9b8076f98c0a6f59abb6e3ecf8e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_18b",
+    "sha": "ff6870b88772685f5ef222b224f6f7d33d4793490f0cb57b4b0e1126ee4bc82e",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_1b",
+    "sha": "fd4f5989074fcf103c4b1bb96e65ed16589889fc045c98e01875dab5ec45bb4b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_4",
+    "sha": "4266789e7efce0bc3f1912728447dc46b1c8376a7a23de7870812076663d2caf",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_19a",
+    "sha": "4d8598bb92f2ad3231f2322cc9ddeb294a0b7bd13466121d58afd899e6cf02d0",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_25",
+    "sha": "77fe430ad11e8925a10b6eaeb47bad21d82ec04e3e29ba1c8fa380b4e09aa3a4",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_27b",
+    "sha": "48995458fc6d4cce0a14ac36b0fb1a4792b6d561611c913ecff37190e8358b2a",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_21",
+    "sha": "80c84bf8923c9b4d3106abb822c7e30848080852a02901e8a85c512a02feabd9",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_2a",
+    "sha": "6246427092138283d3122452c6eeeedb1ca087de8a2d637326dd40c718005ddb",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_7",
+    "sha": "9d32bcf16c673808216f46db33f1f0bb0bbc369ad95def614683ef866a17c909",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_11a",
+    "sha": "700e583aa0dc8f87da888359941e619e7fd6ffeacb7f645c5fa96c7428254d93",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_1a",
+    "sha": "938ea577c4ded11544b007c9b4fe0d42e83a0306aadc453eab87c23668c5fc04",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_21a",
+    "sha": "72f980b801a23aa1b7a926ad96539de200b885543b82b2de3d0afd6adba64e71",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_3",
+    "sha": "333c1d59321f3e7fc32e51ae16c16a71d542855b59f6e507905d61da13dbc8fc",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_4b",
+    "sha": "f1deeec0f6ee17032fbd10e2eedc0ff41220c822e7d7df960196e0a6e5f1b7a3",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_5b",
+    "sha": "fbaaefa1a647c49c76a7a356ef91803cb4100268afcca23f70319966178f957b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_1",
+    "sha": "f278978b2fcfb230843f45f11e938a544015fb59cb49cc232c8e44efb27eaae7",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_17",
+    "sha": "9a0b4d4b6cfbef83f5b7f50840aad5302a1ababbc46cd635bed179d529a51f76",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_5",
+    "sha": "f3b2eeed7a042cc80f50f5142a86fbfb0648674e5fecf1879c6d64683f0e7b86",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_19a",
+    "sha": "900d5b118f3cfa85db11a0eaff42861268fe4a65e423b6373dade91325c4df74",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_19c",
+    "sha": "d053eb6cf0004892a04e9c8172b280e1f57474972fa984f4a2d9a7290b132def",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_2_2",
+    "sha": "883b58d51bcf8c679914ccfda4cf1b9ef41f6df2186c756a2c7126e3c30cf74b",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_3_14",
+    "sha": "3e44f760900b03a4d04a036f26cb6364b4ffab29ceb8a3f9fc61b40e69f8b654",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_3_4",
+    "sha": "70e7aa33d4f3ce2b344da83af2ef08b0e94afd2701ba067d31348d6ff7a4cbdb",
+    "split": "test"
+   },
+   {
+    "name": "proofnet_Artin_exercise_10_2_4",
+    "sha": "d23cfd2541db85e341e23a724e3674e35d89126c12ab9f889ef3dd1331bbdf35",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_10_4_6",
+    "sha": "dfa5f290583f7297798adde52834d7c7da97cf42c1eaef4003721d17fa8e67e0",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_10_7_10",
+    "sha": "d696535ec32d0f664100f3a26f8a46318f36502c15cf57481559911a890a4c1a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_11_4_1b",
+    "sha": "d84384d7be1cbccc00b5268f7467aca5eb056638b9dc1c957af4a99bee981401",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_11_4_6b",
+    "sha": "73b569d39fb62b21eafd8e04495805fd399512308bd7b062eb2724b64c3f5364",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_11_4_8",
+    "sha": "df2e9750c036c7570a661f049b2840592f7cd318c61423e18de0f5236c7acd78",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_2_11_3",
+    "sha": "757c76d364c6758e48998ac20ec27901e7bb2488d2a08ad5a45c50fafb428a6d",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_2_2_9",
+    "sha": "32672e1e9bba03309c9610c9a386d9ba5e2a46d8651ad0f248baf8909c27c776",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_2_4_19",
+    "sha": "a7b0170f2695c13a5cb95ed6ac5f8818cbacb0127fafedc5eecc7cd560a0269f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_3_5_6",
+    "sha": "c1884ecdc33ee82be2a06c3aab9f231917f1c773f107e3f6e5528fae1bfd05a8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_6_1_14",
+    "sha": "eeea20688fde7de9d125ff0008466ba4b11f235a95bfb0b5fdd9d0f0ac9d683e",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_6_4_3",
+    "sha": "cd4b0a7b1329c0b487449535d57229e88dd5cb2825b61ee68d0bdb2e5c3a48e7",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Artin_exercise_6_8_1",
+    "sha": "a80dd05dc10d0ddb6163633a3bbedbcaffd9bd397d7cd18033b70fb706decc7c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_1_3",
+    "sha": "575f92f3edacb227d1d81265e89734637e2afa6695b09cec7daaecc0380367f4",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_1_6",
+    "sha": "b4af16c581114d2e0ace76ab6c7bd1d56394a53959ff7f6d5fbd1e80bcfb3874",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_1_8",
+    "sha": "e78e73bd9612baa3ce818b780b887ec21d7e3e26266043953950841954f2a137",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_3_1",
+    "sha": "7701f347a2eb95d50587203cdbece7efd917091cab26a9ddf7d04f52c0bdd287",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_5_12",
+    "sha": "00a4fd4bc0ce49acfb74dcb15a4ee05c2e8cc485479b168457495fc98874f5cb",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_5_20",
+    "sha": "428d5737cb94795bfb6841bdbeed00aefa3f969c4d7e13fa968f244f5580659f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_7_10",
+    "sha": "7e47168e7ba4b57b2a5e824f48c75568423c5a8699c2f8c2edd7a5add91f9005",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_7_14",
+    "sha": "fac18a90a963934d96a8c4bcd04207488ac51e52711a94e1dcf73a683ae53299",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Axler_exercise_7_6",
+    "sha": "d254d5e29290696d00f4f769fb695f7d6fbeb7d59e5942a549f67f5bf0f17694",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_16",
+    "sha": "d89549a815e07ebc25de5a185957d3353a93c43519a725e08b5a526cf0574aef",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_18",
+    "sha": "c327b4deb19e753f9cb81435e7362f40b5444fbcbcb6025d22196793147d29fd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_22a",
+    "sha": "19874d4b12efe9e318f1324621b5e8ec1b52cd0acdb3c17daef9eea27cebd81c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_25",
+    "sha": "3bb6c97c94413bebbb01add63093d1e41d984b4a07aafe98a98e1b06c4984af2",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_3",
+    "sha": "4dd54d87ba0c9c0c15194f461327af6cc3f6f0725d1cfaf76eff7b8a5818c1c7",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_1_34",
+    "sha": "643f43ab4dbfbd74e38f7b5c8b6d09729d693bfdb74828cdbc45b9b6306013e1",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_1_6_17",
+    "sha": "bd2921bd10cb47528992cf66554a5676cdc4beac740e9b94067f3f032d50b202",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_1_5",
+    "sha": "29d264d94408dd167f90a7850bbc9982ab06eb8cf666e2ec78ed1c0ab807ebad",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_2_4_16b",
+    "sha": "421e2ccb99309a094fbf5ced0fcc1e48445d575fa761c6333f2f39f6bec7a3e9",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_1_22b",
+    "sha": "29e037a8f7cf929f3cc7b7cfdb3fa28b375507ea02b16a45d103e026777feb5b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_1_3a",
+    "sha": "964ac7c9041c1c79ac798dd56192d122f9cd95b4867af7c63efb566245a32be6",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_2_11",
+    "sha": "96eae7f44012514136ca9c95be422ea5690fe2d15775b504b68930cf9ec3c8a6",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_2_21a",
+    "sha": "d90ef449621b84763ef557e4c27bde0db8fe325057ddffef923e413531fee8f3",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_4_1",
+    "sha": "c32eb59b09eedfe31f876446035036ff04f38fa964a6e6d4cb5fa4ee2011e39d",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_4_11",
+    "sha": "2eec4a5a9c03bec642f389e767d730ac907b4c9309aaf5e318da9c1dd93d1507",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_3_4_5a",
+    "sha": "ac919f0ff4152119dd9c351b8ea65caef91aa98bd734a4d394e37637df368c72",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_2_14",
+    "sha": "d5d58eb2bcfd750cd04707e4ea178d718a3568a9bfc5c24bd83f4e783b086105",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_3_26",
+    "sha": "617d56ca90e1a99a08ed31f528ea84bf9a0fcc5a821b7dd83946bdb56acab29c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_4_6a",
+    "sha": "e7407503519437f0b8f897b8f74aa5c42857aa21d4baae74a3e26950c9dacbfe",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_4_7",
+    "sha": "780ac163ebd2a178c03b7df3e348e0407b6a76fa43c7067c637f29451d81cc2c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_14",
+    "sha": "ca74954e9bff337b8e4749bd37a41a6fee5ecd7ab997ddb6b88f5264fd43ebf6",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_16",
+    "sha": "1ead08f5ffdd3e08f74968d97bbfdbcfc3133f796fa67cd8b6e67fec673638ce",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_18",
+    "sha": "aea022ff168d2328fc6a6ea40031c9518f868482b9141360d76795f55662e271",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_1a",
+    "sha": "4ef877af595b2ee40ce43e04519ff56ea0288e1e5d8edf5eea0a80aa6a6ac809",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_20",
+    "sha": "dbfd033f4af97119b22edd8db33da60492dad76778da6f19ae3252288bc3fc88",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_22",
+    "sha": "57c2772733ff3b7ce5f4800267af777907c923028ee4a2514be3c832e7ec5a99",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_4_5_28",
+    "sha": "e31e4184297537052fb10e7fa6b55cdb0568d69b9f48bb2ec400cf6f556fb394",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_5_4_2",
+    "sha": "82e1e942644f8359b9024f7042412487abf236d36c1e258d4da2dccbbb7f719c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_1_11",
+    "sha": "6b0fc00b4b67d62225da40fbbcb9a883d605c3a1796cf2527f2327994079158f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_1_15",
+    "sha": "58ba86a54468810a20215373ebc7862943edff3c7fb4c7290331ffd22c0c80e2",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_2_12",
+    "sha": "299a2cd1508e2b522511f0e2b1d55b3db151cfd8efb33f98a525170a546776c0",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_7_3_37",
+    "sha": "361f27e61948b8ad530a638e336556460800e312a788c65da444d4322f178814",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_1_12",
+    "sha": "9a502f4421342e9733b656a8d3615b230715602b4fac74c17d1e7af58c85a327",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_8_3_4",
+    "sha": "43b8e8450809b42ff902006a9b4a532e390ac6add246a52056b51306b9bcc422",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_1_6",
+    "sha": "d8af56a45a7df45b7fcd8bc586338e1b6a07fdb6bbd0ba87b65839a9ac9f2413",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_3_2",
+    "sha": "6fd704958d019f499b64500c11cac2fd3e57567d6686830dea5c5bae3613336b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_4_11",
+    "sha": "f711652cc86c10832e311acb6f31d9e6c286fede50e0269c97cfe33d419d0ca2",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_4_2b",
+    "sha": "da22b9c5ecb63284e6721cf74781bda245afa8e0a8385d877c1bbb8a7b79ad0e",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Dummit_Foote_exercise_9_4_2d",
+    "sha": "65092f319cff9d9732e556aec3d744bcbda54aed28fcafa458e81358c794a1dd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_11_22",
+    "sha": "bee335f23e274621c4c817de7f593f9966d9cfcd8b2f7d932b44ff2ea32f8baf",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_11_6",
+    "sha": "000c240cdebd6ef4256f1ec254e797eb37b3e03ceabe31fc4398401a2f9a0693",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_1_21",
+    "sha": "23fb854c4068c199228f148db5e5d276be5d49fdbbb2221452d34e125eec43fa",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_1_27",
+    "sha": "bac90a4926c3743d2d9f31d2e1f64c1e8924a11870c497e3d46bdc773e72a172",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_2_5",
+    "sha": "7ac524c0fbb6d7d3355280bfcdf86c97eb74c2f3d2d13a7e9dca075ce3fe7900",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_4_36",
+    "sha": "92268028da083f3004a2b16dc1baae94694707e0a6acf76845881e4c2c72fe77",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_30",
+    "sha": "16f2c6a312ad4ff0c3e67c6065c438a7479a3fff82baa04df0d5e8b493172729",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_37",
+    "sha": "4246bb192244f52cff40b0fa21740b8d3f46d1a9ef50efbc665425ee44bc7eb8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_5_44",
+    "sha": "f28a44be17b1028600a7061e6c82c557424d30f3aa7261fecbee5ac756f4b9f8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_6_15",
+    "sha": "d95d05c218890aded1d450b1d7e9d411757a741be6bf4a3c8e441ae03b5add3a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_8_12",
+    "sha": "f5ca4435efe8daced14fc2323a074f07b27c42233075a0edf9f3f275e6e7695a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_2_9_2",
+    "sha": "4c88db373d21a89a9b4c4e77e3ee30d478ed3305f7dbd693e96f2afc3091e9f3",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_1_19",
+    "sha": "3422295608d0a7d4e754dd02530c40eca7f8fdfec28b88b09b04f85e4e1581be",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_2_5",
+    "sha": "6a4b33fde3fb2bc96e463b285bece84b4c691420803e4e40c8cce9d0e5bcd2f3",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_2_9",
+    "sha": "50b8a18dbcfb5019fd3a469095e1ec2e0e8894991afc782ef5713fad3a3af5a8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_5_16",
+    "sha": "8eaa86c39ee7f27b72caaa473eecac63597e7bd52194178f7eff83c3ae4d60ee",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_5_25",
+    "sha": "68ad40114dedccd13d6ae4a5086ac09811da9ce5f88a827262ebc14773088c07",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_4_6_3",
+    "sha": "2128bf9e079675292c5e67758897fd6ae71cbb8bce74aac5ae22a557c662f73a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_5_2_20",
+    "sha": "6c6a04d6dae2b824f1932b532af265d70a9bfc5ff216f5897c7969ebaf70381b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_5_3_10",
+    "sha": "16a30772beaecf2cd7755b1c4e3bbc926fb7023fa770f3afff1702d9094f1fce",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Herstein_exercise_5_5_2",
+    "sha": "b1b854cbdf26212cbcd0355a04d916619ef5fadd3cf74f0613039b8009c42e7a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_1_27",
+    "sha": "790be30febc5bcf9f96bf8547c4f77f18f273dae95fe4ef28abd8f5cd4a6cc2f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_1_31",
+    "sha": "cb49af579f0a8e4a9a80834f814c8ae2e2581fd5d1d94b119f855f83f57fd556",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_3_1",
+    "sha": "a5d60276a40d8e47a02b12bf0bd74c4aacee4da3205b1734579983d9ada15c3f",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_3_14",
+    "sha": "3078a32ebc41c5921ec1fbbade11fc22b1ae980bc43aadbc589ccbb822ff2afe",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_3_5",
+    "sha": "733fd13dc940d3fb00a684a88db3a759e51ef8927ef841dd8dc8bfb87a0a4228",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_5_37",
+    "sha": "3f2b9a587fc25cf6e1944da04050c4cbeb02d366589644293bf7687e446d6e67",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_1",
+    "sha": "5e4ee8a600c3a4a1a8ca66330d79a07ff3b221a52e77bd48dedcfe6078210422",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_4a1",
+    "sha": "d355671b1e1e2d8c914b24712d089c184be5088e484591c9e42f9ed13f86c6b3",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_4b1",
+    "sha": "ed6f442f2b122877d2820bb6615030f384136f2f4b3eae2c3b4bad0a02ab4962",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_5a",
+    "sha": "c67ca97b6a0b933b8cdff99b544069d0bee6bdb918583fb84159f0f5621b11cd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_6",
+    "sha": "3a83e9a048d8e56ca84bb71a29c8a9bd471f28c62179a682c9b6df074db2d479",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_8b",
+    "sha": "1b17d4fde6c8e6647c69a63b727754994ba1abb88be4f73bf2367564f492b641",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_16_4",
+    "sha": "7a8671c38ce4ad9130a7f6bfd842ec12b8add3839bba3672d37cfc17ce431d8b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_17_4",
+    "sha": "0f600d82fc3d43a38f11b5bd538238e5e8dc4bf7d979881f0c5702124b9c8f0a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_18_8b",
+    "sha": "979280a460646705ff54ff70ab0d51c84642362bb893dda1d639f4cd508fce39",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_19_6a",
+    "sha": "9f0754aa0e8fe07723926dec7d7873f1d06e47168ba8f43221c2bb58229588a6",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_21_6a",
+    "sha": "e6334937b1dc2f037c1140d2c026196d3a96b1c7b040d6a8619fee28a9b9bfd4",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_21_8",
+    "sha": "e146df6c328508174886e80e288ecd80cb361338ff1a8b106b94c4447a65a7d8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_22_2b",
+    "sha": "09f749c41f62e86f4f84f3df489b121f87d467220526450d3d38cd3b5092e850",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_23_2",
+    "sha": "9659db74ab5fcb978d17a23544eacbdfd495438f17e40559a99472771ec82a83",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_23_9",
+    "sha": "ea842afe40e5f58977bb96265007ceca5dbcf6576139bb0cacee8af838f19141",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_25_4",
+    "sha": "de840c8073d5c78017fa92ba3e82744be6d319e0f344cfca6c3642c7a5fbdbb6",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_27_4",
+    "sha": "e5650529e9ec1899a517465d24980b4d6a3d3c86008066b4d1b72db02cc51b78",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_28_5",
+    "sha": "f21aee010e60f5631d09582d0073556c1e606d39d32f1ae608cf62d46af365fd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_29_1",
+    "sha": "b1fbb13d4307519f5912f6cd4b007c387d25c8eec358baa4f3a785cd5fbdeeff",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_29_10",
+    "sha": "00b4b5bc5a2d7d85ea362ca3d2c34fe859f71389cc150a1a2477ad22190c0495",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_30_13",
+    "sha": "257ac22b5ed1cca80734322206a03970a138c362c416a2dcf3ce8a9fbfb68d52",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_31_2",
+    "sha": "2852d879b016fb1e4713ebefc34501a79e9f0de208aafdecc123ef03357e1e95",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_32_1",
+    "sha": "d02cbb5654dc4dc1d4686dce438346a5b3a47897d5ee4ab4f2c4ab4a56b14051",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_32_2b",
+    "sha": "a3d3a43a04ae4992c0cb1bdee0e1e6718e2b81d824363e250ca92732f06826b9",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_32_3",
+    "sha": "e8a5ea7389e183002fe287f20cf8c1a1e710d4016607b8658e6bcb72083e4a09",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_38_6",
+    "sha": "87d299804729f9291823b4d1ed1073fac51a469247941d984922c54f2f45ff2d",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_126",
+    "sha": "bf5534e9704bf56d30e8190bb9958fc584a54c115f88776131adba3366362974",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_12a",
+    "sha": "755969bebf7c42d7d97f575ea411a2a916486cec34d6db779badc74171851117",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_29",
+    "sha": "bd186947640b99f49ca3343cafb36f107702d7983a68f28e85a0f2d49591dfe2",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_2_41",
+    "sha": "d645a98ca56011d84c1bdabfe5581e51f3023d0184b4b9b5d9b5198b534258a8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Pugh_exercise_3_4",
+    "sha": "970bd8b02ece94c12791d0be4aae74ef0636816549a1994e0cce886fce33032d",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_1998_a3",
+    "sha": "a8da5c017ffab2006cd6dc3c606f39d0551e83011cb504f19e05d5d0d81309e8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2000_a2",
+    "sha": "f806ffdfb84141617500ea8a77e97629ca9a3478e917f578dab06c90fb53cd3c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2010_a4",
+    "sha": "1d56492b4983e52888c3344ade75d05351676cb4a9309fb1e3be61d6c2f92ccc",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2017_b3",
+    "sha": "17a4db5a6d6df000727b18836518644ec0a85a03f4f817d24fbf1d9f8da5543c",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2018_b2",
+    "sha": "fcd22b21325fa6735ddd0a16bfcaddb94eedf5f6174b4471a26d6ad305ec8863",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Putnam_exercise_2020_b5",
+    "sha": "5edc61a4e61d8a8505f6fc03086f2379d83cc6fc1c7fcc325c60365d587ce496",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_11a",
+    "sha": "d21b1c066a93da896a691d507abcf6b6fe850b8ef47b248613e3b381ecd23774",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_13",
+    "sha": "7ff8a4899a2b92b3e739ab079551478f634dbe85df16751f7f4b7d2298384ecd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_16a",
+    "sha": "48e1d36ddbf6a1cabda7f6056c60fec8168ca600e6f551d56c2831c660bffedd",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_18a",
+    "sha": "8a8d81a2097bc74cc9ec0047c0ec3de52808cefa5acb5218f8412e3e407461a5",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_19",
+    "sha": "6a591438c51e2a585b9b274dc0db471571631890c285a2672423b76098cdab26",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_1a",
+    "sha": "ab23bce953075567d787884eb02c99fc8f08495c12b578e845a16cf2f70b0316",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_2",
+    "sha": "2c4b5204784f243dd725467adc4e87a98e9f07ee5c8de311059f3e183738d88a",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_1_5",
+    "sha": "3d08670b2f8e96f79b5586c9f4f4e0d38e05e716cc57b04b7fa351c3e9f5e6d7",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_27a",
+    "sha": "8c49dd2bb50fed4d1a5eddc652af6fce37b77a1b20e77d3b8b20821b17e50cb1",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_2_28",
+    "sha": "273915b804612aad1c436e2b82045db38a69d0cf72a47d32281c5146a5da1bcb",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_1a",
+    "sha": "194862153ad6ab5d675afbfef1b43816de3174ce768a1e6de16fe3ce444f7523",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_20",
+    "sha": "0e99f966a82b82407b3059645cd8d07ae13dac5609db7f9034265763cbe7ac36",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_22",
+    "sha": "96c63497c865b92392c589da0da263b1e4dd8e050e229f3b86a24c83459b5f50",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_3",
+    "sha": "d4fae3ea501d4e7cb9e9a0b66e225e4f45478ceaf99727a9f32c794ccc3914d6",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_6a",
+    "sha": "78039fc932f2dc1ebe90e003d5010f202a7458f4ef5a632014c7fad64bea98ad",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_3_8",
+    "sha": "27af13f2dffaab8bdbee34227ee5233d1495c49efdfbac741f228de7abc97514",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_12",
+    "sha": "99524a4381020228d2d51c07a6a915e7ba8658ecb1aab5ef481adb87e5af53f5",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_24",
+    "sha": "a7feba272b74d31c7d6a85a19f026bffa0d44fcdbceaf93fe276750f62bc04a8",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_2a",
+    "sha": "4ae5ea9856334d4076564c382715bd818018138f9f48a6f2075167861d753597",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_4a",
+    "sha": "4f1a048650da812062516c024a4425d6f07a1212d326e674cb0931b22840dbb0",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_5a",
+    "sha": "3597434576da64a6d9b1494004a0f8b01fd791df1a1d600498e469e62e2c1877",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_6",
+    "sha": "ee88d3fff0dad65cf1b90dac732ecf4df716ad4b6a55645f59aa5ad17ac77835",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_8b",
+    "sha": "67bf9e5d725135dbe80e709dba927fc073a17f3a8b8f18866587e4115f57a4d5",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_4",
+    "sha": "010c9b11e2740bb53755e860cfa5c89e668151da30bebfae871b18dfd7809253",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_6",
+    "sha": "ed694d92eeab0e1f5b1a98c3f4e60c184f49f24791fd42f505eba9a0631ae8e1",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_1_19b",
+    "sha": "90633f6efdb6ccec1beedabf0989edfe72ae97399e7ca25d448da47f1b3965eb",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_3_22",
+    "sha": "6b9dc63f6b8d161ad9ecca01f672fcc30aebd20709ea43bb44539881759f925b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_3_3",
+    "sha": "33b4c1d5fc6ae7199d2987d165b74afcb968178a2e00f7debc82adc1e186ba4b",
+    "split": "valid"
+   },
+   {
+    "name": "proofnet_Shakarchi_exercise_3_9",
+    "sha": "461d09e18903894187f06931eea4a5cd95d68288e2f2249231f1e70d99958f16",
+    "split": "valid"
+   }
+  ]
+ }
+}

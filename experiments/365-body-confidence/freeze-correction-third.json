@@ -1,0 +1,15 @@
+{
+  "module": "af4acc747d466329f2a6f2a03e4d9c8e3b4f5cb302615aadb5fc4e6cf9e31601",
+  "plan": "c622ce4f96bcbe0f0d21626b4bd46ce3416e38bf9a4aea68671f006ce1354124",
+  "banks": [
+    "proofnet-test"
+  ],
+  "inputs": {
+    "proofnet-test": {
+      "run_files": 313,
+      "run_digest": "e59f2396e2cada507e75b15494435f11fad94b9eb87a488d189516d7d66fa9e4",
+      "feature_files": 2496,
+      "feature_digest": "6fcd95144a1b9ad9f1a54a870fce1f9dfb8ef8647da39241d8c1914757d4bf81"
+    }
+  }
+}

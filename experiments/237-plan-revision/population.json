@@ -1,0 +1,4550 @@
+{
+ "analysis": "237-plan-revision",
+ "design": "free-plan diagnostic control on 213b's population",
+ "created": "2026-11-24T14:15:15+0800",
+ "population": [
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2001_p3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2001_p3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2001_p3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2001_p3",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2020_p6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2020_p6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2020_p6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2020_p6",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeI_2000_p7",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeI_2000_p7",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeI_2000_p7",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1984_p5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1984_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1984_p5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1984_p5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1987_p8",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1987_p8",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1987_p8",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1987_p8",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1988_p3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1988_p3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1988_p3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1988_p3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1990_p2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1990_p2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1990_p2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1991_p6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1991_p6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1991_p6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1991_p6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1994_p4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1994_p4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1994_p4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1994_p4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1996_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1996_p5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1996_p5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1997_p11",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1997_p11",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1997_p11",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aime_1997_p11",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_amgm_prod1toneq1_sum1tongeqn",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_amgm_prod1toneq1_sum1tongeqn",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_amgm_prod1toneq1_sum1tongeqn",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_amgm_prod1toneq1_sum1tongeqn",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12_2000_p15",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12_2000_p15",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12_2000_p15",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12_2000_p15",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p12",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p12",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p12",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p21",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p21",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p21",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2002_p21",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2008_p15",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2008_p15",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2008_p4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2008_p4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p15",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p15",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p15",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p15",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p25",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p25",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p25",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2009_p25",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2010_p22",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2010_p22",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2010_p22",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2010_p22",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2017_p7",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2017_p7",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p21",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p21",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p21",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p21",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p9",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p9",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p9",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2019_p9",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2020_p13",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2020_p13",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2020_p13",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2020_p13",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2002_p11",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2002_p11",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2002_p11",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2002_p11",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2020_p5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2020_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2021_p21",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2021_p21",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2021_p21",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2021_p21",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1962_p4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1962_p4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1962_p4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1962_p4",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1964_p1_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1964_p1_1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1964_p1_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1964_p1_1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1965_p1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1965_p1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1965_p1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1965_p1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1966_p5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1967_p3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1967_p3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1967_p3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1967_p3",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1973_p3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1973_p3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1973_p3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1973_p3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1974_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1974_p5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1977_p5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1977_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1977_p5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1977_p5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1978_p5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1978_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1978_p5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1978_p5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1979_p1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1979_p1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1979_p1",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1979_p1",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1984_p2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1984_p2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p4",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1987_p6",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1988_p6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1988_p6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1988_p6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1988_p6",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1990_p3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1990_p3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1990_p3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1990_p3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1993_p5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1993_p5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1993_p5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1993_p5",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_2006_p3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_2006_p3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_2006_p3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "induction_sum_odd",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "induction_sum_odd",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "induction_sum_odd",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "induction_sum_odd",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_11",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_11",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_149",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_149",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_247",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_247",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_247",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_247",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_282",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_282",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_282",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_282",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_31",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_31",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_31",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_31",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_323",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_323",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_323",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_482",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_482",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_126",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_126",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_126",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_126",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_221",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_221",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_221",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_221",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_303",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_303",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_303",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_303",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_405",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_405",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_405",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_405",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_42",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_42",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_42",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_43",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_43",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_43",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_43",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_530",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_530",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_530",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_530",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_640",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_640",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_709",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_709",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_709",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_709",
+   "sample": 6
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_780",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_780",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_780",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_sumkmulnckeqnmul2pownm1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_sumkmulnckeqnmul2pownm1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_sumkmulnckeqnmul2pownm1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_sumkmulnckeqnmul2pownm1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_xsqpysqintdenomeq",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_xsqpysqintdenomeq",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_xsqpysqintdenomeq",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "numbertheory_xsqpysqintdenomeq",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_2_4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_2_4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_2_4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_2_4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_4_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_4_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_4_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_4_6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_7_10",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_7_10",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_7_10",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_10_7_10",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_1b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_1b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_1b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_1b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_6b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_6b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_6b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_6b",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_8",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_8",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_8",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_11_4_8",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_11_3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_11_3",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_2_9",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_2_9",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_2_9",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_2_9",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_4_19",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_4_19",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_4_19",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_4_19",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_3_5_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_3_5_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_3_5_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_3_5_6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_1_14",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_1_14",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_1_14",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_1_14",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_4_3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_4_3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_4_3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_4_3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_8_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_8_1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_8_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_6_8_1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_8",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_8",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_3_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_3_1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_3_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_3_1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_12",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_12",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_12",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_12",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_20",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_20",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_20",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_5_20",
+   "sample": 6
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_10",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_10",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_10",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_10",
+   "sample": 6
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_14",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_14",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_14",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_14",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_6",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_7_6",
+   "sample": 6
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_16",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_16",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_18",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_18",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_18",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_18",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_22a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_22a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_22a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_22a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_25",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_25",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_25",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_34",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_34",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_34",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_34",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_6_17",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_6_17",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_6_17",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_1_5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_1_5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_1_5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_1_5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_4_16b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_4_16b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_4_16b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_2_4_16b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_1_22b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_1_22b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_1_22b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_1_22b",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_1_3a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_1_3a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_11",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_11",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_11",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_11",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_21a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_21a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_21a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_2_21a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_11",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_11",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_11",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_11",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_5a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_5a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_3_4_5a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_2_14",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_2_14",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_2_14",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_2_14",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_3_26",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_3_26",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_3_26",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_3_26",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_6a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_6a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_6a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_6a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_7",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_7",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_7",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_4_7",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_14",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_14",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_14",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_14",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_16",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_16",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_16",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_16",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_18",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_18",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_18",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_18",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_1a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_1a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_1a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_1a",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_20",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_20",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_20",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_20",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_22",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_22",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_22",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_22",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_28",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_28",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_28",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_4_5_28",
+   "sample": 6
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_5_4_2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_5_4_2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_5_4_2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_5_4_2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_1_15",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_1_15",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_1_15",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_1_15",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_2_12",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_2_12",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_2_12",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_2_12",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_3_37",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_3_37",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_3_37",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_7_3_37",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_1_12",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_1_12",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_1_12",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_1_12",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_3_4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_3_4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_3_4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_3_4",
+   "sample": 6
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_1_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_1_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_1_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_1_6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_3_2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_3_2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_3_2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_3_2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_11",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_11",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_11",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_11",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2d",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2d",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2d",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_4_2d",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_22",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_22",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_22",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_22",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_1_21",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_1_21",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_1_21",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_1_21",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_2_5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_2_5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_2_5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_2_5",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_4_36",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_4_36",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_4_36",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_4_36",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_30",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_30",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_30",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_30",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_37",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_37",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_37",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_37",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_44",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_44",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_44",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_5_44",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_6_15",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_6_15",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_6_15",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_6_15",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_8_12",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_8_12",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_8_12",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_8_12",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_9_2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_9_2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_9_2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_9_2",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_1_19",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_1_19",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_1_19",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_1_19",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_5",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_9",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_9",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_9",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_9",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_16",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_16",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_16",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_16",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_25",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_25",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_25",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_5_25",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_6_3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_6_3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_6_3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_6_3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_2_20",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_2_20",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_2_20",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_2_20",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_3_10",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_3_10",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_3_10",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_3_10",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_5_2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_5_2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_5_2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_5_5_2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_1_31",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_1_31",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_1_31",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_1_31",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_14",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_14",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_14",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_3_14",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_5_37",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_5_37",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_5_37",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_5_37",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_4a1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_4a1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_4a1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_4b1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_4b1",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_4b1",
+   "sample": 6
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_5a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_5a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_5a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_5a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_8b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_8b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_8b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_13_8b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_16_4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_16_4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_19_6a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_19_6a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_19_6a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_19_6a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_6a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_6a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_6a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_6a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_8",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_8",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_8",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_21_8",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_22_2b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_22_2b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_22_2b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_22_2b",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_9",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_9",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_9",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_9",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_25_4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_25_4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_25_4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_25_4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_27_4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_27_4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_27_4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_27_4",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_28_5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_28_5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_28_5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_28_5",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_1",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_1",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_10",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_10",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_10",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_29_10",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_30_13",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_30_13",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_30_13",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_30_13",
+   "sample": 7
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_31_2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_31_2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_31_2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_31_2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_1",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_1",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_1",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_1",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_2b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_2b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_2b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_2b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_32_3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_38_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_38_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_38_6",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_38_6",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_126",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_126",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_126",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_126",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_12a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_12a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_12a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_12a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_29",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_29",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_29",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_29",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_3_4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_3_4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_3_4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_3_4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_1998_a3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_1998_a3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_1998_a3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_1998_a3",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2000_a2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2000_a2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2000_a2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2000_a2",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2010_a4",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2010_a4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2010_a4",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2017_b3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2017_b3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2017_b3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2017_b3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2018_b2",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2018_b2",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2018_b2",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2018_b2",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2020_b5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2020_b5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2020_b5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Putnam_exercise_2020_b5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_11a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_11a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_13",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_13",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_13",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_13",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_16a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_16a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_16a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_16a",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_18a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_18a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_18a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_18a",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_19",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_19",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_19",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_5",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_5",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_5",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_1_5",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_27a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_27a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_27a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_27a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_28",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_28",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_28",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_2_28",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_20",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_20",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_20",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_20",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_22",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_22",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_22",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_22",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_3",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_3",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_6a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_6a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_6a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_6a",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_8",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_8",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_8",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_8",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_24",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_24",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_24",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_24",
+   "sample": 5
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_2a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_2a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_2a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_2a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_4a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_4a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_4a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_4a",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_5a",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_5a",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_5a",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_5a",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_6",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_8b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_8b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_8b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_4_8b",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_4",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_4",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_4",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_4",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_6",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_6",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_6",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_5_6",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_1_19b",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_1_19b",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_1_19b",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_1_19b",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_22",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_22",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_22",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_3",
+   "sample": 0
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_3",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_3",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_3",
+   "sample": 4
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_9",
+   "sample": 1
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_9",
+   "sample": 2
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_9",
+   "sample": 3
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Shakarchi_exercise_3_9",
+   "sample": 4
+  }
+ ],
+ "counts": {
+  "goedel-minif2f": {
+   "pooled_attempts": 282,
+   "pooled_theorems": 101,
+   "nonempty_attempts": 278,
+   "population_attempts": 246,
+   "population_theorems": 69,
+   "pool_size": {
+    "4": 49,
+    "3": 10,
+    "2": 10
+   }
+  },
+  "goedel-proofnet": {
+   "pooled_attempts": 551,
+   "pooled_theorems": 147,
+   "nonempty_attempts": 548,
+   "population_attempts": 542,
+   "population_theorems": 141,
+   "pool_size": {
+    "4": 125,
+    "2": 6,
+    "3": 10
+   }
+  },
+  "total": {
+   "pooled_attempts": 833,
+   "pooled_theorems": 248,
+   "population_attempts": 788,
+   "population_theorems": 210,
+   "blocks": 1576,
+   "excluded_attempts": 45,
+   "excluded_theorems": 38
+  }
+ },
+ "exclusions": {
+  "attempts": [
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_sumasqdivbsqgeqsumbdiva",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12_2001_p2",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p24",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p25",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2010_p11",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2011_p18",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p7",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p8",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2016_p2",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 0,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 2,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 3,
+    "reason": "empty_capture",
+    "kind": "silence"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2002_p3",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2004_p3",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "imo_1961_p1",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "imo_2006_p3",
+    "sample": 0,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "induction_seq_mul2pnp1",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_13",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_224",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_422",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_451",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_69",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_73",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_13",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_156",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_198",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_252",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_326",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_37",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_403",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_412",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_668",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "numbertheory_prmdvsneqnsqmodpeq0",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Dummit_Foote_exercise_7_1_11",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Ireland_Rosen_exercise_3_5",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Munkres_exercise_18_8b",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Pugh_exercise_2_41",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Putnam_exercise_2010_a4",
+    "sample": 3,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_19",
+    "sample": 1,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_1a",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_2",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Shakarchi_exercise_3_22",
+    "sample": 3,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   }
+  ],
+  "theorems": [
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_sumasqdivbsqgeqsumbdiva",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12_2001_p2",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p24",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p25",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2010_p11",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2011_p18",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p7",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p8",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2016_p2",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 4
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2002_p3",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2004_p3",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "imo_1961_p1",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "induction_seq_mul2pnp1",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_13",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_224",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_422",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_451",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_69",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_73",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_13",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_156",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_198",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_252",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_326",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_37",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_403",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_412",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_668",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "numbertheory_prmdvsneqnsqmodpeq0",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Dummit_Foote_exercise_7_1_11",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Ireland_Rosen_exercise_3_5",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Munkres_exercise_18_8b",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Pugh_exercise_2_41",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_1a",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_2",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   }
+  ]
+ },
+ "digest": "7436f99bafcac2190b47f735bbfb3501c0d487ca876c0f4cfb96d46c1ca55211",
+ "matching": {
+  "goedel-minif2f": {
+   "sha256": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+   "expected": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+   "rows": 246,
+   "source_mismatches": 0,
+   "text_mismatches": 0,
+   "first_text_mismatch": []
+  },
+  "goedel-proofnet": {
+   "sha256": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a",
+   "expected": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a",
+   "rows": 542,
+   "source_mismatches": 0,
+   "text_mismatches": 0,
+   "first_text_mismatch": []
+  }
+ }
+}

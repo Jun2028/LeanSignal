@@ -1,0 +1,155 @@
+{
+ "banks": {
+  "false": {
+   "path": "data/197-misformalisation/bank-20261124b/bank.json",
+   "sha256": "d1b96aefc635c6e638ea2899fb2f3c0c70675c1a5885f3051cbe3d9881cc0347",
+   "theorems": 61
+  },
+  "test": {
+   "path": "data/145-proofnet-test/bank.json",
+   "sha256": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+   "theorems": 661
+  },
+  "valid": {
+   "path": "data/038-proofnet-valid-20261114/bank.json",
+   "sha256": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+   "theorems": 661
+  }
+ },
+ "commands": {
+  "analyse": "python3 -m leansignal.analysis.prompt_truth analyse --labels experiments/197-misformalisation/labels.json --bank-run data/197-misformalisation/bank-20261124b --valid-run data/038-proofnet-valid-20261114 --test-run data/145-proofnet-test --features-valid data/038-features-20261114/bank/valid --features-test data/145-features/bank/test --states-false data/197-misformalisation/prompt-states --out experiments/197-prompt-state/analysis.json",
+  "extract": "python3 experiments/197-prompt-state/extract_false.py --run data/197-misformalisation/bank-20261124b --out data/197-misformalisation/prompt-states --model models/Goedel-LM__Goedel-Prover-V2-8B --render-model models/Goedel-LM__Goedel-Prover-V2-8B",
+  "self_test": "python3 -m leansignal.analysis.prompt_truth self-test"
+ },
+ "compute": {
+  "analysis_gpu_seconds": 0,
+  "api_calls": 0,
+  "extraction": {
+   "api_calls": 0,
+   "cpu_seconds": 2082.973380042,
+   "gpu_seconds": 0,
+   "host": "login-1",
+   "lean_processes": 0,
+   "peak_rss_mb": 14295.50390625,
+   "threads": 16,
+   "tokens_generated": 0,
+   "wall_seconds": 3693.4398820600472
+  },
+  "lean_processes": 0,
+  "model_forward_pass": "prompt-only, no generated tokens"
+ },
+ "created": "2026-11-24T16:16:43+0800",
+ "extraction": {
+  "compute": {
+   "api_calls": 0,
+   "cpu_seconds": 2082.973380042,
+   "gpu_seconds": 0,
+   "host": "login-1",
+   "lean_processes": 0,
+   "peak_rss_mb": 14295.50390625,
+   "threads": 16,
+   "tokens_generated": 0,
+   "wall_seconds": 3693.4398820600472
+  },
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "index": "data/197-misformalisation/prompt-states/index.jsonl",
+  "index_sha256": "13a10917d2c369bd81e5eb9a225abdc74a495bb7185bc62094a41c4cf03248df",
+  "meta": "data/197-misformalisation/prompt-states/extract-meta.json",
+  "meta_sha256": "62bf435cd7b073cfd6bb67ce14a1e60ede7c14c4a21cfcf4bae703acb10d5d13",
+  "model": "models/Goedel-LM__Goedel-Prover-V2-8B",
+  "splits": {
+   "test": 30,
+   "valid": 31
+  },
+  "theorems": 61,
+  "versions": {
+   "torch": "2.6.0+cu124",
+   "transformers": "4.51.3"
+  }
+ },
+ "features": {
+  "test": {
+   "features_sha256": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+   "index_sha256": "e41a7c954a81e324002cca771e8ead4d3f6b84b709bfbc3e0a07e8ea1f0c1859",
+   "layers": [
+    9,
+    18,
+    27,
+    36
+   ],
+   "path": "data/145-features/bank/test"
+  },
+  "valid": {
+   "features_sha256": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+   "index_sha256": "01f7d9e9bb9e8af92913e57eef5943c8cac0717215dfc6d4d8e1a7c6338ca01f",
+   "layers": [
+    9,
+    18,
+    27,
+    36
+   ],
+   "path": "data/038-features-20261114/bank/valid"
+  }
+ },
+ "join_check": {
+  "cosine": [
+   0.999991,
+   0.999968,
+   0.999909,
+   0.999925
+  ],
+  "layers": [
+   9,
+   18,
+   27,
+   36
+  ],
+  "relative_l2": [
+   0.004335,
+   0.008039,
+   0.013592,
+   0.012684
+  ],
+  "theorem": "proofnet_Artin_exercise_10_2_4"
+ },
+ "population": {
+  "control_solved": {
+   "test": 29,
+   "valid": 28
+  },
+  "excluded": {
+   "audit_conflict": 1,
+   "unaudited": 5
+  },
+  "false": {
+   "test": 29,
+   "valid": 31
+  },
+  "hard_true": {
+   "test": 125,
+   "valid": 123
+  }
+ },
+ "reading": {
+  "best_baseline": "selected on the valid OOF read among text_length / text_tfidf / text_tfidf_length / textbook, then applied to test",
+  "control": "solved vs hard-true, same state/head, valid OOF must be >= 0.70 for a truth null to be read as evidence about truth",
+  "helps": "state AUROC point >= 0.70, low95 > 0.50, and H - best valid text baseline low95 > 0",
+  "inconclusive": "otherwise; report point, interval and the detection floor",
+  "no_separation": "state high95 < 0.70, or H - best baseline high95 < +0.05",
+  "primary": "one-shot test transfer: train on valid false vs hard-true, score test; H = prompt_last layer 27, 197 head (L2 logistic, C by inner 5-fold CV)"
+ },
+ "record": {
+  "file": "experiments/197-prompt-state",
+  "hashes": {
+   "analysis": "f8bb8da502a1b57708afa69423e950ce0d8468ed0704027c7116a66dabf8e34e",
+   "auroc": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+   "check_side": "74bfe673805626d9c23819acc072cfe9756b0cb72e52620ac938e36c18de2f46",
+   "extract": "abe532204d2432bbffffb46e73131594b2641749f2ff3ef6d55c87b1140d388e",
+   "head": "62e674b156637eea8454dc75af0002e099e2da441a76f37aea1096f83c69e2fa",
+   "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+   "plan": "772f4e895c7afd09bdf44b0258e54165f502d2cb07d7c266676a1cc9240b07c2"
+  }
+ },
+ "study": "197-prompt-state"
+}

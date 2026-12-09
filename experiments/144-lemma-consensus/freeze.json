@@ -1,0 +1,28 @@
+{
+ "frozen": "2026-11-16, before any lemma label was read (record 144)",
+ "sha256": {
+  "scripts/lemma_extract.py": "f3b9b87d10543313d1a001d09612333a2be196d88fdcec513fc68a82a9b4eef9",
+  "scripts/lemma_labels.py": "5804b0e4ad5bdb259595cd8e510179752145632cf7483ab9026f3e03a2ed4fea",
+  "scripts/lemma_harness.lean": "a6b3ae56d8b1f7c347f24cf1a6aa464858bd47110435c66efa61ec5b0eec25e6",
+  "scripts/lemma_analysis.py": "695b0c7be3a12900a3a237e0ceb9b177068dd1292c882fc9eec67565b73e34ab",
+  "scripts/internal_signals.py": "c3680fcc49d06da6f7267f8852610dace609966e0aca940695fcb77bd16ed107",
+  "scripts/rollouts.py": "42b1d9378221399bf85907e2a93310b2defb716c401b33a433e8e6e29d1304d8",
+  "scripts/lean_slots.py": "a72dd78494eb1b7a87f118519f51c35d04895fb80ebd73f1248e063b7b990aa8"
+ },
+ "lean": "Lean 4.9.0, Mathlib f0957a7 (lean49 archive d48db361...), cache /var/tmp/leansignal-lean49-2pbs__17 on login-1",
+ "analysis_python": "study container pytorch_2.6.0_cuda_12.8.sif + clean-pytorch_2.6.0_cuda_12.8_vllm_0.8.5 venv (scikit-learn 1.6.1)",
+ "amendment_1": {
+  "date": "2026-11-17 06:20 SGT, before any label was read",
+  "sha256": {
+   "scripts/lemma_labels.py": "b8086679b4957de07b81be90bc68ecc41b5de60811e3f04b6ce3364c96f3038e"
+  },
+  "change": "stall watchdog (15 min without a result line = timeout), retry limit 40, --resume"
+ },
+ "amendment_2": {
+  "date": "2026-11-17 06:50 SGT, before any label was read",
+  "sha256": {
+   "scripts/lemma_labels.py": "1bd575bfc7d99808337c9ad8e85d47cda5a6733b7c238a4ea8a2270512c3977c"
+  },
+  "change": "silence limit 300 s (the 016 300 CPU-s backstop)"
+ }
+}

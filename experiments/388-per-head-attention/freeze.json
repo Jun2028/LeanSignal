@@ -1,0 +1,34 @@
+{
+ "module": "b6eb3fb39818a6c61a8ac2f889b8513fb09704e5b72429ae5297595ae513aa34",
+ "plan": "4ac424c5f42a6d66bd99da3a5f01e47a24f0c2bacc11c328bae977e2e9f156c5",
+ "classifier": "6de5135eec8732a115a9c6f21cb00864af12fad4a19fe1858ff7b7dcdddbb416",
+ "min_class": 20,
+ "tokenizers": {
+  "goedel": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "deepseek": "091b9dadb9845f0e8386c38bdb87e98db8adc7b0aacf36cb9257c00d0a668714"
+ },
+ "pairs": "ce1d0292252ab6ba34275e21291d28d954798e7f354991c690056da69b3062ee",
+ "definition": "388 per-head attention read (same population and pairs as 386b printed; only the head axis is un-averaged)",
+ "max_query": 16,
+ "recent": 20,
+ "groups": [
+  "prompt_pre",
+  "statement",
+  "prompt_post",
+  "own_far",
+  "own_recent",
+  "own_line"
+ ],
+ "subs": [
+  "binders",
+  "type"
+ ],
+ "query_labels": [
+  "dec",
+  "-2",
+  "-1",
+  "0",
+  "+1"
+ ],
+ "freeze_sha256": "9f4ba34bc675e9218f172f0ea373cf68a4d16014a936c59de6162eec659be05a"
+}

@@ -1,0 +1,35 @@
+{
+ "code": {
+  "path": "experiments/213-e-revision/recurrence.py",
+  "sha256": "7e147a777115a2b02fa32c6bae7c79fbf61d69e609158e4599137294ec11059d"
+ },
+ "frozen": {
+  "bootstrap": "theorem-clustered paired, 2000 replicates, 95% percentile",
+  "completeness": "every generated revision block has a verify row (verified >= generated), per the record's own ledger",
+  "date": "2026-11-24",
+  "minimum_computable": 0.95,
+  "not_computed": "F4 - U4: U4 is 166's rows and carries no compile messages in this ledger",
+  "pre_registration": "213 comment by turn be2bca, posted before any revision block was generated; this script implements it without touching E's primary",
+  "primary": "E4 - G4 in P(recurs | failed revision), pooled Goedel banks",
+  "reading": "descriptive only: point and both directions, no GO/KILL",
+  "recurs": "the revision's first error class equals the row's own original attempt's pre-declared class",
+  "unit": "one verify row with kind == lean_error and a non-empty own diagnostic capture"
+ },
+ "post_analysis_fix": {
+  "date": "2026-11-24",
+  "previous_script_sha256": "104e85a5a55a9b6fdf02ea9de55e2cdfdf5ed592d26b2454fc455681aaa301b8",
+  "reason": "cached verdict rows omit `messages`; 15 computable failed revisions were silently classed `other`",
+  "change": "recover the message by the row's code_sha256 from the E ledger and the banks' valid verifications (same code, same compiler); a code with no stored message stays uncomputable. Unit, gates, definitions and reading unchanged.",
+  "effect": "primary E4-G4 10.52 -> 10.16 pp; E4-F4 3.24 -> 2.88 pp; rates 52.2/50.9/43.0 -> 52.3/51.2/43.3; conclusion unchanged"
+ },
+ "text_free_reduction": {
+  "date": "2026-11-24T07:41+0800",
+  "note": "model text and diagnostics were removed from work/e/work after the record merged, the independent verification (07:03) and the fix run (07:40); TEXT-FREE.json records the stripped counts. The input hashes pinned above name the pre-reduction files; the hashes below are the current text-free files. A rerun from the current folder is not possible (verify `messages` / gen `text` are gone), so the committed recurrence.json is the archived evidence.",
+  "current_text_free_sha256": {
+   "diag-goedel-minif2f.jsonl": "278079b62f32cd8cc018fc6a20ff3bed4cd9c074c6e9f1a8be87e10075c24d3d",
+   "verify-goedel-minif2f.jsonl": "25ebb512882cb6203b68c8bc5d4c1ecacfc34d39bb4fbba5f8276bfee3d881e6",
+   "diag-goedel-proofnet.jsonl": "e32a05fba3fcce18187eb6d80964f1247b2e2da005ef3994cb76136e663ba33b",
+   "verify-goedel-proofnet.jsonl": "14b6262e1dc6c00dbad15851c2fe50505d2b5171ff7846debf96b204d2e32c13"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "goedel-minif2f": {
+  "rows": 1078,
+  "exact": 1078,
+  "decode_matches_text": 1078,
+  "prefix_text_stored": 0,
+  "prefix_tokens_median": 2864.5,
+  "prefix_tokens_mean": 4156,
+  "original_block_tokens_median": 912.5,
+  "original_block_tokens_mean": 1572,
+  "prompt_plus_prefix_max": 29669
+ },
+ "goedel-proofnet": {
+  "rows": 1069,
+  "exact": 1069,
+  "decode_matches_text": 1069,
+  "prefix_text_stored": 0,
+  "prefix_tokens_median": 4333,
+  "prefix_tokens_mean": 5108,
+  "original_block_tokens_median": 969,
+  "original_block_tokens_mean": 1827,
+  "prompt_plus_prefix_max": 38958
+ },
+ "deepseek-minif2f": {
+  "rows": 1152,
+  "exact": 1152,
+  "decode_matches_text": 1152,
+  "prefix_text_stored": 0,
+  "prefix_tokens_median": 2565.5,
+  "prefix_tokens_mean": 3374,
+  "original_block_tokens_median": 799.0,
+  "original_block_tokens_mean": 1084,
+  "prompt_plus_prefix_max": 27204
+ }
+}

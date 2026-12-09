@@ -1,0 +1,26 @@
+{
+  "module": "leansignal/analysis/attempt_shape_pn.py",
+  "module_sha": "6cf9de79ac453290f2e4d947dabdea8c7b8894f17c494709cb0698adc70e514e",
+  "plan": "experiments/347-proofnet-shape/PLAN.md",
+  "plan_sha": "641723710b03b5d8f2b0af31f67a06630460fc2055cac3c62cdad89d8aa911b1",
+  "helpers": {
+    "leansignal/analysis/attempt_shape.py": "986062efb1fdc62806a954a5c99568000ba05e7f7955f51a2bb320681db8be05",
+    "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+    "leansignal/analysis/lemma_extract.py": "00334047312ee288439d1d051a2e10921ae54d831f959e7d6905323a6c4c2e50",
+    "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363"
+  },
+  "split": "test",
+  "bank": {
+    "run": "data/145-proofnet-test",
+    "files": 312,
+    "digest": "24f975ce91f00651886358b56ce5dc39ac25d4a1d3ef8d441d1776fe7e2c3a16",
+    "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+    "protocol": "30c55a1289c1730e4d80bd3b2db93ed6e564cf3144ddfb4a32a11dff6e508322"
+  },
+  "rule": {
+    "auroc_bar": 0.6,
+    "auroc_floor": 0.55,
+    "primary": "auroc",
+    "secondary": "policy"
+  }
+}

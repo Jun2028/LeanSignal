@@ -1,0 +1,34 @@
+{
+ "module": "b6eb3fb39818a6c61a8ac2f889b8513fb09704e5b72429ae5297595ae513aa34",
+ "plan": "2a60904c204cbb5906f7db1dfc3c21a256c8e00fe194c291a13f0dd133d4d322",
+ "classifier": "6de5135eec8732a115a9c6f21cb00864af12fad4a19fe1858ff7b7dcdddbb416",
+ "min_class": 20,
+ "tokenizers": {
+  "goedel": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "deepseek": "091b9dadb9845f0e8386c38bdb87e98db8adc7b0aacf36cb9257c00d0a668714"
+ },
+ "pairs": "ce1d0292252ab6ba34275e21291d28d954798e7f354991c690056da69b3062ee",
+ "definition": "attention mass from the query tokens of a raw code line (its first 16 tokens; `dec` is the last token before the line) to six contiguous key groups -- prompt_pre, statement (theorem declaration, with binder/type sub-masses), prompt_post, own_far, own_recent (the 20 tokens before the line) and own_line -- plus the entropy (nats) of the full key distribution and the largest single-key mass, per quarter-depth layer and head. Failed attempts (Lean first error line) are compared with the same theorem's passing siblings planted at the same relative position (+-2%, line boundary). The same cells are reported within each error class of the aligned line (the first header Lean printed; 386c's convention) for the classes with at least 20 failures in a bank, and on the pairs whose failure and mean-plant own-prefix lengths agree within 5, 10 and 20% of the larger (a key-count control on a mass fraction; each label also reports both roles' median own-prefix length). Observation only: no AUROC, no bar, no verdict.",
+ "max_query": 16,
+ "recent": 20,
+ "groups": [
+  "prompt_pre",
+  "statement",
+  "prompt_post",
+  "own_far",
+  "own_recent",
+  "own_line"
+ ],
+ "subs": [
+  "binders",
+  "type"
+ ],
+ "query_labels": [
+  "dec",
+  "-2",
+  "-1",
+  "0",
+  "+1"
+ ],
+ "freeze_sha256": "48dc41a80d1e611948b1d7572dbe6b9189bb8a94ede34042c6c1e18eb12ee7ae"
+}

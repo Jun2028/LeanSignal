@@ -1,0 +1,554 @@
+{
+ "source": "130-within-reader/sealed.json sha256 962b56dc86226ad0e7c746c98e74cf160912e5b51b485fe7515fb4c4a7b89244",
+ "train": {
+  "theorems": 202,
+  "samples": 1616,
+  "never": 137,
+  "mixed": 37,
+  "always": 28,
+  "pass_at_1": 0.23576732673267325,
+  "pass_at_k": 0.3217821782178218,
+  "truncated": 70
+ },
+ "eval": {
+  "theorems": 448,
+  "samples": 3584,
+  "never": 305,
+  "mixed": 85,
+  "always": 58,
+  "pass_at_1": 0.22767857142857142,
+  "pass_at_k": 0.31919642857142855,
+  "truncated": 131
+ },
+ "decision": {
+  "primary": "no useful signal",
+  "positive_control_passed": true,
+  "rule": "primary: reader at p4096 on the sealed part; useful iff 95% lower > 0.60, no useful signal iff the 90% interval lies inside (0.40, 0.60); positive control passes iff the end-state reader's 95% lower bound > 0.50"
+ },
+ "freeze": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1",
+ "headroom": {
+  "eval": {
+   "prefix": 4096,
+   "target": 0.95,
+   "headroom": 0.393106941234985,
+   "low": 0.1090108684390927,
+   "decision": "WEAK"
+  },
+  "train": {
+   "prefix": 4096,
+   "target": 0.95,
+   "headroom": 0.3060280531362839,
+   "low": 0.05465786167890796,
+   "decision": "WEAK"
+  }
+ },
+ "compute": {
+  "host": "login-2",
+  "load_seconds": 85.85681449493859,
+  "wall_seconds": 331.9559684910346,
+  "cpu_seconds": 1099.9273845569999,
+  "peak_rss_mb": 4479.453125,
+  "gpu_seconds": 0
+ },
+ "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+ "train_index": "70167079a0578a0e57196a1db92361579b5ae68542149e751dd05c0c87e6039c",
+ "eval_index": "08a11c3dc558b866f2a54cc600bb1a4344ea799be36e7295887a70813a921317",
+ "conditions": {
+  "p4096": {
+   "train_rows": 1209,
+   "train_mixed_rows": 154,
+   "train_mixed_theorems": 25,
+   "chosen": {
+    "dim": 256,
+    "alpha": 0.01
+   },
+   "inner_cv": [
+    {
+     "dim": 64,
+     "alpha": 1.0,
+     "inner_within": 0.3564356435643564
+    },
+    {
+     "dim": 64,
+     "alpha": 0.01,
+     "inner_within": 0.3564356435643564
+    },
+    {
+     "dim": 64,
+     "alpha": 0.0001,
+     "inner_within": 0.3564356435643564
+    },
+    {
+     "dim": 256,
+     "alpha": 1.0,
+     "inner_within": 0.5866336633663366
+    },
+    {
+     "dim": 256,
+     "alpha": 0.01,
+     "inner_within": 0.594059405940594
+    },
+    {
+     "dim": 256,
+     "alpha": 0.0001,
+     "inner_within": 0.594059405940594
+    }
+   ],
+   "scores": {
+    "reader": {
+     "stats": {
+      "within": 0.48747591522157996,
+      "mixed_theorems": 65,
+      "pairs": 519,
+      "samples": 2687,
+      "successes": 263,
+      "low90": 0.4304331899984074,
+      "high90": 0.5474386764359618,
+      "low95": 0.42107766191552937,
+      "high95": 0.5595543936154449
+     },
+     "pooled_auroc": 0.5117393868664433,
+     "verdict": "no useful signal",
+     "useful": false,
+     "no_useful_signal": true,
+     "detected": false,
+     "margin": 0.1
+    },
+    "text": {
+     "stats": {
+      "within": 0.5741811175337187,
+      "mixed_theorems": 65,
+      "pairs": 519,
+      "samples": 2687,
+      "successes": 263,
+      "low90": 0.5106321955982263,
+      "high90": 0.6400040899795502,
+      "low95": 0.4989814619759848,
+      "high95": 0.650390625
+     },
+     "pooled_auroc": 0.5101064764271104,
+     "verdict": "inconclusive",
+     "useful": false,
+     "no_useful_signal": false,
+     "detected": false,
+     "margin": 0.1
+    },
+    "deepconf": {
+     "stats": {
+      "within": 0.5048169556840078,
+      "mixed_theorems": 65,
+      "pairs": 519,
+      "samples": 2687,
+      "successes": 263,
+      "low90": 0.4404916996857494,
+      "high90": 0.573542825090235,
+      "low95": 0.4265620118712902,
+      "high95": 0.5833439086294416
+     },
+     "pooled_auroc": 0.7547810864736664,
+     "verdict": "no useful signal",
+     "useful": false,
+     "no_useful_signal": true,
+     "detected": false,
+     "margin": 0.1
+    },
+    "probe": {
+     "stats": {
+      "within": 0.44508670520231214,
+      "mixed_theorems": 65,
+      "pairs": 519,
+      "samples": 2687,
+      "successes": 263,
+      "low90": 0.393008810837244,
+      "high90": 0.5009079405251502,
+      "low95": 0.38195629054331753,
+      "high95": 0.5108079491275422
+     },
+     "pooled_auroc": 0.49565184655347666,
+     "verdict": "inconclusive",
+     "useful": false,
+     "no_useful_signal": false,
+     "detected": false,
+     "margin": 0.1
+    }
+   },
+   "differences": {
+    "text": {
+     "diff": -0.08670520231213873,
+     "low95": -0.2037137029037677,
+     "high95": 0.02985878795676784
+    },
+    "deepconf": {
+     "diff": -0.017341040462427744,
+     "low95": -0.13604982038192476,
+     "high95": 0.09936451781970647
+    },
+    "probe": {
+     "diff": 0.04238921001926782,
+     "low95": -0.04913541696449358,
+     "high95": 0.1404078673232632
+    }
+   },
+   "by_public_proof": {
+    "true": {
+     "within": 0.3723404255319149,
+     "mixed_theorems": 6,
+     "pairs": 47,
+     "samples": 66,
+     "successes": 50,
+     "low90": 0.17142857142857143,
+     "high90": 0.6052631578947368,
+     "low95": 0.13811303827751198,
+     "high95": 0.6590909090909091
+    },
+    "false": {
+     "within": 0.4989406779661017,
+     "mixed_theorems": 59,
+     "pairs": 472,
+     "samples": 2621,
+     "successes": 213,
+     "low90": 0.44337577324455774,
+     "high90": 0.5574391954161158,
+     "low95": 0.43069052406526,
+     "high95": 0.5700994335157874
+    }
+   }
+  },
+  "p1024": {
+   "train_rows": 1579,
+   "train_mixed_rows": 291,
+   "train_mixed_theorems": 37,
+   "chosen": {
+    "dim": 64,
+    "alpha": 0.01
+   },
+   "inner_cv": [
+    {
+     "dim": 64,
+     "alpha": 1.0,
+     "inner_within": 0.49379652605459057
+    },
+    {
+     "dim": 64,
+     "alpha": 0.01,
+     "inner_within": 0.4987593052109181
+    },
+    {
+     "dim": 64,
+     "alpha": 0.0001,
+     "inner_within": 0.4987593052109181
+    },
+    {
+     "dim": 256,
+     "alpha": 1.0,
+     "inner_within": 0.48635235732009924
+    },
+    {
+     "dim": 256,
+     "alpha": 0.01,
+     "inner_within": 0.48883374689826303
+    },
+    {
+     "dim": 256,
+     "alpha": 0.0001,
+     "inner_within": 0.4975186104218362
+    }
+   ],
+   "scores": {
+    "reader": {
+     "stats": {
+      "within": 0.5388548057259713,
+      "mixed_theorems": 85,
+      "pairs": 978,
+      "samples": 3522,
+      "successes": 754,
+      "low90": 0.4952709751307564,
+      "high90": 0.5843473066987133,
+      "low95": 0.48453551227077823,
+      "high95": 0.5926787675398488
+     },
+     "pooled_auroc": 0.5241917863878198,
+     "verdict": "no useful signal",
+     "useful": false,
+     "no_useful_signal": true,
+     "detected": false,
+     "margin": 0.1
+    },
+    "text": {
+     "stats": {
+      "within": 0.5296523517382413,
+      "mixed_theorems": 85,
+      "pairs": 978,
+      "samples": 3522,
+      "successes": 754,
+      "low90": 0.4856204600003179,
+      "high90": 0.576521896177353,
+      "low95": 0.4752228668459035,
+      "high95": 0.5842869263148696
+     },
+     "pooled_auroc": 0.5143464144983978,
+     "verdict": "no useful signal",
+     "useful": false,
+     "no_useful_signal": true,
+     "detected": false,
+     "margin": 0.1
+    }
+   },
+   "differences": {
+    "text": {
+     "diff": 0.009202453987730062,
+     "low95": -0.06314186546928535,
+     "high95": 0.08149812578274844
+    }
+   },
+   "by_public_proof": {
+    "true": {
+     "within": 0.5068493150684932,
+     "mixed_theorems": 14,
+     "pairs": 146,
+     "samples": 346,
+     "successes": 318,
+     "low90": 0.39756730270363755,
+     "high90": 0.641576819407008,
+     "low95": 0.37820378151260503,
+     "high95": 0.6666666666666666
+    },
+    "false": {
+     "within": 0.5444711538461539,
+     "mixed_theorems": 71,
+     "pairs": 832,
+     "samples": 3176,
+     "successes": 436,
+     "low90": 0.49486428498852797,
+     "high90": 0.5925526558803811,
+     "low95": 0.4866887350450329,
+     "high95": 0.6035474233040382
+    }
+   }
+  },
+  "lean": {
+   "train_rows": 1579,
+   "train_mixed_rows": 296,
+   "train_mixed_theorems": 37,
+   "chosen": {
+    "dim": 64,
+    "alpha": 1.0
+   },
+   "inner_cv": [
+    {
+     "dim": 64,
+     "alpha": 1.0,
+     "inner_within": 0.6332518337408313
+    },
+    {
+     "dim": 64,
+     "alpha": 0.01,
+     "inner_within": 0.6332518337408313
+    },
+    {
+     "dim": 64,
+     "alpha": 0.0001,
+     "inner_within": 0.6332518337408313
+    },
+    {
+     "dim": 256,
+     "alpha": 1.0,
+     "inner_within": 0.5220048899755502
+    },
+    {
+     "dim": 256,
+     "alpha": 0.01,
+     "inner_within": 0.5366748166259169
+    },
+    {
+     "dim": 256,
+     "alpha": 0.0001,
+     "inner_within": 0.5342298288508558
+    }
+   ],
+   "scores": {
+    "reader": {
+     "stats": {
+      "within": 0.5890834191555098,
+      "mixed_theorems": 85,
+      "pairs": 971,
+      "samples": 3514,
+      "successes": 816,
+      "low90": 0.5404288033824796,
+      "high90": 0.6370349671249252,
+      "low95": 0.5322699816878184,
+      "high95": 0.6449551830053454
+     },
+     "pooled_auroc": 0.5511753441183738,
+     "verdict": "detected, usefulness undetermined",
+     "useful": false,
+     "no_useful_signal": false,
+     "detected": true,
+     "margin": 0.1
+    },
+    "text": {
+     "stats": {
+      "within": 0.576725025746653,
+      "mixed_theorems": 85,
+      "pairs": 971,
+      "samples": 3514,
+      "successes": 816,
+      "low90": 0.532289135789971,
+      "high90": 0.6204645849200304,
+      "low95": 0.5233274032459425,
+      "high95": 0.6279531675195887
+     },
+     "pooled_auroc": 0.503189544906176,
+     "verdict": "detected, usefulness undetermined",
+     "useful": false,
+     "no_useful_signal": false,
+     "detected": true,
+     "margin": 0.1
+    }
+   },
+   "differences": {
+    "text": {
+     "diff": 0.012358393408856848,
+     "low95": -0.05257293870458825,
+     "high95": 0.08008104543712852
+    }
+   },
+   "by_public_proof": {
+    "true": {
+     "within": 0.6644736842105263,
+     "mixed_theorems": 14,
+     "pairs": 152,
+     "samples": 408,
+     "successes": 380,
+     "low90": 0.5356962481962482,
+     "high90": 0.764725621792341,
+     "low95": 0.504751552795031,
+     "high95": 0.7840153846153846
+    },
+    "false": {
+     "within": 0.575091575091575,
+     "mixed_theorems": 71,
+     "pairs": 819,
+     "samples": 3106,
+     "successes": 436,
+     "low90": 0.5225317055252677,
+     "high90": 0.6277030411449016,
+     "low95": 0.514316891300918,
+     "high95": 0.636371120646642
+    }
+   }
+  },
+  "end": {
+   "train_rows": 1546,
+   "train_mixed_rows": 296,
+   "train_mixed_theorems": 37,
+   "chosen": {
+    "dim": 64,
+    "alpha": 1.0
+   },
+   "inner_cv": [
+    {
+     "dim": 64,
+     "alpha": 1.0,
+     "inner_within": 0.6577017114914425
+    },
+    {
+     "dim": 64,
+     "alpha": 0.01,
+     "inner_within": 0.6552567237163814
+    },
+    {
+     "dim": 64,
+     "alpha": 0.0001,
+     "inner_within": 0.6528117359413202
+    },
+    {
+     "dim": 256,
+     "alpha": 1.0,
+     "inner_within": 0.4767726161369193
+    },
+    {
+     "dim": 256,
+     "alpha": 0.01,
+     "inner_within": 0.4938875305623472
+    },
+    {
+     "dim": 256,
+     "alpha": 0.0001,
+     "inner_within": 0.4938875305623472
+    }
+   ],
+   "scores": {
+    "reader": {
+     "stats": {
+      "within": 0.5854922279792746,
+      "mixed_theorems": 85,
+      "pairs": 965,
+      "samples": 3453,
+      "successes": 816,
+      "low90": 0.5374204830418671,
+      "high90": 0.6298769860132809,
+      "low95": 0.5290808685322467,
+      "high95": 0.6369427048677352
+     },
+     "pooled_auroc": 0.5864869838720471,
+     "verdict": "detected, usefulness undetermined",
+     "useful": false,
+     "no_useful_signal": false,
+     "detected": true,
+     "margin": 0.1
+    },
+    "text": {
+     "stats": {
+      "within": 0.5886010362694301,
+      "mixed_theorems": 85,
+      "pairs": 965,
+      "samples": 3453,
+      "successes": 816,
+      "low90": 0.5437252870543408,
+      "high90": 0.6333363581367211,
+      "low95": 0.5344051707858273,
+      "high95": 0.6425997322704916
+     },
+     "pooled_auroc": 0.45947610177935416,
+     "verdict": "detected, usefulness undetermined",
+     "useful": false,
+     "no_useful_signal": false,
+     "detected": true,
+     "margin": 0.1
+    }
+   },
+   "differences": {
+    "text": {
+     "diff": -0.0031088082901554403,
+     "low95": -0.06832152727123293,
+     "high95": 0.06142380475781377
+    }
+   },
+   "by_public_proof": {
+    "true": {
+     "within": 0.6824324324324325,
+     "mixed_theorems": 14,
+     "pairs": 148,
+     "samples": 407,
+     "successes": 380,
+     "low90": 0.5507776122182901,
+     "high90": 0.7953541226215645,
+     "low95": 0.5245706479313037,
+     "high95": 0.8239450704225352
+    },
+    "false": {
+     "within": 0.5679314565483476,
+     "mixed_theorems": 71,
+     "pairs": 817,
+     "samples": 3046,
+     "successes": 436,
+     "low90": 0.5191135023106161,
+     "high90": 0.6171239587096209,
+     "low95": 0.5082576499260525,
+     "high95": 0.6268895872141259
+    }
+   }
+  }
+ }
+}

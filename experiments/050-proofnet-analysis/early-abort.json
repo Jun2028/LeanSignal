@@ -1,0 +1,5457 @@
+{
+ "script": "scripts/early_abort.py",
+ "split": "valid",
+ "verify_dir": "verify",
+ "pool": 16,
+ "pilot": false,
+ "prefixes": [
+  512,
+  1024,
+  2048,
+  4096,
+  8192,
+  16384
+ ],
+ "caps": [
+  1024,
+  40960,
+  1024
+ ],
+ "bank": {
+  "theorems": 154,
+  "names": [
+   "proofnet_Artin_exercise_10_2_4",
+   "proofnet_Artin_exercise_10_4_6",
+   "proofnet_Artin_exercise_10_7_10",
+   "proofnet_Artin_exercise_11_4_1b",
+   "proofnet_Artin_exercise_11_4_6b",
+   "proofnet_Artin_exercise_11_4_8",
+   "proofnet_Artin_exercise_2_11_3",
+   "proofnet_Artin_exercise_2_2_9",
+   "proofnet_Artin_exercise_2_4_19",
+   "proofnet_Artin_exercise_3_5_6",
+   "proofnet_Artin_exercise_6_1_14",
+   "proofnet_Artin_exercise_6_4_3",
+   "proofnet_Artin_exercise_6_8_1",
+   "proofnet_Axler_exercise_1_3",
+   "proofnet_Axler_exercise_1_6",
+   "proofnet_Axler_exercise_1_8",
+   "proofnet_Axler_exercise_3_1",
+   "proofnet_Axler_exercise_5_12",
+   "proofnet_Axler_exercise_5_20",
+   "proofnet_Axler_exercise_7_10",
+   "proofnet_Axler_exercise_7_14",
+   "proofnet_Axler_exercise_7_6",
+   "proofnet_Dummit_Foote_exercise_1_1_16",
+   "proofnet_Dummit_Foote_exercise_1_1_18",
+   "proofnet_Dummit_Foote_exercise_1_1_22a",
+   "proofnet_Dummit_Foote_exercise_1_1_25",
+   "proofnet_Dummit_Foote_exercise_1_1_3",
+   "proofnet_Dummit_Foote_exercise_1_1_34",
+   "proofnet_Dummit_Foote_exercise_1_6_17",
+   "proofnet_Dummit_Foote_exercise_2_1_5",
+   "proofnet_Dummit_Foote_exercise_2_4_16b",
+   "proofnet_Dummit_Foote_exercise_3_1_22b",
+   "proofnet_Dummit_Foote_exercise_3_1_3a",
+   "proofnet_Dummit_Foote_exercise_3_2_11",
+   "proofnet_Dummit_Foote_exercise_3_2_21a",
+   "proofnet_Dummit_Foote_exercise_3_4_1",
+   "proofnet_Dummit_Foote_exercise_3_4_11",
+   "proofnet_Dummit_Foote_exercise_3_4_5a",
+   "proofnet_Dummit_Foote_exercise_4_2_14",
+   "proofnet_Dummit_Foote_exercise_4_3_26",
+   "proofnet_Dummit_Foote_exercise_4_4_6a",
+   "proofnet_Dummit_Foote_exercise_4_4_7",
+   "proofnet_Dummit_Foote_exercise_4_5_14",
+   "proofnet_Dummit_Foote_exercise_4_5_16",
+   "proofnet_Dummit_Foote_exercise_4_5_18",
+   "proofnet_Dummit_Foote_exercise_4_5_1a",
+   "proofnet_Dummit_Foote_exercise_4_5_20",
+   "proofnet_Dummit_Foote_exercise_4_5_22",
+   "proofnet_Dummit_Foote_exercise_4_5_28",
+   "proofnet_Dummit_Foote_exercise_5_4_2",
+   "proofnet_Dummit_Foote_exercise_7_1_11",
+   "proofnet_Dummit_Foote_exercise_7_1_15",
+   "proofnet_Dummit_Foote_exercise_7_2_12",
+   "proofnet_Dummit_Foote_exercise_7_3_37",
+   "proofnet_Dummit_Foote_exercise_8_1_12",
+   "proofnet_Dummit_Foote_exercise_8_3_4",
+   "proofnet_Dummit_Foote_exercise_9_1_6",
+   "proofnet_Dummit_Foote_exercise_9_3_2",
+   "proofnet_Dummit_Foote_exercise_9_4_11",
+   "proofnet_Dummit_Foote_exercise_9_4_2b",
+   "proofnet_Dummit_Foote_exercise_9_4_2d",
+   "proofnet_Herstein_exercise_2_11_22",
+   "proofnet_Herstein_exercise_2_11_6",
+   "proofnet_Herstein_exercise_2_1_21",
+   "proofnet_Herstein_exercise_2_1_27",
+   "proofnet_Herstein_exercise_2_2_5",
+   "proofnet_Herstein_exercise_2_4_36",
+   "proofnet_Herstein_exercise_2_5_30",
+   "proofnet_Herstein_exercise_2_5_37",
+   "proofnet_Herstein_exercise_2_5_44",
+   "proofnet_Herstein_exercise_2_6_15",
+   "proofnet_Herstein_exercise_2_8_12",
+   "proofnet_Herstein_exercise_2_9_2",
+   "proofnet_Herstein_exercise_4_1_19",
+   "proofnet_Herstein_exercise_4_2_5",
+   "proofnet_Herstein_exercise_4_2_9",
+   "proofnet_Herstein_exercise_4_5_16",
+   "proofnet_Herstein_exercise_4_5_25",
+   "proofnet_Herstein_exercise_4_6_3",
+   "proofnet_Herstein_exercise_5_2_20",
+   "proofnet_Herstein_exercise_5_3_10",
+   "proofnet_Herstein_exercise_5_5_2",
+   "proofnet_Ireland_Rosen_exercise_1_27",
+   "proofnet_Ireland_Rosen_exercise_1_31",
+   "proofnet_Ireland_Rosen_exercise_3_1",
+   "proofnet_Ireland_Rosen_exercise_3_14",
+   "proofnet_Ireland_Rosen_exercise_3_5",
+   "proofnet_Ireland_Rosen_exercise_5_37",
+   "proofnet_Munkres_exercise_13_1",
+   "proofnet_Munkres_exercise_13_4a1",
+   "proofnet_Munkres_exercise_13_4b1",
+   "proofnet_Munkres_exercise_13_5a",
+   "proofnet_Munkres_exercise_13_6",
+   "proofnet_Munkres_exercise_13_8b",
+   "proofnet_Munkres_exercise_16_4",
+   "proofnet_Munkres_exercise_17_4",
+   "proofnet_Munkres_exercise_18_8b",
+   "proofnet_Munkres_exercise_19_6a",
+   "proofnet_Munkres_exercise_21_6a",
+   "proofnet_Munkres_exercise_21_8",
+   "proofnet_Munkres_exercise_22_2b",
+   "proofnet_Munkres_exercise_23_2",
+   "proofnet_Munkres_exercise_23_9",
+   "proofnet_Munkres_exercise_25_4",
+   "proofnet_Munkres_exercise_27_4",
+   "proofnet_Munkres_exercise_28_5",
+   "proofnet_Munkres_exercise_29_1",
+   "proofnet_Munkres_exercise_29_10",
+   "proofnet_Munkres_exercise_30_13",
+   "proofnet_Munkres_exercise_31_2",
+   "proofnet_Munkres_exercise_32_1",
+   "proofnet_Munkres_exercise_32_2b",
+   "proofnet_Munkres_exercise_32_3",
+   "proofnet_Munkres_exercise_38_6",
+   "proofnet_Pugh_exercise_2_126",
+   "proofnet_Pugh_exercise_2_12a",
+   "proofnet_Pugh_exercise_2_29",
+   "proofnet_Pugh_exercise_2_41",
+   "proofnet_Pugh_exercise_3_4",
+   "proofnet_Putnam_exercise_1998_a3",
+   "proofnet_Putnam_exercise_2000_a2",
+   "proofnet_Putnam_exercise_2010_a4",
+   "proofnet_Putnam_exercise_2017_b3",
+   "proofnet_Putnam_exercise_2018_b2",
+   "proofnet_Putnam_exercise_2020_b5",
+   "proofnet_Rudin_exercise_1_11a",
+   "proofnet_Rudin_exercise_1_13",
+   "proofnet_Rudin_exercise_1_16a",
+   "proofnet_Rudin_exercise_1_18a",
+   "proofnet_Rudin_exercise_1_19",
+   "proofnet_Rudin_exercise_1_1a",
+   "proofnet_Rudin_exercise_1_2",
+   "proofnet_Rudin_exercise_1_5",
+   "proofnet_Rudin_exercise_2_27a",
+   "proofnet_Rudin_exercise_2_28",
+   "proofnet_Rudin_exercise_3_1a",
+   "proofnet_Rudin_exercise_3_20",
+   "proofnet_Rudin_exercise_3_22",
+   "proofnet_Rudin_exercise_3_3",
+   "proofnet_Rudin_exercise_3_6a",
+   "proofnet_Rudin_exercise_3_8",
+   "proofnet_Rudin_exercise_4_12",
+   "proofnet_Rudin_exercise_4_24",
+   "proofnet_Rudin_exercise_4_2a",
+   "proofnet_Rudin_exercise_4_4a",
+   "proofnet_Rudin_exercise_4_5a",
+   "proofnet_Rudin_exercise_4_6",
+   "proofnet_Rudin_exercise_4_8b",
+   "proofnet_Rudin_exercise_5_4",
+   "proofnet_Rudin_exercise_5_6",
+   "proofnet_Shakarchi_exercise_1_19b",
+   "proofnet_Shakarchi_exercise_3_22",
+   "proofnet_Shakarchi_exercise_3_3",
+   "proofnet_Shakarchi_exercise_3_9"
+  ],
+  "incomplete_excluded": [],
+  "verdict_kinds": {
+   "lean_error": 1908,
+   "truncated": 313,
+   "verified": 233,
+   "cpu_limit": 10
+  },
+  "verifier_policies": {
+   "{\"cpu_limit\": 300, \"heartbeats\": 400000, \"wall_limit\": 3600.0}": 2151,
+   "null": 313
+  },
+  "input_sha256": {
+   "bank.json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+   "protocol.json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+   "gen/valid/proofnet_Artin_exercise_10_2_4.jsonl": "7e11df19fe91ba6dc5341d339216d8d5bac029f569fe4d44dda6e98ee8584b34",
+   "verify/valid/proofnet_Artin_exercise_10_2_4.jsonl": "d23cfd2541db85e341e23a724e3674e35d89126c12ab9f889ef3dd1331bbdf35",
+   "gen/valid/proofnet_Artin_exercise_10_4_6.jsonl": "74bee4d6ff633b902d1a67e1bb68f4d06383ac48c8c9b9344b85938811f92a56",
+   "verify/valid/proofnet_Artin_exercise_10_4_6.jsonl": "dfa5f290583f7297798adde52834d7c7da97cf42c1eaef4003721d17fa8e67e0",
+   "gen/valid/proofnet_Artin_exercise_10_7_10.jsonl": "832dedc7913c6f13831f9d35aa750eaff91abe70e05a561a5fed9142b7cd228d",
+   "verify/valid/proofnet_Artin_exercise_10_7_10.jsonl": "d696535ec32d0f664100f3a26f8a46318f36502c15cf57481559911a890a4c1a",
+   "gen/valid/proofnet_Artin_exercise_11_4_1b.jsonl": "d787454a26ffad52f4c0ee83ee38e336edfc0f832585ee8518b5da7ee81a2f01",
+   "verify/valid/proofnet_Artin_exercise_11_4_1b.jsonl": "d84384d7be1cbccc00b5268f7467aca5eb056638b9dc1c957af4a99bee981401",
+   "gen/valid/proofnet_Artin_exercise_11_4_6b.jsonl": "12181b68d9612f36972f95b0f6cae2a4087fd4effb02ed0dcaa89710ed0d70b2",
+   "verify/valid/proofnet_Artin_exercise_11_4_6b.jsonl": "73b569d39fb62b21eafd8e04495805fd399512308bd7b062eb2724b64c3f5364",
+   "gen/valid/proofnet_Artin_exercise_11_4_8.jsonl": "5d3ab3b39203b5f337623d0679c28039691ea299d59cf7cd8ffe9fab2c20f9c8",
+   "verify/valid/proofnet_Artin_exercise_11_4_8.jsonl": "df2e9750c036c7570a661f049b2840592f7cd318c61423e18de0f5236c7acd78",
+   "gen/valid/proofnet_Artin_exercise_2_11_3.jsonl": "8c0b9bca6f0df16c0b8139d70d021cdd9014fffe20d3d28b4db6de1623d928b8",
+   "verify/valid/proofnet_Artin_exercise_2_11_3.jsonl": "757c76d364c6758e48998ac20ec27901e7bb2488d2a08ad5a45c50fafb428a6d",
+   "gen/valid/proofnet_Artin_exercise_2_2_9.jsonl": "326739b7fb7c91328f4e21cec133c08a53dad297e62691075a027897d2f40047",
+   "verify/valid/proofnet_Artin_exercise_2_2_9.jsonl": "32672e1e9bba03309c9610c9a386d9ba5e2a46d8651ad0f248baf8909c27c776",
+   "gen/valid/proofnet_Artin_exercise_2_4_19.jsonl": "ecd00c7dad862cdd83a95a315893ec85038263b32a9f6c8d0e750ce808d77e2c",
+   "verify/valid/proofnet_Artin_exercise_2_4_19.jsonl": "a7b0170f2695c13a5cb95ed6ac5f8818cbacb0127fafedc5eecc7cd560a0269f",
+   "gen/valid/proofnet_Artin_exercise_3_5_6.jsonl": "412c81de976cae11891709b7bd6687141879fcae63680385ee6d0840878665bb",
+   "verify/valid/proofnet_Artin_exercise_3_5_6.jsonl": "c1884ecdc33ee82be2a06c3aab9f231917f1c773f107e3f6e5528fae1bfd05a8",
+   "gen/valid/proofnet_Artin_exercise_6_1_14.jsonl": "2ac55c172be7169ad8a257abb34f467b1516e365109d4295f53c904725c452ff",
+   "verify/valid/proofnet_Artin_exercise_6_1_14.jsonl": "eeea20688fde7de9d125ff0008466ba4b11f235a95bfb0b5fdd9d0f0ac9d683e",
+   "gen/valid/proofnet_Artin_exercise_6_4_3.jsonl": "e59b754855af12fada5a6591c16032cf7d92b428d30647ab74b7e0cc74475d87",
+   "verify/valid/proofnet_Artin_exercise_6_4_3.jsonl": "cd4b0a7b1329c0b487449535d57229e88dd5cb2825b61ee68d0bdb2e5c3a48e7",
+   "gen/valid/proofnet_Artin_exercise_6_8_1.jsonl": "c4e99ef858c587315a261d71b1c12102678f33456dc8656b05ee0ae99811f711",
+   "verify/valid/proofnet_Artin_exercise_6_8_1.jsonl": "a80dd05dc10d0ddb6163633a3bbedbcaffd9bd397d7cd18033b70fb706decc7c",
+   "gen/valid/proofnet_Axler_exercise_1_3.jsonl": "d95db46d07fba5ee96e36313456d5aa39b6ea7223893d17103bd923485b13f9d",
+   "verify/valid/proofnet_Axler_exercise_1_3.jsonl": "575f92f3edacb227d1d81265e89734637e2afa6695b09cec7daaecc0380367f4",
+   "gen/valid/proofnet_Axler_exercise_1_6.jsonl": "eeb42b9593798d8bafa3b91650dc34db79800f786c01c8e51d2c0aaebaf879fc",
+   "verify/valid/proofnet_Axler_exercise_1_6.jsonl": "b4af16c581114d2e0ace76ab6c7bd1d56394a53959ff7f6d5fbd1e80bcfb3874",
+   "gen/valid/proofnet_Axler_exercise_1_8.jsonl": "b75d1ecd0e022e682d99f5b1113cd3f2f8ef42258356d67516e064a51ab336aa",
+   "verify/valid/proofnet_Axler_exercise_1_8.jsonl": "e78e73bd9612baa3ce818b780b887ec21d7e3e26266043953950841954f2a137",
+   "gen/valid/proofnet_Axler_exercise_3_1.jsonl": "cd3aeaf03d202c1a317fdd06d8adb71c17679d85d040bd80654dcd7baf8a632b",
+   "verify/valid/proofnet_Axler_exercise_3_1.jsonl": "7701f347a2eb95d50587203cdbece7efd917091cab26a9ddf7d04f52c0bdd287",
+   "gen/valid/proofnet_Axler_exercise_5_12.jsonl": "a136eb6eb59a5d830cb8bf28be1a04df9dbf2e346b34884abec73e8d396624c9",
+   "verify/valid/proofnet_Axler_exercise_5_12.jsonl": "00a4fd4bc0ce49acfb74dcb15a4ee05c2e8cc485479b168457495fc98874f5cb",
+   "gen/valid/proofnet_Axler_exercise_5_20.jsonl": "9aa824325e5458436b889f0d41f1bdb09807b31b8844f039710665055b099276",
+   "verify/valid/proofnet_Axler_exercise_5_20.jsonl": "428d5737cb94795bfb6841bdbeed00aefa3f969c4d7e13fa968f244f5580659f",
+   "gen/valid/proofnet_Axler_exercise_7_10.jsonl": "bf609f9c9136c63f18e963badfa2f27c38904fc47d8de39ceb27a5b31a28f918",
+   "verify/valid/proofnet_Axler_exercise_7_10.jsonl": "7e47168e7ba4b57b2a5e824f48c75568423c5a8699c2f8c2edd7a5add91f9005",
+   "gen/valid/proofnet_Axler_exercise_7_14.jsonl": "c411f2131d385276240d9dddbef3197471e36a7eae4c03ec97ae6957b2486b55",
+   "verify/valid/proofnet_Axler_exercise_7_14.jsonl": "fac18a90a963934d96a8c4bcd04207488ac51e52711a94e1dcf73a683ae53299",
+   "gen/valid/proofnet_Axler_exercise_7_6.jsonl": "ed7cddf256fbcf6c0d6c89796d2c5b77a3aa9e6b22261a8de942179a3dbfb6ab",
+   "verify/valid/proofnet_Axler_exercise_7_6.jsonl": "d254d5e29290696d00f4f769fb695f7d6fbeb7d59e5942a549f67f5bf0f17694",
+   "gen/valid/proofnet_Dummit_Foote_exercise_1_1_16.jsonl": "2051e0f07ee6009922e5401f927ee222a96027dc1bfc54c7130e770a817298c1",
+   "verify/valid/proofnet_Dummit_Foote_exercise_1_1_16.jsonl": "d89549a815e07ebc25de5a185957d3353a93c43519a725e08b5a526cf0574aef",
+   "gen/valid/proofnet_Dummit_Foote_exercise_1_1_18.jsonl": "52f4eff9b8f5963c8f2dc97fe0d1343c91dcc3308597bce8bbc0bd83655bdaad",
+   "verify/valid/proofnet_Dummit_Foote_exercise_1_1_18.jsonl": "c327b4deb19e753f9cb81435e7362f40b5444fbcbcb6025d22196793147d29fd",
+   "gen/valid/proofnet_Dummit_Foote_exercise_1_1_22a.jsonl": "432b21bec29ac801ee5bf04377149b736e52b672c937730601fbdb37fc6c3280",
+   "verify/valid/proofnet_Dummit_Foote_exercise_1_1_22a.jsonl": "19874d4b12efe9e318f1324621b5e8ec1b52cd0acdb3c17daef9eea27cebd81c",
+   "gen/valid/proofnet_Dummit_Foote_exercise_1_1_25.jsonl": "39590b053939a3f6e1d74fa9dcc1730fa9f5acb543ac8f6b08778e3fb31f8e98",
+   "verify/valid/proofnet_Dummit_Foote_exercise_1_1_25.jsonl": "3bb6c97c94413bebbb01add63093d1e41d984b4a07aafe98a98e1b06c4984af2",
+   "gen/valid/proofnet_Dummit_Foote_exercise_1_1_3.jsonl": "fccb8549a1707e8835eac230a304a60ae65f39b4aee902af6131b782d0772bca",
+   "verify/valid/proofnet_Dummit_Foote_exercise_1_1_3.jsonl": "4dd54d87ba0c9c0c15194f461327af6cc3f6f0725d1cfaf76eff7b8a5818c1c7",
+   "gen/valid/proofnet_Dummit_Foote_exercise_1_1_34.jsonl": "059641ee4b37891da0c4f33d6f6c9b5be4cb89f7fd08f567faac4a957876e596",
+   "verify/valid/proofnet_Dummit_Foote_exercise_1_1_34.jsonl": "643f43ab4dbfbd74e38f7b5c8b6d09729d693bfdb74828cdbc45b9b6306013e1",
+   "gen/valid/proofnet_Dummit_Foote_exercise_1_6_17.jsonl": "adabb2b6e02c537fe61ba000624e4876d8686ab3669528a5af52b9048dca022e",
+   "verify/valid/proofnet_Dummit_Foote_exercise_1_6_17.jsonl": "bd2921bd10cb47528992cf66554a5676cdc4beac740e9b94067f3f032d50b202",
+   "gen/valid/proofnet_Dummit_Foote_exercise_2_1_5.jsonl": "993ca43f59703aac173364fc6e39472730ac3e7e685b579ec90a79bcd9cf6767",
+   "verify/valid/proofnet_Dummit_Foote_exercise_2_1_5.jsonl": "29d264d94408dd167f90a7850bbc9982ab06eb8cf666e2ec78ed1c0ab807ebad",
+   "gen/valid/proofnet_Dummit_Foote_exercise_2_4_16b.jsonl": "ce4932346d27a181f9aabe79ef14ec4be8b59f402fe5b987562322498baf119c",
+   "verify/valid/proofnet_Dummit_Foote_exercise_2_4_16b.jsonl": "421e2ccb99309a094fbf5ced0fcc1e48445d575fa761c6333f2f39f6bec7a3e9",
+   "gen/valid/proofnet_Dummit_Foote_exercise_3_1_22b.jsonl": "8962d593395eafe95b709555b52b8b4699c5430ac8392462282e05a8d0eb9d5d",
+   "verify/valid/proofnet_Dummit_Foote_exercise_3_1_22b.jsonl": "29e037a8f7cf929f3cc7b7cfdb3fa28b375507ea02b16a45d103e026777feb5b",
+   "gen/valid/proofnet_Dummit_Foote_exercise_3_1_3a.jsonl": "7711058bccf75fe3b0c6c522ea08e930c49adb08ffcbb6fb05b16581b591eeff",
+   "verify/valid/proofnet_Dummit_Foote_exercise_3_1_3a.jsonl": "964ac7c9041c1c79ac798dd56192d122f9cd95b4867af7c63efb566245a32be6",
+   "gen/valid/proofnet_Dummit_Foote_exercise_3_2_11.jsonl": "1443df829b3081aaa5662c021b20ca22b8b1b4a3d121597d4cb23deb56b81ca0",
+   "verify/valid/proofnet_Dummit_Foote_exercise_3_2_11.jsonl": "96eae7f44012514136ca9c95be422ea5690fe2d15775b504b68930cf9ec3c8a6",
+   "gen/valid/proofnet_Dummit_Foote_exercise_3_2_21a.jsonl": "07a84f62599cbd7ca87105d1775080c3246c07cc6b7afe7d305d9d11d28f10e3",
+   "verify/valid/proofnet_Dummit_Foote_exercise_3_2_21a.jsonl": "d90ef449621b84763ef557e4c27bde0db8fe325057ddffef923e413531fee8f3",
+   "gen/valid/proofnet_Dummit_Foote_exercise_3_4_1.jsonl": "683eb4c060305273b295fb9d534d2534a88999cb19c0d5b71d326b275ee6d8d2",
+   "verify/valid/proofnet_Dummit_Foote_exercise_3_4_1.jsonl": "c32eb59b09eedfe31f876446035036ff04f38fa964a6e6d4cb5fa4ee2011e39d",
+   "gen/valid/proofnet_Dummit_Foote_exercise_3_4_11.jsonl": "ecda71668d798c2cd18db2d5e1b50ce0e7db2c5d927cf9197b3c9d50c5410d61",
+   "verify/valid/proofnet_Dummit_Foote_exercise_3_4_11.jsonl": "2eec4a5a9c03bec642f389e767d730ac907b4c9309aaf5e318da9c1dd93d1507",
+   "gen/valid/proofnet_Dummit_Foote_exercise_3_4_5a.jsonl": "4623f782e1aee84b73f6a60c3565ef938b3f70724ab4f4bdb6c4fd1a7bc79f55",
+   "verify/valid/proofnet_Dummit_Foote_exercise_3_4_5a.jsonl": "ac919f0ff4152119dd9c351b8ea65caef91aa98bd734a4d394e37637df368c72",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_2_14.jsonl": "9ec512c2d435a6185d162758c5f7b9397a2f69a6f2f8ff2c8b594b8f4c3e74a4",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_2_14.jsonl": "d5d58eb2bcfd750cd04707e4ea178d718a3568a9bfc5c24bd83f4e783b086105",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_3_26.jsonl": "56284121a278feccc8a874bd9a44741394d4ee23d19dedddf72044882a48b26f",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_3_26.jsonl": "617d56ca90e1a99a08ed31f528ea84bf9a0fcc5a821b7dd83946bdb56acab29c",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_4_6a.jsonl": "a723e65f63c306f4dffbb2d127515ea9be524caf02470d47bcffad7a57282dc4",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_4_6a.jsonl": "e7407503519437f0b8f897b8f74aa5c42857aa21d4baae74a3e26950c9dacbfe",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_4_7.jsonl": "b98076fdbfe4a5844b80f917a48a84f1abaefbbefd8622f36bde6435b4486ca2",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_4_7.jsonl": "780ac163ebd2a178c03b7df3e348e0407b6a76fa43c7067c637f29451d81cc2c",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_5_14.jsonl": "98e40b5632d82df19d7a28b0dfb31ec9245027d8f32e13d81dc9658d7f86b9d0",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_5_14.jsonl": "ca74954e9bff337b8e4749bd37a41a6fee5ecd7ab997ddb6b88f5264fd43ebf6",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_5_16.jsonl": "928a5eaf9a0f34ac7e7f4994d9b3d22afb78afcdfbbaa23ec7dfc316729f57af",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_5_16.jsonl": "1ead08f5ffdd3e08f74968d97bbfdbcfc3133f796fa67cd8b6e67fec673638ce",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_5_18.jsonl": "3d9598cae49a7577dbdc38b0b45b38d29261d96a4b518ef80eb6fd6d09c1dfbc",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_5_18.jsonl": "aea022ff168d2328fc6a6ea40031c9518f868482b9141360d76795f55662e271",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_5_1a.jsonl": "37b86063244d4b1f4f7475e8aca552716fb0ae087160a3515a0fc10fab2feab5",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_5_1a.jsonl": "4ef877af595b2ee40ce43e04519ff56ea0288e1e5d8edf5eea0a80aa6a6ac809",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_5_20.jsonl": "03836a0c7718bf170e076e439e048d5636f6459889e822e03fa6a7df6090aa6b",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_5_20.jsonl": "dbfd033f4af97119b22edd8db33da60492dad76778da6f19ae3252288bc3fc88",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_5_22.jsonl": "34a258c59c8b6fa921bf8a02c76d26770e1dd42d6d8907d29cf43b869db73836",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_5_22.jsonl": "57c2772733ff3b7ce5f4800267af777907c923028ee4a2514be3c832e7ec5a99",
+   "gen/valid/proofnet_Dummit_Foote_exercise_4_5_28.jsonl": "b313f5c6a57e05de1124b96f560709ec8c0c58e88663ed667ce8524472f331a3",
+   "verify/valid/proofnet_Dummit_Foote_exercise_4_5_28.jsonl": "e31e4184297537052fb10e7fa6b55cdb0568d69b9f48bb2ec400cf6f556fb394",
+   "gen/valid/proofnet_Dummit_Foote_exercise_5_4_2.jsonl": "61b93fa3c0a64ca75e4e0306db97afbc3b29cbf18ef1ac963b2654c38bd01660",
+   "verify/valid/proofnet_Dummit_Foote_exercise_5_4_2.jsonl": "82e1e942644f8359b9024f7042412487abf236d36c1e258d4da2dccbbb7f719c",
+   "gen/valid/proofnet_Dummit_Foote_exercise_7_1_11.jsonl": "86b07405190f26afca1db7b6e585b3a24dcb3b34b6a236d8bf14e6cd6a266517",
+   "verify/valid/proofnet_Dummit_Foote_exercise_7_1_11.jsonl": "6b0fc00b4b67d62225da40fbbcb9a883d605c3a1796cf2527f2327994079158f",
+   "gen/valid/proofnet_Dummit_Foote_exercise_7_1_15.jsonl": "dcc84bfb1af7b4e1a8928b8fea4c8bdbcee894408eede83c56b8932f278dc1d2",
+   "verify/valid/proofnet_Dummit_Foote_exercise_7_1_15.jsonl": "58ba86a54468810a20215373ebc7862943edff3c7fb4c7290331ffd22c0c80e2",
+   "gen/valid/proofnet_Dummit_Foote_exercise_7_2_12.jsonl": "0b5e3108a104015392411e3069656278e9cad2b63253a7b26cf2f3fc4404ce5e",
+   "verify/valid/proofnet_Dummit_Foote_exercise_7_2_12.jsonl": "299a2cd1508e2b522511f0e2b1d55b3db151cfd8efb33f98a525170a546776c0",
+   "gen/valid/proofnet_Dummit_Foote_exercise_7_3_37.jsonl": "2bf7b6d12795cf9281b56a8b387544c5304a318fcfc7c03af00c6022f658f8a4",
+   "verify/valid/proofnet_Dummit_Foote_exercise_7_3_37.jsonl": "361f27e61948b8ad530a638e336556460800e312a788c65da444d4322f178814",
+   "gen/valid/proofnet_Dummit_Foote_exercise_8_1_12.jsonl": "198cb3bcf4aed1ac69bd8c51e0c669f480c87944b5b0d7e9b151bdaedba45dc7",
+   "verify/valid/proofnet_Dummit_Foote_exercise_8_1_12.jsonl": "9a502f4421342e9733b656a8d3615b230715602b4fac74c17d1e7af58c85a327",
+   "gen/valid/proofnet_Dummit_Foote_exercise_8_3_4.jsonl": "6b9148cc2f6e86f9ebbcc0742971831277c12ca757d0d27d1edb6e5313659e9b",
+   "verify/valid/proofnet_Dummit_Foote_exercise_8_3_4.jsonl": "43b8e8450809b42ff902006a9b4a532e390ac6add246a52056b51306b9bcc422",
+   "gen/valid/proofnet_Dummit_Foote_exercise_9_1_6.jsonl": "4dd05cedfd1c22d092877523f3cfc5680b0d7f4657a77a92a9bf1955272478d8",
+   "verify/valid/proofnet_Dummit_Foote_exercise_9_1_6.jsonl": "d8af56a45a7df45b7fcd8bc586338e1b6a07fdb6bbd0ba87b65839a9ac9f2413",
+   "gen/valid/proofnet_Dummit_Foote_exercise_9_3_2.jsonl": "1f571a033fd89203fbb2d42b57f90c40ae08379ac95bd291f5c55726d4786389",
+   "verify/valid/proofnet_Dummit_Foote_exercise_9_3_2.jsonl": "6fd704958d019f499b64500c11cac2fd3e57567d6686830dea5c5bae3613336b",
+   "gen/valid/proofnet_Dummit_Foote_exercise_9_4_11.jsonl": "f2389f1bfafb41f5ca1dc2541412ac4a1a6b95fbad2996da6ce04ca9a198082a",
+   "verify/valid/proofnet_Dummit_Foote_exercise_9_4_11.jsonl": "f711652cc86c10832e311acb6f31d9e6c286fede50e0269c97cfe33d419d0ca2",
+   "gen/valid/proofnet_Dummit_Foote_exercise_9_4_2b.jsonl": "1ab117c23c23f04e0126b00fd88dbaad966897fde6d42f729570da6fd73c783b",
+   "verify/valid/proofnet_Dummit_Foote_exercise_9_4_2b.jsonl": "da22b9c5ecb63284e6721cf74781bda245afa8e0a8385d877c1bbb8a7b79ad0e",
+   "gen/valid/proofnet_Dummit_Foote_exercise_9_4_2d.jsonl": "23fcba34c2cb5d81f8294ef41baca297180e998ee5f5b256352e645d324a3dcd",
+   "verify/valid/proofnet_Dummit_Foote_exercise_9_4_2d.jsonl": "65092f319cff9d9732e556aec3d744bcbda54aed28fcafa458e81358c794a1dd",
+   "gen/valid/proofnet_Herstein_exercise_2_11_22.jsonl": "f5759df71efbe7bc3cf1d3dcaa09af33bbdbb26105ccfe9b56f1050a2bc6f92f",
+   "verify/valid/proofnet_Herstein_exercise_2_11_22.jsonl": "bee335f23e274621c4c817de7f593f9966d9cfcd8b2f7d932b44ff2ea32f8baf",
+   "gen/valid/proofnet_Herstein_exercise_2_11_6.jsonl": "9392d3a0ea19dd101f90774607a819d94eec9993f1b2a8f47425866947be4dc0",
+   "verify/valid/proofnet_Herstein_exercise_2_11_6.jsonl": "000c240cdebd6ef4256f1ec254e797eb37b3e03ceabe31fc4398401a2f9a0693",
+   "gen/valid/proofnet_Herstein_exercise_2_1_21.jsonl": "6eef91cf93103b455c7dd42a94522a0d899900ac4c29f01ebdd66a75a4444005",
+   "verify/valid/proofnet_Herstein_exercise_2_1_21.jsonl": "23fb854c4068c199228f148db5e5d276be5d49fdbbb2221452d34e125eec43fa",
+   "gen/valid/proofnet_Herstein_exercise_2_1_27.jsonl": "5a362717d9b355d03a7f3d22200da8acd19a5da0026d59de344bbd3e2f9526a0",
+   "verify/valid/proofnet_Herstein_exercise_2_1_27.jsonl": "bac90a4926c3743d2d9f31d2e1f64c1e8924a11870c497e3d46bdc773e72a172",
+   "gen/valid/proofnet_Herstein_exercise_2_2_5.jsonl": "7ab239da6654d285b0db3f774d8c5216d0d4619a07a87603ee408a8baaa78220",
+   "verify/valid/proofnet_Herstein_exercise_2_2_5.jsonl": "7ac524c0fbb6d7d3355280bfcdf86c97eb74c2f3d2d13a7e9dca075ce3fe7900",
+   "gen/valid/proofnet_Herstein_exercise_2_4_36.jsonl": "678cc3c8e5215337ab384a40609b3dbc0704b4e9279b7e65196fc5f89ac3b163",
+   "verify/valid/proofnet_Herstein_exercise_2_4_36.jsonl": "92268028da083f3004a2b16dc1baae94694707e0a6acf76845881e4c2c72fe77",
+   "gen/valid/proofnet_Herstein_exercise_2_5_30.jsonl": "8a7d6ee9cc816c9640e6b02e6903d7675f86605bf47315e144b290695775c4e4",
+   "verify/valid/proofnet_Herstein_exercise_2_5_30.jsonl": "16f2c6a312ad4ff0c3e67c6065c438a7479a3fff82baa04df0d5e8b493172729",
+   "gen/valid/proofnet_Herstein_exercise_2_5_37.jsonl": "6ac7f5160c65f68b79fd68789f08d1ad04b57def2aa0698edfb9b613f99e5396",
+   "verify/valid/proofnet_Herstein_exercise_2_5_37.jsonl": "4246bb192244f52cff40b0fa21740b8d3f46d1a9ef50efbc665425ee44bc7eb8",
+   "gen/valid/proofnet_Herstein_exercise_2_5_44.jsonl": "32c7588ea4da3cff28cdf50c364ccd4cf9ce03e1e60256709f8594325c6a2fc2",
+   "verify/valid/proofnet_Herstein_exercise_2_5_44.jsonl": "f28a44be17b1028600a7061e6c82c557424d30f3aa7261fecbee5ac756f4b9f8",
+   "gen/valid/proofnet_Herstein_exercise_2_6_15.jsonl": "8ff0df6f9561a8c22d20f9bb791a664ecd913b5f23485cb24898b7477f29cdb2",
+   "verify/valid/proofnet_Herstein_exercise_2_6_15.jsonl": "d95d05c218890aded1d450b1d7e9d411757a741be6bf4a3c8e441ae03b5add3a",
+   "gen/valid/proofnet_Herstein_exercise_2_8_12.jsonl": "3821f54712132e28d0047b9a4d8d17deb6bfbc4844ba665a8bc9ddb8e3d27ebd",
+   "verify/valid/proofnet_Herstein_exercise_2_8_12.jsonl": "f5ca4435efe8daced14fc2323a074f07b27c42233075a0edf9f3f275e6e7695a",
+   "gen/valid/proofnet_Herstein_exercise_2_9_2.jsonl": "dc1204abde5288f0fe86aa0ebae601668f57f78f544bb6a0079ed95f446253c9",
+   "verify/valid/proofnet_Herstein_exercise_2_9_2.jsonl": "4c88db373d21a89a9b4c4e77e3ee30d478ed3305f7dbd693e96f2afc3091e9f3",
+   "gen/valid/proofnet_Herstein_exercise_4_1_19.jsonl": "f1118f43a3d4cbcbea3e17cec051eac606f4e4966c595e3dcc8ea8499aac867b",
+   "verify/valid/proofnet_Herstein_exercise_4_1_19.jsonl": "3422295608d0a7d4e754dd02530c40eca7f8fdfec28b88b09b04f85e4e1581be",
+   "gen/valid/proofnet_Herstein_exercise_4_2_5.jsonl": "52db58615d4c4c1de98ba890f4ac404b234705806afbe7dbe73e8021034a235f",
+   "verify/valid/proofnet_Herstein_exercise_4_2_5.jsonl": "6a4b33fde3fb2bc96e463b285bece84b4c691420803e4e40c8cce9d0e5bcd2f3",
+   "gen/valid/proofnet_Herstein_exercise_4_2_9.jsonl": "27232c67a39a170a2a4f463bfad61d5ac58bc920f0991d3b6447b43674a50698",
+   "verify/valid/proofnet_Herstein_exercise_4_2_9.jsonl": "50b8a18dbcfb5019fd3a469095e1ec2e0e8894991afc782ef5713fad3a3af5a8",
+   "gen/valid/proofnet_Herstein_exercise_4_5_16.jsonl": "758031cb76d29945c2cdafd5b7c112f2210ff86348b3f4d2152259fc2da11a0d",
+   "verify/valid/proofnet_Herstein_exercise_4_5_16.jsonl": "8eaa86c39ee7f27b72caaa473eecac63597e7bd52194178f7eff83c3ae4d60ee",
+   "gen/valid/proofnet_Herstein_exercise_4_5_25.jsonl": "67415d05a38f4e5e0a97973a9c8ff921810108ed8ab7ca1ced818c62a3ea49a8",
+   "verify/valid/proofnet_Herstein_exercise_4_5_25.jsonl": "68ad40114dedccd13d6ae4a5086ac09811da9ce5f88a827262ebc14773088c07",
+   "gen/valid/proofnet_Herstein_exercise_4_6_3.jsonl": "6b0668667b8e3889b753121511f8fb58d2e045b3b2d8604c695a1aa4fce4ed6f",
+   "verify/valid/proofnet_Herstein_exercise_4_6_3.jsonl": "2128bf9e079675292c5e67758897fd6ae71cbb8bce74aac5ae22a557c662f73a",
+   "gen/valid/proofnet_Herstein_exercise_5_2_20.jsonl": "dbc56fb7865e09f215f2da83ecaa9860cfac2313a1cab81cf20149d26005e6d0",
+   "verify/valid/proofnet_Herstein_exercise_5_2_20.jsonl": "6c6a04d6dae2b824f1932b532af265d70a9bfc5ff216f5897c7969ebaf70381b",
+   "gen/valid/proofnet_Herstein_exercise_5_3_10.jsonl": "363a3b6ddf0f8263b4ccb3cef78c3fa945d4719fe38edd747c79a65ec49a1cbb",
+   "verify/valid/proofnet_Herstein_exercise_5_3_10.jsonl": "16a30772beaecf2cd7755b1c4e3bbc926fb7023fa770f3afff1702d9094f1fce",
+   "gen/valid/proofnet_Herstein_exercise_5_5_2.jsonl": "f3eeee6d912e48d0f775cd1609d25fc64d221cd065d409a69a4f654208508fac",
+   "verify/valid/proofnet_Herstein_exercise_5_5_2.jsonl": "b1b854cbdf26212cbcd0355a04d916619ef5fadd3cf74f0613039b8009c42e7a",
+   "gen/valid/proofnet_Ireland_Rosen_exercise_1_27.jsonl": "b0bae51771c32c1ee71e656220b10649e056c01f2e730502798ef6df2cfd552c",
+   "verify/valid/proofnet_Ireland_Rosen_exercise_1_27.jsonl": "790be30febc5bcf9f96bf8547c4f77f18f273dae95fe4ef28abd8f5cd4a6cc2f",
+   "gen/valid/proofnet_Ireland_Rosen_exercise_1_31.jsonl": "2ec590722bfc93864989200a1d322a6c581dd222b818364e823d7e91f1940d00",
+   "verify/valid/proofnet_Ireland_Rosen_exercise_1_31.jsonl": "cb49af579f0a8e4a9a80834f814c8ae2e2581fd5d1d94b119f855f83f57fd556",
+   "gen/valid/proofnet_Ireland_Rosen_exercise_3_1.jsonl": "986cdb43f790a6cb96b0f25ed9889ff8b4522b6b74aea23420ec8639aa249ede",
+   "verify/valid/proofnet_Ireland_Rosen_exercise_3_1.jsonl": "a5d60276a40d8e47a02b12bf0bd74c4aacee4da3205b1734579983d9ada15c3f",
+   "gen/valid/proofnet_Ireland_Rosen_exercise_3_14.jsonl": "90599a588b0480f52c3c3413eb2820dad446d6fc039341df9b725c02ffca606e",
+   "verify/valid/proofnet_Ireland_Rosen_exercise_3_14.jsonl": "3078a32ebc41c5921ec1fbbade11fc22b1ae980bc43aadbc589ccbb822ff2afe",
+   "gen/valid/proofnet_Ireland_Rosen_exercise_3_5.jsonl": "b5902fc98971c448aaba9a2e699f6f54d72fde479accd40d7d0bc7068802d816",
+   "verify/valid/proofnet_Ireland_Rosen_exercise_3_5.jsonl": "733fd13dc940d3fb00a684a88db3a759e51ef8927ef841dd8dc8bfb87a0a4228",
+   "gen/valid/proofnet_Ireland_Rosen_exercise_5_37.jsonl": "7a4db6d09b93de5413fd72c60ffc7213ed8427f8434e3ff767804666e6f1f4af",
+   "verify/valid/proofnet_Ireland_Rosen_exercise_5_37.jsonl": "3f2b9a587fc25cf6e1944da04050c4cbeb02d366589644293bf7687e446d6e67",
+   "gen/valid/proofnet_Munkres_exercise_13_1.jsonl": "84c257252df9de19e885a172b70b0b83f6ad210cd70897d909c828112dcd6119",
+   "verify/valid/proofnet_Munkres_exercise_13_1.jsonl": "5e4ee8a600c3a4a1a8ca66330d79a07ff3b221a52e77bd48dedcfe6078210422",
+   "gen/valid/proofnet_Munkres_exercise_13_4a1.jsonl": "fb9baacd1f075dca747df552111950c946bd8cc14fa9c18da67723288f31c3bc",
+   "verify/valid/proofnet_Munkres_exercise_13_4a1.jsonl": "d355671b1e1e2d8c914b24712d089c184be5088e484591c9e42f9ed13f86c6b3",
+   "gen/valid/proofnet_Munkres_exercise_13_4b1.jsonl": "8d6a9ff07a9eefdceb619061e0b097b8ff7f7d7b820eeed01c093ebf92bdf563",
+   "verify/valid/proofnet_Munkres_exercise_13_4b1.jsonl": "ed6f442f2b122877d2820bb6615030f384136f2f4b3eae2c3b4bad0a02ab4962",
+   "gen/valid/proofnet_Munkres_exercise_13_5a.jsonl": "f6af9e2fdc7bf4a043d4115ec064f710689f2869f351150344fc9a4a3482985e",
+   "verify/valid/proofnet_Munkres_exercise_13_5a.jsonl": "c67ca97b6a0b933b8cdff99b544069d0bee6bdb918583fb84159f0f5621b11cd",
+   "gen/valid/proofnet_Munkres_exercise_13_6.jsonl": "7fe6e5fdce1bbe3d654f6b81a3e0deb14affd1ebb03c1c8fed6e2d13014e0e66",
+   "verify/valid/proofnet_Munkres_exercise_13_6.jsonl": "3a83e9a048d8e56ca84bb71a29c8a9bd471f28c62179a682c9b6df074db2d479",
+   "gen/valid/proofnet_Munkres_exercise_13_8b.jsonl": "76101d8eae9b9b334cc0f4d6c9afbf41b774f1cdc6bd704ffe2b745872d82f7d",
+   "verify/valid/proofnet_Munkres_exercise_13_8b.jsonl": "1b17d4fde6c8e6647c69a63b727754994ba1abb88be4f73bf2367564f492b641",
+   "gen/valid/proofnet_Munkres_exercise_16_4.jsonl": "82b61c90431f2ca0b5d31462f498147ccd40aaf478662a71a57aef046836ac89",
+   "verify/valid/proofnet_Munkres_exercise_16_4.jsonl": "7a8671c38ce4ad9130a7f6bfd842ec12b8add3839bba3672d37cfc17ce431d8b",
+   "gen/valid/proofnet_Munkres_exercise_17_4.jsonl": "ba0468fa0355f3322072d3c8b8d42a44ecb498acf3b03efa195dedf1baee2895",
+   "verify/valid/proofnet_Munkres_exercise_17_4.jsonl": "0f600d82fc3d43a38f11b5bd538238e5e8dc4bf7d979881f0c5702124b9c8f0a",
+   "gen/valid/proofnet_Munkres_exercise_18_8b.jsonl": "5a48dd3f724df8368c91335d52ffae4d5aa899f8dbc71d676b725749dae7ea86",
+   "verify/valid/proofnet_Munkres_exercise_18_8b.jsonl": "979280a460646705ff54ff70ab0d51c84642362bb893dda1d639f4cd508fce39",
+   "gen/valid/proofnet_Munkres_exercise_19_6a.jsonl": "a7832bbedcc0aec7a22d709916d82b159de13bd4764a3ce08007eaa0699338c0",
+   "verify/valid/proofnet_Munkres_exercise_19_6a.jsonl": "9f0754aa0e8fe07723926dec7d7873f1d06e47168ba8f43221c2bb58229588a6",
+   "gen/valid/proofnet_Munkres_exercise_21_6a.jsonl": "ad6eb192853e3a766c0f501bdd650dd58335b3199cd446fa72cd94d1400dd8be",
+   "verify/valid/proofnet_Munkres_exercise_21_6a.jsonl": "e6334937b1dc2f037c1140d2c026196d3a96b1c7b040d6a8619fee28a9b9bfd4",
+   "gen/valid/proofnet_Munkres_exercise_21_8.jsonl": "e2749e644423710fc1888a6336c809bcf34cd851c8b007d337e5c76e26627468",
+   "verify/valid/proofnet_Munkres_exercise_21_8.jsonl": "e146df6c328508174886e80e288ecd80cb361338ff1a8b106b94c4447a65a7d8",
+   "gen/valid/proofnet_Munkres_exercise_22_2b.jsonl": "1a70b13e1b3e82b50e33437316f54e3cf87bc888a0e3f13e10beb1c8e40fdbad",
+   "verify/valid/proofnet_Munkres_exercise_22_2b.jsonl": "09f749c41f62e86f4f84f3df489b121f87d467220526450d3d38cd3b5092e850",
+   "gen/valid/proofnet_Munkres_exercise_23_2.jsonl": "f35e04855542afd75439a382a76dd004cf2888441e13807a65936ecf0c196bbc",
+   "verify/valid/proofnet_Munkres_exercise_23_2.jsonl": "9659db74ab5fcb978d17a23544eacbdfd495438f17e40559a99472771ec82a83",
+   "gen/valid/proofnet_Munkres_exercise_23_9.jsonl": "6adb7ce623b5e0e5c468d9107be1724f39f79d0b2d50533215e50be35a009679",
+   "verify/valid/proofnet_Munkres_exercise_23_9.jsonl": "ea842afe40e5f58977bb96265007ceca5dbcf6576139bb0cacee8af838f19141",
+   "gen/valid/proofnet_Munkres_exercise_25_4.jsonl": "8bc94fa014a5945d378b641d9b8ae0a32759ab8412fa45417a6c592938208bd3",
+   "verify/valid/proofnet_Munkres_exercise_25_4.jsonl": "de840c8073d5c78017fa92ba3e82744be6d319e0f344cfca6c3642c7a5fbdbb6",
+   "gen/valid/proofnet_Munkres_exercise_27_4.jsonl": "a2fbde065ad6538f38db5765eb7381b3c4be55b150c820b768a57ed9b2ad6de9",
+   "verify/valid/proofnet_Munkres_exercise_27_4.jsonl": "e5650529e9ec1899a517465d24980b4d6a3d3c86008066b4d1b72db02cc51b78",
+   "gen/valid/proofnet_Munkres_exercise_28_5.jsonl": "dbfa04ab66219892bd66245ae306257251e1d89522f77271d2c4c84cadc9f930",
+   "verify/valid/proofnet_Munkres_exercise_28_5.jsonl": "f21aee010e60f5631d09582d0073556c1e606d39d32f1ae608cf62d46af365fd",
+   "gen/valid/proofnet_Munkres_exercise_29_1.jsonl": "b3fe1475e86f681315a3773da5dc2eeec28aae883310220b33f1778a46f9a35c",
+   "verify/valid/proofnet_Munkres_exercise_29_1.jsonl": "b1fbb13d4307519f5912f6cd4b007c387d25c8eec358baa4f3a785cd5fbdeeff",
+   "gen/valid/proofnet_Munkres_exercise_29_10.jsonl": "0964ca8a775aa54bddbb30030718435de00ee5d3723af41bad5b91304446b111",
+   "verify/valid/proofnet_Munkres_exercise_29_10.jsonl": "00b4b5bc5a2d7d85ea362ca3d2c34fe859f71389cc150a1a2477ad22190c0495",
+   "gen/valid/proofnet_Munkres_exercise_30_13.jsonl": "b0a9bc7f067d82841375f24aa9dd00a47d2d4897e7bf4bb2383af4575143b770",
+   "verify/valid/proofnet_Munkres_exercise_30_13.jsonl": "257ac22b5ed1cca80734322206a03970a138c362c416a2dcf3ce8a9fbfb68d52",
+   "gen/valid/proofnet_Munkres_exercise_31_2.jsonl": "1a3d78c19de0387c5c43f94734fd6c6f3531fd2eaa59f158ece641b2304478b7",
+   "verify/valid/proofnet_Munkres_exercise_31_2.jsonl": "2852d879b016fb1e4713ebefc34501a79e9f0de208aafdecc123ef03357e1e95",
+   "gen/valid/proofnet_Munkres_exercise_32_1.jsonl": "da017bb192587aacf8493004c5b953e5b2eea438808647bc6ae971c35e6ff293",
+   "verify/valid/proofnet_Munkres_exercise_32_1.jsonl": "d02cbb5654dc4dc1d4686dce438346a5b3a47897d5ee4ab4f2c4ab4a56b14051",
+   "gen/valid/proofnet_Munkres_exercise_32_2b.jsonl": "77f940ddf40c69e2908e6c7a1493bcaef77d03703076e8cdc68dd875d5333354",
+   "verify/valid/proofnet_Munkres_exercise_32_2b.jsonl": "a3d3a43a04ae4992c0cb1bdee0e1e6718e2b81d824363e250ca92732f06826b9",
+   "gen/valid/proofnet_Munkres_exercise_32_3.jsonl": "2fdc3716c18c6e879cd6025df9bc0a9ec58e4806d71250afacf03a974060ed51",
+   "verify/valid/proofnet_Munkres_exercise_32_3.jsonl": "e8a5ea7389e183002fe287f20cf8c1a1e710d4016607b8658e6bcb72083e4a09",
+   "gen/valid/proofnet_Munkres_exercise_38_6.jsonl": "c7df139c4839275e000af79e823dfc4a3a371f47b3c9303fdfd729790fa3fb14",
+   "verify/valid/proofnet_Munkres_exercise_38_6.jsonl": "87d299804729f9291823b4d1ed1073fac51a469247941d984922c54f2f45ff2d",
+   "gen/valid/proofnet_Pugh_exercise_2_126.jsonl": "785c9c97da93c5175992e2de00ff4c0211e731d24ad3601416f3acc250d22f5a",
+   "verify/valid/proofnet_Pugh_exercise_2_126.jsonl": "bf5534e9704bf56d30e8190bb9958fc584a54c115f88776131adba3366362974",
+   "gen/valid/proofnet_Pugh_exercise_2_12a.jsonl": "677ead5e0809f955cd41bc5767b87f61b2e4b98da3d23ae9650e174d7bfded01",
+   "verify/valid/proofnet_Pugh_exercise_2_12a.jsonl": "755969bebf7c42d7d97f575ea411a2a916486cec34d6db779badc74171851117",
+   "gen/valid/proofnet_Pugh_exercise_2_29.jsonl": "ae8f4622dc1a65e4879cfbae5acdb101c6b7c852519dace92e4d6ea79b75bd77",
+   "verify/valid/proofnet_Pugh_exercise_2_29.jsonl": "bd186947640b99f49ca3343cafb36f107702d7983a68f28e85a0f2d49591dfe2",
+   "gen/valid/proofnet_Pugh_exercise_2_41.jsonl": "4487a74b6255ea4bb1e7532cbb35da537da83416a6ea830d3fbb1b4e44790f7f",
+   "verify/valid/proofnet_Pugh_exercise_2_41.jsonl": "d645a98ca56011d84c1bdabfe5581e51f3023d0184b4b9b5d9b5198b534258a8",
+   "gen/valid/proofnet_Pugh_exercise_3_4.jsonl": "6d270c2c900381524d3025858ef5e41945de80507d81e74ccddd5538885ac942",
+   "verify/valid/proofnet_Pugh_exercise_3_4.jsonl": "970bd8b02ece94c12791d0be4aae74ef0636816549a1994e0cce886fce33032d",
+   "gen/valid/proofnet_Putnam_exercise_1998_a3.jsonl": "bd200bc36296cdf7d2c3ce16c6fe76bc0d9d50396de3f5f52ebec6fe66201be5",
+   "verify/valid/proofnet_Putnam_exercise_1998_a3.jsonl": "a8da5c017ffab2006cd6dc3c606f39d0551e83011cb504f19e05d5d0d81309e8",
+   "gen/valid/proofnet_Putnam_exercise_2000_a2.jsonl": "f6c14fd3ecf2d21f0a5e0f9ab10ad5efc79037ee061dd56fea0f3f04bc995193",
+   "verify/valid/proofnet_Putnam_exercise_2000_a2.jsonl": "f806ffdfb84141617500ea8a77e97629ca9a3478e917f578dab06c90fb53cd3c",
+   "gen/valid/proofnet_Putnam_exercise_2010_a4.jsonl": "fb8968c41e905724afde186a8848bc9d4a2f3809918569ef907c35a1da7d678f",
+   "verify/valid/proofnet_Putnam_exercise_2010_a4.jsonl": "1d56492b4983e52888c3344ade75d05351676cb4a9309fb1e3be61d6c2f92ccc",
+   "gen/valid/proofnet_Putnam_exercise_2017_b3.jsonl": "129fd82c03159cdb23751e02428a5b90e20fdc266d77e1a2c38a75b963bdf648",
+   "verify/valid/proofnet_Putnam_exercise_2017_b3.jsonl": "17a4db5a6d6df000727b18836518644ec0a85a03f4f817d24fbf1d9f8da5543c",
+   "gen/valid/proofnet_Putnam_exercise_2018_b2.jsonl": "4f76fe83fa008b14e252c6903f110c6293ef60f515734a0afb804f670ffa9fe9",
+   "verify/valid/proofnet_Putnam_exercise_2018_b2.jsonl": "fcd22b21325fa6735ddd0a16bfcaddb94eedf5f6174b4471a26d6ad305ec8863",
+   "gen/valid/proofnet_Putnam_exercise_2020_b5.jsonl": "977cfbd4cc09d2e2ed800d1cab25b87f81438e9d2e24e55fd2cd76af361f0c41",
+   "verify/valid/proofnet_Putnam_exercise_2020_b5.jsonl": "5edc61a4e61d8a8505f6fc03086f2379d83cc6fc1c7fcc325c60365d587ce496",
+   "gen/valid/proofnet_Rudin_exercise_1_11a.jsonl": "a93e296574a063fecfb6d1a3de4a3a90163cc24d45082cf1d7cb3f6c347ee4ae",
+   "verify/valid/proofnet_Rudin_exercise_1_11a.jsonl": "d21b1c066a93da896a691d507abcf6b6fe850b8ef47b248613e3b381ecd23774",
+   "gen/valid/proofnet_Rudin_exercise_1_13.jsonl": "8486680bafc9e4fd30f228ddf4f6fa9841cb83a4b96d27bc88b22a9e2dbed405",
+   "verify/valid/proofnet_Rudin_exercise_1_13.jsonl": "7ff8a4899a2b92b3e739ab079551478f634dbe85df16751f7f4b7d2298384ecd",
+   "gen/valid/proofnet_Rudin_exercise_1_16a.jsonl": "7015ac6bc0904ed20df0e33232664690690fb89282890ce0752af97ec01c6e34",
+   "verify/valid/proofnet_Rudin_exercise_1_16a.jsonl": "48e1d36ddbf6a1cabda7f6056c60fec8168ca600e6f551d56c2831c660bffedd",
+   "gen/valid/proofnet_Rudin_exercise_1_18a.jsonl": "e39171ea28951b45a189bec8c315e51d2b73ad11268496594c4db346c3e8e1db",
+   "verify/valid/proofnet_Rudin_exercise_1_18a.jsonl": "8a8d81a2097bc74cc9ec0047c0ec3de52808cefa5acb5218f8412e3e407461a5",
+   "gen/valid/proofnet_Rudin_exercise_1_19.jsonl": "0ad25e9e7d2ae9153419cd736985bbd8ed49bd28bf4c929af880705210d93334",
+   "verify/valid/proofnet_Rudin_exercise_1_19.jsonl": "6a591438c51e2a585b9b274dc0db471571631890c285a2672423b76098cdab26",
+   "gen/valid/proofnet_Rudin_exercise_1_1a.jsonl": "7fa718059cadc916cc55aae9494b5ea304eb7fe3aace828b39d0d1ce81e17f3d",
+   "verify/valid/proofnet_Rudin_exercise_1_1a.jsonl": "ab23bce953075567d787884eb02c99fc8f08495c12b578e845a16cf2f70b0316",
+   "gen/valid/proofnet_Rudin_exercise_1_2.jsonl": "8e24edf2836bdebb72a14db4bb665a447973c0a338541a8ddcaa7ea54a59727a",
+   "verify/valid/proofnet_Rudin_exercise_1_2.jsonl": "2c4b5204784f243dd725467adc4e87a98e9f07ee5c8de311059f3e183738d88a",
+   "gen/valid/proofnet_Rudin_exercise_1_5.jsonl": "291c2693e478ba66b18f040df5a2bd89bb9c1a92774e67d8ed2bb5367b0c7f97",
+   "verify/valid/proofnet_Rudin_exercise_1_5.jsonl": "3d08670b2f8e96f79b5586c9f4f4e0d38e05e716cc57b04b7fa351c3e9f5e6d7",
+   "gen/valid/proofnet_Rudin_exercise_2_27a.jsonl": "aa3a999f74b9c04a28394989a64378f782d9d43971980f9eb1fe926c44107fcd",
+   "verify/valid/proofnet_Rudin_exercise_2_27a.jsonl": "8c49dd2bb50fed4d1a5eddc652af6fce37b77a1b20e77d3b8b20821b17e50cb1",
+   "gen/valid/proofnet_Rudin_exercise_2_28.jsonl": "976097f9f6d7a164297fb68c1a5254e6d0aa2fe397c8f738e01dbcda87ba3c9c",
+   "verify/valid/proofnet_Rudin_exercise_2_28.jsonl": "273915b804612aad1c436e2b82045db38a69d0cf72a47d32281c5146a5da1bcb",
+   "gen/valid/proofnet_Rudin_exercise_3_1a.jsonl": "44ad05827f87c8f0e2c6287dc5a01ff601dc674be7f9d842ea7ceecd300bae54",
+   "verify/valid/proofnet_Rudin_exercise_3_1a.jsonl": "194862153ad6ab5d675afbfef1b43816de3174ce768a1e6de16fe3ce444f7523",
+   "gen/valid/proofnet_Rudin_exercise_3_20.jsonl": "f39ecd0d9f6e6d98f44af3b4e1ab20e2539494dca464ab5044d03996fdaf5206",
+   "verify/valid/proofnet_Rudin_exercise_3_20.jsonl": "0e99f966a82b82407b3059645cd8d07ae13dac5609db7f9034265763cbe7ac36",
+   "gen/valid/proofnet_Rudin_exercise_3_22.jsonl": "2dfc891bfe74eb4c2fa0a13abb642c1cc51881810dffee9401c184a7ad28ebf2",
+   "verify/valid/proofnet_Rudin_exercise_3_22.jsonl": "96c63497c865b92392c589da0da263b1e4dd8e050e229f3b86a24c83459b5f50",
+   "gen/valid/proofnet_Rudin_exercise_3_3.jsonl": "9ae7d685d242b6d9acfa28b7c75b42e683232465876044d168b1bb92c9417063",
+   "verify/valid/proofnet_Rudin_exercise_3_3.jsonl": "d4fae3ea501d4e7cb9e9a0b66e225e4f45478ceaf99727a9f32c794ccc3914d6",
+   "gen/valid/proofnet_Rudin_exercise_3_6a.jsonl": "b2903a7fb8ef8b0af9d58c631628daa60ced19eafbf50558b2ce86a6698467d9",
+   "verify/valid/proofnet_Rudin_exercise_3_6a.jsonl": "78039fc932f2dc1ebe90e003d5010f202a7458f4ef5a632014c7fad64bea98ad",
+   "gen/valid/proofnet_Rudin_exercise_3_8.jsonl": "58cdace1a62bbaf2d83d1ad4f7eca954e64cd3cacbc094b50b73400bc50a874c",
+   "verify/valid/proofnet_Rudin_exercise_3_8.jsonl": "27af13f2dffaab8bdbee34227ee5233d1495c49efdfbac741f228de7abc97514",
+   "gen/valid/proofnet_Rudin_exercise_4_12.jsonl": "1654ec8c414716054843a122d9306e3101f53a76fbbdedf9a230f8319f7653f7",
+   "verify/valid/proofnet_Rudin_exercise_4_12.jsonl": "99524a4381020228d2d51c07a6a915e7ba8658ecb1aab5ef481adb87e5af53f5",
+   "gen/valid/proofnet_Rudin_exercise_4_24.jsonl": "5bf56920b30f00daea30ae0a4b2840a098957552bb0c2fca2bc07d85cac4cb82",
+   "verify/valid/proofnet_Rudin_exercise_4_24.jsonl": "a7feba272b74d31c7d6a85a19f026bffa0d44fcdbceaf93fe276750f62bc04a8",
+   "gen/valid/proofnet_Rudin_exercise_4_2a.jsonl": "c6cf5baede667b3b7255866a4224205eeee042e3ceb28be7b726aa14023990c8",
+   "verify/valid/proofnet_Rudin_exercise_4_2a.jsonl": "4ae5ea9856334d4076564c382715bd818018138f9f48a6f2075167861d753597",
+   "gen/valid/proofnet_Rudin_exercise_4_4a.jsonl": "97cf0f73ac3077ea847005ed24187916022dd55eaa9f92f090ba69104f359493",
+   "verify/valid/proofnet_Rudin_exercise_4_4a.jsonl": "4f1a048650da812062516c024a4425d6f07a1212d326e674cb0931b22840dbb0",
+   "gen/valid/proofnet_Rudin_exercise_4_5a.jsonl": "cf6b91a8a03d0b5c1a87f510de8caf66843f63a1d33a026088dbc42dd52a3eb6",
+   "verify/valid/proofnet_Rudin_exercise_4_5a.jsonl": "3597434576da64a6d9b1494004a0f8b01fd791df1a1d600498e469e62e2c1877",
+   "gen/valid/proofnet_Rudin_exercise_4_6.jsonl": "699b0dba0994385bed561161231e25ce8df5e847469faf12303197387787608a",
+   "verify/valid/proofnet_Rudin_exercise_4_6.jsonl": "ee88d3fff0dad65cf1b90dac732ecf4df716ad4b6a55645f59aa5ad17ac77835",
+   "gen/valid/proofnet_Rudin_exercise_4_8b.jsonl": "eef6b4e2e352d2f602927b273a062e8b27ae199d5735edebf2aae87e43faf0df",
+   "verify/valid/proofnet_Rudin_exercise_4_8b.jsonl": "67bf9e5d725135dbe80e709dba927fc073a17f3a8b8f18866587e4115f57a4d5",
+   "gen/valid/proofnet_Rudin_exercise_5_4.jsonl": "54752ba3f3c813183d215f1ac7929f9f90e8eab0fb6688855eb19ee1192dd0f0",
+   "verify/valid/proofnet_Rudin_exercise_5_4.jsonl": "010c9b11e2740bb53755e860cfa5c89e668151da30bebfae871b18dfd7809253",
+   "gen/valid/proofnet_Rudin_exercise_5_6.jsonl": "9c14a2fe0b69225f5a1204c72cbd16770b4655f92d5d81e8486d896ea4494f9e",
+   "verify/valid/proofnet_Rudin_exercise_5_6.jsonl": "ed694d92eeab0e1f5b1a98c3f4e60c184f49f24791fd42f505eba9a0631ae8e1",
+   "gen/valid/proofnet_Shakarchi_exercise_1_19b.jsonl": "4f86b7653d0bdcca5ae1d06908c20303a9ce5631de6428d12e731c18c3dc69d0",
+   "verify/valid/proofnet_Shakarchi_exercise_1_19b.jsonl": "90633f6efdb6ccec1beedabf0989edfe72ae97399e7ca25d448da47f1b3965eb",
+   "gen/valid/proofnet_Shakarchi_exercise_3_22.jsonl": "21b2e49e1acf847dd1884d43eb9fc3bc6b8447a8bd4d450216e61cbed6206553",
+   "verify/valid/proofnet_Shakarchi_exercise_3_22.jsonl": "6b9dc63f6b8d161ad9ecca01f672fcc30aebd20709ea43bb44539881759f925b",
+   "gen/valid/proofnet_Shakarchi_exercise_3_3.jsonl": "ce65ca38f39a61b787efe104ab0a9b9f2973e2a3d315d38186f5aadce7348a25",
+   "verify/valid/proofnet_Shakarchi_exercise_3_3.jsonl": "33b4c1d5fc6ae7199d2987d165b74afcb968178a2e00f7debc82adc1e186ba4b",
+   "gen/valid/proofnet_Shakarchi_exercise_3_9.jsonl": "4df8ca4f90313d9d228e8e5860a1eabe8b0d988a60f50ab233eea4aca698fbdc",
+   "verify/valid/proofnet_Shakarchi_exercise_3_9.jsonl": "461d09e18903894187f06931eea4a5cd95d68288e2f2249231f1e70d99958f16"
+  },
+  "family": "proofnet"
+ },
+ "headroom": {
+  "theorems": 154,
+  "s_max": 28,
+  "classes": {
+   "never": 126,
+   "mixed": 27,
+   "always": 1
+  },
+  "targets": {
+   "0.90": {
+    "target_solved": 26,
+    "no_abort": {
+     "budget": 58470.0,
+     "solved": 26,
+     "tokens": 7596662.0,
+     "samples_started": 892,
+     "exhausted_theorems": 5,
+     "aborts_infinite_budget": 0
+    },
+    "best_cap": {
+     "cap": 5120,
+     "budget": 27317.0,
+     "solved": 26,
+     "tokens": 3654838.0,
+     "samples_started": 920,
+     "exhausted_theorems": 0,
+     "aborts_infinite_budget": 1481
+    },
+    "oracle": {
+     "512": {
+      "budget": 7700.0,
+      "solved": 26,
+      "tokens": 1055233.0,
+      "samples_started": 2090,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 2062,
+      "headroom_vs_best_cap": 0.7112777638844732,
+      "saving_vs_no_abort": 0.8610925430142871,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 970200.0,
+        "best_cap": 3441942.0
+       },
+       "mixed": {
+        "oracle": 83239.0,
+        "best_cap": 211102.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "1024": {
+      "budget": 12443.0,
+      "solved": 26,
+      "tokens": 1680497.0,
+      "samples_started": 1712,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 2054,
+      "headroom_vs_best_cap": 0.5401993193679173,
+      "saving_vs_no_abort": 0.7787848136457829,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 1567818.0,
+        "best_cap": 3441942.0
+       },
+       "mixed": {
+        "oracle": 110885.0,
+        "best_cap": 211102.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "2048": {
+      "budget": 15933.0,
+      "solved": 26,
+      "tokens": 2154124.0,
+      "samples_started": 1100,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 1942,
+      "headroom_vs_best_cap": 0.4106102650787805,
+      "saving_vs_no_abort": 0.7164380882024237,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 2007558.0,
+        "best_cap": 3441942.0
+       },
+       "mixed": {
+        "oracle": 144772.0,
+        "best_cap": 211102.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "4096": {
+      "budget": 21823.0,
+      "solved": 26,
+      "tokens": 2937521.0,
+      "samples_started": 883,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 1628,
+      "headroom_vs_best_cap": 0.19626506017503376,
+      "saving_vs_no_abort": 0.6133142424922946,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 2749698.0,
+        "best_cap": 3441942.0
+       },
+       "mixed": {
+        "oracle": 186029.0,
+        "best_cap": 211102.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "8192": {
+      "budget": 25919.0,
+      "solved": 26,
+      "tokens": 3474968.0,
+      "samples_started": 698,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 987,
+      "headroom_vs_best_cap": 0.049214219617942034,
+      "saving_vs_no_abort": 0.5425664587946654,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 3265794.0,
+        "best_cap": 3441942.0
+       },
+       "mixed": {
+        "oracle": 207380.0,
+        "best_cap": 211102.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "16384": {
+      "budget": 34111.0,
+      "solved": 26,
+      "tokens": 4529331.0,
+      "samples_started": 714,
+      "exhausted_theorems": 2,
+      "aborts_infinite_budget": 408,
+      "headroom_vs_best_cap": -0.23926997585118692,
+      "saving_vs_no_abort": 0.4037735257933024,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 4291496.0,
+        "best_cap": 3441942.0
+       },
+       "mixed": {
+        "oracle": 236041.0,
+        "best_cap": 211102.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     }
+    }
+   },
+   "0.95": {
+    "target_solved": 27,
+    "no_abort": {
+     "budget": 62926.0,
+     "solved": 27,
+     "tokens": 8144750.0,
+     "samples_started": 937,
+     "exhausted_theorems": 5,
+     "aborts_infinite_budget": 0
+    },
+    "best_cap": {
+     "cap": 11264,
+     "budget": 33461.0,
+     "solved": 27,
+     "tokens": 4441298.0,
+     "samples_started": 761,
+     "exhausted_theorems": 2,
+     "aborts_infinite_budget": 641
+    },
+    "oracle": {
+     "512": {
+      "budget": 9883.0,
+      "solved": 27,
+      "tokens": 1121591.0,
+      "samples_started": 2090,
+      "exhausted_theorems": 126,
+      "aborts_infinite_budget": 2062,
+      "headroom_vs_best_cap": 0.747463241601892,
+      "saving_vs_no_abort": 0.8622927652782467,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 1032192.0,
+        "best_cap": 4210896.0
+       },
+       "mixed": {
+        "oracle": 87605.0,
+        "best_cap": 228608.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "1024": {
+      "budget": 13332.0,
+      "solved": 27,
+      "tokens": 1794289.0,
+      "samples_started": 1838,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 2054,
+      "headroom_vs_best_cap": 0.5959989624654775,
+      "saving_vs_no_abort": 0.7796999294023758,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 1679832.0,
+        "best_cap": 4210896.0
+       },
+       "mixed": {
+        "oracle": 112663.0,
+        "best_cap": 228608.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "2048": {
+      "budget": 17563.0,
+      "solved": 27,
+      "tokens": 2362764.0,
+      "samples_started": 1223,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 1942,
+      "headroom_vs_best_cap": 0.4680014716418488,
+      "saving_vs_no_abort": 0.7099034347278922,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 2212938.0,
+        "best_cap": 4210896.0
+       },
+       "mixed": {
+        "oracle": 148032.0,
+        "best_cap": 228608.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "4096": {
+      "budget": 26293.0,
+      "solved": 27,
+      "tokens": 3509681.0,
+      "samples_started": 1024,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 1628,
+      "headroom_vs_best_cap": 0.20976232623886082,
+      "saving_vs_no_abort": 0.5690867122993339,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 3312918.0,
+        "best_cap": 4210896.0
+       },
+       "mixed": {
+        "oracle": 194969.0,
+        "best_cap": 228608.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "8192": {
+      "budget": 30389.0,
+      "solved": 27,
+      "tokens": 4046212.0,
+      "samples_started": 790,
+      "exhausted_theorems": 1,
+      "aborts_infinite_budget": 987,
+      "headroom_vs_best_cap": 0.08895732733989026,
+      "saving_vs_no_abort": 0.5032122532919979,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 3828098.0,
+        "best_cap": 4210896.0
+       },
+       "mixed": {
+        "oracle": 216320.0,
+        "best_cap": 228608.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "16384": {
+      "budget": 38581.0,
+      "solved": 27,
+      "tokens": 5092551.0,
+      "samples_started": 794,
+      "exhausted_theorems": 2,
+      "aborts_infinite_budget": 408,
+      "headroom_vs_best_cap": -0.1466357357691377,
+      "saving_vs_no_abort": 0.37474434451640626,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 4845776.0,
+        "best_cap": 4210896.0
+       },
+       "mixed": {
+        "oracle": 244981.0,
+        "best_cap": 228608.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     }
+    }
+   },
+   "1.00": {
+    "target_solved": 28,
+    "no_abort": {
+     "budget": 84036.0,
+     "solved": 28,
+     "tokens": 10662196.0,
+     "samples_started": 1134,
+     "exhausted_theorems": 11,
+     "aborts_infinite_budget": 0
+    },
+    "best_cap": {
+     "cap": 11264,
+     "budget": 53868.0,
+     "solved": 28,
+     "tokens": 6964676.0,
+     "samples_started": 1112,
+     "exhausted_theorems": 6,
+     "aborts_infinite_budget": 641
+    },
+    "oracle": {
+     "512": {
+      "budget": 11798.0,
+      "solved": 28,
+      "tokens": 1123506.0,
+      "samples_started": 2090,
+      "exhausted_theorems": 126,
+      "aborts_infinite_budget": 2062,
+      "headroom_vs_best_cap": 0.8386851017908084,
+      "saving_vs_no_abort": 0.8946271481034489,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 1032192.0,
+        "best_cap": 6713867.0
+       },
+       "mixed": {
+        "oracle": 89520.0,
+        "best_cap": 249015.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "1024": {
+      "budget": 13334.0,
+      "solved": 28,
+      "tokens": 1794543.0,
+      "samples_started": 1838,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 2054,
+      "headroom_vs_best_cap": 0.7423364704976944,
+      "saving_vs_no_abort": 0.8316910512618602,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 1680084.0,
+        "best_cap": 6713867.0
+       },
+       "mixed": {
+        "oracle": 112665.0,
+        "best_cap": 249015.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "2048": {
+      "budget": 21643.0,
+      "solved": 28,
+      "tokens": 2880924.0,
+      "samples_started": 1478,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 1942,
+      "headroom_vs_best_cap": 0.5863520427942377,
+      "saving_vs_no_abort": 0.7298001274784294,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 2727018.0,
+        "best_cap": 6713867.0
+       },
+       "mixed": {
+        "oracle": 152112.0,
+        "best_cap": 249015.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "4096": {
+      "budget": 27803.0,
+      "solved": 28,
+      "tokens": 3701451.0,
+      "samples_started": 1058,
+      "exhausted_theorems": 0,
+      "aborts_infinite_budget": 1628,
+      "headroom_vs_best_cap": 0.46853938359803093,
+      "saving_vs_no_abort": 0.6528434667680092,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 3503178.0,
+        "best_cap": 6713867.0
+       },
+       "mixed": {
+        "oracle": 196479.0,
+        "best_cap": 249015.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "8192": {
+      "budget": 46368.0,
+      "solved": 28,
+      "tokens": 6033807.0,
+      "samples_started": 1102,
+      "exhausted_theorems": 4,
+      "aborts_infinite_budget": 987,
+      "headroom_vs_best_cap": 0.13365575082028225,
+      "saving_vs_no_abort": 0.4340934081496908,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 5799714.0,
+        "best_cap": 6713867.0
+       },
+       "mixed": {
+        "oracle": 232299.0,
+        "best_cap": 249015.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     },
+     "16384": {
+      "budget": 59769.0,
+      "solved": 28,
+      "tokens": 7695070.0,
+      "samples_started": 1093,
+      "exhausted_theorems": 6,
+      "aborts_infinite_budget": 408,
+      "headroom_vs_best_cap": -0.10487121008931366,
+      "saving_vs_no_abort": 0.27828469857428995,
+      "tokens_by_class": {
+       "never": {
+        "oracle": 7427107.0,
+        "best_cap": 6713867.0
+       },
+       "mixed": {
+        "oracle": 266169.0,
+        "best_cap": 249015.0
+       },
+       "always": {
+        "oracle": 1794.0,
+        "best_cap": 1794.0
+       }
+      }
+     }
+    }
+   }
+  },
+  "oracle_rates": {
+   "512": {
+    "samples_reaching": 2464,
+    "abort_rate": 0.9054383116883117
+   },
+   "1024": {
+    "samples_reaching": 2418,
+    "abort_rate": 0.9152191894127378
+   },
+   "2048": {
+    "samples_reaching": 2119,
+    "abort_rate": 0.9664936290703162
+   },
+   "4096": {
+    "samples_reaching": 1694,
+    "abort_rate": 0.9899645808736718
+   },
+   "8192": {
+    "samples_reaching": 1008,
+    "abort_rate": 0.998015873015873
+   },
+   "16384": {
+    "samples_reaching": 423,
+    "abort_rate": 1.0
+   }
+  },
+  "random": {
+   "prefix": 4096,
+   "rate": 0.9899645808736718,
+   "seeds": 200,
+   "target_solved": 27,
+   "share_reaching_target": 0.0,
+   "mean_tokens_when_reached": null
+  },
+  "bootstrap": {
+   "resamples": 2000,
+   "seed": 0,
+   "target": 0.95,
+   "headroom": {
+    "512": {
+     "low": 0.4957205854792402,
+     "high": 0.83833367367185
+    },
+    "1024": {
+     "low": 0.398864684395417,
+     "high": 0.7429066525052764
+    },
+    "2048": {
+     "low": 0.13866351216654318,
+     "high": 0.6610717680526298
+    },
+    "4096": {
+     "low": -0.000946386271583398,
+     "high": 0.47039616932028955
+    },
+    "8192": {
+     "low": -0.18383739599638435,
+     "high": 0.1344621889016643
+    },
+    "16384": {
+     "low": -0.5399300197064917,
+     "high": -0.016620912900075085
+    }
+   }
+  },
+  "gate": {
+   "prefix": 4096,
+   "target": 0.95,
+   "headroom": 0.20976232623886082,
+   "low": -0.000946386271583398,
+   "decision": "WEAK"
+  }
+ },
+ "cost": {
+  "gpu_seconds_per_token": 0.0017830342642523684,
+  "verification": {
+   "cpu_limit": {
+    "checked": 10,
+    "cpu_quantiles": [
+     300.08220379999995,
+     300.33150300000005,
+     300.6952851
+    ],
+    "wall_quantiles": [
+     301.59172506008764,
+     301.75900245452067,
+     301.9461074742838
+    ]
+   },
+   "lean_error": {
+    "checked": 1908,
+    "cpu_quantiles": [
+     2.2293265999999914,
+     2.894328499999999,
+     16.03199339999999
+    ],
+    "wall_quantiles": [
+     2.424517670471687,
+     3.156314068532083,
+     16.679969018534756
+    ]
+   },
+   "truncated": {
+    "checked": 0,
+    "cpu_quantiles": null,
+    "wall_quantiles": null
+   },
+   "verified": {
+    "checked": 233,
+    "cpu_quantiles": [
+     2.1314178,
+     2.413380999999994,
+     3.374929999999997
+    ],
+    "wall_quantiles": [
+     2.3348996492568403,
+     2.6077698129229248,
+     3.7567938261898237
+    ]
+   }
+  },
+  "target_solved": 27,
+  "random_rate": 0.9899645808736718,
+  "costs": {
+   "tokens": {
+    "no_abort": 8144750.0,
+    "best_cap": {
+     "cap": 11264,
+     "cost": 4441298.0
+    },
+    "oracle": {
+     "512": 1121591.0,
+     "1024": 1794289.0,
+     "2048": 2362764.0,
+     "4096": 3509681.0,
+     "8192": 4046212.0,
+     "16384": 5092551.0
+    },
+    "headroom": {
+     "512": 0.747463241601892,
+     "1024": 0.5959989624654775,
+     "2048": 0.4680014716418488,
+     "4096": 0.20976232623886082,
+     "8192": 0.08895732733989026,
+     "16384": -0.1466357357691377
+    },
+    "random": {
+     "share_reaching_target": 0.0,
+     "mean_cost_when_reached": null
+    },
+    "ranking": [
+     "oracle_gate_prefix",
+     "best_cap",
+     "no_abort",
+     "random_gate_prefix"
+    ],
+    "headroom_gate_prefix_interval": {
+     "low": 0.0,
+     "high": 0.47023117464852365,
+     "resamples": 1000
+    }
+   },
+   "gpu_seconds": {
+    "no_abort": 15178.539197288464,
+    "best_cap": {
+     "cap": 11264,
+     "cost": 8571.441541867804
+    },
+    "oracle": {
+     "512": 2782.938483233926,
+     "1024": 3441.2703942811854,
+     "2048": 4656.187149120407,
+     "4096": 6910.69311656065,
+     "8192": 7866.968270130217,
+     "16384": 9732.647955564948
+    },
+    "headroom": {
+     "512": 0.67532433492774,
+     "1024": 0.5985190615286752,
+     "2048": 0.4567789879477172,
+     "4096": 0.19375368976094764,
+     "8192": 0.08218842400038984,
+     "16384": -0.13547387659650356
+    },
+    "random": {
+     "share_reaching_target": 0.0,
+     "mean_cost_when_reached": null
+    },
+    "ranking": [
+     "oracle_gate_prefix",
+     "best_cap",
+     "no_abort",
+     "random_gate_prefix"
+    ],
+    "headroom_gate_prefix_interval": {
+     "low": 0.0,
+     "high": 0.4545957501158038,
+     "resamples": 1000
+    }
+   },
+   "gpu_plus_lean_cpu": {
+    "no_abort": 19232.943693261674,
+    "best_cap": {
+     "cap": 11264,
+     "cost": 12494.61272555212
+    },
+    "oracle": {
+     "512": 2947.169210734045,
+     "1024": 4286.899105465702,
+     "2048": 6306.812031120409,
+     "4096": 8755.527504968637,
+     "8192": 11782.540161780295,
+     "16384": 13685.748560772381
+    },
+    "headroom": {
+     "512": 0.7641248051884847,
+     "1024": 0.6569002017406451,
+     "2048": 0.4952374939782922,
+     "4096": 0.29925579149298986,
+     "8192": 0.056990366921545466,
+     "16384": -0.09533195316925092
+    },
+    "random": {
+     "share_reaching_target": 0.0,
+     "mean_cost_when_reached": null
+    },
+    "ranking": [
+     "oracle_gate_prefix",
+     "best_cap",
+     "no_abort",
+     "random_gate_prefix"
+    ],
+    "headroom_gate_prefix_interval": {
+     "low": 0.0,
+     "high": 0.5062864604276078,
+     "resamples": 1000
+    }
+   }
+  }
+ },
+ "detokenizer_check": {
+  "checked": 20,
+  "mismatched": 0
+ },
+ "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+ "features": {
+  "target_solved": 27,
+  "best_cap": {
+   "cap": 11264,
+   "tokens": 4441298.0
+  },
+  "sets": {
+   "text": {
+    "features": [
+     "compress_ratio",
+     "distinct_line_ratio",
+     "max_line_repeat",
+     "chars_per_token",
+     "prompt_chars",
+     "per1k_Wait",
+     "per1k_Hmm",
+     "per1k_Alternatively",
+     "per1k_But"
+    ],
+    "prefixes": {
+     "512": {
+      "samples": 2464,
+      "positives": 233,
+      "auroc": 0.7270859504100434,
+      "auroc_split": {
+       "pooled": 0.7270859504100434,
+       "within": 0.5771812080536913,
+       "within_pairs": 1043,
+       "between": 0.7273873318169551,
+       "between_pairs": 518780,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.5878469617404352
+      },
+      "auroc_low": 0.6232461751979415,
+      "auroc_high": 0.8174397994615532,
+      "best_in_sample": {
+       "quantile": 0.2,
+       "threshold": 0.019697952907876126,
+       "tokens": 7051536.0,
+       "vs_best_cap": -0.5877196261093041
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.006219218694668926,
+        "tokens": 7399892.0,
+        "vs_best_cap": -0.6661552546125029
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.01129768018682079,
+        "tokens": 7774584.0,
+        "vs_best_cap": -0.7505206811161962
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.015442471908355035,
+        "tokens": 7355892.0,
+        "vs_best_cap": -0.656248240942175
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.019697952907876126,
+        "tokens": 7051536.0,
+        "vs_best_cap": -0.5877196261093041
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.02395396754349835,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.028426623567471488,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.033787136028831,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.04016566749234616,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.046651548720008006,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.054276362866376375,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.06215769367767898,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0724672244352697,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.08497921282121267,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.10096604999002556,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.11894365836256865,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.14268690871573317,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.1755429086518576,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.22026116978547183,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.31149795213055015,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "1024": {
+      "samples": 2418,
+      "positives": 205,
+      "auroc": 0.7182612720840268,
+      "auroc_split": {
+       "pooled": 0.7182612720840268,
+       "within": 0.5592028135990621,
+       "within_pairs": 853,
+       "between": 0.7185609038629718,
+       "between_pairs": 452812,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.5630880704772331
+      },
+      "auroc_low": 0.6156138611474137,
+      "auroc_high": 0.809861365318635,
+      "best_in_sample": {
+       "quantile": 0.2,
+       "threshold": 0.017583391298517135,
+       "tokens": 3497702.0,
+       "vs_best_cap": 0.21245951071060754
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0050734617730610245,
+        "tokens": 7976166.0,
+        "vs_best_cap": -0.795908763609197
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.009289799871051175,
+        "tokens": 7800069.0,
+        "vs_best_cap": -0.7562588684659304
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.012867393163221247,
+        "tokens": 3521538.0,
+        "vs_best_cap": 0.20709261121410905
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.017583391298517135,
+        "tokens": 3497702.0,
+        "vs_best_cap": 0.21245951071060754
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.021386486157079693,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.02500291301568869,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.029644236018913955,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.03432220358200545,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.040084556476418315,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.04636995115764454,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0554833220775602,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0639593172136113,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.07487160936098528,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.08917951698538731,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.10439701081839503,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.1260047129346494,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.15526923724958516,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.1970198010140414,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.26606098055588473,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "2048": {
+      "samples": 2119,
+      "positives": 71,
+      "auroc": 0.6381560849471831,
+      "auroc_split": {
+       "pooled": 0.6381560849471831,
+       "within": 0.5135135135135135,
+       "within_pairs": 333,
+       "between": 0.6384421850766845,
+       "between_pairs": 145075,
+       "mixed_theorems": 20,
+       "pooled_mixed_only": 0.49804257401517005
+      },
+      "auroc_low": 0.4961526159252005,
+      "auroc_high": 0.7503619082914879,
+      "best_in_sample": {
+       "quantile": 0.45,
+       "threshold": 0.018705122557484813,
+       "tokens": 6760065.0,
+       "vs_best_cap": -0.522092190166028
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0024469305608945634,
+        "tokens": 7466170.0,
+        "vs_best_cap": -0.6810783694316391
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.004870741505798661,
+        "tokens": 7967045.0,
+        "vs_best_cap": -0.7938550847072186
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.007012887421146952,
+        "tokens": 7904799.0,
+        "vs_best_cap": -0.7798398125953268
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.008799995812740088,
+        "tokens": 7254089.0,
+        "vs_best_cap": -0.6333263383812571
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.010784349562239368,
+        "tokens": 7150706.0,
+        "vs_best_cap": -0.6100486839658137
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.013079239569190984,
+        "tokens": 7013541.0,
+        "vs_best_cap": -0.5791646946455744
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.014691308035474934,
+        "tokens": 6931164.0,
+        "vs_best_cap": -0.5606167386201062
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.01685869118528774,
+        "tokens": 6837493.0,
+        "vs_best_cap": -0.5395258323129859
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.018705122557484813,
+        "tokens": 6760065.0,
+        "vs_best_cap": -0.522092190166028
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.02088347402633336,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.022924008426025537,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.02579948739268049,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.029185583672667683,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.03254732627693646,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.03883881672593691,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.04608909162269359,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.055380668865331745,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0673353092592539,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.08917634287713327,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "4096": {
+      "samples": 1694,
+      "positives": 17,
+      "auroc": 0.3494335122242099,
+      "auroc_split": {
+       "pooled": 0.3494335122242099,
+       "within": 0.5632183908045977,
+       "within_pairs": 87,
+       "between": 0.3487791147702484,
+       "between_pairs": 28422,
+       "mixed_theorems": 7,
+       "pooled_mixed_only": 0.5348432055749129
+      },
+      "auroc_low": 0.1606044206064372,
+      "auroc_high": 0.584773566569485,
+      "best_in_sample": {
+       "quantile": 0.4,
+       "threshold": 0.005124992948348739,
+       "tokens": 7561977.0,
+       "vs_best_cap": -0.7026502162205734
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.000853606476546046,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0014203844847898311,
+        "tokens": 7564485.0,
+        "vs_best_cap": -0.703214915999782
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.002063167117264869,
+        "tokens": 7564485.0,
+        "vs_best_cap": -0.703214915999782
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.002750099061797171,
+        "tokens": 7564485.0,
+        "vs_best_cap": -0.703214915999782
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0034558565428564137,
+        "tokens": 7564485.0,
+        "vs_best_cap": -0.703214915999782
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.003935694886864458,
+        "tokens": 7564485.0,
+        "vs_best_cap": -0.703214915999782
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.004545324743199644,
+        "tokens": 7564000.0,
+        "vs_best_cap": -0.7031057136900067
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.005124992948348739,
+        "tokens": 7561977.0,
+        "vs_best_cap": -0.7026502162205734
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.005726839823975085,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.006459485930341572,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.007015205615951586,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.00774401183466154,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.008408451685758158,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.009357599872507163,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.010545179765811244,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.01226081806541595,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.01431039837838841,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.017588876160276837,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.023691439564706977,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "8192": {
+      "samples": 1008,
+      "positives": 2,
+      "auroc": 0.08548707753479125,
+      "auroc_split": {
+       "pooled": 0.08548707753479125,
+       "within": 0.5,
+       "within_pairs": 5,
+       "between": 0.08445440956651719,
+       "between_pairs": 2007,
+       "mixed_theorems": 1,
+       "pooled_mixed_only": 0.5
+      },
+      "auroc_low": 0.0546339744848079,
+      "auroc_high": 0.12255608974358974,
+      "best_in_sample": {
+       "quantile": 0.8,
+       "threshold": 0.002434873244153419,
+       "tokens": 6057440.0,
+       "vs_best_cap": -0.36388956561797925
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.00015772031294213203,
+        "tokens": 10676169.0,
+        "vs_best_cap": -1.4038398234029783
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.00023056498447249799,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0003062393025564429,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.00037790357432113873,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.00048099381523239253,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0005846893599017692,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0007118543191380679,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0008942835083796017,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0011075426347917296,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0013437460325940967,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0016778926918476808,
+        "tokens": 8104365.0,
+        "vs_best_cap": -0.8247739737347055
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0020018682015956264,
+        "tokens": 8104365.0,
+        "vs_best_cap": -0.8247739737347055
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.002434873244153419,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.003252526182654747,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.004641384963169277,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.007931753558825428,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       }
+      ]
+     },
+     "16384": {
+      "samples": 423,
+      "positives": 0,
+      "auroc": null,
+      "auroc_split": null,
+      "auroc_low": null,
+      "auroc_high": null,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       }
+      ]
+     }
+    }
+   },
+   "lean": {
+    "features": [
+     "lean_started",
+     "code_blocks",
+     "tokens_since_lean",
+     "max_lean_line_repeat",
+     "count_sorry",
+     "count_have",
+     "count_nlinarith",
+     "count_linarith",
+     "count_norm_num",
+     "count_simp",
+     "count_omega"
+    ],
+    "prefixes": {
+     "512": {
+      "samples": 2464,
+      "positives": 233,
+      "auroc": 0.42673563886168947,
+      "auroc_split": {
+       "pooled": 0.42673563886168947,
+       "within": 0.5258868648130393,
+       "within_pairs": 1043,
+       "between": 0.42653629669609466,
+       "between_pairs": 518780,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.4975993998499625
+      },
+      "auroc_low": 0.3196371146167012,
+      "auroc_high": 0.536171713806432,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.07468204182643698,
+       "tokens": 8143752.0,
+       "vs_best_cap": -0.83364232708546
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.07468204182643698,
+        "tokens": 8143752.0,
+        "vs_best_cap": -0.83364232708546
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.07468204182643698,
+        "tokens": 8143752.0,
+        "vs_best_cap": -0.83364232708546
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.07468204182643698,
+        "tokens": 8143752.0,
+        "vs_best_cap": -0.83364232708546
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.07468204182643698,
+        "tokens": 8143752.0,
+        "vs_best_cap": -0.83364232708546
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.08458819208461989,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.08458819208461989,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.08458819208461989,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.08458819208461989,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.08581506578028979,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.08581506578028979,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.08581506578028979,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.09033051739343351,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.09033051739343351,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.09033051739343351,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.09033051739343351,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.09033051739343351,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.10256891332936781,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.10256891332936781,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.10256891332936781,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "1024": {
+      "samples": 2418,
+      "positives": 205,
+      "auroc": 0.6193722239978839,
+      "auroc_split": {
+       "pooled": 0.6193722239978839,
+       "within": 0.48182883939038684,
+       "within_pairs": 853,
+       "between": 0.6196313260249287,
+       "between_pairs": 452812,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.580889827195246
+      },
+      "auroc_low": 0.514946105714005,
+      "auroc_high": 0.7045805281788927,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.03972941238130159,
+       "tokens": 8144568.0,
+       "vs_best_cap": -0.8338260571571645
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.03972941238130159,
+        "tokens": 8144568.0,
+        "vs_best_cap": -0.8338260571571645
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.03972941238130159,
+        "tokens": 8144568.0,
+        "vs_best_cap": -0.8338260571571645
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.03972941238130159,
+        "tokens": 8144568.0,
+        "vs_best_cap": -0.8338260571571645
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.03972941238130159,
+        "tokens": 8144568.0,
+        "vs_best_cap": -0.8338260571571645
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.04921955868713886,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.04921955868713886,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.04921955868713886,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.053376709881133105,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.053376709881133105,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.053376709881133105,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.05349895545499149,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.05349895545499149,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.05349895545499149,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.05349895545499149,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.06073893648999183,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.06073893648999183,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.06073893648999183,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.1299411407929796,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.3274805635310935,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "2048": {
+      "samples": 2119,
+      "positives": 71,
+      "auroc": 0.590362978653169,
+      "auroc_split": {
+       "pooled": 0.590362978653169,
+       "within": 0.4864864864864865,
+       "within_pairs": 333,
+       "between": 0.5906014130622093,
+       "between_pairs": 145075,
+       "mixed_theorems": 20,
+       "pooled_mixed_only": 0.5110105211646685
+      },
+      "auroc_low": 0.44575495828398665,
+      "auroc_high": 0.7154694899302348,
+      "best_in_sample": {
+       "quantile": 0.2,
+       "threshold": 0.018228033238581964,
+       "tokens": 7687675.0,
+       "vs_best_cap": -0.7309523026826843
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.01365816043376382,
+        "tokens": 8111435.0,
+        "vs_best_cap": -0.8263658507040059
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.01365816043376382,
+        "tokens": 8111435.0,
+        "vs_best_cap": -0.8263658507040059
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.01365816043376382,
+        "tokens": 8111435.0,
+        "vs_best_cap": -0.8263658507040059
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.018228033238581964,
+        "tokens": 7687675.0,
+        "vs_best_cap": -0.7309523026826843
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.018228033238581964,
+        "tokens": 7687675.0,
+        "vs_best_cap": -0.7309523026826843
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.018228033238581964,
+        "tokens": 7687675.0,
+        "vs_best_cap": -0.7309523026826843
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.019851533430546894,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.019851533430546894,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.019851533430546894,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.019851533430546894,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.022708807767009228,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.022708807767009228,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.023071959108922707,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.024591122526258648,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.024591122526258648,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.024591122526258648,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.04005052147900323,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.06513703066513414,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.08898712592342856,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "4096": {
+      "samples": 1694,
+      "positives": 17,
+      "auroc": 0.3203198989792697,
+      "auroc_split": {
+       "pooled": 0.3203198989792697,
+       "within": 0.5689655172413793,
+       "within_pairs": 87,
+       "between": 0.31955879248469493,
+       "between_pairs": 28422,
+       "mixed_theorems": 7,
+       "pooled_mixed_only": 0.539198606271777
+      },
+      "auroc_low": 0.19632342860156085,
+      "auroc_high": 0.44255636173514135,
+      "best_in_sample": {
+       "quantile": 0.15,
+       "threshold": 0.004677455090295284,
+       "tokens": 7534463.0,
+       "vs_best_cap": -0.6964551804449961
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0012290573232932305,
+        "tokens": 8111771.0,
+        "vs_best_cap": -0.8264415042629429
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.003858078477386078,
+        "tokens": 8111771.0,
+        "vs_best_cap": -0.8264415042629429
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.004677455090295284,
+        "tokens": 7534463.0,
+        "vs_best_cap": -0.6964551804449961
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.004677455090295284,
+        "tokens": 7534463.0,
+        "vs_best_cap": -0.6964551804449961
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.004677455090295284,
+        "tokens": 7534463.0,
+        "vs_best_cap": -0.6964551804449961
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.006768823535296907,
+        "tokens": 7544853.0,
+        "vs_best_cap": -0.6987945866276031
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.006768823535296907,
+        "tokens": 7544853.0,
+        "vs_best_cap": -0.6987945866276031
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.006768823535296907,
+        "tokens": 7544853.0,
+        "vs_best_cap": -0.6987945866276031
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.008632084890114314,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.010981840920254216,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.010981840920254216,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.011388320615272802,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.011388320615272802,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.011388320615272802,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.011560045640193185,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.011560045640193185,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.011560045640193185,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.013095204022622615,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.027248656955171206,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "8192": {
+      "samples": 1008,
+      "positives": 2,
+      "auroc": 0.08548707753479125,
+      "auroc_split": {
+       "pooled": 0.08548707753479125,
+       "within": 0.5,
+       "within_pairs": 5,
+       "between": 0.08445440956651719,
+       "between_pairs": 2007,
+       "mixed_theorems": 1,
+       "pooled_mixed_only": 0.5
+      },
+      "auroc_low": 0.04985799456953303,
+      "auroc_high": 0.12469568487597768,
+      "best_in_sample": {
+       "quantile": 0.95,
+       "threshold": 0.00540501629592294,
+       "tokens": 8087374.0,
+       "vs_best_cap": -0.8209482903421477
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.00035342276421349727,
+        "tokens": 10675792.0,
+        "vs_best_cap": -1.4037549383085755
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0006948083331066066,
+        "tokens": 10675792.0,
+        "vs_best_cap": -1.4037549383085755
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0008690156755371157,
+        "tokens": 10519562.0,
+        "vs_best_cap": -1.3685782849968637
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.001029454809205092,
+        "tokens": 10518987.0,
+        "vs_best_cap": -1.3684488183409447
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0013685747028480736,
+        "tokens": 10065921.0,
+        "vs_best_cap": -1.266436748896381
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0017804013029032234,
+        "tokens": 10065921.0,
+        "vs_best_cap": -1.266436748896381
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0021487911979824457,
+        "tokens": 10065921.0,
+        "vs_best_cap": -1.266436748896381
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0021487911979824457,
+        "tokens": 10065921.0,
+        "vs_best_cap": -1.266436748896381
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0021495854787720184,
+        "tokens": 10059806.0,
+        "vs_best_cap": -1.2650598991556072
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0022441929763378343,
+        "tokens": 10016309.0,
+        "vs_best_cap": -1.255266140664283
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0022441929763378343,
+        "tokens": 10016309.0,
+        "vs_best_cap": -1.255266140664283
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.002283959367935259,
+        "tokens": 8125221.0,
+        "vs_best_cap": -0.8294698982144408
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.002283959367935259,
+        "tokens": 8125221.0,
+        "vs_best_cap": -0.8294698982144408
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.002283959367935259,
+        "tokens": 8125221.0,
+        "vs_best_cap": -0.8294698982144408
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0037118365165739594,
+        "tokens": 8092670.0,
+        "vs_best_cap": -0.8221407345330127
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.00540501629592294,
+        "tokens": 8087374.0,
+        "vs_best_cap": -0.8209482903421477
+       }
+      ]
+     },
+     "16384": {
+      "samples": 423,
+      "positives": 0,
+      "auroc": null,
+      "auroc_split": null,
+      "auroc_low": null,
+      "auroc_high": null,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       }
+      ]
+     }
+    }
+   },
+   "text_lean": {
+    "features": [
+     "compress_ratio",
+     "distinct_line_ratio",
+     "max_line_repeat",
+     "chars_per_token",
+     "prompt_chars",
+     "per1k_Wait",
+     "per1k_Hmm",
+     "per1k_Alternatively",
+     "per1k_But",
+     "lean_started",
+     "code_blocks",
+     "tokens_since_lean",
+     "max_lean_line_repeat",
+     "count_sorry",
+     "count_have",
+     "count_nlinarith",
+     "count_linarith",
+     "count_norm_num",
+     "count_simp",
+     "count_omega"
+    ],
+    "prefixes": {
+     "512": {
+      "samples": 2464,
+      "positives": 233,
+      "auroc": 0.7248159469665636,
+      "auroc_split": {
+       "pooled": 0.7248159469665636,
+       "within": 0.5953978906999041,
+       "within_pairs": 1043,
+       "between": 0.725076140175026,
+       "between_pairs": 518780,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.5922409173722002
+      },
+      "auroc_low": 0.6191592010538345,
+      "auroc_high": 0.8162309255863276,
+      "best_in_sample": {
+       "quantile": 0.25,
+       "threshold": 0.022231160350114167,
+       "tokens": 6494755.0,
+       "vs_best_cap": -0.46235514932796673
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.005493790474094776,
+        "tokens": 7397142.0,
+        "vs_best_cap": -0.6655360662581074
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.010241181529360134,
+        "tokens": 7768030.0,
+        "vs_best_cap": -0.7490449863981206
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.014258321081281574,
+        "tokens": 7350255.0,
+        "vs_best_cap": -0.6549790173953651
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.018365599162188037,
+        "tokens": 6949793.0,
+        "vs_best_cap": -0.5648112331124819
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.022231160350114167,
+        "tokens": 6494755.0,
+        "vs_best_cap": -0.46235514932796673
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.02626595671024815,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.031298867411888975,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.037837241899069035,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.04407608774329747,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.05039384075131232,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.05873389894333811,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.06731857704726225,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.08033947526864949,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.09540801626520828,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.11336810781944077,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.13574553949006904,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.1694544916066456,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.2167023692971843,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.31123416890079114,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "1024": {
+      "samples": 2418,
+      "positives": 205,
+      "auroc": 0.7491386816263101,
+      "auroc_split": {
+       "pooled": 0.7491386816263101,
+       "within": 0.5498241500586166,
+       "within_pairs": 853,
+       "between": 0.7495141471515773,
+       "between_pairs": 452812,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.5979617900800167
+      },
+      "auroc_low": 0.6384349313766849,
+      "auroc_high": 0.8402109306026663,
+      "best_in_sample": {
+       "quantile": 0.1,
+       "threshold": 0.008969249154612948,
+       "tokens": 7797632.0,
+       "vs_best_cap": -0.7557101550042353
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.004161221666918888,
+        "tokens": 7880903.0,
+        "vs_best_cap": -0.7744594035347323
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.008969249154612948,
+        "tokens": 7797632.0,
+        "vs_best_cap": -0.7557101550042353
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.012807298445657297,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0159528703613407,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.01912287438999804,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.02205183618046851,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.025448341975010138,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.029181777237911405,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.03384100007209915,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.038659687287786154,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.04517269504247112,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.05148274864944136,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.06043808431319386,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.06960219032214057,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.08115319825973621,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.09933542043353762,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.12566557426749797,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.17561458648858674,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.3453376981370281,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "2048": {
+      "samples": 2119,
+      "positives": 71,
+      "auroc": 0.6795980963908451,
+      "auroc_split": {
+       "pooled": 0.6795980963908451,
+       "within": 0.48348348348348347,
+       "within_pairs": 333,
+       "between": 0.6800482509047044,
+       "between_pairs": 145075,
+       "mixed_theorems": 20,
+       "pooled_mixed_only": 0.5212870075850257
+      },
+      "auroc_low": 0.5243495638213046,
+      "auroc_high": 0.8007612538564872,
+      "best_in_sample": {
+       "quantile": 0.45,
+       "threshold": 0.015881842267214875,
+       "tokens": 7234414.0,
+       "vs_best_cap": -0.6288963271548091
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0024175208922345448,
+        "tokens": 8056597.0,
+        "vs_best_cap": -0.8140185594391549
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.004916400315908374,
+        "tokens": 7996364.0,
+        "vs_best_cap": -0.8004565332026807
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0061895064779349225,
+        "tokens": 7911994.0,
+        "vs_best_cap": -0.7814598344898271
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0077676737715364945,
+        "tokens": 7829060.0,
+        "vs_best_cap": -0.7627864646776685
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.009401344017960965,
+        "tokens": 7760740.0,
+        "vs_best_cap": -0.7474035743604686
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.011015659385011185,
+        "tokens": 7613459.0,
+        "vs_best_cap": -0.7142418725336601
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.012654258593489336,
+        "tokens": 7537677.0,
+        "vs_best_cap": -0.6971788427617331
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.014251132302108628,
+        "tokens": 7398520.0,
+        "vs_best_cap": -0.6658463359135101
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.015881842267214875,
+        "tokens": 7234414.0,
+        "vs_best_cap": -0.6288963271548091
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.01814930757520996,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.02017188741643838,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.022575287033455422,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.025533917018898986,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.028959831636636735,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.03327974549473333,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.039251448197110704,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.04763332537590109,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.06025902352238747,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.09734354253249414,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "4096": {
+      "samples": 1694,
+      "positives": 17,
+      "auroc": 0.33634992458521873,
+      "auroc_split": {
+       "pooled": 0.33634992458521873,
+       "within": 0.5977011494252874,
+       "within_pairs": 87,
+       "between": 0.335549926113574,
+       "between_pairs": 28422,
+       "mixed_theorems": 7,
+       "pooled_mixed_only": 0.48606271777003485
+      },
+      "auroc_low": 0.19094067691004127,
+      "auroc_high": 0.525860094618074,
+      "best_in_sample": {
+       "quantile": 0.2,
+       "threshold": 0.0012929364484377064,
+       "tokens": 7535962.0,
+       "vs_best_cap": -0.6967926943879921
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.00018306042063600305,
+        "tokens": 7588459.0,
+        "vs_best_cap": -0.7086128874937012
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.000532640769622111,
+        "tokens": 7559020.0,
+        "vs_best_cap": -0.7019844198700469
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0008919282607357869,
+        "tokens": 7551071.0,
+        "vs_best_cap": -0.7001946277867417
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0012929364484377064,
+        "tokens": 7535962.0,
+        "vs_best_cap": -0.6967926943879921
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0016587847685668156,
+        "tokens": 7535962.0,
+        "vs_best_cap": -0.6967926943879921
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.002095666171169077,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.002518286703674017,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.002983931471243827,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.003592589320223654,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0042225046090387805,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0050164435657944605,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.005734054275426523,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.006598171548296727,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.00756278052145751,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.009318685002175147,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.011656110510408315,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.014738812616323912,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.019922997809518107,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.031861427492910745,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "8192": {
+      "samples": 1008,
+      "positives": 2,
+      "auroc": 0.08548707753479125,
+      "auroc_split": {
+       "pooled": 0.08548707753479125,
+       "within": 0.5,
+       "within_pairs": 5,
+       "between": 0.08445440956651719,
+       "between_pairs": 2007,
+       "mixed_theorems": 1,
+       "pooled_mixed_only": 0.5
+      },
+      "auroc_low": 0.05179707268217971,
+      "auroc_high": 0.12321605783544054,
+      "best_in_sample": {
+       "quantile": 0.9,
+       "threshold": 0.004221236298253809,
+       "tokens": 6057440.0,
+       "vs_best_cap": -0.36388956561797925
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 6.845261230052195e-05,
+        "tokens": 10676054.0,
+        "vs_best_cap": -1.4038139300717942
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.00012538003050146786,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.00019417411513548787,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0002543966646867672,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0003510177092970438,
+        "tokens": 10066170.0,
+        "vs_best_cap": -1.2664928135873792
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0004406128235250837,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0005447984849951187,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0007005598743692328,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0008534783130485608,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0010637766995750513,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0013715736156835751,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0016260106048389792,
+        "tokens": 8104365.0,
+        "vs_best_cap": -0.8247739737347055
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0021519788702279307,
+        "tokens": 8104365.0,
+        "vs_best_cap": -0.8247739737347055
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.002777134436285097,
+        "tokens": 8099430.0,
+        "vs_best_cap": -0.8236628120878176
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.004221236298253809,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.006944005796065421,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       }
+      ]
+     },
+     "16384": {
+      "samples": 423,
+      "positives": 0,
+      "auroc": null,
+      "auroc_split": null,
+      "auroc_low": null,
+      "auroc_high": null,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       }
+      ]
+     }
+    }
+   },
+   "prompt": {
+    "features": [
+     "prompt_chars",
+     "family_mathd_algebra",
+     "family_mathd_numbertheory",
+     "family_amc12",
+     "family_aime",
+     "family_imo",
+     "family_algebra",
+     "family_numbertheory",
+     "family_induction"
+    ],
+    "prefixes": {
+     "512": {
+      "samples": 2464,
+      "positives": 233,
+      "auroc": 0.6333376937919253,
+      "auroc_split": {
+       "pooled": 0.6333376937919253,
+       "within": 0.5,
+       "within_pairs": 1043,
+       "between": 0.6336057673773083,
+       "between_pairs": 518780,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.4698210266852427
+      },
+      "auroc_low": 0.4875837884402684,
+      "auroc_high": 0.7653199741415232,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.011767731319906688,
+       "tokens": 7761612.0,
+       "vs_best_cap": -0.7475999133586622
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.011767731319906688,
+        "tokens": 7761612.0,
+        "vs_best_cap": -0.7475999133586622
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.020232360228682664,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.029056487872313134,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.041565892718358644,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.04508380070984108,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.05431356021163746,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.06078534257632227,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.06683034866745956,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.07243132695277972,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.08271990185403233,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.08915727148635183,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.10182548083548673,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.10676323542643729,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.12422218372237027,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.13718036683555632,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.14232116740839784,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.15370084322742297,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.16485983542469484,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.20508669466053808,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "1024": {
+      "samples": 2418,
+      "positives": 205,
+      "auroc": 0.6161032920767526,
+      "auroc_split": {
+       "pooled": 0.6161032920767526,
+       "within": 0.5,
+       "within_pairs": 853,
+       "between": 0.6163220056005583,
+       "between_pairs": 452812,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.4764902129434149
+      },
+      "auroc_low": 0.47262579361239526,
+      "auroc_high": 0.7529558346120326,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.00948857783360749,
+       "tokens": 7818956.0,
+       "vs_best_cap": -0.7605114540839186
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.00948857783360749,
+        "tokens": 7818956.0,
+        "vs_best_cap": -0.7605114540839186
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.019262246083628542,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.024838656510911255,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.03779898084600826,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.04295643293516897,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.04736579154096536,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.05464761716970919,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.06134767724367889,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.06856946820633496,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.07210620650389804,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.08079892961470647,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.08996451736480056,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.09601873965939217,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.10808393822156499,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.1158111554318141,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.1270551717995402,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.1371718803319579,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.14741626453277723,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.1729588920868575,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "2048": {
+      "samples": 2119,
+      "positives": 71,
+      "auroc": 0.6320422535211268,
+      "auroc_split": {
+       "pooled": 0.6320422535211268,
+       "within": 0.5,
+       "within_pairs": 333,
+       "between": 0.6323453386179563,
+       "between_pairs": 145075,
+       "mixed_theorems": 20,
+       "pooled_mixed_only": 0.5103376559823831
+      },
+      "auroc_low": 0.4706548227556341,
+      "auroc_high": 0.7568727005100323,
+      "best_in_sample": {
+       "quantile": 0.1,
+       "threshold": 0.005869288301690483,
+       "tokens": 7793618.0,
+       "vs_best_cap": -0.7548063651662194
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0023558352106937876,
+        "tokens": 7963802.0,
+        "vs_best_cap": -0.7931248927678349
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.005869288301690483,
+        "tokens": 7793618.0,
+        "vs_best_cap": -0.7548063651662194
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.010739898001224548,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.013630914291567141,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.017287010108988934,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.018765885186234996,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.02013596889600633,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.023373001155272095,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.024862768356619033,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.026869133701909836,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.028778805551515574,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.03129271258493218,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.033704688810608036,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.03773159142424903,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.04247644285206532,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.04747970953122712,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0554314816824084,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.06990893382539752,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.08476430186893485,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "4096": {
+      "samples": 1694,
+      "positives": 17,
+      "auroc": 0.2712652144936687,
+      "auroc_split": {
+       "pooled": 0.2712652144936687,
+       "within": 0.5,
+       "within_pairs": 87,
+       "between": 0.27056505523889945,
+       "between_pairs": 28422,
+       "mixed_theorems": 7,
+       "pooled_mixed_only": 0.46602787456445993
+      },
+      "auroc_low": 0.1363901117556424,
+      "auroc_high": 0.4639791297044667,
+      "best_in_sample": {
+       "quantile": 0.15,
+       "threshold": 0.006166168367348849,
+       "tokens": 7551192.0,
+       "vs_best_cap": -0.700221872074335
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.001488194163072748,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.003975630720142581,
+        "tokens": 7558669.0,
+        "vs_best_cap": -0.7019053889200859
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.006166168367348849,
+        "tokens": 7551192.0,
+        "vs_best_cap": -0.700221872074335
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.007892441473285475,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.008160470745072507,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.008310109325181402,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.008600880653908897,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.009516386713386062,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.009932368138149024,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.010060637167453151,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.01042616960308026,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.010738467600001132,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.01086024830418089,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.01123883452615094,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.011770427937800903,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.012481403610449297,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.013240563142983422,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.014260715280555294,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.01565254000344359,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "8192": {
+      "samples": 1008,
+      "positives": 2,
+      "auroc": 0.08548707753479125,
+      "auroc_split": {
+       "pooled": 0.08548707753479125,
+       "within": 0.5,
+       "within_pairs": 5,
+       "between": 0.08445440956651719,
+       "between_pairs": 2007,
+       "mixed_theorems": 1,
+       "pooled_mixed_only": 0.5
+      },
+      "auroc_low": 0.05281208304596405,
+      "auroc_high": 0.12143657784444899,
+      "best_in_sample": {
+       "quantile": 0.8,
+       "threshold": 0.003427727082714663,
+       "tokens": 6057440.0,
+       "vs_best_cap": -0.36388956561797925
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.00033127965137971446,
+        "tokens": 10676169.0,
+        "vs_best_cap": -1.4038398234029783
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0006799456451298294,
+        "tokens": 10676169.0,
+        "vs_best_cap": -1.4038398234029783
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0008386684650884521,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.001004661638304948,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.001120328181505597,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0014201256540117301,
+        "tokens": 8136916.0,
+        "vs_best_cap": -0.8321031374161338
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0016509716062346614,
+        "tokens": 8131981.0,
+        "vs_best_cap": -0.8309919757692459
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.001787834925166161,
+        "tokens": 7564935.0,
+        "vs_best_cap": -0.7033162377305013
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0020459853614461137,
+        "tokens": 7564935.0,
+        "vs_best_cap": -0.7033162377305013
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.002252873967898495,
+        "tokens": 7564935.0,
+        "vs_best_cap": -0.7033162377305013
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0025203726049873726,
+        "tokens": 7564935.0,
+        "vs_best_cap": -0.7033162377305013
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0029468520358243433,
+        "tokens": 7564095.0,
+        "vs_best_cap": -0.7031271038331588
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.003427727082714663,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.004169675614725364,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.005138603085621276,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.005801160349608669,
+        "tokens": 6057440.0,
+        "vs_best_cap": -0.36388956561797925
+       }
+      ]
+     },
+     "16384": {
+      "samples": 423,
+      "positives": 0,
+      "auroc": null,
+      "auroc_split": null,
+      "auroc_low": null,
+      "auroc_high": null,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       }
+      ]
+     }
+    }
+   },
+   "split_half_rate": {
+    "features": [
+     "split_half_rate"
+    ],
+    "prefixes": {
+     "512": {
+      "samples": 2464,
+      "positives": 233,
+      "auroc": 0.9718606140936434,
+      "auroc_split": {
+       "pooled": 0.9718606140936434,
+       "within": 0.3811121764141898,
+       "within_pairs": 1043,
+       "between": 0.9730483056401558,
+       "between_pairs": 518780,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.8171364269638838
+      },
+      "auroc_low": 0.9531516584352918,
+      "auroc_high": 0.9835445121685963,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.125,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.5,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.875,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "1024": {
+      "samples": 2418,
+      "positives": 205,
+      "auroc": 0.9717754290059846,
+      "auroc_split": {
+       "pooled": 0.9717754290059846,
+       "within": 0.3874560375146542,
+       "within_pairs": 853,
+       "between": 0.9728761605257811,
+       "between_pairs": 452812,
+       "mixed_theorems": 27,
+       "pooled_mixed_only": 0.8244715510725363
+      },
+      "auroc_low": 0.9479064094666058,
+      "auroc_high": 0.9851133637852447,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.125,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.375,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.75,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "2048": {
+      "samples": 2119,
+      "positives": 71,
+      "auroc": 0.944091796875,
+      "auroc_split": {
+       "pooled": 0.944091796875,
+       "within": 0.3843843843843844,
+       "within_pairs": 333,
+       "between": 0.9453765293813545,
+       "between_pairs": 145075,
+       "mixed_theorems": 20,
+       "pooled_mixed_only": 0.7273672620504037
+      },
+      "auroc_low": 0.8846880200315566,
+      "auroc_high": 0.9792558935791743,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.25,
+        "tokens": Infinity,
+        "vs_best_cap": null
+       }
+      ]
+     },
+     "4096": {
+      "samples": 1694,
+      "positives": 17,
+      "auroc": 0.9309340909888105,
+      "auroc_split": {
+       "pooled": 0.9309340909888105,
+       "within": 0.3850574712643678,
+       "within_pairs": 87,
+       "between": 0.9326050242769686,
+       "between_pairs": 28422,
+       "mixed_theorems": 7,
+       "pooled_mixed_only": 0.622822299651568
+      },
+      "auroc_low": 0.7975886433710175,
+      "auroc_high": 0.9955779282959031,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       }
+      ]
+     },
+     "8192": {
+      "samples": 1008,
+      "positives": 2,
+      "auroc": 0.7440357852882704,
+      "auroc_split": {
+       "pooled": 0.7440357852882704,
+       "within": 0.2,
+       "within_pairs": 5,
+       "between": 0.7453911310413552,
+       "between_pairs": 2007,
+       "mixed_theorems": 1,
+       "pooled_mixed_only": 0.2
+      },
+      "auroc_low": 0.4802107225395718,
+      "auroc_high": 1.0,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       }
+      ]
+     },
+     "16384": {
+      "samples": 423,
+      "positives": 0,
+      "auroc": null,
+      "auroc_split": null,
+      "auroc_low": null,
+      "auroc_high": null,
+      "best_in_sample": {
+       "quantile": 0.05,
+       "threshold": 0.0,
+       "tokens": 8144750.0,
+       "vs_best_cap": -0.8338670361682554
+      },
+      "sweep": [
+       {
+        "quantile": 0.05,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.1,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.15,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.2,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.25,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.3,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.35,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.4,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.45,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.5,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.55,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.6,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.65,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.7,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.75,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.8,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.85,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.9,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       },
+       {
+        "quantile": 0.95,
+        "threshold": 0.0,
+        "tokens": 8144750.0,
+        "vs_best_cap": -0.8338670361682554
+       }
+      ]
+     }
+    }
+   }
+  },
+  "diagnostic_sets": [
+   "prompt",
+   "split_half_rate"
+  ]
+ },
+ "compute": {
+  "host": "login-2",
+  "wall_seconds": 51.51948517106939,
+  "cpu_seconds": 51.07910169,
+  "peak_rss_mb": 1008.328125,
+  "gpu_seconds": 0,
+  "api_calls": 0
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "transformers": "4.51.3",
+ "tokenizer_dir": "work/vllm/downloads/054-dsp2-7b-tokenizer-a8d9e14",
+ "bank_sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+ "valid_theorems": 244,
+ "prompt_tokens": {
+  "min": 147,
+  "median": 239.5,
+  "max": 772,
+  "mean": 252.60655737704917
+ },
+ "special_token_ids": {
+  "<｜User｜>": 100006,
+  "<｜Assistant｜>": 100007,
+  "<｜begin▁of▁sentence｜>": 100000,
+  "<｜end▁of▁sentence｜>": 100001
+ },
+ "special_token_pieces": {
+  "<｜User｜>": 1,
+  "<｜Assistant｜>": 1,
+  "<｜begin▁of▁sentence｜>": 1,
+  "<｜end▁of▁sentence｜>": 1
+ },
+ "eos_token_id": 100001,
+ "bos_token_id": 100000,
+ "example": {
+  "name": "amc12a_2019_p21",
+  "ids_head": [
+   100000,
+   100006,
+   22900,
+   254,
+   1893,
+   70198
+  ],
+  "ids_tail": [
+   254,
+   2328,
+   8970,
+   5637,
+   13,
+   100007
+  ],
+  "note": "rendered prompt text kept outside Git (work/sp54tmp/smoke.json)"
+ },
+ "rope": {
+  "vllm_class": "YaRNScalingRotaryEmbedding",
+  "hf_attention_factor": 1.2772588722239782,
+  "max_abs_cos_diff": 0.0,
+  "max_abs_sin_diff": 0.0,
+  "rope_scaling": {
+   "beta_fast": 32,
+   "beta_slow": 1,
+   "factor": 16,
+   "mscale": true,
+   "original_max_position_embeddings": 4096,
+   "type": "yarn",
+   "rope_type": "yarn"
+  }
+ }
+}

@@ -1,0 +1,2473 @@
+{
+ "merged_labels": {
+  "recheck_rows": 114,
+  "recheck_sha256": "a18f83ac3ca3c70c49e3c49b713c75cf3a83d2166b39fc97df3144cf79752529",
+  "kinds": {
+   "cpu_limit": 3,
+   "lean_error": 108,
+   "no_code_block": 20,
+   "no_theorem": 3,
+   "not_yet_labelled": 249,
+   "truncated": 308,
+   "verified": 77
+  },
+  "first_pass_to_recheck": {
+   "lean_error->lean_error": 9,
+   "timeout->cpu_limit": 3,
+   "timeout->lean_error": 25,
+   "timeout->verified": 6,
+   "verified->verified": 71
+  },
+  "theorems_fully_labelled": 24,
+  "success_count_histogram": {
+   "0": 19,
+   "14": 2,
+   "16": 3
+  },
+  "strictly_between": 2
+ },
+ "split": "valid",
+ "samples_per_theorem": 16,
+ "theorems_in_bank": 244,
+ "samples_expected": 3904,
+ "samples_generated": 768,
+ "samples_checked": 679,
+ "verdicts": {
+  "lean_error": 83,
+  "no_code_block": 20,
+  "no_theorem": 3,
+  "timeout": 89,
+  "truncated": 308,
+  "verified": 265
+ },
+ "first_attempt_timeouts": 89,
+ "theorems_complete": 47,
+ "complete_theorems": {
+  "success_count_histogram": {
+   "0": 24,
+   "1": 2,
+   "4": 1,
+   "5": 2,
+   "8": 1,
+   "10": 1,
+   "12": 3,
+   "13": 1,
+   "14": 3,
+   "15": 4,
+   "16": 5
+  },
+  "never_solved": 24,
+  "always_solved": 5,
+  "strictly_between": 18,
+  "between_with_2_successes_and_2_failures": 12,
+  "samples_in_between_theorems": 288,
+  "failures_in_between_theorems": 103,
+  "pass_at_1": 0.3524,
+  "pass_at_k": {
+   "1": 0.3524,
+   "4": 0.4429,
+   "16": 0.4894
+  }
+ },
+ "degeneracy": {
+  "definition": "degenerate = truncated, or a loop (<100 distinct ids in the last 2000 tokens), or a 600-char window >= 75% digits/parens/=/spaces",
+  "samples_degenerate": 346,
+  "truncated_that_loop": 303,
+  "samples_with_garbage": 215,
+  "garbage_onset_tokens": {
+   "n": 215,
+   "mean": 2900.5,
+   "p10": 274,
+   "p25": 495,
+   "p50": 1106,
+   "p75": 2779,
+   "p90": 7172,
+   "max": 30911
+  },
+  "verified_and_degenerate": 1,
+  "per_theorem_histogram_generation_complete": {
+   "0": 16,
+   "1": 4,
+   "2": 3,
+   "4": 1,
+   "5": 2,
+   "6": 1,
+   "9": 1,
+   "10": 1,
+   "12": 1,
+   "15": 2,
+   "16": 15
+  }
+ },
+ "truncation_rate": 0.401,
+ "output_tokens": {
+  "all": {
+   "n": 768,
+   "mean": 19693.4,
+   "p10": 1502,
+   "p25": 2428,
+   "p50": 10021,
+   "p75": 40729,
+   "p90": 40782,
+   "max": 40809
+  },
+  "passed": {
+   "n": 265,
+   "mean": 2622.1,
+   "p10": 1079,
+   "p25": 1474,
+   "p50": 1994,
+   "p75": 2921,
+   "p90": 5218,
+   "max": 17194
+  },
+  "failed": {
+   "n": 414,
+   "mean": 32481.6,
+   "p10": 6164,
+   "p25": 30696,
+   "p50": 40728,
+   "p75": 40773,
+   "p90": 40798,
+   "max": 40809
+  },
+  "failed_not_truncated": {
+   "n": 106,
+   "mean": 8488.5,
+   "p10": 1818,
+   "p25": 4276,
+   "p50": 7888,
+   "p75": 10682,
+   "p90": 14328,
+   "max": 35627
+  },
+  "in_between_passed": {
+   "n": 185,
+   "mean": 2956.8,
+   "p10": 1200,
+   "p25": 1664,
+   "p50": 2205,
+   "p75": 3401,
+   "p90": 5713,
+   "max": 17194
+  },
+  "in_between_failed": {
+   "n": 82,
+   "mean": 16932.4,
+   "p10": 1818,
+   "p25": 4276,
+   "p50": 7888,
+   "p75": 40734,
+   "p90": 40777,
+   "max": 40785
+  }
+ },
+ "verify_wall_seconds": {
+  "n": 437,
+  "mean": 57.2,
+  "p10": 20.8,
+  "p25": 25.3,
+  "p50": 37.9,
+  "p75": 94.2,
+  "p90": 120.8,
+  "max": 121.6
+ },
+ "theorems": [
+  {
+   "name": "aimeII_2001_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aimeII_2020_p6",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aimeI_2000_p7",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1983_p9",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1984_p15",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1984_p5",
+   "generated": 16,
+   "checked": 2,
+   "verified": 0,
+   "timeouts": 14,
+   "truncated": 1,
+   "degenerate": 6
+  },
+  {
+   "name": "aime_1987_p8",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1988_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1988_p4",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1990_p2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1991_p1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1991_p6",
+   "generated": 16,
+   "checked": 12,
+   "verified": 0,
+   "timeouts": 4,
+   "truncated": 0,
+   "degenerate": 1
+  },
+  {
+   "name": "aime_1994_p4",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1996_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "aime_1997_p11",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_2rootsintpoly_am10tap11eqasqpam110",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_2rootspoly_apatapbeq2asqp2ab",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_amgm_prod1toneq1_sum1tongeqn",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_amgm_sumasqdivbsqgeqsumbdiva",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_apb4leq8ta4pb4",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_binomnegdiscrineq_10alt28asqp1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_manipexpr_2erprsqpesqeqnrpnesq",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_sqineq_2at2pclta2c2p41pc",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_sqineq_2unitcircatblt1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_sqineq_36azm9asqle36zsq",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_sqineq_4bap1lt4bsqpap1sq",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "amc12_2000_p11",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12_2000_p15",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "amc12_2000_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12_2001_p2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12_2001_p9",
+   "generated": 16,
+   "checked": 16,
+   "verified": 16,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2002_p1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2002_p12",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2002_p21",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2003_p1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2003_p24",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2003_p25",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2008_p15",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2008_p2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2008_p4",
+   "generated": 16,
+   "checked": 16,
+   "verified": 14,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2008_p8",
+   "generated": 16,
+   "checked": 15,
+   "verified": 15,
+   "timeouts": 1,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2009_p15",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2009_p2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2009_p25",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2009_p5",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 15,
+   "degenerate": 15
+  },
+  {
+   "name": "amc12a_2009_p9",
+   "generated": 16,
+   "checked": 14,
+   "verified": 14,
+   "timeouts": 2,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2010_p10",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2010_p11",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2010_p22",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2011_p18",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2013_p7",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2013_p8",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2015_p10",
+   "generated": 16,
+   "checked": 14,
+   "verified": 12,
+   "timeouts": 2,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2016_p2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2016_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2017_p2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2017_p7",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2019_p21",
+   "generated": 16,
+   "checked": 2,
+   "verified": 0,
+   "timeouts": 14,
+   "truncated": 1,
+   "degenerate": 2
+  },
+  {
+   "name": "amc12a_2019_p9",
+   "generated": 16,
+   "checked": 6,
+   "verified": 0,
+   "timeouts": 10,
+   "truncated": 2,
+   "degenerate": 5
+  },
+  {
+   "name": "amc12a_2020_p13",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2020_p21",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12a_2021_p7",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2002_p11",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 15,
+   "degenerate": 16
+  },
+  {
+   "name": "amc12b_2002_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2002_p6",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2003_p17",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2003_p6",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2003_p9",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2004_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2020_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "amc12b_2021_p21",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1961_p1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1962_p4",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "imo_1964_p1_1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1964_p1_2",
+   "generated": 16,
+   "checked": 14,
+   "verified": 13,
+   "timeouts": 2,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1965_p1",
+   "generated": 16,
+   "checked": 7,
+   "verified": 1,
+   "timeouts": 9,
+   "truncated": 1,
+   "degenerate": 2
+  },
+  {
+   "name": "imo_1966_p4",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1966_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1967_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1973_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1974_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1977_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1978_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1979_p1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1984_p2",
+   "generated": 16,
+   "checked": 15,
+   "verified": 10,
+   "timeouts": 1,
+   "truncated": 2,
+   "degenerate": 2
+  },
+  {
+   "name": "imo_1987_p4",
+   "generated": 16,
+   "checked": 15,
+   "verified": 0,
+   "timeouts": 1,
+   "truncated": 3,
+   "degenerate": 4
+  },
+  {
+   "name": "imo_1987_p6",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1988_p6",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1990_p3",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_1993_p5",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "imo_2006_p3",
+   "generated": 16,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 16,
+   "truncated": 0,
+   "degenerate": 1
+  },
+  {
+   "name": "induction_divisibility_3div2tooddnp1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "induction_divisibility_3divnto3m2n",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "induction_divisibility_9div10tonm1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "induction_ineq_nsqlefactn",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "induction_seq_mul2pnp1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "induction_sum2kp1npqsqm1",
+   "generated": 16,
+   "checked": 16,
+   "verified": 15,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "induction_sum_1oktkp1",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "induction_sum_odd",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_10",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_101",
+   "generated": 15,
+   "checked": 15,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 15,
+   "degenerate": 15
+  },
+  {
+   "name": "mathd_algebra_104",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_109",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_11",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_110",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_116",
+   "generated": 16,
+   "checked": 16,
+   "verified": 16,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_119",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_123",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_126",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_13",
+   "generated": 16,
+   "checked": 12,
+   "verified": 12,
+   "timeouts": 4,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_131",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_132",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_140",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_144",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_149",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_15",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_151",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_159",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_181",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_182",
+   "generated": 16,
+   "checked": 16,
+   "verified": 14,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_185",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_190",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_192",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_206",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_214",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_22",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_224",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_algebra_234",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_245",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_247",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_251",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_267",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_28",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_282",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_31",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_323",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_327",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_35",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_37",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_393",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_405",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_410",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_421",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_422",
+   "generated": 16,
+   "checked": 16,
+   "verified": 5,
+   "timeouts": 0,
+   "truncated": 10,
+   "degenerate": 10
+  },
+  {
+   "name": "mathd_algebra_43",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_433",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_437",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_451",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_455",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_462",
+   "generated": 16,
+   "checked": 16,
+   "verified": 16,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_48",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 12,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_algebra_480",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_482",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_493",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_509",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_51",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_510",
+   "generated": 1,
+   "checked": 1,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_536",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_547",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_55",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_568",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_59",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_616",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_67",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_69",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_73",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_algebra_77",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_89",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_algebra_96",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_101",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_102",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_109",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 15,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_numbertheory_110",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_126",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_13",
+   "generated": 16,
+   "checked": 16,
+   "verified": 4,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_132",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 15,
+   "degenerate": 15
+  },
+  {
+   "name": "mathd_numbertheory_136",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_149",
+   "generated": 16,
+   "checked": 16,
+   "verified": 16,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_155",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_156",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_169",
+   "generated": 16,
+   "checked": 16,
+   "verified": 12,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_188",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 14,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_numbertheory_198",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_200",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_202",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_211",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_22",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_221",
+   "generated": 16,
+   "checked": 7,
+   "verified": 0,
+   "timeouts": 9,
+   "truncated": 0,
+   "degenerate": 5
+  },
+  {
+   "name": "mathd_numbertheory_232",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_236",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 16,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_numbertheory_24",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 15,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_numbertheory_252",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_257",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_269",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_284",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_30",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_301",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_303",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_32",
+   "generated": 16,
+   "checked": 16,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 15,
+   "degenerate": 16
+  },
+  {
+   "name": "mathd_numbertheory_326",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_33",
+   "generated": 16,
+   "checked": 16,
+   "verified": 16,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_335",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_35",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_37",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_370",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_403",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_405",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_412",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_42",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_43",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_45",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_458",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_461",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_466",
+   "generated": 16,
+   "checked": 16,
+   "verified": 1,
+   "timeouts": 0,
+   "truncated": 5,
+   "degenerate": 12
+  },
+  {
+   "name": "mathd_numbertheory_48",
+   "generated": 16,
+   "checked": 16,
+   "verified": 15,
+   "timeouts": 0,
+   "truncated": 1,
+   "degenerate": 1
+  },
+  {
+   "name": "mathd_numbertheory_530",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_543",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_629",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_64",
+   "generated": 16,
+   "checked": 16,
+   "verified": 15,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 1
+  },
+  {
+   "name": "mathd_numbertheory_640",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_668",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_690",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_709",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_739",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_780",
+   "generated": 16,
+   "checked": 16,
+   "verified": 8,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_81",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_84",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_92",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "mathd_numbertheory_961",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "numbertheory_2dvd4expn",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "numbertheory_nckeqnm1ckpnm1ckm1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "numbertheory_prmdvsneqnsqmodpeq0",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "numbertheory_sqmod3in01d",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "numbertheory_sqmod4in01d",
+   "generated": 16,
+   "checked": 16,
+   "verified": 5,
+   "timeouts": 0,
+   "truncated": 7,
+   "degenerate": 9
+  },
+  {
+   "name": "numbertheory_sumkmulnckeqnmul2pownm1",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  },
+  {
+   "name": "numbertheory_xsqpysqintdenomeq",
+   "generated": 0,
+   "checked": 0,
+   "verified": 0,
+   "timeouts": 0,
+   "truncated": 0,
+   "degenerate": 0
+  }
+ ],
+ "input_sha256": {
+  "gen/valid/aime_1984_p5.jsonl": "e82dd237d3773c7b7340740027c251635d27df06b65a2919d4884ed5c8f2aba6",
+  "verify/valid/aime_1984_p5.jsonl": "c4862e8ea88ae668dfc6cf650e47b6452dec4265ef0cee548da6d9fc52a13e11",
+  "gen/valid/aime_1991_p6.jsonl": "246680eabcbcc70490ad45bf2cff7785cde77a0ac75eab060e2fa9eb00a3c562",
+  "verify/valid/aime_1991_p6.jsonl": "390b0927209674212d9bd94a56241cab47ec99fc2ac5739bd2e9698db9cb1698",
+  "gen/valid/algebra_amgm_prod1toneq1_sum1tongeqn.jsonl": "a86655ae542d88b7c12584cf508b663346546f6c3be946a5865d959cefe22546",
+  "verify/valid/algebra_amgm_prod1toneq1_sum1tongeqn.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "9fec3fb21ff5b534dd9b6352cfcf4d131ee5ec9ef50ef9457cac2cfeccbaec42",
+  "verify/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/amc12_2000_p15.jsonl": "9fc506e3a8a6c52f8358de6ed907549346b235950c4a68a579b159098332c879",
+  "verify/valid/amc12_2000_p15.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/amc12_2001_p9.jsonl": "4f1ba42b8dba343f60b3a7643faac077aab6ed30755e8acdea3d4bb31b5939db",
+  "verify/valid/amc12_2001_p9.jsonl": "f5c1481f4d81fd43effa431599c08372e02cc2e2793f6628466ccb7bec44755c",
+  "gen/valid/amc12a_2008_p4.jsonl": "6fa2fda9600f4136f726a320c734a7e7d6094f98dc60be6e0d0ca0f33f538662",
+  "verify/valid/amc12a_2008_p4.jsonl": "f27bae4d8f8e87e70bd57e46bf9fb683e21c4617cf582690994ac4e81126a301",
+  "gen/valid/amc12a_2008_p8.jsonl": "a14a628cdf323b852f95f8d017417c545b46e80ae510fa5a6afc94891d1929aa",
+  "verify/valid/amc12a_2008_p8.jsonl": "ef34fcb732004a307266fba1e32b6bd90002fc5ee39e81e517ac54a7cd145108",
+  "gen/valid/amc12a_2009_p5.jsonl": "5bc57320787ac548f72d16e33be33e28b71468fc4496d1276d4b54569723576e",
+  "verify/valid/amc12a_2009_p5.jsonl": "e1c633485131224fad5ba6e120a9b71b85844c95581b9fb83aad634c87735df3",
+  "gen/valid/amc12a_2009_p9.jsonl": "215f66b239347030ad9130648791c02d8c501a046119682c5e5344e182e12e66",
+  "verify/valid/amc12a_2009_p9.jsonl": "de4b0939084e6f408b1d6e8ebdc2190181dd0e3af433bdd66fdc0b165dac79ce",
+  "gen/valid/amc12a_2015_p10.jsonl": "badb42de968ef4d80a494a50bb0724f2d9df92cedd9ed70746743ca8eaa1026f",
+  "verify/valid/amc12a_2015_p10.jsonl": "5369159826465ffd072b01b3b5ef928d91b58b484c40237f4f78a194115eb6c2",
+  "gen/valid/amc12a_2019_p21.jsonl": "f5a5ecbeff38f6eb3bfaee07fd2b9383872185d2e084c13c1d36521daab9ff67",
+  "verify/valid/amc12a_2019_p21.jsonl": "7f52bb2c75eb964030a439b76121da5aff4d6461f391530bde6bb0a2ff798d13",
+  "gen/valid/amc12a_2019_p9.jsonl": "ab03cc2109754ba8efaf20aaebbbff70433b3eaeae890aeadef79c159242fe99",
+  "verify/valid/amc12a_2019_p9.jsonl": "181b56cd1e3dbf8d9890464bcfdfb10f776a60d73032b44e99386314973f239e",
+  "gen/valid/amc12b_2002_p11.jsonl": "ccdb90c6bbbfd633d530edb21591b20e3bec793611fe09fe8b93874026ead4ed",
+  "verify/valid/amc12b_2002_p11.jsonl": "bc0b7bfe0d346da9908b7afd9ccb06fa8e12de3cce57b15633ef62672027502e",
+  "gen/valid/imo_1962_p4.jsonl": "5a68712cde028716b6135affe6eb508050ac4850b2c25302ff881cb13b3cbebe",
+  "verify/valid/imo_1962_p4.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/imo_1964_p1_2.jsonl": "3ce999542fc3c337c8a87425a3b31a3985c3a56a8b20bb348f8187a643d1a0d2",
+  "verify/valid/imo_1964_p1_2.jsonl": "3d2812ec4c4088e302e4cc37491456b58b1cab77880f2256aca96cd276db4c55",
+  "gen/valid/imo_1965_p1.jsonl": "6a888a18e35af85b26754a3220c618cd4cc061aae3a090547906fbd048e0c333",
+  "verify/valid/imo_1965_p1.jsonl": "d9968b982c76ba52698a7c703c65d564b5b870eae3c875e93225b17161033ebb",
+  "gen/valid/imo_1984_p2.jsonl": "a337ebdde7e87ce31588f259c1b06a335bdba923ee04d6f62f98df696c0995aa",
+  "verify/valid/imo_1984_p2.jsonl": "5f523a35a08b618ce7bc7b5833627ec162be4d7c829846041cb2d432d6b42c98",
+  "gen/valid/imo_1987_p4.jsonl": "6bb9cadcece8545d743e8682fb2ea058954b89ccaa6ae6673ff4eadb6ebb3f1e",
+  "verify/valid/imo_1987_p4.jsonl": "87b2f0eefc0c1f3b91c14a3982c9989a011e8b2e9b559f810fa2716801551cbe",
+  "gen/valid/imo_2006_p3.jsonl": "0f5f5f358210076d84be78f45b8516a8244f9ba9a7f1662065d8a63021eb23bd",
+  "verify/valid/imo_2006_p3.jsonl": "09c49fe52078a29d3e8febd3d0fd023a1e8e0a58820e457c7b21f0c2923940fc",
+  "gen/valid/induction_divisibility_3divnto3m2n.jsonl": "b58fa1001d326f06e7ba98e528236f77f7e9620902add1082e294fa2087a84d5",
+  "verify/valid/induction_divisibility_3divnto3m2n.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/induction_sum2kp1npqsqm1.jsonl": "dd64e8fd7f177b379a8ee33a8d78f2fe1cd6e4a83fff61dafca3215cf1b853c0",
+  "verify/valid/induction_sum2kp1npqsqm1.jsonl": "b30df263fa19546848fb8553c31a0d755ac0b15dec57702c3bfce188ceccf489",
+  "gen/valid/induction_sum_1oktkp1.jsonl": "e7033868b4e92297abd5018814313cbf5eb577a7131fe5d4a8c34a6f38b5b1fa",
+  "verify/valid/induction_sum_1oktkp1.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/mathd_algebra_101.jsonl": "c10c0ff79e26b7f538ac96bd80d10cd871b788ba9a857d1085ea67b52c4fd384",
+  "verify/valid/mathd_algebra_101.jsonl": "b4d7694027b9eae51df358d6f51645c8e0f8a4c050ecbc778b7232aee3d9a6ab",
+  "gen/valid/mathd_algebra_116.jsonl": "a5a88943f3a7331c9185325b47d1a48cb25c5cc3ff7fd4db2ee6b277e70748b3",
+  "verify/valid/mathd_algebra_116.jsonl": "578f80e9ba53873a971d47f54079e2c00f4d532687ca9ff62445a5c9af514fed",
+  "gen/valid/mathd_algebra_13.jsonl": "d0f998a153d355453db3974997ad308ca4a87257b14c7a1f19d5fce6ab14e6e8",
+  "verify/valid/mathd_algebra_13.jsonl": "d48e3deed41aa1d99e7d6a7764c2c8f058a1f3a41d95e7a9ae108ca709dafe0e",
+  "gen/valid/mathd_algebra_182.jsonl": "39b70acbd29a2ee93f00e1cb0c88e0dfa0bbd764a20696966d87dbb579fd91ea",
+  "verify/valid/mathd_algebra_182.jsonl": "b311052e3155ac909a78170d617b9f7551aa62f2f7da299e394d40956b12d618",
+  "gen/valid/mathd_algebra_224.jsonl": "f92762f62745aa797404eb6dd352a138c24416e49238c437ef612931b240ecdf",
+  "verify/valid/mathd_algebra_224.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/mathd_algebra_422.jsonl": "5b32907804c95d3af10d6eedf5878c95590ed5430b7b049c799d391cdbafff97",
+  "verify/valid/mathd_algebra_422.jsonl": "c104e613aebe0be4825a96118d163ea469555fc691a987b66e440a18f2beb3f8",
+  "gen/valid/mathd_algebra_462.jsonl": "6d67cba2f7dfe20a9ead8602175743b931fbecd88299ad8257c0d8d80bb1491d",
+  "verify/valid/mathd_algebra_462.jsonl": "b46744428fc64611cbc813d89b56053b319804d51a2ff013df484f6e939a22d1",
+  "gen/valid/mathd_algebra_48.jsonl": "f25e44c9dd58ea0d3b8453ede001b099f8e106d7a3f8772d7c3883899e169122",
+  "verify/valid/mathd_algebra_48.jsonl": "35a49a1f26c383e1c63c8de52b9ccaa2d24759317d82791b1327a75b0993dbaa",
+  "gen/valid/mathd_algebra_510.jsonl": "9efed20b4284c542f3c8383c6bc5bf94afe461a0ec2b1a6ba3ce79d4e2a61bea",
+  "verify/valid/mathd_algebra_510.jsonl": "9e0b46dc2c3af7b539b05ffa139adf2bf1049e824c77f4b225980e90f4f7c0dc",
+  "gen/valid/mathd_algebra_73.jsonl": "4154cf6f3b911f90e918bd6d5227bc86c822f36a768e9c9f59f65f60038a1717",
+  "verify/valid/mathd_algebra_73.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/mathd_numbertheory_109.jsonl": "de0a0ed98ede33cfeefe8484e0f80705fbf317bc249595415444ab82be52b654",
+  "verify/valid/mathd_numbertheory_109.jsonl": "582391f80d725b4c47469b55a69e8320cd50d1da93997633de8354c5e3e9d63d",
+  "gen/valid/mathd_numbertheory_13.jsonl": "a8414e8f27384ddccf08db6665abf00a959044a46baf4d0dae65165eda0ca132",
+  "verify/valid/mathd_numbertheory_13.jsonl": "6b8cec0bb034658fa5acb8096b9a960109b8329e1b4317ce04b4f2e95db54413",
+  "gen/valid/mathd_numbertheory_132.jsonl": "f97668813d1f62771cfe5025a41a0848d295817b60992e0b04e4bf80ccb33fe4",
+  "verify/valid/mathd_numbertheory_132.jsonl": "f532f0da7423010f754b00670ad0c106aafd69e443532567c1bef8842d52d798",
+  "gen/valid/mathd_numbertheory_149.jsonl": "6a1a17fdfb47d4c2a49de8ac7e5214d0249668875f038f5237f1663113019f42",
+  "verify/valid/mathd_numbertheory_149.jsonl": "6538b660457a30520a86dc7e3a5f97a2527d9a7d1100040cbd84c3d2c5cecf0a",
+  "gen/valid/mathd_numbertheory_169.jsonl": "4ddca2f47757871b7f2b6f0c8c64f7797b87672852b59e2db8af0ed49cee3bb3",
+  "verify/valid/mathd_numbertheory_169.jsonl": "d4bac3fa1e1915cab7383b1ba5a4c0dcad21e338a1b596016adfd51bc7e6f488",
+  "gen/valid/mathd_numbertheory_188.jsonl": "b6d24cd79ee39b7ef355c3e54b62c767aa632f100820d46d554b4bff91ba83f2",
+  "verify/valid/mathd_numbertheory_188.jsonl": "c198026ec6efb7e3ac449a6a6fd931aeb7acf6ac912bb7e3a2c860fd883cc63d",
+  "gen/valid/mathd_numbertheory_221.jsonl": "9e06f03765fccf42c6280f3eb051e0093126d1b264c97cf372f0e0e6d622b7d1",
+  "verify/valid/mathd_numbertheory_221.jsonl": "cf4586058326abbe8121c12544e8617801f89d6e9566c744b2c0188ee97235c5",
+  "gen/valid/mathd_numbertheory_236.jsonl": "a1e3ec18a9f0d013afd2fd2393a86e612329340d59a5a14c41b9249feba1da0f",
+  "verify/valid/mathd_numbertheory_236.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+  "gen/valid/mathd_numbertheory_24.jsonl": "8dad1300c823b5555cb4de297f2e51b613808de04cc7e36ad38b36cf42fbd4bc",
+  "verify/valid/mathd_numbertheory_24.jsonl": "2ba9ca1e1357220077aaf7c6cd6688a36718ea6a9ba85e1ba57e5e71b4ac7559",
+  "gen/valid/mathd_numbertheory_32.jsonl": "53d1a16a1dbe3a3f4d1acc6ba5c156bfb055b7ce64a97af851577aed68d58cd4",
+  "verify/valid/mathd_numbertheory_32.jsonl": "bc0b7bfe0d346da9908b7afd9ccb06fa8e12de3cce57b15633ef62672027502e",
+  "gen/valid/mathd_numbertheory_33.jsonl": "7d4cb66e62c8c5021b4eee983c81463a4435ac355aa2fa39d127561ee6b29adc",
+  "verify/valid/mathd_numbertheory_33.jsonl": "23c2e154570665dad26c09c08965a1644ab93e3c9033bfd9ea2d3f3fb0bc1575",
+  "gen/valid/mathd_numbertheory_466.jsonl": "b6f492d50481fb7c2d85eb8094ef60544b5263afbece8b90ae1fc9d8ad5ff4c8",
+  "verify/valid/mathd_numbertheory_466.jsonl": "a115934fbad3df79aa87821270419297d9884ecf2b79413a0c08d790c24d9fe9",
+  "gen/valid/mathd_numbertheory_48.jsonl": "8487849874bc2cd1bcbb246387e028cf0c78ff5c48c3170a63be9f54435727b1",
+  "verify/valid/mathd_numbertheory_48.jsonl": "00c64450295003266565783b0b61cc493544595f3c95dd5baa93e54f8da8e2b8",
+  "gen/valid/mathd_numbertheory_64.jsonl": "82803370e86caf71e77885b128ccce163ee0d354f5ba4e733a421efd03260301",
+  "verify/valid/mathd_numbertheory_64.jsonl": "2db1d3aed00af5846251dbdde211a28979f8ad8ccc1581013c3bed42d196f501",
+  "gen/valid/mathd_numbertheory_780.jsonl": "1ced472206c56e64609b1703432424ec91d972d3f2447ea04157c42b706531d4",
+  "verify/valid/mathd_numbertheory_780.jsonl": "e6b639b8d03d9fa05ad4a58c9b28432dc7ed3caf48e8e4dca19d48393dfe10ee",
+  "gen/valid/numbertheory_sqmod4in01d.jsonl": "29a58bd72a7eb9b4a08a29d355696daa4fe1db545c051ddc9cc4c2531aac5d77",
+  "verify/valid/numbertheory_sqmod4in01d.jsonl": "6552c21fcb51e7576111ee45c93ace1ee300eba8721e6ff954d755143aaa0742"
+ }
+}

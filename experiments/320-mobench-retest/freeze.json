@@ -1,0 +1,32 @@
+{
+ "frozen_at": "2026-11-25T16:19:51+0800",
+ "bank": "mobench-test",
+ "samples": 4,
+ "m": 4,
+ "m_min": 2,
+ "budgets": [
+  4
+ ],
+ "charges": [
+  0.0,
+  0.1,
+  0.3
+ ],
+ "primary": [
+  4,
+  0.1
+ ],
+ "replicates": 200,
+ "expected_fresh": 720,
+ "expected_u_max": 2880,
+ "mde80_prospective_pp": 1.7,
+ "rule": "REPLICATED-DEPLOYED iff the U - Fresh point at 4 equivalents, charge 0.1 is >= +1.0 pp and the 95% theorem-clustered lower bound is > 0. PARTIAL if point > 0 and lower bound > 0 but point < +1.0 pp, or point >= +1.0 pp and lower bound <= 0. UNRESOLVED if 0 < point < +1.0 pp and lower bound <= 0 (the F1 16/0.3 case). NO if point <= 0. One primary contrast; every other charge/budget is a named secondary and cannot headline. A null is INCONCLUSIVE at the realised MDE, never \"the retry does not work\". The positive branch replicates the retry AS DEPLOYED, not the prefix-content channel: Fresh writes whole proofs and U rewrites final blocks, so on this bank the arms truncate at different rates by construction, and the record reports the per-arm format rates beside the verdict.",
+ "sha256": {
+  "module": "ab0514a8a218813d06838863e08ee3ae982a6e4be36cff62e99d2a976e0e5abc",
+  "plan": "3661c7390c89c56ce121b934cebc04ca442b2f54bbb0eb353a64532a9acfa687",
+  "population": "111492f02c0a5f9b04e868b26efd668d1236fb96b686bec22461b2f09477f4bd",
+  "bank": "95f36772d4285d683d24ee8bc74308a5d1b3511d7ba7041a0780d70767d6272e",
+  "protocol": "06c76beba26356ad6c7dd106b5b3a032ecdfd3fd7ac723f2264ee03cb15e243d",
+  "source_bank": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885"
+ }
+}

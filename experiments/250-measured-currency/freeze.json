@@ -1,0 +1,111 @@
+{
+ "date": "2026-11-24",
+ "code": {
+  "measured_currency": "e5d0b17aabdfb2f391e6fa8d788e3c7d0e4856d586e3a4088b4b39b6fd1fc1c4",
+  "gpu_currency": "643e4261193f18204e147561ff66129e48234e03a06221e2bfd20865ae216baf",
+  "reformalise": "4528e899b5df85c0e9dca446002753d6afb1f649e6c0b870c2d8fa4265fd8bbe",
+  "reformalise_f1": "e4b0695cb5ee56bad4f0c0d427076a629b217a77560e176f775f81c1017496e1"
+ },
+ "frozen": {
+  "selection": {
+   "n_theorems": 6,
+   "m_u": 4,
+   "plan_sha256": {
+    "goedel": "dfdbc7f6fcde90fb11972258dacfae473d063e2393a1e96865d65427bbf245a6",
+    "deepseek": "8de48f24f574cd95c1a6a05fdd7b9faf1d2d6936ebe0e3b003dd7dcfb7dae6b8"
+   },
+   "seed": "seed_of(\"measured-currency\",\"select\",bank,theorem)"
+  },
+  "batches": {
+   "seed": "seed_of(\"measured-currency\",\"batch\")",
+   "full_batches_only": true,
+   "batch": {
+    "goedel": 18,
+    "deepseek": 7
+   }
+  },
+  "protocol": "each bank protocol.json: T=1.0, top_p=0.95, max_tokens=max_model_len-input, prefix caching off",
+  "measurement": "RequestMetrics: primary service_s = finished_time - first_scheduled_time; queue, prefill, decode, model_forward reported",
+  "price_form": "service_s = a*generated + b*prefilled + d*generated*(prefilled+generated/2)/1e6, OLS without intercept, per model",
+  "fallback": "if a<=0 or b<=0 or d<=0: per-arm measured mean service seconds",
+  "budget": 16,
+  "charge": 0.3,
+  "replicates": 200,
+  "bootstrap": "theorem-clustered paired, 2000 replicates, 95% percentile",
+  "reading": "descriptive; F1 verdict stands; no paper number changes; no abstract number moves",
+  "join": "token replay must reproduce F1 analysis.json totals to <1e-6 theorem before output",
+  "models": {
+   "goedel": "models/Goedel-LM__Goedel-Prover-V2-8B",
+   "deepseek": "models/DeepSeek-Prover-V2-7B"
+  },
+  "gpu_job": {
+   "gpus": 1,
+   "walltime_hours": 2,
+   "work": "work/g3/work2"
+  }
+ },
+ "inputs": {
+  "banks": {
+   "goedel-proofnet-test": {
+    "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+    "protocol_json": "30c55a1289c1730e4d80bd3b2db93ed6e564cf3144ddfb4a32a11dff6e508322",
+    "gen_valid": {
+     "files": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify_valid": {
+     "files": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   },
+   "goedel-minif2f-test": {
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+    "protocol_json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+    "gen_valid": {
+     "files": 244,
+     "sha256": "555ab77ab6cec3631854142da6251c591065d10cb2e37c469790f950d17b9c2d"
+    },
+    "verify_valid": {
+     "files": 244,
+     "sha256": "df29a726a062017baa7cce4f1dc1e8debbdab3bbd3af2affee7030e0e2af26f3"
+    }
+   },
+   "deepseek-minif2f-test": {
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+    "protocol_json": "941a036ef5462598c0714d676b5e43614b1ce47499116924e35e8972843216d6",
+    "gen_valid": {
+     "files": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify_valid": {
+     "files": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   },
+   "goedel-proofnet-test-cut": {
+    "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+    "protocol_json": "30c55a1289c1730e4d80bd3b2db93ed6e564cf3144ddfb4a32a11dff6e508322",
+    "gen_valid": {
+     "files": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify_valid": {
+     "files": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+   }
+  },
+  "boundaries": {
+   "boundary-deepseek-minif2f.jsonl": "3333535749b881eeaed30a0f4022eac409ad90d0e8257e65da8775ba7c3fa9e1",
+   "boundary-goedel-minif2f.jsonl": "b13e157e226ae6c706e34dba040e099e897fd8b0990f72e296c4fa24c314fcbc",
+   "boundary-goedel-proofnet.jsonl": "f93e7201111a5fda77e778172c0bca229d9c87f807b9da5a90f1dd06765f917a"
+  },
+  "f1": {
+   "analysis": "2a0a5bb912415b412f72bd52a42a4d71b918c5c9335a2db74c4c4ba29a77cd39",
+   "blocks": {
+    "files": 4,
+    "sha256": "cecf07a88c6dffb3224bf794342599d11ed58ab5a56653613b47b913252cdf30"
+   }
+  }
+ }
+}

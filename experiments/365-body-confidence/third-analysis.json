@@ -1,0 +1,338 @@
+{
+  "definition": "confidence_body = mean chosen-token log-probability over the tokens of the final Lean block from just after the main theorem's `:= by` to the end of the block, aligned to the generated token ids through the tokenizer's byte pieces; confidence_early = the same mean over the first max(20, 20%) body tokens; confidence_tail = the last 512 output tokens; confidence_whole = the whole output; confidence_chatter = the tokens before the fenced Lean block; body_tokens = the body's token count; code_frac = the fenced Lean block's share of output tokens; output_tokens = the generation's token count; text5 = mean Jaccard of the proof body's 5-word shingles with each sibling attempt. AUROC is within a theorem over pass/fail pairs, theorem-clustered bootstrap.",
+  "banks": [
+    "proofnet-test"
+  ],
+  "descriptive": true,
+  "rule": {
+    "above_chance": "primary 95% lower > 0.50",
+    "usable_bar": 0.55,
+    "beyond_free": "paired gain over body_tokens 95% lower > 0"
+  },
+  "per_bank": {
+    "proofnet-test": {
+      "primary": {
+        "point": 0.5572868927589367,
+        "ci95": [
+          0.4761261954499736,
+          0.6482130803622875
+        ],
+        "ci90": [
+          0.4868376351166071,
+          0.634278028028028
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "gain_over_body_tokens": {
+        "point": -0.04766269477543538,
+        "ci95": [
+          -0.20424020023757,
+          0.1118687383504192
+        ],
+        "pairs": 1091
+      },
+      "usable_bar": 0.55,
+      "gain_over_text5": {
+        "point": -0.10815765352887259,
+        "ci95": [
+          -0.22535740760351583,
+          0.011196479818238578
+        ],
+        "pairs": 1091
+      },
+      "opening_over_code_share": {
+        "point": 0.22685609532538956,
+        "ci95": [
+          0.08522827810879163,
+          0.3802925950414006
+        ],
+        "pairs": 1091
+      },
+      "mixed_theorems": 26,
+      "attempts": 408,
+      "pass_pairs": 1091,
+      "keys": {
+        "confidence_body": {
+          "point": 0.5572868927589367,
+          "ci95": [
+            0.4761261954499736,
+            0.6482130803622875
+          ],
+          "ci90": [
+            0.4868376351166071,
+            0.634278028028028
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "confidence_early": {
+          "point": 0.5907424381301558,
+          "ci95": [
+            0.5033537098204728,
+            0.6841976378500004
+          ],
+          "ci90": [
+            0.5161135840560054,
+            0.6696408445034818
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "confidence_tail": {
+          "point": 0.4472960586617782,
+          "ci95": [
+            0.34881217803420567,
+            0.5414196148481552
+          ],
+          "ci90": [
+            0.3664347930904364,
+            0.5281785752725371
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "confidence_whole": {
+          "point": 0.4381301558203483,
+          "ci95": [
+            0.36199784325953643,
+            0.5098273652747219
+          ],
+          "ci90": [
+            0.3734452981350144,
+            0.4985251747957899
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "confidence_chatter": {
+          "point": 0.45279560036663613,
+          "ci95": [
+            0.3767404323444739,
+            0.5257966894981793
+          ],
+          "ci90": [
+            0.3890569180164051,
+            0.5119863740961611
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "body_tokens": {
+          "point": 0.3950504124656279,
+          "ci95": [
+            0.2918192358657244,
+            0.4985941046847335
+          ],
+          "ci90": [
+            0.30592119296476566,
+            0.48312680984555983
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "code_frac": {
+          "point": 0.3638863428047663,
+          "ci95": [
+            0.27783734466950216,
+            0.44680316313834145
+          ],
+          "ci90": [
+            0.2910302315683113,
+            0.4334548245102011
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "output_tokens": {
+          "point": 0.45187901008249315,
+          "ci95": [
+            0.36402326312918304,
+            0.5387107996289225
+          ],
+          "ci90": [
+            0.3790310861982557,
+            0.5254464425577242
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        },
+        "text5": {
+          "point": 0.6654445462878094,
+          "ci95": [
+            0.5768069658583236,
+            0.7534783534696406
+          ],
+          "ci90": [
+            0.594111676444629,
+            0.7406458292105513
+          ],
+          "pairs": 1091,
+          "theorems": 26
+        }
+      }
+    }
+  },
+  "pooled": {
+    "primary": {
+      "point": 0.5572868927589367,
+      "ci95": [
+        0.4761261954499736,
+        0.6482130803622875
+      ],
+      "ci90": [
+        0.4868376351166071,
+        0.634278028028028
+      ],
+      "pairs": 1091,
+      "theorems": 26
+    },
+    "gain_over_body_tokens": {
+      "point": -0.04766269477543538,
+      "ci95": [
+        -0.20424020023757,
+        0.1118687383504192
+      ],
+      "pairs": 1091
+    },
+    "usable_bar": 0.55,
+    "gain_over_text5": {
+      "point": -0.10815765352887259,
+      "ci95": [
+        -0.22535740760351583,
+        0.011196479818238578
+      ],
+      "pairs": 1091
+    },
+    "opening_over_code_share": {
+      "point": 0.22685609532538956,
+      "ci95": [
+        0.08522827810879163,
+        0.3802925950414006
+      ],
+      "pairs": 1091
+    },
+    "mixed_theorems": 26,
+    "attempts": 408,
+    "pass_pairs": 1091,
+    "keys": {
+      "confidence_body": {
+        "point": 0.5572868927589367,
+        "ci95": [
+          0.4761261954499736,
+          0.6482130803622875
+        ],
+        "ci90": [
+          0.4868376351166071,
+          0.634278028028028
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "confidence_early": {
+        "point": 0.5907424381301558,
+        "ci95": [
+          0.5033537098204728,
+          0.6841976378500004
+        ],
+        "ci90": [
+          0.5161135840560054,
+          0.6696408445034818
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "confidence_tail": {
+        "point": 0.4472960586617782,
+        "ci95": [
+          0.34881217803420567,
+          0.5414196148481552
+        ],
+        "ci90": [
+          0.3664347930904364,
+          0.5281785752725371
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "confidence_whole": {
+        "point": 0.4381301558203483,
+        "ci95": [
+          0.36199784325953643,
+          0.5098273652747219
+        ],
+        "ci90": [
+          0.3734452981350144,
+          0.4985251747957899
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "confidence_chatter": {
+        "point": 0.45279560036663613,
+        "ci95": [
+          0.3767404323444739,
+          0.5257966894981793
+        ],
+        "ci90": [
+          0.3890569180164051,
+          0.5119863740961611
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "body_tokens": {
+        "point": 0.3950504124656279,
+        "ci95": [
+          0.2918192358657244,
+          0.4985941046847335
+        ],
+        "ci90": [
+          0.30592119296476566,
+          0.48312680984555983
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "code_frac": {
+        "point": 0.3638863428047663,
+        "ci95": [
+          0.27783734466950216,
+          0.44680316313834145
+        ],
+        "ci90": [
+          0.2910302315683113,
+          0.4334548245102011
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "output_tokens": {
+        "point": 0.45187901008249315,
+        "ci95": [
+          0.36402326312918304,
+          0.5387107996289225
+        ],
+        "ci90": [
+          0.3790310861982557,
+          0.5254464425577242
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      },
+      "text5": {
+        "point": 0.6654445462878094,
+        "ci95": [
+          0.5768069658583236,
+          0.7534783534696406
+        ],
+        "ci90": [
+          0.594111676444629,
+          0.7406458292105513
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      }
+    }
+  }
+}

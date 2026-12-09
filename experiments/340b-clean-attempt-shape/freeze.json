@@ -1,0 +1,24 @@
+{
+  "module": "leansignal/analysis/attempt_shape_clean.py",
+  "module_sha": "8a009e849e4972c030d4621ae1c312da1092b6a00b94c1d92ab7ccc6bb25a5bc",
+  "plan": "experiments/340b-clean-attempt-shape/PLAN.md",
+  "plan_sha": "6832dc469c5998497a5a1a2a51102c6484b33f2ff3879a0e3832962c629da691",
+  "overlap": "experiments/131-test-bank-audit/overlap.json",
+  "overlap_sha": "42b911ecf5930e35aee5fd49b4dfd03a18ced4a7e9da8499f60f903165557ee3",
+  "split": "test",
+  "banks": {
+    "goedel-minif2f-test": {
+      "files": 488,
+      "digest": "7ef3a6e16f4695aa45cf3746ca9c318056cb9ebd88a6d38e05f42220b1baa70d",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    },
+    "deepseek-minif2f-test": {
+      "files": 488,
+      "digest": "65ff82f982a424a5d126f2812a3bf62b5aef0ca16b8e91a355ea9c23f5cc645b",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    }
+  },
+  "key": "text5",
+  "boot": 4000,
+  "seed": 341
+}

@@ -1,0 +1,1033 @@
+{
+ "amendment": "Revision 2: carried kind so no-code rows cost no call/CPU (132 sealed + 48 Goedel-miniF2F truncated blocks, 44 DeepSeek search_tactic blocks, 27 fresh search_tactic rejections), and consumed F1's full draw stream including the U4/C arms. The frozen primary and reading are unchanged.",
+ "analysis": "verifier-currency",
+ "contrasts": {
+  "R-fresh|calls|16|0": {
+   "deepseek": {
+    "hi_pp": 1.4939036885245902,
+    "lo_pp": -2.106967213114754,
+    "point_pp": -0.2766393442622949,
+    "point_theorems": -0.6749999999999996,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.5840312499999984,
+    "lo_pp": -2.2550624999999997,
+    "point_pp": -0.79125,
+    "point_theorems": -3.165,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 0.3772540983606545,
+    "lo_pp": -3.64375,
+    "point_pp": -1.569672131147541,
+    "point_theorems": -3.83,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 2.349439102564102,
+    "lo_pp": -1.2885416666666667,
+    "point_pp": 0.4262820512820512,
+    "point_theorems": 0.6649999999999998,
+    "theorems": 156
+   }
+  },
+  "R-fresh|calls|4|0": {
+   "deepseek": {
+    "hi_pp": -1.3337602459016409,
+    "lo_pp": -4.280891393442623,
+    "point_pp": -2.793032786885246,
+    "point_theorems": -6.815,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": -2.7049687500000004,
+    "lo_pp": -4.9013125,
+    "point_pp": -3.7925000000000004,
+    "point_theorems": -15.170000000000002,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": -3.1576844262295083,
+    "lo_pp": -6.49190573770492,
+    "point_pp": -4.858606557377049,
+    "point_theorems": -11.855,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": -0.6631410256410277,
+    "lo_pp": -3.705608974358975,
+    "point_pp": -2.1250000000000004,
+    "point_theorems": -3.3150000000000004,
+    "theorems": 156
+   }
+  },
+  "R-fresh|calls|8|0": {
+   "deepseek": {
+    "hi_pp": 0.45701844262295044,
+    "lo_pp": -2.979918032786885,
+    "point_pp": -1.2684426229508197,
+    "point_theorems": -3.095,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": -1.3374062500000004,
+    "lo_pp": -4.21503125,
+    "point_pp": -2.75,
+    "point_theorems": -11.0,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": -1.354354508196722,
+    "lo_pp": -5.402049180327869,
+    "point_pp": -3.3954918032786887,
+    "point_theorems": -8.285,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 0.24407051282050998,
+    "lo_pp": -3.9107371794871795,
+    "point_pp": -1.7403846153846154,
+    "point_theorems": -2.715,
+    "theorems": 156
+   }
+  },
+  "R-fresh|cpu|16|0": {
+   "deepseek": {
+    "hi_pp": 1.229559426229508,
+    "lo_pp": -2.9120389344262296,
+    "point_pp": -0.8381147540983603,
+    "point_theorems": -2.044999999999999,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.2100624999999995,
+    "lo_pp": -2.85003125,
+    "point_pp": -1.29875,
+    "point_theorems": -5.195,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": -0.10635245901639456,
+    "lo_pp": -4.420133196721311,
+    "point_pp": -2.2602459016393444,
+    "point_theorems": -5.515,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 2.2920673076923053,
+    "lo_pp": -1.7919070512820516,
+    "point_pp": 0.20512820512820507,
+    "point_theorems": 0.3199999999999999,
+    "theorems": 156
+   }
+  },
+  "R-fresh|tokens|16|0": {
+   "deepseek": {
+    "hi_pp": 3.684477459016393,
+    "lo_pp": -0.3033299180327869,
+    "point_pp": 1.5491803278688525,
+    "point_theorems": 3.78,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 4.0251874999999995,
+    "lo_pp": 0.47200000000000014,
+    "point_pp": 2.16125,
+    "point_theorems": 8.645,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 3.4514856557377023,
+    "lo_pp": -1.1115266393442622,
+    "point_pp": 1.0942622950819674,
+    "point_theorems": 2.6700000000000004,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 7.231089743589742,
+    "lo_pp": 1.012580128205128,
+    "point_pp": 3.8301282051282053,
+    "point_theorems": 5.975,
+    "theorems": 156
+   }
+  },
+  "R-fresh|tokens|16|0.3": {
+   "deepseek": {
+    "hi_pp": 3.0370901639344248,
+    "lo_pp": -0.8731557377049181,
+    "point_pp": 0.9631147540983607,
+    "point_theorems": 2.35,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 2.726406249999999,
+    "lo_pp": -0.44775,
+    "point_pp": 1.09875,
+    "point_theorems": 4.395,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 2.1640368852459013,
+    "lo_pp": -1.936526639344262,
+    "point_pp": 0.07581967213114757,
+    "point_theorems": 0.18500000000000008,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 5.666666666666667,
+    "lo_pp": 0.2657051282051282,
+    "point_pp": 2.698717948717949,
+    "point_theorems": 4.21,
+    "theorems": 156
+   }
+  },
+  "U-R|calls|16|0": {
+   "deepseek": {
+    "hi_pp": 0.3422131147540984,
+    "lo_pp": -0.038934426229508184,
+    "point_pp": 0.13934426229508193,
+    "point_theorems": 0.3399999999999999,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.77003125,
+    "lo_pp": 0.19368749999999998,
+    "point_pp": 0.4625,
+    "point_theorems": 1.85,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 0.8299180327868853,
+    "lo_pp": 0.1474897540983607,
+    "point_pp": 0.46721311475409844,
+    "point_theorems": 1.1400000000000001,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 0.9967948717948718,
+    "lo_pp": 0.00953525641025639,
+    "point_pp": 0.45512820512820523,
+    "point_theorems": 0.7100000000000002,
+    "theorems": 156
+   }
+  },
+  "U-R|calls|4|0": {
+   "deepseek": {
+    "hi_pp": 1.5615266393442617,
+    "lo_pp": 0.5696721311475407,
+    "point_pp": 1.0327868852459015,
+    "point_theorems": 2.5199999999999996,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 2.2587812499999993,
+    "lo_pp": 1.4136874999999995,
+    "point_pp": 1.82625,
+    "point_theorems": 7.305,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 2.8996413934426224,
+    "lo_pp": 1.6679815573770485,
+    "point_pp": 2.2336065573770494,
+    "point_theorems": 5.45,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 1.7917467948717944,
+    "lo_pp": 0.6602564102564102,
+    "point_pp": 1.189102564102564,
+    "point_theorems": 1.855,
+    "theorems": 156
+   }
+  },
+  "U-R|calls|8|0": {
+   "deepseek": {
+    "hi_pp": 0.8995901639344261,
+    "lo_pp": 0.1413934426229507,
+    "point_pp": 0.4815573770491803,
+    "point_theorems": 1.1749999999999998,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 1.33503125,
+    "lo_pp": 0.63615625,
+    "point_pp": 0.98375,
+    "point_theorems": 3.935,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 1.5368852459016393,
+    "lo_pp": 0.6434426229508196,
+    "point_pp": 1.0635245901639345,
+    "point_theorems": 2.595,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 1.42948717948718,
+    "lo_pp": 0.35897435897435886,
+    "point_pp": 0.8589743589743589,
+    "point_theorems": 1.34,
+    "theorems": 156
+   }
+  },
+  "U-R|cpu|16|0": {
+   "deepseek": {
+    "hi_pp": 0.6865266393442618,
+    "lo_pp": 0.07377049180327849,
+    "point_pp": 0.344262295081967,
+    "point_theorems": 0.8399999999999994,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.9537812499999997,
+    "lo_pp": 0.2612500000000001,
+    "point_pp": 0.58875,
+    "point_theorems": 2.355,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 1.1905737704918034,
+    "lo_pp": 0.31962090163934426,
+    "point_pp": 0.7172131147540983,
+    "point_theorems": 1.75,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 0.9745192307692299,
+    "lo_pp": -0.14118589743589735,
+    "point_pp": 0.3878205128205129,
+    "point_theorems": 0.6050000000000001,
+    "theorems": 156
+   }
+  },
+  "U-R|tokens|16|0": {
+   "deepseek": {
+    "hi_pp": 0.09221311475409845,
+    "lo_pp": -0.04098360655737699,
+    "point_pp": 0.02049180327868859,
+    "point_theorems": 0.05000000000000016,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.18749999999999992,
+    "lo_pp": -0.06749999999999998,
+    "point_pp": 0.04999999999999996,
+    "point_theorems": 0.19999999999999984,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 0.06967213114754091,
+    "lo_pp": -0.02459016393442625,
+    "point_pp": 0.02049180327868845,
+    "point_theorems": 0.04999999999999982,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 0.4262820512820512,
+    "lo_pp": -0.18910256410256407,
+    "point_pp": 0.09615384615384616,
+    "point_theorems": 0.15,
+    "theorems": 156
+   }
+  },
+  "U-R|tokens|16|0.3": {
+   "deepseek": {
+    "hi_pp": 0.15163934426229522,
+    "lo_pp": -0.01434426229508198,
+    "point_pp": 0.055327868852459064,
+    "point_theorems": 0.13500000000000012,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.5050312499999999,
+    "lo_pp": 0.04249999999999993,
+    "point_pp": 0.25875,
+    "point_theorems": 1.035,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 0.5594262295081965,
+    "lo_pp": 0.06147540983606558,
+    "point_pp": 0.27459016393442615,
+    "point_theorems": 0.6699999999999998,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 0.701923076923077,
+    "lo_pp": -0.16987179487179488,
+    "point_pp": 0.23397435897435903,
+    "point_theorems": 0.36500000000000005,
+    "theorems": 156
+   }
+  },
+  "U-fresh|calls|16|0": {
+   "deepseek": {
+    "hi_pp": 1.6621926229508182,
+    "lo_pp": -1.967264344262295,
+    "point_pp": -0.13729508196721305,
+    "point_theorems": -0.33499999999999985,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.9750312499999999,
+    "lo_pp": -1.720125,
+    "point_pp": -0.32875,
+    "point_theorems": -1.315,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 0.7770491803278669,
+    "lo_pp": -3.0328381147540986,
+    "point_pp": -1.1024590163934427,
+    "point_theorems": -2.69,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 2.586858974358973,
+    "lo_pp": -0.6734775641025642,
+    "point_pp": 0.8814102564102564,
+    "point_theorems": 1.375,
+    "theorems": 156
+   }
+  },
+  "U-fresh|calls|4|0": {
+   "deepseek": {
+    "hi_pp": -0.44221311475410097,
+    "lo_pp": -3.0799180327868854,
+    "point_pp": -1.7602459016393446,
+    "point_theorems": -4.295000000000001,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": -1.0425000000000002,
+    "lo_pp": -2.875,
+    "point_pp": -1.9662500000000003,
+    "point_theorems": -7.865000000000001,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": -1.264190573770493,
+    "lo_pp": -3.9713114754098364,
+    "point_pp": -2.6250000000000004,
+    "point_theorems": -6.405000000000001,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 0.24703525641025506,
+    "lo_pp": -2.1959134615384617,
+    "point_pp": -0.9358974358974359,
+    "point_theorems": -1.46,
+    "theorems": 156
+   }
+  },
+  "U-fresh|calls|8|0": {
+   "deepseek": {
+    "hi_pp": 0.7828381147540981,
+    "lo_pp": -2.4387295081967215,
+    "point_pp": -0.7868852459016393,
+    "point_theorems": -1.92,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": -0.4799375000000004,
+    "lo_pp": -3.0365625,
+    "point_pp": -1.76625,
+    "point_theorems": -7.065,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": -0.5368340163934429,
+    "lo_pp": -4.204918032786885,
+    "point_pp": -2.331967213114754,
+    "point_theorems": -5.69,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 0.7629006410256405,
+    "lo_pp": -2.7083333333333335,
+    "point_pp": -0.8814102564102566,
+    "point_theorems": -1.3750000000000002,
+    "theorems": 156
+   }
+  },
+  "U-fresh|cpu|16|0": {
+   "deepseek": {
+    "hi_pp": 1.506454918032785,
+    "lo_pp": -2.455327868852459,
+    "point_pp": -0.49385245901639346,
+    "point_theorems": -1.205,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 0.6500937499999994,
+    "lo_pp": -2.0926875000000003,
+    "point_pp": -0.7100000000000003,
+    "point_theorems": -2.840000000000001,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 0.27085040983606357,
+    "lo_pp": -3.6497950819672136,
+    "point_pp": -1.5430327868852465,
+    "point_theorems": -3.765000000000001,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 2.336778846153845,
+    "lo_pp": -1.0993589743589745,
+    "point_pp": 0.592948717948718,
+    "point_theorems": 0.925,
+    "theorems": 156
+   }
+  },
+  "U-fresh|tokens|16|0": {
+   "deepseek": {
+    "hi_pp": 3.627151639344262,
+    "lo_pp": -0.33811475409836067,
+    "point_pp": 1.5696721311475408,
+    "point_theorems": 3.8299999999999996,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 4.08878125,
+    "lo_pp": 0.4171249999999998,
+    "point_pp": 2.2112499999999997,
+    "point_theorems": 8.844999999999999,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 3.567725409836065,
+    "lo_pp": -1.0853995901639342,
+    "point_pp": 1.1147540983606556,
+    "point_theorems": 2.72,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 7.2021634615384595,
+    "lo_pp": 1.0736378205128203,
+    "point_pp": 3.926282051282051,
+    "point_theorems": 6.125,
+    "theorems": 156
+   }
+  },
+  "U-fresh|tokens|16|0.3": {
+   "deepseek": {
+    "hi_pp": 2.9796618852459007,
+    "lo_pp": -0.8443647540983605,
+    "point_pp": 1.0184426229508199,
+    "point_theorems": 2.4850000000000008,
+    "theorems": 244
+   },
+   "goedel": {
+    "hi_pp": 2.9738124999999997,
+    "lo_pp": -0.27128125,
+    "point_pp": 1.3575,
+    "point_theorems": 5.43,
+    "theorems": 400
+   },
+   "minif2f": {
+    "hi_pp": 2.489754098360655,
+    "lo_pp": -1.69718237704918,
+    "point_pp": 0.3504098360655737,
+    "point_theorems": 0.8549999999999999,
+    "theorems": 244
+   },
+   "sealed": {
+    "hi_pp": 5.708653846153845,
+    "lo_pp": 0.4871794871794873,
+    "point_pp": 2.9326923076923075,
+    "point_theorems": 4.574999999999999,
+    "theorems": 156
+   }
+  }
+ },
+ "coverage": {
+  "deepseek-minif2f-test": {
+   "block_cpu_imputed": 36,
+   "block_cpu_per_block": 19.06962700180003,
+   "block_cpu_recorded": 5000,
+   "block_nocode": 44,
+   "block_nocode_search_tactic": 44,
+   "fresh_cpu_per_attempt": 13.164146342193533,
+   "fresh_cpu_recorded": 3875,
+   "fresh_nocode": 29,
+   "fresh_nocode_search_tactic": 27,
+   "fresh_nocode_truncated": 2
+  },
+  "goedel-minif2f-test": {
+   "block_cpu_imputed": 97,
+   "block_cpu_per_block": 15.269925515169614,
+   "block_cpu_recorded": 5043,
+   "block_nocode": 48,
+   "block_nocode_truncated": 48,
+   "fresh_cpu_per_attempt": 12.02472265145555,
+   "fresh_cpu_recorded": 3813,
+   "fresh_nocode": 91,
+   "fresh_nocode_truncated": 91
+  },
+  "goedel-proofnet-test": {
+   "block_cpu_imputed": 52,
+   "block_cpu_per_block": 5.76594994024856,
+   "block_cpu_recorded": 4184,
+   "block_nocode": 132,
+   "block_nocode_truncated": 132,
+   "fresh_cpu_per_attempt": 5.73495870776256,
+   "fresh_cpu_recorded": 2190,
+   "fresh_nocode": 306,
+   "fresh_nocode_truncated": 306
+  }
+ },
+ "date": "2026-11-24",
+ "definitions": {
+  "bootstrap": "theorem-clustered paired, 2000 replicates, 95% percentile",
+  "calls": "1 per candidate whose compile ran (kind in verified/lean_error/cpu_limit/silence), 0 for no code block; budget b",
+  "cpu": "measured compile cpu_seconds per candidate; no-code rows cost 0; cache hits at the bank mean",
+  "cpu_budget": "16 * mean fresh-attempt cpu_seconds over the theorem's 16 attempts (= its sum / 16)",
+  "gate": "F1 published totals reproduced to < 1e-6 theorem (sealed U/R at 16|0.3 and 16|0, miniF2F U at 16|0.3)",
+  "replay": "F1 exact draw stream (reformalise_f1.sequences), seed_of(\"f1-replay\", bank, theorem), 200 orderings",
+  "tokens": "generated tokens + charge * prefix tokens (F1 rule); budget 16 * mean attempt tokens"
+ },
+ "inputs": {
+  "blocks": {
+   "files": 4,
+   "sha256": "cecf07a88c6dffb3224bf794342599d11ed58ab5a56653613b47b913252cdf30"
+  },
+  "f1_analysis": {
+   "path": "experiments/176-f1-replication/analysis.json",
+   "sha256": "2a0a5bb912415b412f72bd52a42a4d71b918c5c9335a2db74c4c4ba29a77cd39"
+  },
+  "gens_verify": {
+   "files": 1288,
+   "runs": {
+    "deepseek-minif2f-test": "054-second-prover-test-20261114",
+    "goedel-minif2f-test": "002-rollouts-v2-20261114",
+    "goedel-proofnet-test": "145-proofnet-test"
+   },
+   "sha256": "e0ca62ad3a389e0fb08e09d360ba32d7fd65151880305753399e4c597195dd18"
+  }
+ },
+ "post_hoc": true,
+ "primary": {
+  "bank": "goedel-proofnet-test",
+  "bar": "F1's CONFIRMED bar (+1.0 pp and lower > 0)",
+  "budget": 16,
+  "contrast": {
+   "hi_pp": 2.586858974358973,
+   "lo_pp": -0.6734775641025642,
+   "point_pp": 0.8814102564102564,
+   "point_theorems": 1.375,
+   "theorems": 156
+  },
+  "currency": "calls",
+  "token_control": {
+   "hi_pp": 5.708653846153845,
+   "lo_pp": 0.4871794871794873,
+   "point_pp": 2.9326923076923075,
+   "point_theorems": 4.574999999999999,
+   "theorems": 156
+  },
+  "verdict": "DOES NOT SURVIVE"
+ },
+ "question": "Does F1's token-priced gain survive when both arms get the same verifier budget?",
+ "replicates": 200,
+ "reproduction": {
+  "deepseek-minif2f-test|R|16|0": {
+   "delta": 0.0,
+   "published": 182.78,
+   "recomputed": 182.78
+  },
+  "deepseek-minif2f-test|R|16|0.3": {
+   "delta": 0.0,
+   "published": 181.35,
+   "recomputed": 181.35
+  },
+  "deepseek-minif2f-test|U|16|0": {
+   "delta": 0.0,
+   "published": 182.83,
+   "recomputed": 182.83
+  },
+  "deepseek-minif2f-test|U|16|0.3": {
+   "delta": 0.0,
+   "published": 181.48499999999999,
+   "recomputed": 181.48499999999999
+  },
+  "deepseek-minif2f-test|fresh|16|0": {
+   "delta": 0.0,
+   "published": 179.0,
+   "recomputed": 179.0
+  },
+  "deepseek-minif2f-test|fresh|16|0.3": {
+   "delta": 0.0,
+   "published": 179.0,
+   "recomputed": 179.0
+  },
+  "goedel-minif2f-test|R|16|0": {
+   "delta": 0.0,
+   "published": 201.67,
+   "recomputed": 201.67
+  },
+  "goedel-minif2f-test|R|16|0.3": {
+   "delta": 0.0,
+   "published": 199.185,
+   "recomputed": 199.185
+  },
+  "goedel-minif2f-test|U|16|0": {
+   "delta": 0.0,
+   "published": 201.72,
+   "recomputed": 201.72
+  },
+  "goedel-minif2f-test|U|16|0.3": {
+   "delta": 0.0,
+   "published": 199.85500000000002,
+   "recomputed": 199.85500000000002
+  },
+  "goedel-minif2f-test|fresh|16|0": {
+   "delta": 0.0,
+   "published": 199.0,
+   "recomputed": 199.0
+  },
+  "goedel-minif2f-test|fresh|16|0.3": {
+   "delta": 0.0,
+   "published": 199.0,
+   "recomputed": 199.0
+  },
+  "goedel-proofnet-test|R|16|0": {
+   "delta": 0.0,
+   "published": 35.974999999999994,
+   "recomputed": 35.974999999999994
+  },
+  "goedel-proofnet-test|R|16|0.3": {
+   "delta": 0.0,
+   "published": 34.21,
+   "recomputed": 34.21
+  },
+  "goedel-proofnet-test|U|16|0": {
+   "delta": 0.0,
+   "published": 36.125,
+   "recomputed": 36.125
+  },
+  "goedel-proofnet-test|U|16|0.3": {
+   "delta": 0.0,
+   "published": 34.575,
+   "recomputed": 34.575
+  },
+  "goedel-proofnet-test|fresh|16|0": {
+   "delta": 0.0,
+   "published": 30.0,
+   "recomputed": 30.0
+  },
+  "goedel-proofnet-test|fresh|16|0.3": {
+   "delta": 0.0,
+   "published": 30.0,
+   "recomputed": 30.0
+  }
+ },
+ "reproduction_gate": {
+  "goedel-minif2f-test|U|16|0.3": {
+   "delta": 0.0,
+   "got": 199.85500000000002,
+   "published": 199.85500000000002
+  },
+  "goedel-proofnet-test|R|16|0": {
+   "delta": 0.0,
+   "got": 35.974999999999994,
+   "published": 35.974999999999994
+  },
+  "goedel-proofnet-test|R|16|0.3": {
+   "delta": 0.0,
+   "got": 34.21,
+   "published": 34.21
+  },
+  "goedel-proofnet-test|U|16|0": {
+   "delta": 0.0,
+   "got": 36.125,
+   "published": 36.125
+  },
+  "goedel-proofnet-test|U|16|0.3": {
+   "delta": 0.0,
+   "got": 34.575,
+   "published": 34.575
+  }
+ },
+ "revision": 2,
+ "spend": {
+  "deepseek-minif2f-test": {
+   "R|calls|16": {
+    "calls": 5.6438319672131145,
+    "cpu": 123.23334395370603,
+    "tokens": 17649.608729508196
+   },
+   "R|calls|4": {
+    "calls": 2.119610655737705,
+    "cpu": 38.34338388106703,
+    "tokens": 6290.313647540984
+   },
+   "R|calls|8": {
+    "calls": 3.3826229508196723,
+    "cpu": 68.26457999413914,
+    "tokens": 10324.946270491804
+   },
+   "R|cpu|16": {
+    "calls": 5.311331967213115,
+    "cpu": 113.07717436311125,
+    "tokens": 16135.210225409835
+   },
+   "R|tokens|16|0": {
+    "calls": 11.16391393442623,
+    "cpu": 268.51248458695704,
+    "tokens": 33815.82862704918
+   },
+   "R|tokens|16|0.3": {
+    "calls": 8.422725409836065,
+    "cpu": 195.27036529095096,
+    "tokens": 24899.144282786885
+   },
+   "U|calls|16": {
+    "calls": 5.570122950819672,
+    "cpu": 122.38774498136993,
+    "tokens": 17514.298565573772
+   },
+   "U|calls|4": {
+    "calls": 2.1010655737704917,
+    "cpu": 37.84821430721476,
+    "tokens": 6282.6269467213115
+   },
+   "U|calls|8": {
+    "calls": 3.3348360655737705,
+    "cpu": 67.55022435700903,
+    "tokens": 10246.41719262295
+   },
+   "U|cpu|16": {
+    "calls": 5.248524590163934,
+    "cpu": 112.6430428502826,
+    "tokens": 16036.650491803279
+   },
+   "U|tokens|16|0": {
+    "calls": 11.071700819672131,
+    "cpu": 267.43389671103733,
+    "tokens": 33638.09094262295
+   },
+   "U|tokens|16|0.3": {
+    "calls": 8.333954918032786,
+    "cpu": 194.31247383418773,
+    "tokens": 24709.757213114754
+   },
+   "fresh|calls|16": {
+    "calls": 5.37438524590164,
+    "cpu": 117.51647596916645,
+    "tokens": 36697.021782786884
+   },
+   "fresh|calls|4": {
+    "calls": 2.084077868852459,
+    "cpu": 34.56752208594323,
+    "tokens": 12014.800163934426
+   },
+   "fresh|calls|8": {
+    "calls": 3.259467213114754,
+    "cpu": 60.0339494145055,
+    "tokens": 20737.143975409836
+   },
+   "fresh|cpu|16": {
+    "calls": 5.37438524590164,
+    "cpu": 117.51647596916645,
+    "tokens": 36697.021782786884
+   },
+   "fresh|tokens|16|0": {
+    "calls": 5.37438524590164,
+    "cpu": 117.51647596916645,
+    "tokens": 36697.021782786884
+   },
+   "fresh|tokens|16|0.3": {
+    "calls": 5.37438524590164,
+    "cpu": 117.51647596916645,
+    "tokens": 36697.021782786884
+   }
+  },
+  "goedel-minif2f-test": {
+   "R|calls|16": {
+    "calls": 4.800163934426229,
+    "cpu": 106.96907022803958,
+    "tokens": 29221.088709016392
+   },
+   "R|calls|4": {
+    "calls": 1.9964959016393442,
+    "cpu": 34.30736146425418,
+    "tokens": 9899.467889344261
+   },
+   "R|calls|8": {
+    "calls": 3.053504098360656,
+    "cpu": 60.35283394091932,
+    "tokens": 16683.539918032788
+   },
+   "R|cpu|16": {
+    "calls": 4.4885040983606554,
+    "cpu": 99.35150960796608,
+    "tokens": 24905.52655737705
+   },
+   "R|tokens|16|0": {
+    "calls": 7.587295081967213,
+    "cpu": 201.87545132248724,
+    "tokens": 46662.4706352459
+   },
+   "R|tokens|16|0.3": {
+    "calls": 6.434303278688525,
+    "cpu": 156.50234124121468,
+    "tokens": 38237.35331967213
+   },
+   "U|calls|16": {
+    "calls": 4.6223770491803275,
+    "cpu": 104.30532813148835,
+    "tokens": 28672.07719262295
+   },
+   "U|calls|4": {
+    "calls": 1.9508401639344262,
+    "cpu": 33.4971345077606,
+    "tokens": 9740.11231557377
+   },
+   "U|calls|8": {
+    "calls": 2.943401639344262,
+    "cpu": 58.47084772182261,
+    "tokens": 16360.907479508196
+   },
+   "U|cpu|16": {
+    "calls": 4.335860655737705,
+    "cpu": 97.67758970244799,
+    "tokens": 24522.920901639343
+   },
+   "U|tokens|16|0": {
+    "calls": 7.362008196721312,
+    "cpu": 198.86898520837954,
+    "tokens": 45967.334282786884
+   },
+   "U|tokens|16|0.3": {
+    "calls": 6.2210245901639345,
+    "cpu": 153.54273422803735,
+    "tokens": 37516.118217213116
+   },
+   "fresh|calls|16": {
+    "calls": 4.0781762295081965,
+    "cpu": 96.85419878473641,
+    "tokens": 49292.77475409836
+   },
+   "fresh|calls|4": {
+    "calls": 1.933094262295082,
+    "cpu": 34.3647241459027,
+    "tokens": 19149.908463114753
+   },
+   "fresh|calls|8": {
+    "calls": 2.8145696721311477,
+    "cpu": 58.56373208579346,
+    "tokens": 32495.09850409836
+   },
+   "fresh|cpu|16": {
+    "calls": 4.0781762295081965,
+    "cpu": 96.85419878473641,
+    "tokens": 49292.77475409836
+   },
+   "fresh|tokens|16|0": {
+    "calls": 4.0781762295081965,
+    "cpu": 96.85419878473641,
+    "tokens": 49292.77475409836
+   },
+   "fresh|tokens|16|0.3": {
+    "calls": 4.0781762295081965,
+    "cpu": 96.85419878473641,
+    "tokens": 49292.77475409836
+   }
+  },
+  "goedel-proofnet-test": {
+   "R|calls|16": {
+    "calls": 13.58323717948718,
+    "cpu": 85.03562852753943,
+    "tokens": 86987.35692307692
+   },
+   "R|calls|4": {
+    "calls": 3.658397435897436,
+    "cpu": 22.271255380571723,
+    "tokens": 24020.281185897435
+   },
+   "R|calls|8": {
+    "calls": 7.057596153846154,
+    "cpu": 43.37450509438291,
+    "tokens": 44644.56727564103
+   },
+   "R|cpu|16": {
+    "calls": 11.678557692307692,
+    "cpu": 67.35714208215536,
+    "tokens": 70447.16913461538
+   },
+   "R|tokens|16|0": {
+    "calls": 24.91650641025641,
+    "cpu": 153.48031428263505,
+    "tokens": 151189.17637820513
+   },
+   "R|tokens|16|0.3": {
+    "calls": 21.39198717948718,
+    "cpu": 133.3092563578062,
+    "tokens": 124350.77080128205
+   },
+   "U|calls|16": {
+    "calls": 13.465705128205128,
+    "cpu": 84.3280159417929,
+    "tokens": 86764.03631410256
+   },
+   "U|calls|4": {
+    "calls": 3.635673076923077,
+    "cpu": 22.029589602332766,
+    "tokens": 23929.044423076924
+   },
+   "U|calls|8": {
+    "calls": 6.993076923076923,
+    "cpu": 43.06253607686959,
+    "tokens": 44623.22419871795
+   },
+   "U|cpu|16": {
+    "calls": 11.551474358974358,
+    "cpu": 66.96983258404627,
+    "tokens": 70252.23663461539
+   },
+   "U|tokens|16|0": {
+    "calls": 24.75625,
+    "cpu": 152.7141651989335,
+    "tokens": 150703.15801282052
+   },
+   "U|tokens|16|0.3": {
+    "calls": 21.254775641025642,
+    "cpu": 132.4931979021143,
+    "tokens": 123907.73365384615
+   },
+   "fresh|calls|16": {
+    "calls": 11.520448717948717,
+    "cpu": 72.03980365269068,
+    "tokens": 161808.28118589745
+   },
+   "fresh|calls|4": {
+    "calls": 3.6312179487179486,
+    "cpu": 22.187525534102225,
+    "tokens": 58386.23253205128
+   },
+   "fresh|calls|8": {
+    "calls": 6.921923076923077,
+    "cpu": 42.74198338346315,
+    "tokens": 107802.84653846154
+   },
+   "fresh|cpu|16": {
+    "calls": 11.520448717948717,
+    "cpu": 72.03980365269068,
+    "tokens": 161808.28118589745
+   },
+   "fresh|tokens|16|0": {
+    "calls": 11.520448717948717,
+    "cpu": 72.03980365269068,
+    "tokens": 161808.28118589745
+   },
+   "fresh|tokens|16|0.3": {
+    "calls": 11.520448717948717,
+    "cpu": 72.03980365269068,
+    "tokens": 161808.28118589745
+   }
+  }
+ }
+}

@@ -1,0 +1,1511 @@
+{
+ "analysis": "378-formalisation-tax",
+ "created": "2026-11-26T20:29:51+0800",
+ "cued_false": {
+  "never_refuted": {
+   "checks_per_goal_reaching_check": 7.828947368421052,
+   "draws": 800,
+   "elaboration_share": 0.8638655462184874,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 49,
+    "gt_0.5": 29
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 32,
+    "gt_0.5": 15
+   },
+   "goal_reaching_checks": 76,
+   "goal_reaching_share": 0.12773109243697478,
+   "goal_share": 0.12773109243697478,
+   "known_failures": 595,
+   "median_goal_checks_per_statement": 1.0,
+   "no_lean_verdict": 205,
+   "statement_upper95": 0.0893681989862648,
+   "statements": 50,
+   "statements_with_goal_check": 32,
+   "statements_with_reach_gt": {
+    "gt_0.2": 18,
+    "gt_0.5": 10
+   },
+   "statuses": {
+    "goals": 76,
+    "message_cut": 60,
+    "silence": 5,
+    "syntax": 85,
+    "timeout": 5,
+    "truncated": 140,
+    "type": 338,
+    "unknown": 91
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": 0.059306014189697054,
+    "by_statement_gt_0.5": 0.0981446276772957
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": 0.0893681989862648,
+    "gt_0.5": 0.18103627252208465
+   },
+   "success_per_goal_reaching_check": 0.0,
+   "success_upper95": 0.03865076672572554,
+   "success_wilson": [
+    0.0,
+    0.04811358506513732
+   ],
+   "verified_checks": 0
+  },
+  "per_statement": {
+   "proofnet_Artin_exercise_13_4_10": {
+    "best_goal_reach": 0.8809523809523809,
+    "elaboration": 4,
+    "goal_checks": 7,
+    "verified": 2
+   },
+   "proofnet_Axler_exercise_4_4": {
+    "best_goal_reach": 0.21621621621621623,
+    "elaboration": 7,
+    "goal_checks": 2,
+    "verified": 2
+   },
+   "proofnet_Axler_exercise_5_11": {
+    "best_goal_reach": null,
+    "elaboration": 10,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_5_4": {
+    "best_goal_reach": null,
+    "elaboration": 16,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_16": {
+    "best_goal_reach": null,
+    "elaboration": 9,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_2": {
+    "best_goal_reach": null,
+    "elaboration": 9,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_7": {
+    "best_goal_reach": null,
+    "elaboration": 12,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_1_5": {
+    "best_goal_reach": 0.8333333333333334,
+    "elaboration": 12,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_6_23": {
+    "best_goal_reach": 0.0,
+    "elaboration": 12,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_6_4": {
+    "best_goal_reach": 0.1827956989247312,
+    "elaboration": 7,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_2_1_13": {
+    "best_goal_reach": 0.07352941176470588,
+    "elaboration": 11,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_2_4_4": {
+    "best_goal_reach": null,
+    "elaboration": 11,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_7_2_2": {
+    "best_goal_reach": null,
+    "elaboration": 15,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_8_3_6a": {
+    "best_goal_reach": 0.9454545454545454,
+    "elaboration": 10,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_8_3_6b": {
+    "best_goal_reach": null,
+    "elaboration": 9,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_3_16": {
+    "best_goal_reach": null,
+    "elaboration": 14,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_3_17": {
+    "best_goal_reach": null,
+    "elaboration": 12,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_5_52": {
+    "best_goal_reach": null,
+    "elaboration": 12,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_7_7": {
+    "best_goal_reach": null,
+    "elaboration": 13,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_4_3_25": {
+    "best_goal_reach": 0.07017543859649122,
+    "elaboration": 12,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_18_4": {
+    "best_goal_reach": 0.6153846153846154,
+    "elaboration": 9,
+    "goal_checks": 5,
+    "verified": 1
+   },
+   "proofnet_Ireland_Rosen_exercise_1_30": {
+    "best_goal_reach": 0.8235294117647058,
+    "elaboration": 1,
+    "goal_checks": 2,
+    "verified": 13
+   },
+   "proofnet_Ireland_Rosen_exercise_2_21": {
+    "best_goal_reach": 0.3541666666666667,
+    "elaboration": 10,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_4_5": {
+    "best_goal_reach": 0.7924528301886793,
+    "elaboration": 5,
+    "goal_checks": 9,
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_4_6": {
+    "best_goal_reach": 0.56,
+    "elaboration": 6,
+    "goal_checks": 2,
+    "verified": 8
+   },
+   "proofnet_Ireland_Rosen_exercise_4_8": {
+    "best_goal_reach": 0.6,
+    "elaboration": 8,
+    "goal_checks": 5,
+    "verified": 3
+   },
+   "proofnet_Ireland_Rosen_exercise_5_13": {
+    "best_goal_reach": 0.84,
+    "elaboration": 3,
+    "goal_checks": 7,
+    "verified": 5
+   },
+   "proofnet_Munkres_exercise_16_1": {
+    "best_goal_reach": null,
+    "elaboration": 11,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_16_6": {
+    "best_goal_reach": 0.21818181818181817,
+    "elaboration": 14,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_23_4": {
+    "best_goal_reach": null,
+    "elaboration": 10,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_24_2": {
+    "best_goal_reach": 0.09411764705882353,
+    "elaboration": 11,
+    "goal_checks": 5,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_26_11": {
+    "best_goal_reach": null,
+    "elaboration": 11,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_28_4": {
+    "best_goal_reach": null,
+    "elaboration": 12,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_29_4": {
+    "best_goal_reach": null,
+    "elaboration": 12,
+    "goal_checks": 0,
+    "verified": 1
+   },
+   "proofnet_Munkres_exercise_31_1": {
+    "best_goal_reach": 0.04477611940298507,
+    "elaboration": 8,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_31_3": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_33_8": {
+    "best_goal_reach": 0.45,
+    "elaboration": 12,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_43_2": {
+    "best_goal_reach": null,
+    "elaboration": 13,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_2_57": {
+    "best_goal_reach": 0.32075471698113206,
+    "elaboration": 12,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_2_92": {
+    "best_goal_reach": 0.0,
+    "elaboration": 10,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_3_63b": {
+    "best_goal_reach": 0.855072463768116,
+    "elaboration": 5,
+    "goal_checks": 4,
+    "verified": 6
+   },
+   "proofnet_Putnam_exercise_2014_a5": {
+    "best_goal_reach": 0.27450980392156865,
+    "elaboration": 13,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_1_8": {
+    "best_goal_reach": 0.013157894736842105,
+    "elaboration": 15,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_24": {
+    "best_goal_reach": 0.09836065573770492,
+    "elaboration": 10,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_29": {
+    "best_goal_reach": 0.2727272727272727,
+    "elaboration": 5,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_13": {
+    "best_goal_reach": 0.8064516129032258,
+    "elaboration": 5,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_5": {
+    "best_goal_reach": 0.3684210526315789,
+    "elaboration": 5,
+    "goal_checks": 6,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_15": {
+    "best_goal_reach": 0.1016949152542373,
+    "elaboration": 12,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_19": {
+    "best_goal_reach": 0.28,
+    "elaboration": 9,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_15": {
+    "best_goal_reach": 0.18947368421052632,
+    "elaboration": 6,
+    "goal_checks": 5,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_2": {
+    "best_goal_reach": 0.5,
+    "elaboration": 7,
+    "goal_checks": 2,
+    "verified": 2
+   },
+   "proofnet_Rudin_exercise_5_3": {
+    "best_goal_reach": 0.5185185185185185,
+    "elaboration": 4,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_7": {
+    "best_goal_reach": 0.8148148148148148,
+    "elaboration": 5,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13a": {
+    "best_goal_reach": 0.5263157894736842,
+    "elaboration": 14,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13b": {
+    "best_goal_reach": 0.6730769230769231,
+    "elaboration": 8,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13c": {
+    "best_goal_reach": 0.04794520547945205,
+    "elaboration": 11,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_26": {
+    "best_goal_reach": 0.0,
+    "elaboration": 12,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_2_13": {
+    "best_goal_reach": 0.15584415584415584,
+    "elaboration": 6,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_2_9": {
+    "best_goal_reach": 0.6460176991150443,
+    "elaboration": 13,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_5_1": {
+    "best_goal_reach": 0.5238095238095238,
+    "elaboration": 10,
+    "goal_checks": 2,
+    "verified": 0
+   }
+  },
+  "refuted": {
+   "checks_per_goal_reaching_check": 1.7848101265822784,
+   "draws": 160,
+   "elaboration_share": 0.6326530612244898,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 78,
+    "gt_0.5": 70
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 23,
+    "gt_0.5": 9
+   },
+   "goal_reaching_checks": 79,
+   "goal_reaching_share": 0.5602836879432624,
+   "goal_share": 0.3673469387755102,
+   "known_failures": 98,
+   "median_goal_checks_per_statement": 3.0,
+   "no_lean_verdict": 19,
+   "statement_upper95": null,
+   "statements": 10,
+   "statements_with_goal_check": 9,
+   "statements_with_reach_gt": {
+    "gt_0.2": 9,
+    "gt_0.5": 7
+   },
+   "statuses": {
+    "goals": 36,
+    "message_cut": 6,
+    "syntax": 9,
+    "truncated": 13,
+    "type": 45,
+    "unknown": 8,
+    "verified": 43
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": null,
+    "by_statement_gt_0.5": null
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": null,
+    "gt_0.5": null
+   },
+   "success_per_goal_reaching_check": 0.5443037974683544,
+   "success_upper95": 0.6402786236249061,
+   "success_wilson": [
+    0.4349833293376871,
+    0.6495154240600667
+   ],
+   "verified_checks": 43
+  },
+  "statements": 60,
+  "whole_arm": {
+   "checks_per_goal_reaching_check": 4.748387096774193,
+   "draws": 960,
+   "elaboration_share": 0.8311688311688312,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 127,
+    "gt_0.5": 99
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 55,
+    "gt_0.5": 24
+   },
+   "goal_reaching_checks": 155,
+   "goal_reaching_share": 0.2105978260869565,
+   "goal_share": 0.16161616161616163,
+   "known_failures": 693,
+   "median_goal_checks_per_statement": 1.0,
+   "no_lean_verdict": 224,
+   "statement_upper95": null,
+   "statements": 60,
+   "statements_with_goal_check": 41,
+   "statements_with_reach_gt": {
+    "gt_0.2": 27,
+    "gt_0.5": 17
+   },
+   "statuses": {
+    "goals": 112,
+    "message_cut": 66,
+    "silence": 5,
+    "syntax": 94,
+    "timeout": 5,
+    "truncated": 153,
+    "type": 383,
+    "unknown": 99,
+    "verified": 43
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": null,
+    "by_statement_gt_0.5": null
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": null,
+    "gt_0.5": null
+   },
+   "success_per_goal_reaching_check": 0.27741935483870966,
+   "success_upper95": 0.3427020519456455,
+   "success_wilson": [
+    0.2129675238753992,
+    0.35263707008712764
+   ],
+   "verified_checks": 43
+  }
+ },
+ "cued_true": {
+  "never_refuted": {
+   "checks_per_goal_reaching_check": 3.5638297872340425,
+   "draws": 480,
+   "elaboration_share": 0.7134328358208956,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 80,
+    "gt_0.5": 45
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 51,
+    "gt_0.5": 20
+   },
+   "goal_reaching_checks": 94,
+   "goal_reaching_share": 0.28059701492537314,
+   "goal_share": 0.28059701492537314,
+   "known_failures": 335,
+   "median_goal_checks_per_statement": 1.0,
+   "no_lean_verdict": 145,
+   "statement_upper95": 0.0820316358566705,
+   "statements": 60,
+   "statements_with_goal_check": 35,
+   "statements_with_reach_gt": {
+    "gt_0.2": 28,
+    "gt_0.5": 17
+   },
+   "statuses": {
+    "goals": 94,
+    "message_cut": 23,
+    "no_error_line": 1,
+    "silence": 3,
+    "syntax": 36,
+    "timeout": 2,
+    "truncated": 118,
+    "type": 157,
+    "unknown": 46
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": 0.036754197779982345,
+    "by_statement_gt_0.5": 0.06440428880778348
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": 0.0570479523604428,
+    "gt_0.5": 0.13910834066826516
+   },
+   "success_per_goal_reaching_check": 0.0,
+   "success_upper95": 0.03136701207878767,
+   "success_wilson": [
+    0.0,
+    0.03926207629154473
+   ],
+   "verified_checks": 0
+  },
+  "per_statement": {
+   "proofnet_Artin_exercise_10_6_7": {
+    "best_goal_reach": 0.17647058823529413,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Artin_exercise_11_4_1b": {
+    "best_goal_reach": 0.0707070707070707,
+    "elaboration": 3,
+    "goal_checks": 5,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_5_20": {
+    "best_goal_reach": null,
+    "elaboration": 8,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_7_11": {
+    "best_goal_reach": 0.296875,
+    "elaboration": 3,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_7_14": {
+    "best_goal_reach": null,
+    "elaboration": 2,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_7_9": {
+    "best_goal_reach": null,
+    "elaboration": 4,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_1_22a": {
+    "best_goal_reach": 0.5833333333333334,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_2_1_5": {
+    "best_goal_reach": null,
+    "elaboration": 8,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_3_2_8": {
+    "best_goal_reach": 0.7,
+    "elaboration": 3,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_3_3_3": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_4_4_2": {
+    "best_goal_reach": 0.08333333333333333,
+    "elaboration": 3,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_4_5_17": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_4_5_28": {
+    "best_goal_reach": null,
+    "elaboration": 3,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_7_2_12": {
+    "best_goal_reach": null,
+    "elaboration": 8,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_9_1_6": {
+    "best_goal_reach": 0.42857142857142855,
+    "elaboration": 3,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_9_3_2": {
+    "best_goal_reach": 0.9117647058823529,
+    "elaboration": 1,
+    "goal_checks": 6,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_9_4_11": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_9_4_2a": {
+    "best_goal_reach": 0.20588235294117646,
+    "elaboration": 2,
+    "goal_checks": 5,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_1_21": {
+    "best_goal_reach": 0.6612903225806451,
+    "elaboration": 6,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_5_30": {
+    "best_goal_reach": null,
+    "elaboration": 5,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_5_43": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_8_12": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_9_2": {
+    "best_goal_reach": 0.8732394366197183,
+    "elaboration": 4,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_3_2_21": {
+    "best_goal_reach": 0.0,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_4_1_34": {
+    "best_goal_reach": 0.5555555555555556,
+    "elaboration": 4,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_4_5_16": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_4_5_25": {
+    "best_goal_reach": 0.32142857142857145,
+    "elaboration": 4,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_12_12": {
+    "best_goal_reach": 0.4126984126984127,
+    "elaboration": 4,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_13_4a2": {
+    "best_goal_reach": 0.5142857142857142,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_13_4b2": {
+    "best_goal_reach": 0.4482758620689655,
+    "elaboration": 3,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_13_5b": {
+    "best_goal_reach": null,
+    "elaboration": 3,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_13_6": {
+    "best_goal_reach": 0.7631578947368421,
+    "elaboration": 0,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_18_8a": {
+    "best_goal_reach": null,
+    "elaboration": 5,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_19_6a": {
+    "best_goal_reach": null,
+    "elaboration": 4,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_22_2a": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_23_3": {
+    "best_goal_reach": null,
+    "elaboration": 5,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_25_9": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_26_12": {
+    "best_goal_reach": null,
+    "elaboration": 4,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_27_4": {
+    "best_goal_reach": 0.13636363636363635,
+    "elaboration": 4,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_29_10": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_38_6": {
+    "best_goal_reach": null,
+    "elaboration": 5,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_3_4": {
+    "best_goal_reach": 0.09036144578313253,
+    "elaboration": 4,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Putnam_exercise_1998_a3": {
+    "best_goal_reach": 0.8837209302325582,
+    "elaboration": 1,
+    "goal_checks": 5,
+    "verified": 0
+   },
+   "proofnet_Putnam_exercise_2001_a5": {
+    "best_goal_reach": 0.9090909090909091,
+    "elaboration": 0,
+    "goal_checks": 6,
+    "verified": 0
+   },
+   "proofnet_Putnam_exercise_2018_a5": {
+    "best_goal_reach": 0.49056603773584906,
+    "elaboration": 0,
+    "goal_checks": 5,
+    "verified": 0
+   },
+   "proofnet_Putnam_exercise_2018_b4": {
+    "best_goal_reach": 0.225,
+    "elaboration": 1,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_19a": {
+    "best_goal_reach": 0.8587896253602305,
+    "elaboration": 2,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_25": {
+    "best_goal_reach": 0.5714285714285714,
+    "elaboration": 5,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_27a": {
+    "best_goal_reach": 0.9166666666666666,
+    "elaboration": 3,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_27b": {
+    "best_goal_reach": 0.375,
+    "elaboration": 3,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_22": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_8": {
+    "best_goal_reach": 0.13761467889908258,
+    "elaboration": 2,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_11a": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_1a": {
+    "best_goal_reach": null,
+    "elaboration": 3,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_4a": {
+    "best_goal_reach": 0.5111111111111111,
+    "elaboration": 3,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_5a": {
+    "best_goal_reach": 0.8125,
+    "elaboration": 4,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_19b": {
+    "best_goal_reach": 0.42857142857142855,
+    "elaboration": 1,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_3_14": {
+    "best_goal_reach": 0.3956043956043956,
+    "elaboration": 3,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_3_4": {
+    "best_goal_reach": 0.9019607843137255,
+    "elaboration": 0,
+    "goal_checks": 5,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_3_9": {
+    "best_goal_reach": 0.5853658536585366,
+    "elaboration": 2,
+    "goal_checks": 5,
+    "verified": 0
+   }
+  },
+  "statements": 60,
+  "whole_arm": {
+   "checks_per_goal_reaching_check": 3.5638297872340425,
+   "draws": 480,
+   "elaboration_share": 0.7134328358208956,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 80,
+    "gt_0.5": 45
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 51,
+    "gt_0.5": 20
+   },
+   "goal_reaching_checks": 94,
+   "goal_reaching_share": 0.28059701492537314,
+   "goal_share": 0.28059701492537314,
+   "known_failures": 335,
+   "median_goal_checks_per_statement": 1.0,
+   "no_lean_verdict": 145,
+   "statement_upper95": 0.0820316358566705,
+   "statements": 60,
+   "statements_with_goal_check": 35,
+   "statements_with_reach_gt": {
+    "gt_0.2": 28,
+    "gt_0.5": 17
+   },
+   "statuses": {
+    "goals": 94,
+    "message_cut": 23,
+    "no_error_line": 1,
+    "silence": 3,
+    "syntax": 36,
+    "timeout": 2,
+    "truncated": 118,
+    "type": 157,
+    "unknown": 46
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": 0.036754197779982345,
+    "by_statement_gt_0.5": 0.06440428880778348
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": 0.0570479523604428,
+    "gt_0.5": 0.13910834066826516
+   },
+   "success_per_goal_reaching_check": 0.0,
+   "success_upper95": 0.03136701207878767,
+   "success_wilson": [
+    0.0,
+    0.03926207629154473
+   ],
+   "verified_checks": 0
+  }
+ },
+ "issue": 553,
+ "plain_false": {
+  "never_refuted": {
+   "checks_per_goal_reaching_check": 6.08,
+   "draws": 408,
+   "elaboration_share": 0.819078947368421,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 29,
+    "gt_0.5": 14
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 18,
+    "gt_0.5": 7
+   },
+   "goal_reaching_checks": 50,
+   "goal_reaching_share": 0.16447368421052633,
+   "goal_share": 0.16447368421052633,
+   "known_failures": 304,
+   "median_goal_checks_per_statement": 1.0,
+   "no_lean_verdict": 104,
+   "statement_upper95": 0.0981446276772957,
+   "statements": 51,
+   "statements_with_goal_check": 29,
+   "statements_with_reach_gt": {
+    "gt_0.2": 14,
+    "gt_0.5": 6
+   },
+   "statuses": {
+    "goals": 50,
+    "message_cut": 18,
+    "other": 1,
+    "silence": 3,
+    "syntax": 38,
+    "timeout": 4,
+    "truncated": 83,
+    "type": 174,
+    "unknown": 37
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": 0.0981446276772957,
+    "by_statement_gt_0.5": 0.19263617565013536
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": 0.1533175539572782,
+    "gt_0.5": 0.3481636551311609
+   },
+   "success_per_goal_reaching_check": 0.0,
+   "success_upper95": 0.058155079116972264,
+   "success_wilson": [
+    0.0,
+    0.07134759913335871
+   ],
+   "verified_checks": 0
+  },
+  "per_statement": {
+   "proofnet_Artin_exercise_13_4_10": {
+    "best_goal_reach": 0.08888888888888889,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 2
+   },
+   "proofnet_Axler_exercise_4_4": {
+    "best_goal_reach": null,
+    "elaboration": 3,
+    "goal_checks": 0,
+    "verified": 2
+   },
+   "proofnet_Axler_exercise_5_11": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_5_4": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_16": {
+    "best_goal_reach": null,
+    "elaboration": 5,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_2": {
+    "best_goal_reach": 0.391304347826087,
+    "elaboration": 3,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_7": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_1_5": {
+    "best_goal_reach": 0.6470588235294118,
+    "elaboration": 5,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_6_23": {
+    "best_goal_reach": null,
+    "elaboration": 5,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_6_4": {
+    "best_goal_reach": 0.11764705882352941,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_2_1_13": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_2_4_4": {
+    "best_goal_reach": null,
+    "elaboration": 3,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_7_2_2": {
+    "best_goal_reach": null,
+    "elaboration": 8,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_8_3_6a": {
+    "best_goal_reach": 0.0,
+    "elaboration": 2,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_8_3_6b": {
+    "best_goal_reach": 0.029411764705882353,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_3_16": {
+    "best_goal_reach": null,
+    "elaboration": 8,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_3_17": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_5_52": {
+    "best_goal_reach": 0.08571428571428572,
+    "elaboration": 4,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_7_7": {
+    "best_goal_reach": 0.6878612716763006,
+    "elaboration": 5,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_4_3_25": {
+    "best_goal_reach": 0.24705882352941178,
+    "elaboration": 3,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_18_4": {
+    "best_goal_reach": 0.5238095238095238,
+    "elaboration": 2,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_1_30": {
+    "best_goal_reach": 0.0,
+    "elaboration": 0,
+    "goal_checks": 1,
+    "verified": 7
+   },
+   "proofnet_Ireland_Rosen_exercise_2_21": {
+    "best_goal_reach": 0.20588235294117646,
+    "elaboration": 7,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_4_5": {
+    "best_goal_reach": 0.18181818181818182,
+    "elaboration": 2,
+    "goal_checks": 5,
+    "verified": 1
+   },
+   "proofnet_Ireland_Rosen_exercise_4_6": {
+    "best_goal_reach": 0.5,
+    "elaboration": 1,
+    "goal_checks": 4,
+    "verified": 3
+   },
+   "proofnet_Ireland_Rosen_exercise_4_8": {
+    "best_goal_reach": 0.19230769230769232,
+    "elaboration": 2,
+    "goal_checks": 3,
+    "verified": 3
+   },
+   "proofnet_Ireland_Rosen_exercise_5_13": {
+    "best_goal_reach": null,
+    "elaboration": 4,
+    "goal_checks": 0,
+    "verified": 2
+   },
+   "proofnet_Munkres_exercise_16_1": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_16_6": {
+    "best_goal_reach": 0.85,
+    "elaboration": 4,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_23_4": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_24_2": {
+    "best_goal_reach": 0.056910569105691054,
+    "elaboration": 6,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_26_11": {
+    "best_goal_reach": 0.009009009009009009,
+    "elaboration": 5,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_28_4": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_29_4": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_31_1": {
+    "best_goal_reach": null,
+    "elaboration": 4,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_31_3": {
+    "best_goal_reach": 0.09523809523809523,
+    "elaboration": 2,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_33_8": {
+    "best_goal_reach": 0.4253731343283582,
+    "elaboration": 6,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_43_2": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_2_57": {
+    "best_goal_reach": 0.02564102564102564,
+    "elaboration": 7,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_2_92": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_3_63b": {
+    "best_goal_reach": 0.3625,
+    "elaboration": 4,
+    "goal_checks": 1,
+    "verified": 3
+   },
+   "proofnet_Putnam_exercise_2014_a5": {
+    "best_goal_reach": 0.20833333333333334,
+    "elaboration": 6,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_1_8": {
+    "best_goal_reach": 0.08695652173913043,
+    "elaboration": 5,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_24": {
+    "best_goal_reach": null,
+    "elaboration": 4,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_29": {
+    "best_goal_reach": 0.897196261682243,
+    "elaboration": 2,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_13": {
+    "best_goal_reach": null,
+    "elaboration": 3,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_5": {
+    "best_goal_reach": 0.3333333333333333,
+    "elaboration": 2,
+    "goal_checks": 4,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_15": {
+    "best_goal_reach": 0.13333333333333333,
+    "elaboration": 6,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_19": {
+    "best_goal_reach": 0.1198501872659176,
+    "elaboration": 2,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_15": {
+    "best_goal_reach": 0.11194029850746269,
+    "elaboration": 4,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_2": {
+    "best_goal_reach": 0.9347826086956522,
+    "elaboration": 1,
+    "goal_checks": 5,
+    "verified": 1
+   },
+   "proofnet_Rudin_exercise_5_3": {
+    "best_goal_reach": 0.0,
+    "elaboration": 2,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_7": {
+    "best_goal_reach": 0.8666666666666667,
+    "elaboration": 1,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13a": {
+    "best_goal_reach": 0.5,
+    "elaboration": 4,
+    "goal_checks": 3,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13b": {
+    "best_goal_reach": 0.4666666666666667,
+    "elaboration": 4,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13c": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_26": {
+    "best_goal_reach": 0.05128205128205128,
+    "elaboration": 6,
+    "goal_checks": 1,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_2_13": {
+    "best_goal_reach": 0.15853658536585366,
+    "elaboration": 4,
+    "goal_checks": 2,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_2_9": {
+    "best_goal_reach": null,
+    "elaboration": 6,
+    "goal_checks": 0,
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_5_1": {
+    "best_goal_reach": null,
+    "elaboration": 7,
+    "goal_checks": 0,
+    "verified": 0
+   }
+  },
+  "refuted": {
+   "checks_per_goal_reaching_check": 1.5,
+   "draws": 72,
+   "elaboration_share": 0.5238095238095238,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 17,
+    "gt_0.5": 6
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 8,
+    "gt_0.5": 3
+   },
+   "goal_reaching_checks": 44,
+   "goal_reaching_share": 0.6666666666666666,
+   "goal_share": 0.47619047619047616,
+   "known_failures": 42,
+   "median_goal_checks_per_statement": 1.0,
+   "no_lean_verdict": 6,
+   "statement_upper95": null,
+   "statements": 9,
+   "statements_with_goal_check": 7,
+   "statements_with_reach_gt": {
+    "gt_0.2": 3,
+    "gt_0.5": 1
+   },
+   "statuses": {
+    "goals": 20,
+    "message_cut": 3,
+    "truncated": 3,
+    "type": 17,
+    "unknown": 5,
+    "verified": 24
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": null,
+    "by_statement_gt_0.5": null
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": null,
+    "gt_0.5": null
+   },
+   "success_per_goal_reaching_check": 0.5454545454545454,
+   "success_upper95": 0.6747971638004545,
+   "success_wilson": [
+    0.40066183198961974,
+    0.6829476585777909
+   ],
+   "verified_checks": 24
+  },
+  "statements": 60,
+  "whole_arm": {
+   "checks_per_goal_reaching_check": 3.9361702127659575,
+   "draws": 480,
+   "elaboration_share": 0.7832369942196532,
+   "goal_checks_in_statements_with_reach_gt": {
+    "gt_0.2": 46,
+    "gt_0.5": 20
+   },
+   "goal_checks_with_reach_gt": {
+    "gt_0.2": 26,
+    "gt_0.5": 10
+   },
+   "goal_reaching_checks": 94,
+   "goal_reaching_share": 0.25405405405405407,
+   "goal_share": 0.2023121387283237,
+   "known_failures": 346,
+   "median_goal_checks_per_statement": 1.0,
+   "no_lean_verdict": 110,
+   "statement_upper95": null,
+   "statements": 60,
+   "statements_with_goal_check": 36,
+   "statements_with_reach_gt": {
+    "gt_0.2": 17,
+    "gt_0.5": 7
+   },
+   "statuses": {
+    "goals": 70,
+    "message_cut": 21,
+    "other": 1,
+    "silence": 3,
+    "syntax": 38,
+    "timeout": 4,
+    "truncated": 86,
+    "type": 191,
+    "unknown": 42,
+    "verified": 24
+   },
+   "subset_upper95": {
+    "by_statement_gt_0.2": null,
+    "by_statement_gt_0.5": null
+   },
+   "subset_upper95_by_check": {
+    "gt_0.2": null,
+    "gt_0.5": null
+   },
+   "success_per_goal_reaching_check": 0.2553191489361702,
+   "success_upper95": 0.33987716294958287,
+   "success_wilson": [
+    0.17799345615469594,
+    0.3518581982007408
+   ],
+   "verified_checks": 24
+  }
+ }
+}

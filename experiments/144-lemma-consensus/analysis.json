@@ -1,0 +1,1111 @@
+{
+ "status": {
+  "goedel-minif2f": {
+   "labelled": 9443,
+   "unlabelled": 1407
+  },
+  "goedel-proofnet": {
+   "labelled": 8785,
+   "unlabelled": 4682
+  },
+  "goedel-leanworkbook": {
+   "labelled": 8118,
+   "unlabelled": 855
+  },
+  "deepseek-minif2f": {
+   "labelled": 5093,
+   "unlabelled": 678
+  }
+ },
+ "labels": {
+  "goedel-minif2f": {
+   "unknown": 2462,
+   "proved": 6783,
+   "refuted": 198
+  },
+  "goedel-proofnet": {
+   "unknown": 4604,
+   "proved": 4044,
+   "refuted": 137
+  },
+  "goedel-leanworkbook": {
+   "refuted": 148,
+   "unknown": 2510,
+   "proved": 5460
+  },
+  "deepseek-minif2f": {
+   "unknown": 1544,
+   "proved": 3439,
+   "refuted": 110
+  }
+ },
+ "primary": {
+  "rows": 26346,
+  "positives": 16287,
+  "agreement": {
+   "within": 0.5353984346902776,
+   "pairs": 583910,
+   "mixed_theorems": 428,
+   "samples": 26346,
+   "positives": 16287,
+   "low95": 0.526623388946486,
+   "high95": 0.5437464754099606,
+   "low_bonferroni": 0.5255512906282186,
+   "high_bonferroni": 0.5448622982546865
+  },
+  "confidence": {
+   "within": 0.5748232033884662,
+   "pairs": 583863,
+   "mixed_theorems": 428,
+   "samples": 26343,
+   "positives": 16285,
+   "low95": 0.5582269455289463,
+   "high95": 0.590019988662512,
+   "low_bonferroni": 0.5559252007836435,
+   "high_bonferroni": 0.5923664009603191,
+   "flipped": false
+  },
+  "position": {
+   "within": 0.5227261050504358,
+   "pairs": 583910,
+   "mixed_theorems": 428,
+   "samples": 26346,
+   "positives": 16287,
+   "low95": 0.5067065645011065,
+   "high95": 0.5383583389205764,
+   "low_bonferroni": 0.5047054824217784,
+   "high_bonferroni": 0.5403352680861183,
+   "flipped": true
+  },
+  "length": {
+   "within": 0.5931941566337278,
+   "pairs": 583910,
+   "mixed_theorems": 428,
+   "samples": 26346,
+   "positives": 16287,
+   "low95": 0.5672436662680392,
+   "high95": 0.6172920937530227,
+   "low_bonferroni": 0.5633996910283727,
+   "high_bonferroni": 0.6201602506377696,
+   "flipped": true
+  },
+  "text_model": {
+   "within": 0.6094329605589902,
+   "pairs": 583910,
+   "mixed_theorems": 428,
+   "samples": 26346,
+   "positives": 16287,
+   "low95": 0.5877046617241576,
+   "high95": 0.6323578469540202,
+   "low_bonferroni": 0.5849497608712393,
+   "high_bonferroni": 0.6358178812542697,
+   "flipped": false
+  },
+  "others_rate": {
+   "within": 0.5837757531126372,
+   "pairs": 583910,
+   "mixed_theorems": 428,
+   "samples": 26346,
+   "positives": 16287,
+   "low95": 0.5726573753862113,
+   "high95": 0.5950735449385349,
+   "low_bonferroni": 0.571727296256312,
+   "high_bonferroni": 0.5970991651789451,
+   "flipped": false
+  },
+  "situ_ok": {
+   "within": 0.834352040554195,
+   "pairs": 583910,
+   "mixed_theorems": 428,
+   "samples": 26346,
+   "positives": 16287,
+   "low95": 0.8056501141342256,
+   "high95": 0.8612978540849677,
+   "low_bonferroni": 0.8012035297347121,
+   "high_bonferroni": 0.865585391137504,
+   "flipped": false
+  },
+  "closed": {
+   "within": 0.8232107687828604,
+   "pairs": 583910,
+   "mixed_theorems": 428,
+   "samples": 26346,
+   "positives": 16287,
+   "low95": 0.8111077125159404,
+   "high95": 0.8366861711039726,
+   "low_bonferroni": 0.8096282194030823,
+   "high_bonferroni": 0.838374686904499,
+   "flipped": false
+  },
+  "best_baseline": "text_model",
+  "agreement_minus_best": {
+   "diff": -0.07403452586871265,
+   "low95": -0.10020925306873037,
+   "high95": -0.0491051275060455
+  }
+ },
+ "per_bank": {
+  "goedel-minif2f": {
+   "rows": 9443,
+   "positives": 6783,
+   "agreement": {
+    "within": 0.5462729645824584,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.5315717702994419,
+    "high95": 0.5599905896566959,
+    "low_bonferroni": 0.5290126228125653,
+    "high_bonferroni": 0.5619704841255848
+   },
+   "confidence": {
+    "within": 0.5723626242413762,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.5391930484545946,
+    "high95": 0.6016077580491788,
+    "low_bonferroni": 0.5353767875163402,
+    "high_bonferroni": 0.6055249032217503,
+    "flipped": false
+   },
+   "position": {
+    "within": 0.5259681975015852,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.5024836414062864,
+    "high95": 0.5488072661546235,
+    "low_bonferroni": 0.4961355743391627,
+    "high_bonferroni": 0.5528325174145381,
+    "flipped": true
+   },
+   "length": {
+    "within": 0.5704686380592406,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.5180105195938978,
+    "high95": 0.6150876766500132,
+    "low_bonferroni": 0.5095112127697088,
+    "high_bonferroni": 0.6192836248975317,
+    "flipped": true
+   },
+   "text_model": {
+    "within": 0.5732787371229526,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.5459278262927109,
+    "high95": 0.6040700018148257,
+    "low_bonferroni": 0.5399567083070609,
+    "high_bonferroni": 0.6094097151256952,
+    "flipped": false
+   },
+   "others_rate": {
+    "within": 0.593025601752349,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.5756273421884783,
+    "high95": 0.6107696611799903,
+    "low_bonferroni": 0.5729592356533999,
+    "high_bonferroni": 0.6133572364241365,
+    "flipped": false
+   },
+   "situ_ok": {
+    "within": 0.8093867602131146,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.7629761020821292,
+    "high95": 0.8497453419655031,
+    "low_bonferroni": 0.7540816323547097,
+    "high_bonferroni": 0.8536288379206997,
+    "flipped": false
+   },
+   "closed": {
+    "within": 0.8076945247329891,
+    "pairs": 242874,
+    "mixed_theorems": 130,
+    "samples": 9443,
+    "positives": 6783,
+    "low95": 0.7882010555621728,
+    "high95": 0.8284949132528183,
+    "low_bonferroni": 0.7849982698354816,
+    "high_bonferroni": 0.8311559830058317,
+    "flipped": false
+   },
+   "best_baseline": "others_rate",
+   "agreement_minus_best": {
+    "diff": -0.04675263716989056,
+    "low95": -0.0719087671275063,
+    "high95": -0.025476066552851822
+   }
+  },
+  "goedel-proofnet": {
+   "rows": 8785,
+   "positives": 4044,
+   "agreement": {
+    "within": 0.5178758605756691,
+    "pairs": 203207,
+    "mixed_theorems": 136,
+    "samples": 8785,
+    "positives": 4044,
+    "low95": 0.5087265837077154,
+    "high95": 0.527635965000895,
+    "low_bonferroni": 0.507037006705498,
+    "high_bonferroni": 0.5290861346265415
+   },
+   "confidence": {
+    "within": 0.5750935223469187,
+    "pairs": 203160,
+    "mixed_theorems": 136,
+    "samples": 8782,
+    "positives": 4042,
+    "low95": 0.5536463446477026,
+    "high95": 0.5957551754453905,
+    "low_bonferroni": 0.5505717003572016,
+    "high_bonferroni": 0.5993923602894975,
+    "flipped": false
+   },
+   "position": {
+    "within": 0.5060972309024787,
+    "pairs": 203207,
+    "mixed_theorems": 136,
+    "samples": 8785,
+    "positives": 4044,
+    "low95": 0.48275870592265135,
+    "high95": 0.5301364447563662,
+    "low_bonferroni": 0.4778816075792003,
+    "high_bonferroni": 0.5336254427355678,
+    "flipped": false
+   },
+   "length": {
+    "within": 0.5722760534824095,
+    "pairs": 203207,
+    "mixed_theorems": 136,
+    "samples": 8785,
+    "positives": 4044,
+    "low95": 0.5512900439689543,
+    "high95": 0.5950046293316139,
+    "low_bonferroni": 0.548185691468997,
+    "high_bonferroni": 0.5976476722452547,
+    "flipped": true
+   },
+   "text_model": {
+    "within": 0.566978499756406,
+    "pairs": 203207,
+    "mixed_theorems": 136,
+    "samples": 8785,
+    "positives": 4044,
+    "low95": 0.5386428457745248,
+    "high95": 0.596726418100554,
+    "low_bonferroni": 0.5351431858962594,
+    "high_bonferroni": 0.5993256557885135,
+    "flipped": false
+   },
+   "others_rate": {
+    "within": 0.5764983489741987,
+    "pairs": 203207,
+    "mixed_theorems": 136,
+    "samples": 8785,
+    "positives": 4044,
+    "low95": 0.5581649675385296,
+    "high95": 0.5990962417373586,
+    "low_bonferroni": 0.5561284129993652,
+    "high_bonferroni": 0.6017309751109746,
+    "flipped": false
+   },
+   "situ_ok": {
+    "within": 0.8739462715359215,
+    "pairs": 203207,
+    "mixed_theorems": 136,
+    "samples": 8785,
+    "positives": 4044,
+    "low95": 0.8197791664650689,
+    "high95": 0.9187390920151268,
+    "low_bonferroni": 0.8129431745947769,
+    "high_bonferroni": 0.9211992809181566,
+    "flipped": false
+   },
+   "closed": {
+    "within": 0.8436987899038911,
+    "pairs": 203207,
+    "mixed_theorems": 136,
+    "samples": 8785,
+    "positives": 4044,
+    "low95": 0.8217905069823241,
+    "high95": 0.8698112404461171,
+    "low_bonferroni": 0.8189823337934115,
+    "high_bonferroni": 0.8737133712873152,
+    "flipped": false
+   },
+   "best_baseline": "others_rate",
+   "agreement_minus_best": {
+    "diff": -0.05862248839852958,
+    "low95": -0.08039032505800255,
+    "high95": -0.04022332985239414
+   }
+  },
+  "goedel-leanworkbook": {
+   "rows": 8118,
+   "positives": 5460,
+   "agreement": {
+    "within": 0.5420702464648224,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.5265111103212667,
+    "high95": 0.5574523535427893,
+    "low_bonferroni": 0.524363341657516,
+    "high_bonferroni": 0.5601120922364059
+   },
+   "confidence": {
+    "within": 0.5787606381820952,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.5537137116168671,
+    "high95": 0.6035189447595649,
+    "low_bonferroni": 0.5509036071454753,
+    "high_bonferroni": 0.6075239895866735,
+    "flipped": false
+   },
+   "position": {
+    "within": 0.5595085214287269,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.5271840232972439,
+    "high95": 0.592277516833059,
+    "low_bonferroni": 0.5225726940513703,
+    "high_bonferroni": 0.5984682831746659,
+    "flipped": true
+   },
+   "length": {
+    "within": 0.6640801282748914,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.6283192057653195,
+    "high95": 0.6980661559564455,
+    "low_bonferroni": 0.6235224895060836,
+    "high_bonferroni": 0.701883619196265,
+    "flipped": true
+   },
+   "text_model": {
+    "within": 0.7357341343258675,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.7036700095701921,
+    "high95": 0.7682595000901513,
+    "low_bonferroni": 0.6990276304653986,
+    "high_bonferroni": 0.7735674983300103,
+    "flipped": false
+   },
+   "others_rate": {
+    "within": 0.5782056025945193,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.5618534029420686,
+    "high95": 0.5948929391808685,
+    "low_bonferroni": 0.5595034244610121,
+    "high_bonferroni": 0.5968581383059204,
+    "flipped": false
+   },
+   "situ_ok": {
+    "within": 0.8199689470285644,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.7866975282734819,
+    "high95": 0.8500670644177085,
+    "low_bonferroni": 0.7821523982503195,
+    "high_bonferroni": 0.8533121491811183,
+    "flipped": false
+   },
+   "closed": {
+    "within": 0.8203462261207728,
+    "pairs": 137829,
+    "mixed_theorems": 162,
+    "samples": 8118,
+    "positives": 5460,
+    "low95": 0.8016138215773667,
+    "high95": 0.8405677878764406,
+    "low_bonferroni": 0.7995794226017691,
+    "high_bonferroni": 0.842950772433376,
+    "flipped": false
+   },
+   "best_baseline": "text_model",
+   "agreement_minus_best": {
+    "diff": -0.19366388786104521,
+    "low95": -0.2273378559998646,
+    "high95": -0.1626564551068809
+   }
+  },
+  "deepseek-minif2f": {
+   "rows": 5093,
+   "positives": 3439,
+   "agreement": {
+    "within": 0.5260892523823558,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.4986566287548589,
+    "high95": 0.5491548411416823,
+    "low_bonferroni": 0.49460286566064593,
+    "high_bonferroni": 0.5520306997482617
+   },
+   "confidence": {
+    "within": 0.5421333136850378,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.5089342168664983,
+    "high95": 0.5783280582112824,
+    "low_bonferroni": 0.5049314569378422,
+    "high_bonferroni": 0.5835003210414883,
+    "flipped": false
+   },
+   "position": {
+    "within": 0.5242226643088712,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.4853043214369567,
+    "high95": 0.564167367932105,
+    "low_bonferroni": 0.48066199644573254,
+    "high_bonferroni": 0.5682264295875455,
+    "flipped": true
+   },
+   "length": {
+    "within": 0.5855437665782494,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.5231652076752257,
+    "high95": 0.6338558251233125,
+    "low_bonferroni": 0.511624097049366,
+    "high_bonferroni": 0.6400384754449595,
+    "flipped": true
+   },
+   "text_model": {
+    "within": 0.5768432557225661,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.5172898963838763,
+    "high95": 0.61894254604549,
+    "low_bonferroni": 0.5089604219354643,
+    "high_bonferroni": 0.6237646132276728,
+    "flipped": false
+   },
+   "others_rate": {
+    "within": 0.6104602613223303,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.5759977130513467,
+    "high95": 0.6397546699242395,
+    "low_bonferroni": 0.571753329034901,
+    "high_bonferroni": 0.6431478375324496,
+    "flipped": false
+   },
+   "situ_ok": {
+    "within": 0.8222013459082425,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.7844102388253618,
+    "high95": 0.853091937726072,
+    "low_bonferroni": 0.7813047468848797,
+    "high_bonferroni": 0.8575300127894404,
+    "flipped": false
+   },
+   "closed": {
+    "within": 0.8055739758325965,
+    "pairs": 81432,
+    "mixed_theorems": 119,
+    "samples": 5093,
+    "positives": 3439,
+    "low95": 0.7842058610470934,
+    "high95": 0.8286304718239652,
+    "low_bonferroni": 0.7789565786976471,
+    "high_bonferroni": 0.8341496892479373,
+    "flipped": false
+   },
+   "best_baseline": "others_rate",
+   "agreement_minus_best": {
+    "diff": -0.08437100893997446,
+    "low95": -0.1069574371810796,
+    "high95": -0.06252436523268474
+   }
+  }
+ },
+ "stratum_not_closed": {
+  "rows": 15454,
+  "positives": 5395,
+  "agreement": {
+   "within": 0.5455903864224201,
+   "pairs": 206458,
+   "mixed_theorems": 378,
+   "samples": 15454,
+   "positives": 5395,
+   "low95": 0.532113054321764,
+   "high95": 0.5592281955672934,
+   "low_bonferroni": 0.5302954922846026,
+   "high_bonferroni": 0.5612312701755201
+  },
+  "confidence": {
+   "within": 0.5657040725384586,
+   "pairs": 206456,
+   "mixed_theorems": 378,
+   "samples": 15453,
+   "positives": 5395,
+   "low95": 0.5456866276185227,
+   "high95": 0.5853715337213368,
+   "low_bonferroni": 0.5431608542050741,
+   "high_bonferroni": 0.5881465334212019,
+   "flipped": false
+  },
+  "position": {
+   "within": 0.5417469897025061,
+   "pairs": 206458,
+   "mixed_theorems": 378,
+   "samples": 15454,
+   "positives": 5395,
+   "low95": 0.5199861474032643,
+   "high95": 0.5643662388064836,
+   "low_bonferroni": 0.5166379795235472,
+   "high_bonferroni": 0.5672313773734952,
+   "flipped": true
+  },
+  "length": {
+   "within": 0.5366951147448876,
+   "pairs": 206458,
+   "mixed_theorems": 378,
+   "samples": 15454,
+   "positives": 5395,
+   "low95": 0.507900069044543,
+   "high95": 0.566138750978333,
+   "low_bonferroni": 0.5032862699316408,
+   "high_bonferroni": 0.5715264937399638,
+   "flipped": true
+  },
+  "text_model": {
+   "within": 0.54965416694921,
+   "pairs": 206458,
+   "mixed_theorems": 378,
+   "samples": 15454,
+   "positives": 5395,
+   "low95": 0.5240657637720703,
+   "high95": 0.5804237792284503,
+   "low_bonferroni": 0.52105605723546,
+   "high_bonferroni": 0.5844707291011378,
+   "flipped": false
+  },
+  "others_rate": {
+   "within": 0.5760590531730425,
+   "pairs": 206458,
+   "mixed_theorems": 378,
+   "samples": 15454,
+   "positives": 5395,
+   "low95": 0.5621959371188274,
+   "high95": 0.5898297166395394,
+   "low_bonferroni": 0.5603873107231752,
+   "high_bonferroni": 0.59211842879578,
+   "flipped": false
+  },
+  "situ_ok": {
+   "within": 0.8361531158879772,
+   "pairs": 206458,
+   "mixed_theorems": 378,
+   "samples": 15454,
+   "positives": 5395,
+   "low95": 0.8026529596937774,
+   "high95": 0.8687764183284499,
+   "low_bonferroni": 0.7992286820340301,
+   "high_bonferroni": 0.8719611058909652,
+   "flipped": false
+  },
+  "closed": {
+   "within": 0.5,
+   "pairs": 206458,
+   "mixed_theorems": 378,
+   "samples": 15454,
+   "positives": 5395,
+   "low95": 0.5,
+   "high95": 0.5,
+   "low_bonferroni": 0.5,
+   "high_bonferroni": 0.5,
+   "flipped": false
+  },
+  "best_baseline": "others_rate",
+  "agreement_minus_best": {
+   "diff": -0.030468666750622403,
+   "low95": -0.04896178227746277,
+   "high95": -0.014412399619148605
+  }
+ },
+ "stratum_situ_failed": {
+  "rows": 7957,
+  "positives": 492,
+  "agreement": {
+   "within": 0.4825958286358512,
+   "pairs": 14192,
+   "mixed_theorems": 172,
+   "samples": 7957,
+   "positives": 492,
+   "low95": 0.45755439863926706,
+   "high95": 0.5101235600028367,
+   "low_bonferroni": 0.45424960145595905,
+   "high_bonferroni": 0.5133393899752533
+  },
+  "confidence": {
+   "within": 0.5096187724614192,
+   "pairs": 14191,
+   "mixed_theorems": 172,
+   "samples": 7956,
+   "positives": 492,
+   "low95": 0.47855615117269984,
+   "high95": 0.542157107498264,
+   "low_bonferroni": 0.47357329972054957,
+   "high_bonferroni": 0.5452935291128027,
+   "flipped": false
+  },
+  "position": {
+   "within": 0.527304114994363,
+   "pairs": 14192,
+   "mixed_theorems": 172,
+   "samples": 7957,
+   "positives": 492,
+   "low95": 0.4877778554283449,
+   "high95": 0.5663421579463913,
+   "low_bonferroni": 0.4834605128424859,
+   "high_bonferroni": 0.5705235780127819,
+   "flipped": false
+  },
+  "length": {
+   "within": 0.5366755918827508,
+   "pairs": 14192,
+   "mixed_theorems": 172,
+   "samples": 7957,
+   "positives": 492,
+   "low95": 0.49569657406662054,
+   "high95": 0.5783173870023097,
+   "low_bonferroni": 0.49032267612309954,
+   "high_bonferroni": 0.5821840068505576,
+   "flipped": true
+  },
+  "text_model": {
+   "within": 0.5461527621195039,
+   "pairs": 14192,
+   "mixed_theorems": 172,
+   "samples": 7957,
+   "positives": 492,
+   "low95": 0.4983182390770734,
+   "high95": 0.5943740252354479,
+   "low_bonferroni": 0.49262585060111636,
+   "high_bonferroni": 0.602028566090268,
+   "flipped": false
+  },
+  "others_rate": {
+   "within": 0.5430171927846674,
+   "pairs": 14192,
+   "mixed_theorems": 172,
+   "samples": 7957,
+   "positives": 492,
+   "low95": 0.5162544464871247,
+   "high95": 0.5672259058878841,
+   "low_bonferroni": 0.5122066024513702,
+   "high_bonferroni": 0.5704708656228152,
+   "flipped": false
+  },
+  "situ_ok": {
+   "within": 0.5,
+   "pairs": 14192,
+   "mixed_theorems": 172,
+   "samples": 7957,
+   "positives": 492,
+   "low95": 0.5,
+   "high95": 0.5,
+   "low_bonferroni": 0.5,
+   "high_bonferroni": 0.5,
+   "flipped": false
+  },
+  "closed": {
+   "within": 0.9557849492671928,
+   "pairs": 14192,
+   "mixed_theorems": 172,
+   "samples": 7957,
+   "positives": 492,
+   "low95": 0.9348731522509383,
+   "high95": 0.9718601824914044,
+   "low_bonferroni": 0.9318330736709736,
+   "high_bonferroni": 0.9742980416780211,
+   "flipped": false
+  },
+  "best_baseline": "text_model",
+  "agreement_minus_best": {
+   "diff": -0.06355693348365277,
+   "low95": -0.11356509853184821,
+   "high95": -0.011977217803843114
+  }
+ },
+ "replication": {
+  "rows": 5093,
+  "positives": 3439,
+  "agreement": {
+   "within": 0.5260892523823558,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.4986566287548589,
+   "high95": 0.5491548411416823,
+   "low_bonferroni": 0.49460286566064593,
+   "high_bonferroni": 0.5520306997482617
+  },
+  "confidence": {
+   "within": 0.5421333136850378,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.5089342168664983,
+   "high95": 0.5783280582112824,
+   "low_bonferroni": 0.5049314569378422,
+   "high_bonferroni": 0.5835003210414883,
+   "flipped": false
+  },
+  "position": {
+   "within": 0.5242226643088712,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.4853043214369567,
+   "high95": 0.564167367932105,
+   "low_bonferroni": 0.48066199644573254,
+   "high_bonferroni": 0.5682264295875455,
+   "flipped": true
+  },
+  "length": {
+   "within": 0.5855437665782494,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.5231652076752257,
+   "high95": 0.6338558251233125,
+   "low_bonferroni": 0.511624097049366,
+   "high_bonferroni": 0.6400384754449595,
+   "flipped": true
+  },
+  "text_model": {
+   "within": 0.5768432557225661,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.5172898963838763,
+   "high95": 0.61894254604549,
+   "low_bonferroni": 0.5089604219354643,
+   "high_bonferroni": 0.6237646132276728,
+   "flipped": false
+  },
+  "others_rate": {
+   "within": 0.6104602613223303,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.5759977130513467,
+   "high95": 0.6397546699242395,
+   "low_bonferroni": 0.571753329034901,
+   "high_bonferroni": 0.6431478375324496,
+   "flipped": false
+  },
+  "situ_ok": {
+   "within": 0.8222013459082425,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.7844102388253618,
+   "high95": 0.853091937726072,
+   "low_bonferroni": 0.7813047468848797,
+   "high_bonferroni": 0.8575300127894404,
+   "flipped": false
+  },
+  "closed": {
+   "within": 0.8055739758325965,
+   "pairs": 81432,
+   "mixed_theorems": 119,
+   "samples": 5093,
+   "positives": 3439,
+   "low95": 0.7842058610470934,
+   "high95": 0.8286304718239652,
+   "low_bonferroni": 0.7789565786976471,
+   "high_bonferroni": 0.8341496892479373,
+   "flipped": false
+  },
+  "best_baseline": "others_rate",
+  "agreement_minus_best": {
+   "diff": -0.08437100893997446,
+   "low95": -0.1069574371810796,
+   "high95": -0.06252436523268474
+  }
+ },
+ "no_vacuous": {
+  "rows": 26177,
+  "positives": 16118,
+  "agreement": {
+   "within": 0.5360132452165243,
+   "pairs": 577718,
+   "mixed_theorems": 428,
+   "samples": 26177,
+   "positives": 16118,
+   "low95": 0.5271298293936242,
+   "high95": 0.544792240800897,
+   "low_bonferroni": 0.5258408400586819,
+   "high_bonferroni": 0.5462385136833053
+  },
+  "confidence": {
+   "within": 0.5742091951993435,
+   "pairs": 577671,
+   "mixed_theorems": 428,
+   "samples": 26174,
+   "positives": 16116,
+   "low95": 0.5573717455093173,
+   "high95": 0.5899364460765815,
+   "low_bonferroni": 0.555822985956244,
+   "high_bonferroni": 0.5914117093363167,
+   "flipped": false
+  },
+  "position": {
+   "within": 0.5233781879740634,
+   "pairs": 577718,
+   "mixed_theorems": 428,
+   "samples": 26177,
+   "positives": 16118,
+   "low95": 0.508437267018192,
+   "high95": 0.5376443905900232,
+   "low_bonferroni": 0.5064657923313249,
+   "high_bonferroni": 0.5399784935581536,
+   "flipped": true
+  },
+  "length": {
+   "within": 0.5917142965945322,
+   "pairs": 577718,
+   "mixed_theorems": 428,
+   "samples": 26177,
+   "positives": 16118,
+   "low95": 0.5646492440181814,
+   "high95": 0.6166959704788335,
+   "low_bonferroni": 0.5593999619244454,
+   "high_bonferroni": 0.6196003571698758,
+   "flipped": true
+  },
+  "text_model": {
+   "within": 0.6093734313280874,
+   "pairs": 577718,
+   "mixed_theorems": 428,
+   "samples": 26177,
+   "positives": 16118,
+   "low95": 0.5872503700593029,
+   "high95": 0.6362770679950452,
+   "low_bonferroni": 0.5846690111255938,
+   "high_bonferroni": 0.6389153083186565,
+   "flipped": false
+  },
+  "others_rate": {
+   "within": 0.5843664209874022,
+   "pairs": 577718,
+   "mixed_theorems": 428,
+   "samples": 26177,
+   "positives": 16118,
+   "low95": 0.5733059328152992,
+   "high95": 0.5959033513815201,
+   "low_bonferroni": 0.5715475911565704,
+   "high_bonferroni": 0.59742055911035,
+   "flipped": false
+  },
+  "situ_ok": {
+   "within": 0.8346061573293545,
+   "pairs": 577718,
+   "mixed_theorems": 428,
+   "samples": 26177,
+   "positives": 16118,
+   "low95": 0.8067776292901827,
+   "high95": 0.8608154695413579,
+   "low_bonferroni": 0.8024809612851939,
+   "high_bonferroni": 0.8647186647699339,
+   "flipped": false
+  },
+  "closed": {
+   "within": 0.8214509501175314,
+   "pairs": 577718,
+   "mixed_theorems": 428,
+   "samples": 26177,
+   "positives": 16118,
+   "low95": 0.8096462550583771,
+   "high95": 0.8353919657794988,
+   "low_bonferroni": 0.8080579336436277,
+   "high_bonferroni": 0.8370973614709447,
+   "flipped": false
+  },
+  "best_baseline": "text_model",
+  "agreement_minus_best": {
+   "diff": -0.07336018611156309,
+   "low95": -0.10106535000041779,
+   "high95": -0.04850101235252139
+  }
+ },
+ "anchored": {
+  "rows": 7317,
+  "positives": 5712,
+  "agreement": {
+   "within": 0.5230180189269356,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.5128476649769528,
+   "high95": 0.5335764610865044,
+   "low_bonferroni": 0.5113630236952887,
+   "high_bonferroni": 0.5357488464837716
+  },
+  "confidence": {
+   "within": 0.5607255997901491,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.5349977897647593,
+   "high95": 0.5889526146919,
+   "low_bonferroni": 0.5302051831398511,
+   "high_bonferroni": 0.592433842591949,
+   "flipped": false
+  },
+  "position": {
+   "within": 0.5612552714945822,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.5266279053109852,
+   "high95": 0.5934110010123563,
+   "low_bonferroni": 0.5201807777118803,
+   "high_bonferroni": 0.5997706822780504,
+   "flipped": true
+  },
+  "length": {
+   "within": 0.5674953086220464,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.5321961964922324,
+   "high95": 0.6095102519901037,
+   "low_bonferroni": 0.5276533393670274,
+   "high_bonferroni": 0.6132929578662898,
+   "flipped": true
+  },
+  "text_model": {
+   "within": 0.6017121007284247,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.5655459621071776,
+   "high95": 0.6439234820839042,
+   "low_bonferroni": 0.560021707394657,
+   "high_bonferroni": 0.6530804379111133,
+   "flipped": false
+  },
+  "others_rate": {
+   "within": 0.5657045138118203,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.5435539827085396,
+   "high95": 0.5923387792995414,
+   "low_bonferroni": 0.5407786088145968,
+   "high_bonferroni": 0.5954872620475912,
+   "flipped": false
+  },
+  "situ_ok": {
+   "within": 0.702036966040477,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.6591206634210028,
+   "high95": 0.7593542297504807,
+   "low_bonferroni": 0.6537661922230484,
+   "high_bonferroni": 0.7671020659886625,
+   "flipped": false
+  },
+  "closed": {
+   "within": 0.7901541596884522,
+   "pairs": 99118,
+   "mixed_theorems": 142,
+   "samples": 7317,
+   "positives": 5712,
+   "low95": 0.7691669668930904,
+   "high95": 0.8134109277676601,
+   "low_bonferroni": 0.7663627711287291,
+   "high_bonferroni": 0.816042885176414,
+   "flipped": false
+  },
+  "best_baseline": "text_model",
+  "agreement_minus_best": {
+   "diff": -0.07869408180148914,
+   "low95": -0.12234308459671867,
+   "high95": -0.04057713688700685
+  }
+ },
+ "high_agreement_goedel": {
+  "n": 1010,
+  "refuted": 10,
+  "proved": 730
+ },
+ "high_agreement_deepseek": {
+  "n": 347,
+  "refuted": 11,
+  "proved": 284
+ },
+ "unknown_share_goedel": 0.36347073559553633,
+ "decision": {
+  "verdict": "KILL",
+  "reasons": [
+   "KILL: agreement does not add to closability (AUROC 0.546 on lemmas the portfolio does not close)"
+  ]
+ }
+}

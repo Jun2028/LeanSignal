@@ -1,0 +1,372 @@
+{
+ "seed": "wall-price-probe-v1",
+ "banks": [
+  "goedel-minif2f",
+  "goedel-proofnet",
+  "deepseek-minif2f"
+ ],
+ "per_tercile": 4,
+ "rows": [
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_236",
+   "sample": 8,
+   "code_sha256": "0781d5cf845cb01cbe7d9db0754e15f2a917c3b6983fb7c4a5845753690b10ee",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.1140560000000406,
+   "saved_wall_s": 2.2961797550087795
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "induction_divisibility_9div10tonm1",
+   "sample": 0,
+   "code_sha256": "ba0c45f9e241c81c91a65ec6063ec5ae1e3ae119f2149a10242b320b56ba1e5f",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.2989729999999895,
+   "saved_wall_s": 2.4909859999315813
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_202",
+   "sample": 0,
+   "code_sha256": "4b7c80f1d6990c6a9e50dcbcde918257552718840d692e4641699fa001c0bbf0",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.375967999999954,
+   "saved_wall_s": 2.620897268061526
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_214",
+   "sample": 10,
+   "code_sha256": "7181e18ab89007505014fda80fe5b69528463783f2d15ea26a0b48e28f06881f",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.5763669999999372,
+   "saved_wall_s": 2.7815611159894615
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_numbertheory_709",
+   "sample": 8,
+   "code_sha256": "8cdb57b1600a9d738e91424102dde7d261f3d947856bc63d3805eae4f6c0b9b4",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 2.8633929999999737,
+   "saved_wall_s": 3.05107214092277
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2002_p11",
+   "sample": 15,
+   "code_sha256": "e5da6cafa037fb16ecdd406deedcb446a6f7ed8d53ab4389eb16c882ba5c27f3",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 2.9097939999999944,
+   "saved_wall_s": 3.1187907790299505
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_132",
+   "sample": 3,
+   "code_sha256": "db646944966cba5b4b39d11b7a0b3ff4e50a12f6633fa28afe1a997c2c0e24d8",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 3.4407339999999955,
+   "saved_wall_s": 3.6312224260764197
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "mathd_algebra_73",
+   "sample": 5,
+   "code_sha256": "c7fb79bcf3bb8418920ef61922d2757ecf468226817dd326742465b46f73c605",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 4.824137999999969,
+   "saved_wall_s": 10.793939129915088
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2002_p11",
+   "sample": 12,
+   "code_sha256": "97ef087e4562edf53ed0917adf344cfe6716530b1d019126c81d236dcf724d87",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 5.631269000000014,
+   "saved_wall_s": 5.82288424205035
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2004_p3",
+   "sample": 5,
+   "code_sha256": "f5745e01770cfb733d92bfa7872e9d674642d34a5036df3fe2a7db8bf6396644",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 6.50908200000001,
+   "saved_wall_s": 6.718761247000657
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "imo_1973_p3",
+   "sample": 0,
+   "code_sha256": "d73b6dd2eb27eafdaf3c7ac9e98713c851f8d93c6763e45a4f33b94d969ee605",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 30.568342999999977,
+   "saved_wall_s": 30.80565380502958
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12a_2020_p21",
+   "sample": 0,
+   "code_sha256": "05091def99ed1616804c087817d9c806e6c16e552ed4010247f1398837b00d7c",
+   "expected_passed": false,
+   "kind": "cpu_limit",
+   "saved_cpu_s": 300.19067100000007,
+   "saved_wall_s": 301.4010559479939
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_11_6",
+   "sample": 5,
+   "code_sha256": "54b0ada4f2234af6f7e83d0841ea0e0481e248f8f65696b5a215757e9d33d44c",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 2.210457,
+   "saved_wall_s": 2.3769515360472724
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_1_1_22a",
+   "sample": 13,
+   "code_sha256": "70722c533762f728edd2abb20de12d0b9e2dc2635ee57ea4ab486219afa3a08e",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 2.214790000000029,
+   "saved_wall_s": 2.375912523944862
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_2_1_27",
+   "sample": 9,
+   "code_sha256": "0abc228c124138ed1c4bc43a5b973001023a0e962271f38eeb2aff94fda6daa4",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.357166000000003,
+   "saved_wall_s": 2.5313212310429662
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Pugh_exercise_2_29",
+   "sample": 7,
+   "code_sha256": "650fd6778a8fe3c0e46eeea644d50328c83d32fd3307cf76040305413d598850",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 2.391183,
+   "saved_wall_s": 2.666723740985617
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_6a",
+   "sample": 1,
+   "code_sha256": "36fa915bfb173129e62cb3f6ecdc7cf090aed3200569e6b470aed6e8f3a6dc98",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 2.6882810000000177,
+   "saved_wall_s": 2.877622553962283
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_8_3_4",
+   "sample": 15,
+   "code_sha256": "af3e56c94ef382f20e25600b8e163cd7799a662a290e5ceaa8c51b987a56ea73",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 2.7007059999999976,
+   "saved_wall_s": 2.914105308940634
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_6",
+   "sample": 1,
+   "code_sha256": "1f3d50c0460d69992f939c3bcd809585494bb98ee8fa5e3c53ac39ad591456d2",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 3.1468909999999894,
+   "saved_wall_s": 3.352969723055139
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Munkres_exercise_23_9",
+   "sample": 8,
+   "code_sha256": "20c73ae1e2a67f165afb97b13e94a446d387a1dc7a68aeb7b1b2b16fff3814c6",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 3.4903479999999965,
+   "saved_wall_s": 3.677270020940341
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Herstein_exercise_4_2_9",
+   "sample": 2,
+   "code_sha256": "40328df51217613ebe4713360d2c9b02d7ea16245fb07e375f21efd70eb654cc",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 3.8072570000000026,
+   "saved_wall_s": 3.9878284609876573
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Dummit_Foote_exercise_9_1_6",
+   "sample": 11,
+   "code_sha256": "d55d59648d29c343ae1d6412bd8750022e1e5fa7fecd9dd7cd3bcf1874b0afd0",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 4.376260999999999,
+   "saved_wall_s": 4.580430831992999
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Rudin_exercise_3_20",
+   "sample": 12,
+   "code_sha256": "a6ad5724cb40ab798afe061bb40baa9c3edd16ab4d6133d0350efa4b9ffced6e",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 4.680083999999965,
+   "saved_wall_s": 4.862826851080172
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Ireland_Rosen_exercise_5_37",
+   "sample": 12,
+   "code_sha256": "f3b9520fbaffb18871422736cb64f801fc5813933607cc21297036ea72be0728",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 6.2986189999999995,
+   "saved_wall_s": 12.30536510690581
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "mathd_algebra_616",
+   "sample": 0,
+   "code_sha256": "5f39bae2af48659319f99510fdb09bc7934cd26c56580e283f7b9c0bb58c4cae",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.3426800000000014,
+   "saved_wall_s": 2.6187958660302684
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "algebra_2rootspoly_apatapbeq2asqp2ab",
+   "sample": 1,
+   "code_sha256": "e9b898e3857b8abe373d67ed1b9ea562156d4f61040ff196b6ed88df580f8209",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.347214999999996,
+   "saved_wall_s": 2.5234486249973997
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "mathd_numbertheory_668",
+   "sample": 9,
+   "code_sha256": "ac7fd06580400025606e6353ac11e090c58b690de2bdd9e899d03f5e7bb47afc",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.478814,
+   "saved_wall_s": 2.6784264559391886
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "mathd_algebra_433",
+   "sample": 11,
+   "code_sha256": "297f16d67be0a4006dc8f51c65a251c4b2b86c935d7a58ad1ba71e19d427b20c",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.4922710000000414,
+   "saved_wall_s": 2.6575237410143018
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "mathd_algebra_251",
+   "sample": 11,
+   "code_sha256": "71c2ae75b670f348d854409c8dc87a2a957eb3f27dcfe63fc1c32ef88516eb8a",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 2.8993520000000217,
+   "saved_wall_s": 3.064016219926998
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "mathd_algebra_144",
+   "sample": 13,
+   "code_sha256": "9524de285ebe5985a2552e3a03217b1c09f7f3b9eda8f72541de7b4627e54b43",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 4.010088000000145,
+   "saved_wall_s": 4.182657491997816
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "amc12b_2020_p5",
+   "sample": 13,
+   "code_sha256": "082ad67c0b859dcf4a491ee6480285b2d0040517bba80d717e193983efa52fbc",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 4.1631979999998165,
+   "saved_wall_s": 4.330920086009428
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "induction_ineq_nsqlefactn",
+   "sample": 11,
+   "code_sha256": "e3d125d791bd2b5f9f8bb6213a4a942f41b0c4efbf01bb622e4b09c1c1fea610",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 4.3634119999999985,
+   "saved_wall_s": 4.5370177500881255
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "mathd_algebra_323",
+   "sample": 11,
+   "code_sha256": "e513556bef45905c0b0249e8d7c2b79512a060969f62d2a0b28c50a8227903a4",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 5.501897000000099,
+   "saved_wall_s": 5.684047142975032
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "imo_1984_p2",
+   "sample": 2,
+   "code_sha256": "98c959da0c057e4bda3f7657ae457388cc2d3415daaac19a6161929c47ae3a3f",
+   "expected_passed": true,
+   "kind": "verified",
+   "saved_cpu_s": 6.671155999999999,
+   "saved_wall_s": 6.895311914035119
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "imo_1961_p1",
+   "sample": 14,
+   "code_sha256": "d9bf353a809bc692d597a8906a28b6e757f9fef48e2344e1d9a0c1edbcefebde",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 15.523916999999976,
+   "saved_wall_s": 21.22961778694298
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "amc12a_2002_p12",
+   "sample": 4,
+   "code_sha256": "4eb99b1ae0c127f8509a9c6e0f47f5aca06f22c6a472fabf796524aa6a7e2a3d",
+   "expected_passed": false,
+   "kind": "lean_error",
+   "saved_cpu_s": 31.52291199999999,
+   "saved_wall_s": 31.824427078012377
+  }
+ ],
+ "digest": "0b738d15c541d6e44efa25f85e651947e9394ad32419a872f383554ef085f75f"
+}

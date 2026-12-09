@@ -1,0 +1,25 @@
+{
+ "goedel-proofnet-test": {
+  "theorems": 156,
+  "generated_theorems": 156,
+  "attempts": 1248,
+  "in_scope": 1092,
+  "out_not_stopped": 156
+ },
+ "goedel-minif2f-test": {
+  "theorems": 244,
+  "generated_theorems": 168,
+  "attempts": 1344,
+  "in_scope": 1297,
+  "always_skipped": 76,
+  "out_not_stopped": 47
+ },
+ "deepseek-minif2f-test": {
+  "theorems": 244,
+  "generated_theorems": 159,
+  "attempts": 1272,
+  "in_scope": 1270,
+  "always_skipped": 85,
+  "out_not_stopped": 2
+ }
+}

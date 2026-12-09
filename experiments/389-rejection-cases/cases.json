@@ -1,0 +1,637 @@
+{
+ "definition": "389: what the failure mark looks like in one attempt, and how often it is there.\n\nThe 386 map reports means over 1,969 paired failures. This record re-reads the same\nfrozen pairs at the level of the pair: one token-logprob difference and one\nwithin-attempt hidden-state spike per failure/sibling pair, a per-bank distribution,\nand one worked case per bank chosen by the median of that distribution (not by how\nconvincing it looks).\n\nRead-only and post-hoc. It reproduces, from the same table and pairs, the map's own\nper-pair quantities; it declares no threshold, bar or verdict.\n\nCommands (from the repository root):\n    python3 experiments/389-rejection-cases/cases.py self-test\n    python3 experiments/389-rejection-cases/cases.py analyse",
+ "map_digest": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+ "pairs_file": "work/leansignal-386/data-printed/pairs.json",
+ "table": "work/leansignal-386-printed/table.csv",
+ "class_": "tactic-failed",
+ "distribution_refused": {
+  "deepseek-minif2f": {
+   "n_pairs": 444,
+   "share_less_likely": 0.7094594594594594,
+   "median_delta": -0.04047008750854992,
+   "mean_delta": -0.092452739096792,
+   "q10_delta": -0.36293711749999996,
+   "q90_delta": 0.0852071663829787,
+   "n_spike": 388,
+   "share_spike_positive": 0.6185567010309279,
+   "median_spike": 0.1273109803885899,
+   "overlap": {
+    "n_both": 388,
+    "corr": 0.0289528572969658,
+    "corr_ci": [
+     -0.07086766049821198,
+     0.12221982266238345
+    ],
+    "share_both": 0.44072164948453607,
+    "share_both_ci": [
+     0.3678466284568887,
+     0.5105843929484412
+    ],
+    "expected_both": 0.4320331597406738,
+    "excess_both": 0.008688489743862271,
+    "excess_both_ci": [
+     -0.01056722574875568,
+     0.02724160213252181
+    ],
+    "partial_corr_line": 0.015305597623529444,
+    "partial_corr_line_ci": [
+     -0.08097917229676362,
+     0.10538415431678591
+    ],
+    "partial_corr_prefix": 0.02541453105876842,
+    "partial_corr_prefix_ci": [
+     -0.07059407953054962,
+     0.11406705522591891
+    ],
+    "partial_corr_both": 0.014791388273264832,
+    "partial_corr_both_ci": [
+     -0.07997839155390177,
+     0.10480607994786821
+    ]
+   }
+  },
+  "deepseek-minif2f-test": {
+   "n_pairs": 647,
+   "share_less_likely": 0.7465224111282844,
+   "median_delta": -0.04893772527472527,
+   "mean_delta": -0.09265667629884623,
+   "q10_delta": -0.2625373962770563,
+   "q90_delta": 0.0678835767360299,
+   "n_spike": 546,
+   "share_spike_positive": 0.6410256410256411,
+   "median_spike": 0.19389118845874842,
+   "overlap": {
+    "n_both": 546,
+    "corr": 0.05686520870267263,
+    "corr_ci": [
+     -0.034865015674287354,
+     0.14003727177936381
+    ],
+    "share_both": 0.46153846153846156,
+    "share_both_ci": [
+     0.41128861774606784,
+     0.5090191712730596
+    ],
+    "expected_both": 0.4578754578754579,
+    "excess_both": 0.00366300366300365,
+    "excess_both_ci": [
+     -0.016462722768299264,
+     0.02506786329269381
+    ],
+    "partial_corr_line": 0.036277637689598505,
+    "partial_corr_line_ci": [
+     -0.05483453219574863,
+     0.1185633484160233
+    ],
+    "partial_corr_prefix": 0.05658804973838963,
+    "partial_corr_prefix_ci": [
+     -0.03613556272617116,
+     0.1390839019749894
+    ],
+    "partial_corr_both": 0.03516899761677307,
+    "partial_corr_both_ci": [
+     -0.05578383516117019,
+     0.11803433916624684
+    ]
+   }
+  },
+  "goedel-minif2f": {
+   "n_pairs": 439,
+   "share_less_likely": 0.7630979498861048,
+   "median_delta": -0.06610288235294116,
+   "mean_delta": -0.1270417388101124,
+   "q10_delta": -0.4249064645714286,
+   "q90_delta": 0.07215656372732955,
+   "n_spike": 380,
+   "share_spike_positive": 0.6368421052631579,
+   "median_spike": 0.2380082129250325,
+   "overlap": {
+    "n_both": 380,
+    "corr": -0.09454404249085013,
+    "corr_ci": [
+     -0.22939470110158025,
+     0.03466624643359088
+    ],
+    "share_both": 0.49473684210526314,
+    "share_both_ci": [
+     0.43718560077876295,
+     0.5552770636960869
+    ],
+    "expected_both": 0.47092797783933515,
+    "excess_both": 0.023808864265927987,
+    "excess_both_ci": [
+     0.0026879347500770702,
+     0.045544407450456986
+    ],
+    "partial_corr_line": -0.11765014604326839,
+    "partial_corr_line_ci": [
+     -0.24938888688611896,
+     0.013332680342620624
+    ],
+    "partial_corr_prefix": -0.09465531905437596,
+    "partial_corr_prefix_ci": [
+     -0.23280292435127337,
+     0.03479329648694929
+    ],
+    "partial_corr_both": -0.11972412149251267,
+    "partial_corr_both_ci": [
+     -0.25139069030710626,
+     0.00584429604892291
+    ]
+   }
+  },
+  "goedel-minif2f-test": {
+   "n_pairs": 718,
+   "share_less_likely": 0.7604456824512534,
+   "median_delta": -0.0651025042558086,
+   "mean_delta": -0.1062730197474623,
+   "q10_delta": -0.35267599848484843,
+   "q90_delta": 0.07979062574074082,
+   "n_spike": 617,
+   "share_spike_positive": 0.6758508914100486,
+   "median_spike": 0.24857400999811308,
+   "overlap": {
+    "n_both": 617,
+    "corr": 0.03376049306011957,
+    "corr_ci": [
+     -0.06678212331923167,
+     0.1372510923317388
+    ],
+    "share_both": 0.5040518638573744,
+    "share_both_ci": [
+     0.4485635744901649,
+     0.5581832738415052
+    ],
+    "expected_both": 0.5027804848577185,
+    "excess_both": 0.0012713789996559033,
+    "excess_both_ci": [
+     -0.016916967334989937,
+     0.017965974793475222
+    ],
+    "partial_corr_line": 0.021079163935554368,
+    "partial_corr_line_ci": [
+     -0.07935120264579602,
+     0.12625157449662852
+    ],
+    "partial_corr_prefix": 0.03262921011020907,
+    "partial_corr_prefix_ci": [
+     -0.06797597546864834,
+     0.13671337292425242
+    ],
+    "partial_corr_both": 0.02069243755704004,
+    "partial_corr_both_ci": [
+     -0.08042860444791716,
+     0.12386255785594227
+    ]
+   }
+  }
+ },
+ "distribution_all": {
+  "deepseek-minif2f": {
+   "n_pairs": 659,
+   "share_less_likely": 0.6767830045523521,
+   "median_delta": -0.032194724137931036,
+   "mean_delta": -0.08020123939783211,
+   "q10_delta": -0.29459328,
+   "q90_delta": 0.08395940821256043,
+   "n_spike": 559,
+   "share_spike_positive": 0.59391771019678,
+   "median_spike": 0.10504258146903034,
+   "overlap": {
+    "n_both": 559,
+    "corr": 0.0394072252279357,
+    "corr_ci": [
+     -0.05040433582943102,
+     0.11880927989495868
+    ],
+    "share_both": 0.407871198568873,
+    "share_both_ci": [
+     0.35396817721285806,
+     0.4618022879780095
+    ],
+    "expected_both": 0.40054915338852604,
+    "excess_both": 0.007322045180346959,
+    "excess_both_ci": [
+     -0.010325007966394833,
+     0.025173722502883123
+    ],
+    "partial_corr_line": 0.0366484368803721,
+    "partial_corr_line_ci": [
+     -0.04883681052412651,
+     0.12216716224654184
+    ],
+    "partial_corr_prefix": 0.037779307086333175,
+    "partial_corr_prefix_ci": [
+     -0.05010547722189771,
+     0.1180839625508987
+    ],
+    "partial_corr_both": 0.035964128316386484,
+    "partial_corr_both_ci": [
+     -0.048819967519502565,
+     0.12212228637342935
+    ]
+   }
+  },
+  "deepseek-minif2f-test": {
+   "n_pairs": 975,
+   "share_less_likely": 0.6964102564102564,
+   "median_delta": -0.03517378124999999,
+   "mean_delta": -0.07906705251443118,
+   "q10_delta": -0.2610777648484849,
+   "q90_delta": 0.07959036230158732,
+   "n_spike": 791,
+   "share_spike_positive": 0.606826801517067,
+   "median_spike": 0.1511331793501931,
+   "overlap": {
+    "n_both": 791,
+    "corr": 0.05472862172683235,
+    "corr_ci": [
+     -0.025031067701104106,
+     0.12839735849469458
+    ],
+    "share_both": 0.4108723135271808,
+    "share_both_ci": [
+     0.36852569745395447,
+     0.45613413810938985
+    ],
+    "expected_both": 0.40889846423337134,
+    "excess_both": 0.0019738492938094487,
+    "excess_both_ci": [
+     -0.014582495182266883,
+     0.01966331617612065
+    ],
+    "partial_corr_line": 0.029271852805886973,
+    "partial_corr_line_ci": [
+     -0.04979321894302835,
+     0.10499217149242644
+    ],
+    "partial_corr_prefix": 0.054660484843530914,
+    "partial_corr_prefix_ci": [
+     -0.027455316310411485,
+     0.12850127710312695
+    ],
+    "partial_corr_both": 0.028484705920956803,
+    "partial_corr_both_ci": [
+     -0.051214509685226825,
+     0.10393104645377645
+    ]
+   }
+  },
+  "goedel-minif2f": {
+   "n_pairs": 787,
+   "share_less_likely": 0.7369758576874206,
+   "median_delta": -0.05062721839080459,
+   "mean_delta": -0.101153018517438,
+   "q10_delta": -0.3474492453654189,
+   "q90_delta": 0.06849317285714285,
+   "n_spike": 663,
+   "share_spike_positive": 0.5716440422322775,
+   "median_spike": 0.1331293616987228,
+   "overlap": {
+    "n_both": 663,
+    "corr": -0.11444133340065829,
+    "corr_ci": [
+     -0.2126543728453208,
+     -0.011759067302485538
+    ],
+    "share_both": 0.43891402714932126,
+    "share_both_ci": [
+     0.4022797842596267,
+     0.4808551036897387
+    ],
+    "expected_both": 0.40954889903519126,
+    "excess_both": 0.02936512811413,
+    "excess_both_ci": [
+     0.01215210875722807,
+     0.0464135238339145
+    ],
+    "partial_corr_line": -0.10322314804220871,
+    "partial_corr_line_ci": [
+     -0.20174562604611793,
+     -0.0009185903564925815
+    ],
+    "partial_corr_prefix": -0.11445083317228831,
+    "partial_corr_prefix_ci": [
+     -0.21491488348822524,
+     -0.012816850002538984
+    ],
+    "partial_corr_both": -0.10224671072650621,
+    "partial_corr_both_ci": [
+     -0.20276145805298867,
+     0.00013354624044879958
+    ]
+   }
+  },
+  "goedel-minif2f-test": {
+   "n_pairs": 1158,
+   "share_less_likely": 0.7089810017271158,
+   "median_delta": -0.04054888887628554,
+   "mean_delta": -0.08390208365962279,
+   "q10_delta": -0.3176925,
+   "q90_delta": 0.09395226670084299,
+   "n_spike": 974,
+   "share_spike_positive": 0.6447638603696099,
+   "median_spike": 0.2391721539999323,
+   "overlap": {
+    "n_both": 974,
+    "corr": -0.0009284172381848997,
+    "corr_ci": [
+     -0.07784398272689087,
+     0.07723453391602125
+    ],
+    "share_both": 0.46303901437371664,
+    "share_both_ci": [
+     0.4184589371980676,
+     0.5069242304925237
+    ],
+    "expected_both": 0.4600727751097318,
+    "excess_both": 0.0029662392639848156,
+    "excess_both_ci": [
+     -0.012514008014360837,
+     0.018636726857415065
+    ],
+    "partial_corr_line": -0.006662699766323622,
+    "partial_corr_line_ci": [
+     -0.08444813667309689,
+     0.07073604024886318
+    ],
+    "partial_corr_prefix": -0.0017928048654578593,
+    "partial_corr_prefix_ci": [
+     -0.07900433050677794,
+     0.07670295046680045
+    ],
+    "partial_corr_both": -0.007283683594351778,
+    "partial_corr_both_ci": [
+     -0.08596024958114784,
+     0.06987030467375487
+    ]
+   }
+  }
+ },
+ "cases": {
+  "goedel-minif2f": {
+   "bank": "goedel-minif2f",
+   "theorem": "amc12b_2002_p11",
+   "failure_sample": "0",
+   "sibling_sample": "5",
+   "failure_line": 99,
+   "sibling_line": 144,
+   "cls": "tactic-failed",
+   "lean_line": 110,
+   "lean_error": "/tmp/ls-verify-g8ohnx15/Candidate.lean:110:12: error: omega could not prove the goal:",
+   "failure_line_text": "            omega",
+   "sibling_line_text": "      have h₃₀ : a % 3 = 1 ∨ a % 3 = 2 := by",
+   "failure_mean": -0.1786615,
+   "sibling_mean": -0.11655644000000001,
+   "delta": -0.06210505999999999,
+   "s_failure": 0.439643374252487,
+   "s_sibling": 0.21876397931986347,
+   "D": 0.22087939493262354,
+   "delta_percentile": 0.5148063781321185,
+   "spike_percentile": 0.4789473684210526,
+   "tokens": [
+    {
+     "text": "           ",
+     "logprob": 0.0
+    },
+    {
+     "text": " omega",
+     "logprob": -0.3573233187198639
+    }
+   ],
+   "token_mean": -0.17866165935993195
+  },
+  "goedel-minif2f-test": {
+   "bank": "goedel-minif2f-test",
+   "theorem": "mathd_numbertheory_321",
+   "failure_sample": "1",
+   "sibling_sample": "2",
+   "failure_line": 13,
+   "sibling_line": 21,
+   "cls": "tactic-failed",
+   "lean_line": 24,
+   "lean_error": "/tmp/ls-verify-sen_41to/Candidate.lean:24:12: error: failed to synthesize",
+   "failure_line_text": "      rw [← mul_right_inj' (show (160 : ZMod 1399) ≠ 0 by exact h₄)]",
+   "sibling_line_text": "    (try ring_nf at h₂ ⊢ <;> simp_all [ZMod.val_one, ZMod.val_zero, Nat.mod_eq_of_lt, Nat.mod_eq_of_lt,",
+   "failure_mean": -0.07111627272727274,
+   "sibling_mean": -0.006471657894736843,
+   "delta": -0.06464461483253589,
+   "s_failure": 0.20343221998173,
+   "s_sibling": -0.039394521407475125,
+   "D": 0.24282674138920513,
+   "delta_percentile": 0.5013927576601671,
+   "spike_percentile": 0.49270664505672607,
+   "tokens": [
+    {
+     "text": "     ",
+     "logprob": 0.0
+    },
+    {
+     "text": " rw",
+     "logprob": -0.4662357270717621
+    },
+    {
+     "text": " [",
+     "logprob": -8.344646857949556e-07
+    },
+    {
+     "text": "←",
+     "logprob": -0.0007195267826318741
+    },
+    {
+     "text": " mul",
+     "logprob": -0.16036860644817352
+    },
+    {
+     "text": "_right",
+     "logprob": -0.12695366144180298
+    },
+    {
+     "text": "_in",
+     "logprob": -1.8954096958623268e-05
+    },
+    {
+     "text": "j",
+     "logprob": -1.1920922133867862e-06
+    },
+    {
+     "text": "'",
+     "logprob": -0.024563252925872803
+    },
+    {
+     "text": " (",
+     "logprob": -1.223447322845459
+    },
+    {
+     "text": "show",
+     "logprob": -0.005226519890129566
+    },
+    {
+     "text": " (",
+     "logprob": -2.3364747903542593e-05
+    },
+    {
+     "text": "1",
+     "logprob": -0.0015376898227259517
+    },
+    {
+     "text": "6",
+     "logprob": -3.433168603805825e-05
+    },
+    {
+     "text": "0",
+     "logprob": -2.3841855067985307e-07
+    },
+    {
+     "text": " :",
+     "logprob": 0.0
+    },
+    {
+     "text": " Z",
+     "logprob": -3.814689989667386e-06
+    },
+    {
+     "text": "Mod",
+     "logprob": 0.0
+    },
+    {
+     "text": " ",
+     "logprob": 0.0
+    },
+    {
+     "text": "1",
+     "logprob": 0.0
+    },
+    {
+     "text": "3",
+     "logprob": -4.768370445162873e-07
+    },
+    {
+     "text": "9",
+     "logprob": 0.0
+    },
+    {
+     "text": "9",
+     "logprob": -1.1920928244535389e-07
+    },
+    {
+     "text": ")",
+     "logprob": 0.0
+    },
+    {
+     "text": " ≠",
+     "logprob": -3.111314072157256e-05
+    },
+    {
+     "text": " ",
+     "logprob": 0.0
+    },
+    {
+     "text": "0",
+     "logprob": 0.0
+    },
+    {
+     "text": " by",
+     "logprob": -0.008614521473646164
+    },
+    {
+     "text": " exact",
+     "logprob": -0.3290223181247711
+    },
+    {
+     "text": " h",
+     "logprob": -1.1444026313256472e-05
+    },
+    {
+     "text": "�",
+     "logprob": 0.0
+    },
+    {
+     "text": "�",
+     "logprob": 0.0
+    },
+    {
+     "text": ")]\n",
+     "logprob": -2.1934269170742482e-05
+    }
+   ],
+   "token_mean": -0.07111627165169235
+  },
+  "deepseek-minif2f": {
+   "bank": "deepseek-minif2f",
+   "theorem": "mathd_algebra_144",
+   "failure_sample": "9",
+   "sibling_sample": "0",
+   "failure_line": 19,
+   "sibling_line": 15,
+   "cls": "tactic-failed",
+   "lean_line": 29,
+   "lean_error": "/tmp/ls-verify-wi4ublf2/Candidate.lean:29:6: error: omega could not prove the goal:",
+   "failure_line_text": "      omega",
+   "sibling_line_text": "      have h₁₄ : (c : ℤ) = (b : ℤ) + d := by linarith",
+   "failure_mean": -0.087903,
+   "sibling_mean": -0.060217551724137945,
+   "delta": -0.02768544827586205,
+   "s_failure": 0.3375690223629375,
+   "s_sibling": 0.1799586053019313,
+   "D": 0.1576104170610062,
+   "delta_percentile": 0.5585585585585585,
+   "spike_percentile": 0.5360824742268041,
+   "tokens": [
+    {
+     "text": "     ",
+     "logprob": -2.3841855067985307e-07
+    },
+    {
+     "text": " omega",
+     "logprob": -0.17580629885196686
+    }
+   ],
+   "token_mean": -0.08790326863525877
+  },
+  "deepseek-minif2f-test": {
+   "bank": "deepseek-minif2f-test",
+   "theorem": "amc12_2001_p5",
+   "failure_sample": "1",
+   "sibling_sample": "2",
+   "failure_line": 9,
+   "sibling_line": 3,
+   "cls": "tactic-failed",
+   "lean_line": 19,
+   "lean_error": "/tmp/ls-verify-zwgc2xxn/Candidate.lean:19:10: error: omega could not prove the goal:",
+   "failure_line_text": "      <;> omega",
+   "sibling_line_text": "    have h₀ : Finset.prod (Finset.filter (fun x => ¬Even x) (Finset.range 10000)) (id : ℕ → ℕ) = Finset.prod (Finset.filter (fun x => ¬Even x) (Finset.range 10000)) id := rfl",
+   "failure_mean": -0.0788532,
+   "sibling_mean": -0.04339059259259261,
+   "delta": -0.035462607407407386,
+   "s_failure": 0.012666845895145329,
+   "s_sibling": -0.19842019067687566,
+   "D": 0.211087036572021,
+   "delta_percentile": 0.5471406491499228,
+   "spike_percentile": 0.5128205128205128,
+   "tokens": [
+    {
+     "text": "     ",
+     "logprob": -1.7881377516459906e-06
+    },
+    {
+     "text": " <",
+     "logprob": -1.1920928244535389e-07
+    },
+    {
+     "text": ";",
+     "logprob": 0.0
+    },
+    {
+     "text": ">",
+     "logprob": 0.0
+    },
+    {
+     "text": " omega",
+     "logprob": -0.39426401257514954
+    }
+   ],
+   "token_mean": -0.07885318398443672
+  }
+ }
+}

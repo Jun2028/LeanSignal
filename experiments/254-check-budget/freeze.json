@@ -1,0 +1,83 @@
+{
+ "code": {
+  "experiments/224-verifier-currency/currency.json": "913d7f26dee5745f96779fcc33df7c196582dc3664a52f1ca1b62a79914ef5bd",
+  "experiments/224-verifier-currency/currency.py": "f6faac2c0585ddaddbe42cb5891b784ffeff86d492dbe86cc6ed8d9a73ebc82d",
+  "experiments/254-check-budget/PLAN.md": "08315fde4f891b8259b358140be7a8b1f13d88af634b9cc97345c817ea405651",
+  "experiments/254-check-budget/freeze.py": "974ac220b71f144db51f7293eb4bb20e2612bd352cd79654fdf657df4d993b6a",
+  "experiments/254-check-budget/loader.py": "162300199bfae8d3f6f8f546d0c72d20b51f7ec347a34f6ec3e85299d08a9c4d",
+  "experiments/254-check-budget/run.py": "63ef9cb75f16703f6c8f62c811bbcc68e8849dd8662ceab8540f82aad4c125f4",
+  "leansignal/analysis/check_budget.py": "dde89421d1c495db53fd2d73237f95e2c9cf01902c16c64305bb555af84e989a",
+  "leansignal/studies/reformalise.py": "4528e899b5df85c0e9dca446002753d6afb1f649e6c0b870c2d8fa4265fd8bbe",
+  "leansignal/studies/reformalise_f1.py": "e4b0695cb5ee56bad4f0c0d427076a629b217a77560e176f775f81c1017496e1"
+ },
+ "frozen": {
+  "bootstrap": {
+   "reps": 2000,
+   "seeds": {
+    "contrast": "cap-boot-c",
+    "frontier": "cap-boot"
+   }
+  },
+  "c_revision": 2,
+  "caps": [
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0,
+   9.0,
+   10.0,
+   12.0,
+   14.0,
+   17.0,
+   20.0,
+   25.0,
+   30.0,
+   40.0,
+   50.0,
+   65.0,
+   80.0,
+   100.0,
+   150.0,
+   300.0
+  ],
+  "date": "2026-11-24",
+  "definitions": {
+   "cost": "the verify row's recorded cpu_seconds; 0 when kind never reached Lean",
+   "cpu": "sum over rows of min(cost, cap)",
+   "cpu_per_solved": "cpu(cap) / solved(cap)",
+   "solved": "theorem with >=1 passing check of cost <= cap"
+  },
+  "replay": {
+   "budget": "16 x the theorem mean capped fresh check (C's cpu_budget scaled by cap)",
+   "cap_join": 300.0,
+   "equivalents": 16,
+   "mode": "cpu",
+   "orderings": 200,
+   "samples": 16
+  },
+  "selection": {
+   "half_bill": "smallest cap with cpu(cap) <= 0.5 * cpu(300), else null",
+   "no_loss": "smallest cap with solved(cap) == solved(300)"
+  },
+  "spend_only": "exploratory, read before the freeze: the bill shares in the issue body"
+ },
+ "inputs": {
+  "deepseek-minif2f-test": {
+   "files": 488,
+   "run": "054-second-prover-test-20261114",
+   "sha256": "eb7f9ad14c362bf587d844c3b3b472148dcb274425e6431f9b3c639db1e2f062"
+  },
+  "goedel-minif2f-test": {
+   "files": 488,
+   "run": "002-rollouts-v2-20261114",
+   "sha256": "44b83aa8d001a9db6dd38ee8fade0736f72874b920cd26365591d22d4212ecf5"
+  },
+  "goedel-proofnet-test": {
+   "files": 312,
+   "run": "145-proofnet-test",
+   "sha256": "a990c9b788d985b4414afa55127ee8349d820bdd760d5b7f31e47c50758e499d"
+  }
+ }
+}

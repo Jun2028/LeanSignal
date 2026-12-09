@@ -1,0 +1,1262 @@
+{
+ "attempts": 826,
+ "theorems": 248,
+ "expected": 86.41176470588265,
+ "by_bank": {
+  "goedel-minif2f": {
+   "attempts": 278,
+   "expected": 56.71
+  },
+  "goedel-proofnet": {
+   "attempts": 548,
+   "expected": 29.71
+  }
+ },
+ "predictive": {
+  "mean": 86.45,
+  "lo95": 72,
+  "hi95": 101
+ },
+ "detail": {
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_3_4_1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1991_p6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1974_p5": {
+   "attempts": 2,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_5_37": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_13_4b1": {
+   "attempts": 3,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_1_1_16": {
+   "attempts": 2,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_3_4_5a": {
+   "attempts": 3,
+   "k": 3,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Ireland_Rosen_exercise_3_5": {
+   "attempts": 1,
+   "k": 15,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2017_p7": {
+   "attempts": 2,
+   "k": 5,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_149": {
+   "attempts": 2,
+   "k": 5,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1967_p3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_8_3_4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/algebra_amgm_sumasqdivbsqgeqsumbdiva": {
+   "attempts": 1,
+   "k": 15,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_23_9": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_5_14": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_7_1_11": {
+   "attempts": 1,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_2_2_9": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_5_4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1961_p1": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_5_6": {
+   "attempts": 4,
+   "k": 4,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Putnam_exercise_2018_b2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_2_4_19": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_42": {
+   "attempts": 3,
+   "k": 8,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1962_p4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_8_1_12": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_9_4_2b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_3_1_22b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_709": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2020_p13": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1987_p6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_5_4_2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_5_44": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Ireland_Rosen_exercise_3_14": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_21_6a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1993_p5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_2_27a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Pugh_exercise_2_12a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_30_13": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_10_7_10": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_1_1_18": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Shakarchi_exercise_1_19b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_4_1_19": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aimeII_2020_p6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_4_24": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_4_6_3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_5_30": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_4_8b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1964_p1_1": {
+   "attempts": 4,
+   "k": 3,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2008_p4": {
+   "attempts": 2,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Putnam_exercise_2017_b3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Shakarchi_exercise_3_9": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_6_1_14": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_5_18": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_5_2_20": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4": {
+   "attempts": 3,
+   "k": 4,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_3_22": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_5_22": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_3_1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_5_20": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_1_1_25": {
+   "attempts": 3,
+   "k": 2,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_13_4a1": {
+   "attempts": 3,
+   "k": 2,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2020_p21": {
+   "attempts": 1,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_5_12": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_247": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3": {
+   "attempts": 3,
+   "k": 9,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_5_3_10": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_19_6a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Pugh_exercise_3_4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Ireland_Rosen_exercise_5_37": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1973_p3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_11_22": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_11_4_8": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_5_5_2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_221": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_3_8": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_4_5_25": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_29_10": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_4_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_11": {
+   "attempts": 2,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_4_7": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aimeI_2000_p7": {
+   "attempts": 3,
+   "k": 6,
+   "n": 16
+  },
+  "goedel-minif2f/algebra_2complexrootspoly_xsqp49eqxp7itxpn7i": {
+   "attempts": 1,
+   "k": 15,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_11_4_1b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/induction_seq_mul2pnp1": {
+   "attempts": 1,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_405": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2009_p15": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_21_8": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aimeII_2001_p3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1988_p3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_3_4_11": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12_2000_p15": {
+   "attempts": 4,
+   "k": 3,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2011_p18": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_13_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1978_p5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_640": {
+   "attempts": 2,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2002_p1": {
+   "attempts": 4,
+   "k": 3,
+   "n": 16
+  },
+  "goedel-minif2f/induction_sum_odd": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Putnam_exercise_1998_a3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_32_1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_3_26": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_156": {
+   "attempts": 1,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Putnam_exercise_2000_a2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_11a": {
+   "attempts": 2,
+   "k": 7,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1990_p2": {
+   "attempts": 3,
+   "k": 4,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_2_28": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_326": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_7_6": {
+   "attempts": 3,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_9_2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_252": {
+   "attempts": 1,
+   "k": 15,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_198": {
+   "attempts": 1,
+   "k": 15,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1984_p5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_16a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2013_p7": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2013_p8": {
+   "attempts": 1,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_5_20": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_5_28": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_9_4_11": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_451": {
+   "attempts": 1,
+   "k": 10,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Shakarchi_exercise_3_3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_3_5_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Putnam_exercise_2010_a4": {
+   "attempts": 3,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2002_p21": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_29_1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_2": {
+   "attempts": 1,
+   "k": 4,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_482": {
+   "attempts": 2,
+   "k": 8,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_4_36": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_10_4_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2003_p25": {
+   "attempts": 1,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_7_2_12": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1987_p4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_4_2_5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_22_2b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_10_2_4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1965_p1": {
+   "attempts": 4,
+   "k": 4,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2016_p2": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1990_p3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_13": {
+   "attempts": 1,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_9_4_2d": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_13_8b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_4_5a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_403": {
+   "attempts": 1,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_126": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_5_16": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_303": {
+   "attempts": 4,
+   "k": 2,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_7_14": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_3_3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12b_2004_p3": {
+   "attempts": 1,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_2_14": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_19": {
+   "attempts": 3,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2003_p24": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1977_p5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_323": {
+   "attempts": 3,
+   "k": 9,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_38_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_4_5_16": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1994_p4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1966_p5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_2006_p3": {
+   "attempts": 3,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/numbertheory_prmdvsneqnsqmodpeq0": {
+   "attempts": 1,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_2_11_3": {
+   "attempts": 2,
+   "k": 7,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_13": {
+   "attempts": 1,
+   "k": 7,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_1_6_17": {
+   "attempts": 3,
+   "k": 1,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_4_6a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_11_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_28_5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1997_p11": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2010_p22": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_11_4_6b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_2_1_5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_27_4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_780": {
+   "attempts": 3,
+   "k": 5,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_4_2_9": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_4_2a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Ireland_Rosen_exercise_1_31": {
+   "attempts": 4,
+   "k": 3,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_73": {
+   "attempts": 1,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Pugh_exercise_2_29": {
+   "attempts": 4,
+   "k": 1,
+   "n": 16
+  },
+  "goedel-minif2f/numbertheory_aneqprodakp4_anmsqrtanp1eq2": {
+   "attempts": 4,
+   "k": 1,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1996_p5": {
+   "attempts": 3,
+   "k": 1,
+   "n": 16
+  },
+  "goedel-minif2f/amc12_2001_p2": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_37": {
+   "attempts": 1,
+   "k": 10,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_6_8_1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_32_3": {
+   "attempts": 3,
+   "k": 1,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_282": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2009_p25": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_7_10": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12b_2002_p11": {
+   "attempts": 4,
+   "k": 3,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_4_5_1a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_224": {
+   "attempts": 1,
+   "k": 10,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_412": {
+   "attempts": 1,
+   "k": 13,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Ireland_Rosen_exercise_3_1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_3_6a": {
+   "attempts": 4,
+   "k": 1,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_530": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Putnam_exercise_2020_b5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_6_15": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_13": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_1_8": {
+   "attempts": 2,
+   "k": 9,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_31": {
+   "attempts": 4,
+   "k": 2,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2019_p9": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2019_p21": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Axler_exercise_1_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_9_3_2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Shakarchi_exercise_3_22": {
+   "attempts": 3,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_13_5a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_7_1_15": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_43": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_8_12": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_3_2_11": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x": {
+   "attempts": 1,
+   "k": 14,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_1_1_34": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_13_1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1966_p4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_numbertheory_668": {
+   "attempts": 1,
+   "k": 15,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_3_20": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_1a": {
+   "attempts": 1,
+   "k": 8,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_2_4_16b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1979_p1": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_9_1_6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_1_21": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_23_2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2010_p11": {
+   "attempts": 1,
+   "k": 8,
+   "n": 16
+  },
+  "goedel-minif2f/amc12b_2021_p21": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_3_2_21a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_1_1_22a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/algebra_amgm_prod1toneq1_sum1tongeqn": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_422": {
+   "attempts": 1,
+   "k": 10,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_4_4a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Pugh_exercise_2_41": {
+   "attempts": 1,
+   "k": 12,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2002_p12": {
+   "attempts": 3,
+   "k": 7,
+   "n": 16
+  },
+  "goedel-minif2f/amc12b_2020_p5": {
+   "attempts": 2,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-minif2f/numbertheory_sumkmulnckeqnmul2pownm1": {
+   "attempts": 4,
+   "k": 5,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_31_2": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_18_8b": {
+   "attempts": 1,
+   "k": 10,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1984_p2": {
+   "attempts": 2,
+   "k": 8,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_25_4": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_3_1_3a": {
+   "attempts": 2,
+   "k": 8,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Pugh_exercise_2_126": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/imo_1988_p6": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Artin_exercise_6_4_3": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_16_4": {
+   "attempts": 2,
+   "k": 11,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Herstein_exercise_2_2_5": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12a_2008_p15": {
+   "attempts": 2,
+   "k": 3,
+   "n": 16
+  },
+  "goedel-minif2f/mathd_algebra_69": {
+   "attempts": 1,
+   "k": 8,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Rudin_exercise_1_18a": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/aime_1987_p8": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/amc12b_2002_p3": {
+   "attempts": 1,
+   "k": 10,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Munkres_exercise_32_2b": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-proofnet/proofnet_Dummit_Foote_exercise_7_3_37": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  },
+  "goedel-minif2f/numbertheory_xsqpysqintdenomeq": {
+   "attempts": 4,
+   "k": 0,
+   "n": 16
+  }
+ }
+}

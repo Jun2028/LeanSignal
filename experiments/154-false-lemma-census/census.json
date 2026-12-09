@@ -1,0 +1,371 @@
+{
+ "banks": {
+  "goedel-minif2f": {
+   "attempts": 3904,
+   "passed": 2765,
+   "failed": 1139,
+   "failed_with_code": 1051,
+   "no_verdict": 0,
+   "failed_any_checked_instance": 797,
+   "failed_with_refuted": {
+    "prop": 168,
+    "inst": 112,
+    "prop_live": 23,
+    "inst_live": 20
+   },
+   "passed_with_refuted": {
+    "prop": 45,
+    "inst": 14,
+    "prop_live": 0,
+    "inst_live": 0
+   },
+   "failed_tokens": 12460486,
+   "tokens_after_first_refuted": {
+    "prop": 385094,
+    "inst": 316152,
+    "prop_live": 59261,
+    "inst_live": 56217
+   },
+   "token_unaligned": {},
+   "propagated_contexts": {
+    "representative": 198,
+    "propagated": 408,
+    "situ_ok": 218,
+    "same_signature": 251,
+    "situ_fail": 140,
+    "signature_differs": 157,
+    "situ_none": 50
+   },
+   "splice": {
+    "never_solved": 42,
+    "attempts": 672,
+    "failing_have_unmatched": 298,
+    "messages_truncated": 142,
+    "not_lean_error": 86,
+    "has_refuted": 78,
+    "qualifying_attempts": 58,
+    "error_outside_haves": 9,
+    "no_error_site": 1,
+    "qualifying_theorems": 16
+   },
+   "share_failed_with_refuted": {
+    "prop": 0.14749780509218613,
+    "inst": 0.09833187006145742,
+    "prop_live": 0.02019315188762072,
+    "inst_live": 0.01755926251097454
+   },
+   "share_tokens_after_first_refuted": {
+    "prop": 0.03090521509353648,
+    "inst": 0.025372365090735625,
+    "prop_live": 0.004755914014910815,
+    "inst_live": 0.004511621777834348
+   }
+  },
+  "goedel-proofnet": {
+   "attempts": 2464,
+   "passed": 233,
+   "failed": 2231,
+   "failed_with_code": 1918,
+   "no_verdict": 0,
+   "failed_any_checked_instance": 1319,
+   "failed_with_refuted": {
+    "prop": 182,
+    "inst": 111,
+    "prop_live": 25,
+    "inst_live": 17
+   },
+   "passed_with_refuted": {
+    "prop": 0,
+    "inst": 0,
+    "prop_live": 0,
+    "inst_live": 0
+   },
+   "failed_tokens": 27113897,
+   "tokens_after_first_refuted": {
+    "prop": 293269,
+    "inst": 194877,
+    "prop_live": 39285,
+    "inst_live": 28502
+   },
+   "token_unaligned": {},
+   "propagated_contexts": {
+    "representative": 137,
+    "propagated": 404,
+    "situ_fail": 261,
+    "signature_differs": 267,
+    "same_signature": 137,
+    "situ_ok": 94,
+    "situ_none": 49
+   },
+   "splice": {
+    "never_solved": 126,
+    "attempts": 2016,
+    "error_outside_haves": 119,
+    "failing_have_unmatched": 1066,
+    "has_refuted": 138,
+    "not_lean_error": 306,
+    "qualifying_attempts": 152,
+    "messages_truncated": 229,
+    "no_error_site": 6,
+    "qualifying_theorems": 33
+   },
+   "share_failed_with_refuted": {
+    "prop": 0.08157776781712237,
+    "inst": 0.04975347377857463,
+    "prop_live": 0.011205737337516808,
+    "inst_live": 0.00761990138951143
+   },
+   "share_tokens_after_first_refuted": {
+    "prop": 0.0108161877283815,
+    "inst": 0.007187347506704772,
+    "prop_live": 0.0014488880001277574,
+    "inst_live": 0.0010511952597592297
+   }
+  },
+  "goedel-leanworkbook": {
+   "attempts": 1616,
+   "passed": 381,
+   "failed": 1235,
+   "failed_with_code": 1165,
+   "no_verdict": 0,
+   "failed_any_checked_instance": 839,
+   "failed_with_refuted": {
+    "prop": 135,
+    "inst": 114,
+    "prop_live": 20,
+    "inst_live": 12
+   },
+   "passed_with_refuted": {
+    "prop": 4,
+    "inst": 2,
+    "prop_live": 0,
+    "inst_live": 0
+   },
+   "failed_tokens": 13099585,
+   "tokens_after_first_refuted": {
+    "prop": 165836,
+    "inst": 125791,
+    "prop_live": 48420,
+    "inst_live": 26917
+   },
+   "token_unaligned": {},
+   "propagated_contexts": {
+    "representative": 148,
+    "propagated": 230,
+    "situ_ok": 83,
+    "signature_differs": 164,
+    "situ_fail": 141,
+    "same_signature": 66,
+    "situ_none": 6
+   },
+   "splice": {
+    "never_solved": 137,
+    "attempts": 1096,
+    "failing_have_unmatched": 666,
+    "has_refuted": 112,
+    "messages_truncated": 99,
+    "not_lean_error": 107,
+    "qualifying_attempts": 75,
+    "error_outside_haves": 28,
+    "no_error_site": 9,
+    "qualifying_theorems": 34
+   },
+   "share_failed_with_refuted": {
+    "prop": 0.10931174089068826,
+    "inst": 0.09230769230769231,
+    "prop_live": 0.016194331983805668,
+    "inst_live": 0.009716599190283401
+   },
+   "share_tokens_after_first_refuted": {
+    "prop": 0.012659637690812343,
+    "inst": 0.009602670618954723,
+    "prop_live": 0.0036963003026431753,
+    "inst_live": 0.002054797919170722
+   }
+  },
+  "deepseek-minif2f": {
+   "attempts": 3904,
+   "passed": 2654,
+   "failed": 1250,
+   "failed_with_code": 1234,
+   "no_verdict": 0,
+   "failed_any_checked_instance": 746,
+   "failed_with_refuted": {
+    "prop": 163,
+    "inst": 74,
+    "prop_live": 45,
+    "inst_live": 19
+   },
+   "passed_with_refuted": {
+    "prop": 13,
+    "inst": 6,
+    "prop_live": 0,
+    "inst_live": 0
+   },
+   "failed_tokens": 7261594,
+   "tokens_after_first_refuted": {
+    "prop": 190917,
+    "inst": 79990,
+    "prop_live": 54132,
+    "inst_live": 17042
+   },
+   "token_unaligned": {},
+   "propagated_contexts": {
+    "representative": 110,
+    "propagated": 277,
+    "situ_ok": 104,
+    "same_signature": 167,
+    "situ_fail": 138,
+    "situ_none": 35,
+    "signature_differs": 110
+   },
+   "splice": {
+    "never_solved": 51,
+    "attempts": 816,
+    "not_lean_error": 39,
+    "failing_have_unmatched": 490,
+    "messages_truncated": 94,
+    "has_refuted": 109,
+    "qualifying_attempts": 68,
+    "error_outside_haves": 14,
+    "no_error_site": 2,
+    "qualifying_theorems": 19
+   },
+   "share_failed_with_refuted": {
+    "prop": 0.1304,
+    "inst": 0.0592,
+    "prop_live": 0.036,
+    "inst_live": 0.0152
+   },
+   "share_tokens_after_first_refuted": {
+    "prop": 0.0262913349327985,
+    "inst": 0.011015487784087076,
+    "prop_live": 0.007454561629306183,
+    "inst_live": 0.002346867643660607
+   }
+  }
+ },
+ "classes": {
+  "goedel-minif2f": {
+   "refuted_all": 198,
+   "refuted_live": 23,
+   "refuted_in_contradiction": 169,
+   "refuted_situ_ok": 6,
+   "prover_only": 2445,
+   "prover_only_excluded": 8,
+   "prover_only_in_contradiction": 614,
+   "theorems_both_all": 49,
+   "theorems_both_live": 13,
+   "refuted_live_in_both": 21,
+   "prover_only_in_both_live": 254,
+   "refuted_by": {
+    "linarith": 84,
+    "norm_num": 31,
+    "aesop": 50,
+    "omega": 17,
+    "nlinarith": 14,
+    "decide": 2
+   }
+  },
+  "goedel-proofnet": {
+   "refuted_all": 137,
+   "refuted_live": 20,
+   "refuted_in_contradiction": 116,
+   "refuted_situ_ok": 1,
+   "prover_only": 1217,
+   "prover_only_excluded": 1,
+   "prover_only_in_contradiction": 291,
+   "theorems_both_all": 49,
+   "theorems_both_live": 14,
+   "refuted_live_in_both": 20,
+   "prover_only_in_both_live": 181,
+   "refuted_by": {
+    "aesop": 89,
+    "norm_num": 16,
+    "linarith": 23,
+    "omega": 7,
+    "positivity": 2
+   }
+  },
+  "goedel-leanworkbook": {
+   "refuted_all": 148,
+   "refuted_live": 18,
+   "refuted_in_contradiction": 130,
+   "refuted_situ_ok": 0,
+   "prover_only": 1723,
+   "prover_only_excluded": 1,
+   "prover_only_in_contradiction": 184,
+   "theorems_both_all": 57,
+   "theorems_both_live": 8,
+   "refuted_live_in_both": 17,
+   "prover_only_in_both_live": 105,
+   "refuted_by": {
+    "nlinarith": 5,
+    "linarith": 35,
+    "aesop": 33,
+    "norm_num": 68,
+    "positivity": 2,
+    "omega": 4,
+    "decide": 1
+   }
+  },
+  "deepseek-minif2f": {
+   "refuted_all": 110,
+   "refuted_live": 21,
+   "refuted_in_contradiction": 83,
+   "refuted_situ_ok": 6,
+   "prover_only": 1250,
+   "prover_only_excluded": 0,
+   "prover_only_in_contradiction": 169,
+   "theorems_both_all": 33,
+   "theorems_both_live": 9,
+   "refuted_live_in_both": 16,
+   "prover_only_in_both_live": 133,
+   "refuted_by": {
+    "norm_num": 18,
+    "nlinarith": 5,
+    "linarith": 43,
+    "aesop": 36,
+    "omega": 8
+   }
+  }
+ },
+ "rule": {
+  "prop": {
+   "failed": 4605,
+   "failed_with_refuted": 485,
+   "share_failed_attempts": 0.10532030401737243,
+   "failed_tokens": 52673968,
+   "tokens_after": 844199,
+   "share_tokens": 0.01602687308463262,
+   "flagged": false
+  },
+  "inst": {
+   "failed": 4605,
+   "failed_with_refuted": 337,
+   "share_failed_attempts": 0.0731813246471227,
+   "failed_tokens": 52673968,
+   "tokens_after": 636820,
+   "share_tokens": 0.01208984293721711,
+   "flagged": false
+  },
+  "prop_live": {
+   "failed": 4605,
+   "failed_with_refuted": 68,
+   "share_failed_attempts": 0.01476655808903366,
+   "failed_tokens": 52673968,
+   "tokens_after": 146966,
+   "share_tokens": 0.0027901068702475577,
+   "flagged": true
+  },
+  "inst_live": {
+   "failed": 4605,
+   "failed_with_refuted": 49,
+   "share_failed_attempts": 0.010640608034744842,
+   "failed_tokens": 52673968,
+   "tokens_after": 111636,
+   "share_tokens": 0.002119377070662305,
+   "flagged": true
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "banks": {
+  "deepseek-minif2f-test": {
+   "digest": "7c334a51e6b274b3aab44bcd39160ab6499e16a4e16b8b0f023fa771428859f3",
+   "files": 488
+  },
+  "goedel-minif2f-test": {
+   "digest": "50069367e4d5f9279886ce108615292e8d1a30a385a45c52fead5228243d1983",
+   "files": 488
+  }
+ },
+ "dep": "leansignal/analysis/error_localisation.py",
+ "dep_sha": "4820a2cce59d9c4b1d1cb7f2b1cdb42ca498d32d6df085399bbaff45a0bb1542",
+ "gap_bar": 0.1,
+ "min_n": 200,
+ "module": "leansignal/analysis/error_localisation_strata.py",
+ "module_sha": "009ebc1d02eef983733d77723a391d4527dd9ca7e0759fc12ec3d3776b53eec3",
+ "plan": "experiments/360-error-localisation-strata/PLAN.md",
+ "plan_sha": "13dbc3327848fe8c90c2825e9f6376d6ce3292fc4f76347019f28f49dd960776",
+ "primary": "cls:tactic-failed",
+ "rule": {
+  "band": 0.1,
+  "boot": 4000,
+  "seed": 359,
+  "sibs": 2,
+  "stride": 4,
+  "window": 16
+ },
+ "source_359": "experiments/359-error-localisation/analysis.json",
+ "source_359_sha": "1c77e639ccffb0ff941ac234a2608d0afd3e8b0d730105156925fdf3e088c1c0",
+ "split": "test"
+}

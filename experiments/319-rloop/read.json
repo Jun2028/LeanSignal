@@ -1,0 +1,199 @@
+{
+ "analysis": "319-rloop",
+ "fresh_draw_forecast": "fresh-forecast.json",
+ "thresholds": {
+  "call_matched_clear_at": 102,
+  "call_matched_worse_at": 72,
+  "charge_required": {
+   "goedel-minif2f": 0.346,
+   "goedel-proofnet": 0.042
+  }
+ },
+ "coverage": {
+  "attempts": 826,
+  "scheduled_verify_rows": 2478,
+  "verified_rows": 2478,
+  "complete": true,
+  "generated_blocks": 2478,
+  "scheduled_blocks": 2478
+ },
+ "by_bank": {
+  "goedel-minif2f": {
+   "attempts": 278,
+   "theorems": 101,
+   "Own": {
+    "round0_passed": 33,
+    "round0_rate": 0.118705,
+    "solve3": 33,
+    "solve3_rate": 0.118705,
+    "mean_charge": 8625.2,
+    "mean_output_tokens": 7708.44,
+    "mean_input_tokens": 3055.87
+   },
+   "Proof": {
+    "round0_passed": 18,
+    "round0_rate": 0.064748,
+    "solve3": 18,
+    "solve3_rate": 0.064748,
+    "mean_charge": 7366.04,
+    "mean_output_tokens": 6569.72,
+    "mean_input_tokens": 2654.41
+   },
+   "Filler": {
+    "round0_passed": 21,
+    "round0_rate": 0.07554,
+    "solve3": 21,
+    "solve3_rate": 0.07554,
+    "mean_charge": 8714.62,
+    "mean_output_tokens": 7797.86,
+    "mean_input_tokens": 3055.87
+   }
+  },
+  "goedel-proofnet": {
+   "attempts": 548,
+   "theorems": 147,
+   "Own": {
+    "round0_passed": 17,
+    "round0_rate": 0.031022,
+    "solve3": 17,
+    "solve3_rate": 0.031022,
+    "mean_charge": 9130.08,
+    "mean_output_tokens": 8480.84,
+    "mean_input_tokens": 2164.11
+   },
+   "Proof": {
+    "round0_passed": 5,
+    "round0_rate": 0.009124,
+    "solve3": 5,
+    "solve3_rate": 0.009124,
+    "mean_charge": 7876.37,
+    "mean_output_tokens": 7313.08,
+    "mean_input_tokens": 1877.62
+   },
+   "Filler": {
+    "round0_passed": 7,
+    "round0_rate": 0.012774,
+    "solve3": 7,
+    "solve3_rate": 0.012774,
+    "mean_charge": 8992.73,
+    "mean_output_tokens": 8343.49,
+    "mean_input_tokens": 2164.11
+   }
+  }
+ },
+ "pooled": {
+  "attempts": 826,
+  "Own": {
+   "round0_passed": 50,
+   "round0_rate": 0.060533,
+   "solve3": 50,
+   "solve3_rate": 0.060533
+  },
+  "Proof": {
+   "round0_passed": 23,
+   "round0_rate": 0.027845,
+   "solve3": 23,
+   "solve3_rate": 0.027845
+  },
+  "Filler": {
+   "round0_passed": 28,
+   "round0_rate": 0.033898,
+   "solve3": 28,
+   "solve3_rate": 0.033898
+  }
+ },
+ "charge": {
+  "goedel-minif2f": {
+   "posted_rewrite_charge": 8235.0,
+   "posted_fresh_charge": 4857.0,
+   "posted_ratio": 1.695,
+   "realised_own_charge": 8625.2,
+   "realised_ratio": 1.776,
+   "required_rate_posted": 0.346,
+   "own_round0_rate": 0.118705,
+   "proof_round0_rate": 0.064748,
+   "own_verdict": "does not clear the fresh draw at equal charge",
+   "proof_verdict": "does not clear the fresh draw at equal charge",
+   "forecast_fresh_rate": 0.203993,
+   "required_rate_from_realised_ratio": 0.362256
+  },
+  "goedel-proofnet": {
+   "posted_rewrite_charge": 8666.0,
+   "posted_fresh_charge": 11307.0,
+   "posted_ratio": 0.766,
+   "realised_own_charge": 9130.08,
+   "realised_ratio": 0.807,
+   "required_rate_posted": 0.042,
+   "own_round0_rate": 0.031022,
+   "proof_round0_rate": 0.009124,
+   "own_verdict": "does not clear the fresh draw at equal charge",
+   "proof_verdict": "does not clear the fresh draw at equal charge",
+   "forecast_fresh_rate": 0.054215,
+   "required_rate_from_realised_ratio": 0.043777
+  }
+ },
+ "forecast": {
+  "posted_beta_expected": 86.41176470588265,
+  "forecast_json_predictive": [
+   72,
+   101
+  ],
+  "forecast_post_wrote": "73 to 101 in the 319 comment; the committed draw lower percentile is the value above",
+  "mle_expected_single_draw": 66.0,
+  "mle_by_bank": {
+   "goedel-minif2f": 51.56,
+   "goedel-proofnet": 14.44
+  },
+  "call_matched": {
+   "Own": {
+    "solve3": 50,
+    "verdict": "worse than the fresh draw"
+   },
+   "Proof": {
+    "solve3": 23,
+    "verdict": "worse than the fresh draw"
+   }
+  },
+  "charge_matched": {
+   "goedel-minif2f": {
+    "own": {
+     "round0_passed": 33,
+     "round0_rate": 0.118705,
+     "required_rate": 0.346,
+     "verdict": "does not clear the fresh draw at equal charge"
+    },
+    "proof": {
+     "round0_passed": 18,
+     "round0_rate": 0.064748,
+     "required_rate": 0.346,
+     "verdict": "does not clear the fresh draw at equal charge"
+    }
+   },
+   "goedel-proofnet": {
+    "own": {
+     "round0_passed": 17,
+     "round0_rate": 0.031022,
+     "required_rate": 0.042,
+     "verdict": "does not clear the fresh draw at equal charge"
+    },
+    "proof": {
+     "round0_passed": 5,
+     "round0_rate": 0.009124,
+     "required_rate": 0.042,
+     "verdict": "does not clear the fresh draw at equal charge"
+    }
+   }
+  }
+ },
+ "truncation_sensitivity": {
+  "truncated_blocks_by_arm": {
+   "Own": 79,
+   "Proof": 64,
+   "Filler": 75
+  },
+  "paired_attempts_both_completed": 695,
+  "own_minus_proof_pp_point": 3.597,
+  "note": "point difference over attempts whose Own and Proof blocks both finished; reported beside the frozen verdict, cannot change it (declared on 319 before the read)"
+ },
+ "status": "COMPLETE"
+}

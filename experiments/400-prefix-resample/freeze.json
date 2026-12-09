@@ -1,0 +1,85 @@
+{
+ "created": "2026-11-28T16:02:38+0800",
+ "analysis": "400-prefix-resample",
+ "bank": "goedel-minif2f",
+ "splits": [
+  "valid",
+  "test"
+ ],
+ "arms": [
+  "prefix",
+  "fresh"
+ ],
+ "m_prefix": 8,
+ "m_fresh": 4,
+ "budget_l_mult": 4,
+ "n_cap": 200,
+ "min_prefix_tokens": 100,
+ "min_remainder_tokens": 100,
+ "module": "0d29ae98aade392085f8fe390fb1909e18f6e7cd411c82c6fdecba63234a6f24",
+ "plan": "9a81e89df393ec91c30bf6451fcad37b95b12b6e692ac28f38df425a9907ad66",
+ "inputs": {
+  "plan": "9a81e89df393ec91c30bf6451fcad37b95b12b6e692ac28f38df425a9907ad66",
+  "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+  "protocol": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+  "goedel-minif2f/gen/valid": "88d870089c6a7db5349e4dc789a642c85576cf716b3a96d224cc8f762a140f65",
+  "goedel-minif2f/verify/valid": "80840183aed6480b5a78abce6a58dbd78dd7d3d8a8c40851a813e840220eb278",
+  "goedel-minif2f/gen/test": "31f2650ba6ca2566255fecde083290735db1de1d1688ead2585fb1b9463c73df",
+  "goedel-minif2f/verify/test": "e52fd0294b7874b692c65c22886d322a7147084766c1590f526d6bbac88c80fd",
+  "tokenizer": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+ },
+ "work_inputs": {
+  "sample-valid.jsonl": "f050bd23d7c0c24b53e416217ea612ff871b73a2a87de484e9dc5704ac80808f",
+  "sample-test.jsonl": "be20753d0a1fa41c0c59602648551e20fda9205e8a4f9fa94f2c6ae2e4196878",
+  "boundary-valid.jsonl": "29094606ff3f6f1da4f6a9cea7804abd556b5354f678a84fad0078a65ead74ba",
+  "boundary-test.jsonl": "465397e0c2eaa65f958eb7e39f6552fa62d052f56ad0cdef708115007a9b824f",
+  "sample-summary.json": "bdeba3e2d920042f3249b9e1f7aa49544afa36e6c71671c3b18c0dc96538dba8"
+ },
+ "sample_sha256": "f050bd23d7c0c24b53e416217ea612ff871b73a2a87de484e9dc5704ac80808f",
+ "budget": {
+  "valid": {
+   "attempts": 200,
+   "blocks": 2400,
+   "L_mean": 7282.695,
+   "P_mean": 6076.64,
+   "fresh_tokens_est": 5826156.0,
+   "prefix_tokens_est": 1929687.999999999,
+   "total_tokens_est": 7755843.999999999,
+   "gpu_h_at_81_5": 26.43436946148602,
+   "lean_blocks": 2400,
+   "lean_cpu_h_est": 20.0
+  },
+  "test": {
+   "attempts": 200,
+   "blocks": 2400,
+   "L_mean": 7244.195,
+   "P_mean": 5972.78,
+   "fresh_tokens_est": 5795356.0,
+   "prefix_tokens_est": 2034264.0,
+   "total_tokens_est": 7829620.0,
+   "gpu_h_at_81_5": 26.68582140422631,
+   "lean_blocks": 2400,
+   "lean_cpu_h_est": 20.0
+  }
+ },
+ "seeds": {
+  "generation": "prefix400/<split>/<theorem>/<sample>/<arm>/<k>",
+  "order": "prefix400-order/<theorem>/<sample>",
+  "bootstrap": "prefix400-boot/<split>/<label>"
+ },
+ "commands": [
+  "python3 -m leansignal.studies.prefix_resample sample --work <work>",
+  "python3 -m leansignal.studies.prefix_resample boundary --work <work>",
+  "python3 -m leansignal.studies.prefix_resample freeze --work <work>",
+  "python3 -m leansignal.studies.prefix_resample check-freeze --work <work>",
+  "python3 -m leansignal.harness.submit --job-dir <job> --module leansignal.studies.prefix_resample --hours <h> --queue auto_free -- generate --work <work> --split valid --shard K/N",
+  "python3 -m leansignal.studies.prefix_resample generate --work <work> --split <split> --shard K/N --max-num-seqs 4 --max-seconds 40000",
+  "python3 -m leansignal.studies.prefix_resample verify --work <work> --split <split> --project <cache> --workers 6 --follow",
+  "python3 -m leansignal.studies.prefix_resample analyse --work <work> --split <split> --out <record>/analysis.json"
+ ],
+ "compute": {
+  "gpu_queue": "auto_free only",
+  "paid": "never",
+  "lean_workers": 6
+ }
+}

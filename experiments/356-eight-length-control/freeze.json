@@ -1,0 +1,53 @@
+{
+  "script": "leansignal/analysis/eight_length.py",
+  "mode": "freeze",
+  "split": "test",
+  "banks": [
+    "goedel-minif2f-test",
+    "deepseek-minif2f-test"
+  ],
+  "deploy": 8,
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "primary": 0.5,
+  "orders": 200,
+  "boot": 2000,
+  "policies": [
+    "RR",
+    "RANK",
+    "LEN"
+  ],
+  "seed_rules": {
+    "bootstrap": "sha256('eightboot-pooled', n_unique)[:63] (same as 355)"
+  },
+  "helpers": {
+    "leansignal/analysis/two_level.py": "0cbbbeaa8132a11c046595012362f40a46ebde7c814012206c62d46e932ae75c",
+    "leansignal/analysis/check_allocation.py": "f2adc72216c8afe0555d8f579a55e46c5ec13802942cf476094de9dc6befd56b",
+    "leansignal/analysis/sealed_ranking.py": "41a47654220a970634be778f6621fe026c67cdb518c677eb555671d9a764afeb",
+    "leansignal/analysis/early_abort.py": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+    "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+    "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363",
+    "leansignal/analysis/eight_length.py": "b6be570a852bb42fdb243a59908310fa2692928799a1c507beb38ad610fd3992",
+    "experiments/356-eight-length-control/PLAN.md": "017c1f084c85aee9de7c2f4518b54067274cde226c513d5b56d253962581f678"
+  },
+  "reference_355": "3c5083bc0745f58e6782a2b349c738d883412f0e5a68fe0e5c6e7c3ffb9641cf",
+  "bank_manifests": {
+    "goedel-minif2f-test": {
+      "bank": "goedel-minif2f-test",
+      "split": "test",
+      "files": 490,
+      "manifest_sha256": "1e83e9b0756700b5e10f11e0a58fcc797b6ea9138041115c2f8cae250cbfd694"
+    },
+    "deepseek-minif2f-test": {
+      "bank": "deepseek-minif2f-test",
+      "split": "test",
+      "files": 490,
+      "manifest_sha256": "fb601b047c3bfa1830de7bf4a1950e9e55eeee4e7ffd7b554a6e58a51faa627c"
+    }
+  }
+}

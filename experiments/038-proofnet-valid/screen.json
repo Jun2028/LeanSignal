@@ -1,0 +1,35 @@
+{
+ "run": "data/038-proofnet-valid-20261114",
+ "theorems": 154,
+ "samples": 2464,
+ "min_samples_per_theorem": 16,
+ "truncated": 313,
+ "loop": 278,
+ "garbage": 182,
+ "degenerate": 499,
+ "degenerate_share": 0.2025,
+ "duplicate_outputs": 0,
+ "all_degenerate_theorems": [],
+ "output_tokens": {
+  "n": 2464,
+  "mean": 11197.9,
+  "p10": 1692,
+  "p25": 3304,
+  "p50": 6746,
+  "p75": 11989,
+  "p90": 40680,
+  "max": 40819
+ },
+ "output_tokens_total": 27591730,
+ "garbage_onset_tokens": {
+  "n": 182,
+  "mean": 7581.0,
+  "p10": 2649,
+  "p25": 4265,
+  "p50": 6894,
+  "p75": 9371,
+  "p90": 13123,
+  "max": 29574
+ },
+ "definition": "005 bank_report: loop < 100 distinct ids in the last 2,000; garbage a 600-char window >= 75% digits, parens, = or spaces; degenerate = truncated, loop or garbage"
+}

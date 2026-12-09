@@ -1,0 +1,20 @@
+{
+ "frozen": "2026-11-17, before any bank sketch was compiled and before any outcome was joined to a feature (record 165)",
+ "sha256": {
+  "scripts/sketch_signal.py": "3e6ed8fd4e549ae929fdd08752e40049b16632b1bf596d50b95a8cea6edc58ab",
+  "scripts/lemma_extract.py": "f3b9b87d10543313d1a001d09612333a2be196d88fdcec513fc68a82a9b4eef9",
+  "scripts/lemma_labels.py": "1bd575bfc7d99808337c9ad8e85d47cda5a6733b7c238a4ea8a2270512c3977c",
+  "scripts/rollouts.py": "42b1d9378221399bf85907e2a93310b2defb716c401b33a433e8e6e29d1304d8",
+  "scripts/internal_signals.py": "c3680fcc49d06da6f7267f8852610dace609966e0aca940695fcb77bd16ed107",
+  "scripts/lean_slots.py": "a72dd78494eb1b7a87f118519f51c35d04895fb80ebd73f1248e063b7b990aa8"
+ },
+ "inputs": {
+  "sketches-deepseek-minif2f.jsonl": "63423b7ae6f666b7dab6fa4b5cf47112ee18b170a9e5460e1ea6114b8fb6d57e",
+  "sketches-goedel-leanworkbook.jsonl": "f91eca7a62b450deab1ba007be4b6d97024aa0cd3b12744a9880d5c5d19ba91f",
+  "sketches-goedel-minif2f.jsonl": "afea9b0016f3c1227dd716b3dfb2a8d2848a39eca03efecbf2481dd514466110",
+  "sketches-goedel-proofnet.jsonl": "dc45d96f55d5e34390b1845341f41afb5f5bc4868c4d44f123a1936b71c607a7",
+  "ls144 lemma-rows.jsonl": "9dcc10a2fea7443bb1021189a60088ebe9261c7609d8b2049e8583613799a3b3"
+ },
+ "lean": "Lean 4.9.0, Mathlib f0957a7 (lean49 archive d48db361..., checked), cache /var/tmp/leansignal-lean49-ey0csapj on login-2",
+ "python": "system python3 with numpy"
+}

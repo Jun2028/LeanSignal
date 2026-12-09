@@ -1,0 +1,34 @@
+{
+ "goedel-minif2f": {
+  "theorems": 244,
+  "never": 42,
+  "attempts": 1112,
+  "out_not_stopped": 34,
+  "in_scope": 1078,
+  "in_scope_failed": 533,
+  "mixed": 97,
+  "in_scope_passed": 545,
+  "always": 105
+ },
+ "goedel-proofnet": {
+  "theorems": 154,
+  "never": 126,
+  "attempts": 1224,
+  "in_scope": 1069,
+  "in_scope_failed": 952,
+  "out_not_stopped": 155,
+  "mixed": 27,
+  "in_scope_passed": 117,
+  "always": 1
+ },
+ "deepseek-minif2f": {
+  "theorems": 244,
+  "never": 51,
+  "attempts": 1152,
+  "in_scope": 1152,
+  "in_scope_failed": 622,
+  "mixed": 93,
+  "in_scope_passed": 530,
+  "always": 100
+ }
+}

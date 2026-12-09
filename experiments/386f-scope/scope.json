@@ -1,0 +1,226 @@
+{
+ "banks": {
+  "deepseek-minif2f": {
+   "class_mix": {
+    "all_earliest": {
+     "other": 171,
+     "tactic-failed": 350,
+     "type-mismatch": 65,
+     "unknown-name": 24,
+     "unsolved-goals": 478
+    },
+    "included": {
+     "other": 40,
+     "tactic-failed": 169,
+     "type-mismatch": 22,
+     "unknown-name": 15,
+     "unsolved-goals": 118
+    },
+    "never_passed_theorem": {
+     "other": 115,
+     "tactic-failed": 174,
+     "type-mismatch": 39,
+     "unknown-name": 7,
+     "unsolved-goals": 344
+    }
+   },
+   "dropped": {
+    "no_code_or_hash": 16
+   },
+   "failed": 1234,
+   "prover": "DeepSeek-ProVer-V2-7B",
+   "split": "valid",
+   "statuses": {
+    "included:": 364,
+    "no_error_line:messages_capped": 110,
+    "no_error_line:no_error_header": 36,
+    "no_error_line:statement_error": 58,
+    "no_plant:no_plant_in_band": 23,
+    "no_plant:theorem_never_passed": 620,
+    "no_raw_line:no_error_line_in_grid": 23
+   },
+   "theorems_included": 89,
+   "theorems_never_passed": 51,
+   "theorems_with_failures": 143
+  },
+  "deepseek-minif2f-test": {
+   "class_mix": {
+    "all_earliest": {
+     "other": 251,
+     "parse": 3,
+     "tactic-failed": 521,
+     "type-mismatch": 46,
+     "unknown-name": 13,
+     "unsolved-goals": 603
+    },
+    "included": {
+     "other": 40,
+     "tactic-failed": 214,
+     "type-mismatch": 17,
+     "unknown-name": 4,
+     "unsolved-goals": 194
+    },
+    "never_passed_theorem": {
+     "other": 148,
+     "parse": 3,
+     "tactic-failed": 300,
+     "type-mismatch": 29,
+     "unknown-name": 9,
+     "unsolved-goals": 395
+    }
+   },
+   "dropped": {
+    "no_code_or_hash": 27,
+    "not_stop": 2
+   },
+   "failed": 1606,
+   "prover": "DeepSeek-ProVer-V2-7B",
+   "split": "test",
+   "statuses": {
+    "included:": 469,
+    "no_error_line:messages_capped": 138,
+    "no_error_line:no_error_header": 31,
+    "no_error_line:statement_error": 122,
+    "no_plant:no_plant_in_band": 18,
+    "no_plant:theorem_never_passed": 810,
+    "no_raw_line:no_error_line_in_grid": 18
+   },
+   "theorems_included": 90,
+   "theorems_never_passed": 65,
+   "theorems_with_failures": 159
+  },
+  "goedel-minif2f": {
+   "class_mix": {
+    "all_earliest": {
+     "other": 124,
+     "tactic-failed": 307,
+     "type-mismatch": 68,
+     "unknown-name": 21,
+     "unsolved-goals": 360
+    },
+    "included": {
+     "other": 34,
+     "tactic-failed": 162,
+     "type-mismatch": 51,
+     "unknown-name": 12,
+     "unsolved-goals": 134
+    },
+    "never_passed_theorem": {
+     "other": 75,
+     "tactic-failed": 141,
+     "type-mismatch": 15,
+     "unknown-name": 9,
+     "unsolved-goals": 203
+    }
+   },
+   "dropped": {
+    "not_stop": 88
+   },
+   "failed": 1051,
+   "prover": "Goedel-ProVer-V2-8B",
+   "split": "valid",
+   "statuses": {
+    "included:": 393,
+    "no_error_line:messages_capped": 161,
+    "no_error_line:no_error_header": 10,
+    "no_error_line:statement_error": 64,
+    "no_plant:no_plant_in_band": 19,
+    "no_plant:theorem_never_passed": 393,
+    "no_raw_line:no_error_line_in_grid": 11
+   },
+   "theorems_included": 94,
+   "theorems_never_passed": 42,
+   "theorems_with_failures": 139
+  },
+  "goedel-minif2f-test": {
+   "class_mix": {
+    "all_earliest": {
+     "other": 186,
+     "parse": 1,
+     "tactic-failed": 420,
+     "type-mismatch": 77,
+     "unknown-name": 18,
+     "unsolved-goals": 453
+    },
+    "included": {
+     "other": 44,
+     "tactic-failed": 268,
+     "type-mismatch": 43,
+     "unknown-name": 13,
+     "unsolved-goals": 225
+    },
+    "never_passed_theorem": {
+     "other": 100,
+     "tactic-failed": 137,
+     "type-mismatch": 27,
+     "unknown-name": 2,
+     "unsolved-goals": 188
+    }
+   },
+   "dropped": {
+    "not_stop": 91
+   },
+   "failed": 1398,
+   "prover": "Goedel-ProVer-V2-8B",
+   "split": "test",
+   "statuses": {
+    "included:": 593,
+    "no_error_line:messages_capped": 215,
+    "no_error_line:no_error_header": 28,
+    "no_error_line:statement_error": 100,
+    "no_plant:no_plant_in_band": 51,
+    "no_plant:theorem_never_passed": 390,
+    "no_raw_line:no_error_line_in_grid": 21
+   },
+   "theorems_included": 119,
+   "theorems_never_passed": 45,
+   "theorems_with_failures": 166
+  }
+ },
+ "definition": "Every failed attempt of the four frozen 386 banks (the 144 loaded attempts the verifier did not pass) gets one population status: included in the map, or the first condition that kept it out (no usable first error line, no raw-block line, an edge span, no token array, or no matched passing plant). The status is cross-tabulated with the earliest-source-position error class (360 vocabulary) and with the class source (earliest, tail, none); theorem counts are unique theorem names. No signal value is read and no threshold or verdict is declared.",
+ "guards": {
+  "included_keys_match": true,
+  "pairs_sha256": "1e47ffaa7298b8c66be57fd745258214e306f61ab6dd63034e507390b480573e",
+  "status_sums_match": true,
+  "yield_counters_match": true
+ },
+ "pooled": {
+  "class_mix": {
+   "all_earliest": {
+    "other": 732,
+    "parse": 4,
+    "tactic-failed": 1598,
+    "type-mismatch": 256,
+    "unknown-name": 76,
+    "unsolved-goals": 1894
+   },
+   "included": {
+    "other": 158,
+    "tactic-failed": 813,
+    "type-mismatch": 133,
+    "unknown-name": 44,
+    "unsolved-goals": 671
+   },
+   "never_passed_theorem": {
+    "other": 438,
+    "parse": 3,
+    "tactic-failed": 752,
+    "type-mismatch": 110,
+    "unknown-name": 27,
+    "unsolved-goals": 1130
+   }
+  },
+  "failed": 5289,
+  "included": 1819,
+  "theorems_included": 392,
+  "theorems_never_passed": 203,
+  "theorems_with_failures": 607
+ },
+ "population": {
+  "dropped": {
+   "no_code_or_hash": 43,
+   "not_stop": 181
+  },
+  "failed": 5289
+ }
+}

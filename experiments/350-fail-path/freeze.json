@@ -1,0 +1,51 @@
+{
+  "module": "leansignal/analysis/fail_path.py",
+  "module_sha": "2870d209658e04b09b14f784777acb908a7f1e0327dcd244634d81e9a730522e",
+  "plan": "experiments/350-fail-path/PLAN.md",
+  "plan_sha": "5ad5ba9795514a0889f2853272c7e85d66bc684d2edcd2b8611e76307811d7b2",
+  "helpers": {
+    "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+    "leansignal/analysis/lemma_extract.py": "00334047312ee288439d1d051a2e10921ae54d831f959e7d6905323a6c4c2e50",
+    "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363"
+  },
+  "split": "test",
+  "banks": {
+    "goedel-minif2f-test": {
+      "run": "data/002-rollouts-v2-20261114",
+      "files": 488,
+      "digest": "7ef3a6e16f4695aa45cf3746ca9c318056cb9ebd88a6d38e05f42220b1baa70d",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+      "protocol": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67"
+    },
+    "deepseek-minif2f-test": {
+      "run": "data/054-second-prover-test-20261114",
+      "files": 488,
+      "digest": "65ff82f982a424a5d126f2812a3bf62b5aef0ca16b8e91a355ea9c23f5cc645b",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+      "protocol": "941a036ef5462598c0714d676b5e43614b1ce47499116924e35e8972843216d6"
+    },
+    "lean-workbook-test": {
+      "run": "data/129-lean-workbook/bank",
+      "files": 896,
+      "digest": "dd8c087335cfe322af4b084964d47f688c6c63f680cb362d6831e083f6c64c97",
+      "bank_json": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1",
+      "protocol": "9f838ed997fecc1f02154555146945a9ed89ce799bd62effa5dc1a7a208a91aa"
+    },
+    "proofnet-test": {
+      "run": "data/145-proofnet-test",
+      "files": 312,
+      "digest": "24f975ce91f00651886358b56ce5dc39ac25d4a1d3ef8d441d1776fe7e2c3a16",
+      "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+      "protocol": "30c55a1289c1730e4d80bd3b2db93ed6e564cf3144ddfb4a32a11dff6e508322"
+    }
+  },
+  "rule": {
+    "P1": "q2-u2 > 0",
+    "P2": "mean(A2-E2) > 0",
+    "bootstrap": {
+      "replicates": 4000,
+      "seed": 350,
+      "unit": "theorem"
+    }
+  }
+}

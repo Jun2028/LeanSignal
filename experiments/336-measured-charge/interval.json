@@ -1,0 +1,101 @@
+{
+ "analysis": "measured-charge-interval",
+ "candidates": 9556,
+ "cluster_bootstrap": {
+  "a": {
+   "hi": 0.02277844827119604,
+   "lo": 0.021183790598350873,
+   "mean": 0.022024798992330716,
+   "median": 0.022046773909064715,
+   "n": 3537,
+   "sd": 0.00041426396922402954
+  },
+  "b": {
+   "hi": 0.0003319273738854314,
+   "lo": 1.2339122574349264e-05,
+   "mean": 0.00014556772193441338,
+   "median": 0.00012847654723181431,
+   "n": 3537,
+   "sd": 8.700930996606304e-05
+  },
+  "d": {
+   "hi": 0.08752904294326617,
+   "lo": 0.01031683369161821,
+   "mean": 0.04827171311810863,
+   "median": 0.04722356290918161,
+   "n": 3537,
+   "sd": 0.01930950919083156
+  },
+  "invalid": 463,
+  "lam": {
+   "hi": 0.020430491805175758,
+   "lo": 0.0020455576063236856,
+   "mean": 0.009372716580453386,
+   "median": 0.008467256568478366,
+   "n": 3537,
+   "sd": 0.004936923103763829
+  }
+ },
+ "clusters": 12,
+ "jackknife": {
+  "lambda_median": {
+   "hi": 0.008052410499269665,
+   "lo": 0.0054873214818177115,
+   "mean": 0.007240428821503242,
+   "median": 0.007210493333346632,
+   "n": 54,
+   "sd": 0.0008619050466208533
+  },
+  "n": 54
+ },
+ "point": {
+  "a": 0.022107017670460114,
+  "b": 0.00010513362418464265,
+  "d": 0.04482028581738817,
+  "lambda_median": 0.007240384946315367,
+  "prefill_price_over_generated": 0.004755667442430488
+ },
+ "post_hoc": true,
+ "reading": "The candidate spread is not a fit uncertainty: bootstrapping the 54 requests and the theorem clusters puts the median lambda_eff in a narrow band around the point estimate, and the qualitative claim (far below the frozen 0.1 cell) does not depend on either interval. A point estimate is still what the record quotes; the talk should say \"descriptive\" and avoid \"resolved\" unless it quotes these intervals.",
+ "request_bootstrap": {
+  "a": {
+   "hi": 0.022800091484382,
+   "lo": 0.02088377898802999,
+   "mean": 0.022027329381810856,
+   "median": 0.022108660693676695,
+   "n": 3343,
+   "sd": 0.0005051751111961681
+  },
+  "b": {
+   "hi": 0.0003046704131214263,
+   "lo": 8.416075184604463e-06,
+   "mean": 0.0001284301729284523,
+   "median": 0.00011861545081106933,
+   "n": 3343,
+   "sd": 8.113280869609096e-05
+  },
+  "d": {
+   "hi": 0.09525962686014616,
+   "lo": 0.009562039416480097,
+   "mean": 0.04789591336881594,
+   "median": 0.045565378527227356,
+   "n": 3343,
+   "sd": 0.02172545504406689
+  },
+  "invalid": 657,
+  "lam": {
+   "hi": 0.01912035734072549,
+   "lo": 0.0018013518343138381,
+   "mean": 0.008581322700320373,
+   "median": 0.007875619038423078,
+   "n": 3343,
+   "sd": 0.0047539182622063116
+  }
+ },
+ "resamples": 4000,
+ "seeds": {
+  "cluster": 336002,
+  "request": 336001
+ },
+ "timed_requests": 54
+}

@@ -1,0 +1,19 @@
+{
+ "frozen": "2026-11-17, before any spliced proof was compiled (record 160)",
+ "sha256": {
+  "scripts/splice.py": "5a5d81716aeb387e3030b93df1aef5d92c79485e391228b9accc88fd3c04f6cf",
+  "scripts/lemma_extract.py": "f3b9b87d10543313d1a001d09612333a2be196d88fdcec513fc68a82a9b4eef9",
+  "scripts/lemma_labels.py": "1bd575bfc7d99808337c9ad8e85d47cda5a6733b7c238a4ea8a2270512c3977c",
+  "scripts/rollouts.py": "42b1d9378221399bf85907e2a93310b2defb716c401b33a433e8e6e29d1304d8",
+  "scripts/lean_slots.py": "a72dd78494eb1b7a87f118519f51c35d04895fb80ebd73f1248e063b7b990aa8"
+ },
+ "inputs": {
+  "instances-goedel-minif2f.jsonl": "2c0486a3151a542c3fb0e7baded37b190cdf3f4aae5b3cb6bf7c7d9d18c217b7",
+  "instances-goedel-proofnet.jsonl": "b97799e4e2eb623d23b5e5b1fe7d76fbd91dba1055a40c1783eee9f64e7ff411",
+  "instances-goedel-leanworkbook.jsonl": "4a27162f08cf10847f28fada30d9f67c3592606c9d33575db558f9eb3126aba6",
+  "instances-deepseek-minif2f.jsonl": "5a50318285ba230325707d586f4a90dbfca82b471be3de32dc17dd8f9768e4ee",
+  "lean out files (912, digest of sorted path+sha256 lines)": "7e357eda21392335372630b44884761164cdcae53399fb3b4e3148464b05c41b"
+ },
+ "lean": "Lean 4.9.0, Mathlib f0957a7 (lean49 archive d48db361...), cache /var/tmp/leansignal-lean49-ua20c5w0 on login-2",
+ "python": "system python3 on login-2 with numpy"
+}

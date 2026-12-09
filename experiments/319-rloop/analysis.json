@@ -1,0 +1,223 @@
+{
+ "analysis": "319-rloop",
+ "date": "2026-11-28T10:43:37+0800",
+ "population": {
+  "attempts": 826,
+  "digest": "cdfdd12be554123b9c43e8b976646cefe0068a9afc54730d63638a4b4b583aa8",
+  "counts": {
+   "attempts": 826,
+   "theorems": 248,
+   "minif2f_attempts": 278,
+   "minif2f_theorems": 101,
+   "proofnet_attempts": 548,
+   "proofnet_theorems": 147,
+   "empty_capture": 7
+  },
+  "units": {
+   "goedel-minif2f": 4747.892674180328,
+   "goedel-proofnet": 11197.94237012987
+  }
+ },
+ "coverage": {
+  "rounds": 1,
+  "arms": [
+   "Own",
+   "Proof",
+   "Filler"
+  ],
+  "scheduled_blocks": 2478,
+  "generated_blocks": 2478,
+  "missing_generate": 0,
+  "missing_generate_rows": [],
+  "missing_verify": 0,
+  "missing_verify_rows": []
+ },
+ "status": "COMPLETE",
+ "coprimaries": {
+  "A_token_charged": {
+   "interval": {
+    "point_pp": 3.2687651331719128,
+    "lo_pp": 1.4457613848897395,
+    "hi_pp": 5.29563698142323,
+    "level": 97.5,
+    "attempts": 826,
+    "theorems": 248
+   },
+   "verdict": "HELPS",
+   "mde_signflip": {
+    "mde80_pp": 2.431510095818804,
+    "null_sd_pp": 0.8679050989056004,
+    "method": "theorem-level sign-flip of the paired per-block differences, 2000 replicates; prospective MDE80 = 2.802 x null SD (not the observed interval)"
+   },
+   "discordance": {
+    "q": 0.027239709443099273,
+    "closed_form_mde80_pp": 2.2755916971989385
+   }
+  },
+  "B_mechanism": {
+   "interval": {
+    "point_pp": 3.2687651331719128,
+    "lo_pp": 1.4098606642311613,
+    "hi_pp": 5.257221604165703,
+    "level": 97.5,
+    "attempts": 826,
+    "theorems": 248
+   },
+   "verdict": "HELPS",
+   "mde_signflip": {
+    "mde80_pp": 2.431510095818804,
+    "null_sd_pp": 0.8679050989056004,
+    "method": "theorem-level sign-flip of the paired per-block differences, 2000 replicates; prospective MDE80 = 2.802 x null SD (not the observed interval)"
+   },
+   "discordance": {
+    "q": 0.027239709443099273,
+    "closed_form_mde80_pp": 2.2755916971989385
+   }
+  }
+ },
+ "goal_state_sensitivity": {
+  "error_only": {
+   "interval": {
+    "point_pp": 4.166666666666667,
+    "lo_pp": 2.0491803278688523,
+    "hi_pp": 6.521853546910754,
+    "level": 95.0
+   },
+   "attempts": 480
+  },
+  "goal_state": {
+   "interval": {
+    "point_pp": 5.376344086021505,
+    "lo_pp": 0.0,
+    "hi_pp": 11.11423220973781,
+    "level": 95.0
+   },
+   "attempts": 93
+  },
+  "both": {
+   "interval": {
+    "point_pp": 0.7905138339920948,
+    "lo_pp": -1.2295081967213115,
+    "hi_pp": 2.9523813246607022,
+    "level": 95.0
+   },
+   "attempts": 253
+  }
+ },
+ "round_pass_rates": {
+  "round_0": {
+   "Own": {
+    "n": 826,
+    "pass_rate": 0.060533
+   },
+   "Proof": {
+    "n": 826,
+    "pass_rate": 0.027845
+   },
+   "Filler": {
+    "n": 826,
+    "pass_rate": 0.033898
+   }
+  }
+ },
+ "contrasts_95": {
+  "Own-Filler|goedel": {
+   "interval": {
+    "point_pp": 2.6634382566585955,
+    "lo_pp": 0.8608248582485825,
+    "hi_pp": 4.5567907102464265,
+    "level": 95.0
+   },
+   "attempts": 826,
+   "theorems": 248
+  },
+  "Own-Proof|goedel": {
+   "interval": {
+    "point_pp": 3.2687651331719128,
+    "lo_pp": 1.6489503221783413,
+    "hi_pp": 5.078646037018889,
+    "level": 95.0
+   },
+   "attempts": 826,
+   "theorems": 248
+  }
+ },
+ "format_descriptives": {
+  "Filler": {
+   "blocks": 826,
+   "no_checkable_rate": 0.090799,
+   "truncated_rate": 0.090799,
+   "near_copy_rate": 0.272397,
+   "exact_copy_rate": 0.056901,
+   "plan_share_chars": 0.561718
+  },
+  "Own": {
+   "blocks": 826,
+   "no_checkable_rate": 0.095642,
+   "truncated_rate": 0.095642,
+   "near_copy_rate": 0.182809,
+   "exact_copy_rate": 0.027845,
+   "plan_share_chars": 0.500731
+  },
+  "Proof": {
+   "blocks": 826,
+   "no_checkable_rate": 0.078692,
+   "truncated_rate": 0.077482,
+   "near_copy_rate": 0.309927,
+   "exact_copy_rate": 0.065375,
+   "plan_share_chars": 0.508957
+  }
+ },
+ "token_match": {
+  "by_arm": {
+   "Filler": {
+    "cells": 826,
+    "mean_input_tokens": 2464.25
+   },
+   "Own": {
+    "cells": 826,
+    "mean_input_tokens": 2464.25
+   },
+   "Proof": {
+    "cells": 826,
+    "mean_input_tokens": 2139.06
+   }
+  },
+  "own_minus_filler_round0": {
+   "cells": 826,
+   "exact": 826,
+   "mean_input_tokens": 0.0,
+   "max_abs": 0
+  }
+ },
+ "content_scope": "content_licensed",
+ "jaccard": {
+  "sibling": {
+   "n": 788,
+   "mean": 0.365077
+  },
+  "foreign": {
+   "n": 826,
+   "mean": 0.230883
+  }
+ },
+ "matching": {
+  "goedel-minif2f": {
+   "rows": 278,
+   "same_class": 276,
+   "fallback": 2,
+   "sha256": "b128ec0083d61af3511ad4e5697a5300a831bbf03c9d4268ee8b6629c368b54b"
+  },
+  "goedel-proofnet": {
+   "rows": 548,
+   "same_class": 548,
+   "fallback": 0,
+   "sha256": "029eb11de72119e20b4c775d60d97aff98c9b96a812a6a6688e71019f0eebdd8"
+  }
+ },
+ "lambdas": {
+  "0.3": "solve-within-3-units in analysis only for lambda 0.3"
+ },
+ "note": "Co-primaries at 97.5% (two-sided alpha 0.025 each). Scoping rules: (1) if a co-primary is positive pooled but its error-only 95% interval includes 0 while its goal-state interval excludes 0, the record sentence is scoped to goal-state diagnostics (see goal_state_sensitivity); (2) the Filler is the token-matched length control, so no \"the Lean diagnostic content\" sentence is written unless the 95% Own-Filler contrast is positive (content_scope).",
+ "paper": "Record/talk only; no abstract edit (go/no-go 2026-11-26 12:00 SGT, 237 holds both GPU slots); pre-written sentences in PLAN.md."
+}

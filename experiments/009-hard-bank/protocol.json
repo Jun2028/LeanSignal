@@ -1,0 +1,26 @@
+{
+ "study": "002 early signals of proof failure: harder bank (MathOlympiadBench, ProofNet#)",
+ "frozen": "2026-11-13, before any generation on this bank; generation and verification settings copied unchanged from the miniF2F run",
+ "model": "Goedel-LM/Goedel-Prover-V2-8B (local copy models/Goedel-LM__Goedel-Prover-V2-8B, BF16)",
+ "generation": {
+  "prompt": "official DeepSeekCoTHandler.prover_inference (Goedel-Prover-V2@2e9036e)",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "max_model_len": 40960,
+  "max_tokens": "max_model_len - prompt tokens",
+  "seed": "sha256(name/sample)[:8]",
+  "samples_per_theorem_initial": 16
+ },
+ "verification": {
+  "statement": "official replace_statement_in_proof; apply?/exact? rejected; axiom check on the bank row theorem name",
+  "lean": "Lean 4.9.0, Mathlib f0957a7 (lean49 archive d48db361...)",
+  "timeout_seconds": 120,
+  "accept": "returncode 0 and axioms subset of {propext, Classical.choice, Quot.sound}",
+  "truncated_outputs": "count as failures (no code returned)"
+ },
+ "splits": {
+  "valid": "development: MathOlympiadBench hash half (171) and ProofNet# valid (154); all design and tuning",
+  "test": "sealed: MathOlympiadBench other half (180) and ProofNet# test (156); outcomes are not summarized or analysed until selectors, features, thresholds and the analysis script are frozen and committed"
+ },
+ "bank": "bank.json sha256 9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885 (experiments/009-hard-bank/manifest.json)"
+}

@@ -1,0 +1,282 @@
+{
+ "bar": 0.7,
+ "boot": 2000,
+ "compute": {
+  "api_calls": 0,
+  "cpu_seconds": 382.0,
+  "gpu_seconds": 0,
+  "host": "login-1",
+  "lean_processes": 0,
+  "peak_rss_mb": 277.5,
+  "tokens_generated": 0,
+  "wall_seconds": 613.0
+ },
+ "control": {
+  "passed": true,
+  "question": "solved vs hard-true, same state, same head; valid OOF and valid -> test transfer",
+  "test": {
+   "high95": 0.9827158331861462,
+   "low95": 0.8877107865488743,
+   "point": 0.9412413793103448
+  },
+  "valid_oof": {
+   "high95": 0.8902477854482662,
+   "low95": 0.706683396013207,
+   "point": 0.8054587688734031
+  }
+ },
+ "control_population": {
+  "rows": 305,
+  "solved": 57,
+  "test": 154,
+  "valid": 151
+ },
+ "inputs": {
+  "bank_run": "data/197-misformalisation/bank-20261124b",
+  "bank_sha256": "d1b96aefc635c6e638ea2899fb2f3c0c70675c1a5885f3051cbe3d9881cc0347",
+  "features_test": "data/145-features/bank/test",
+  "features_test_index_sha256": "e41a7c954a81e324002cca771e8ead4d3f6b84b709bfbc3e0a07e8ea1f0c1859",
+  "features_valid": "data/038-features-20261114/bank/valid",
+  "features_valid_index_sha256": "01f7d9e9bb9e8af92913e57eef5943c8cac0717215dfc6d4d8e1a7c6338ca01f",
+  "labels": "experiments/197-misformalisation/labels.json",
+  "labels_sha256": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "misformalised_sha256": "74bfe673805626d9c23819acc072cfe9756b0cb72e52620ac938e36c18de2f46",
+  "module_sha256": "f8bb8da502a1b57708afa69423e950ce0d8468ed0704027c7116a66dabf8e34e",
+  "states_false": "data/197-misformalisation/prompt-states",
+  "states_false_index_sha256": "13a10917d2c369bd81e5eb9a225abdc74a495bb7185bc62094a41c4cf03248df"
+ },
+ "join_check": {
+  "cosine": [
+   0.999991,
+   0.999968,
+   0.999909,
+   0.999925
+  ],
+  "layers": [
+   9,
+   18,
+   27,
+   36
+  ],
+  "note": "one 038 theorem re-extracted with extract_false.py on CPU and compared with its cached GPU prefill-v1 prompt_last state",
+  "relative_l2": [
+   0.004335,
+   0.008039,
+   0.013592,
+   0.012684
+  ],
+  "theorem": "proofnet_Artin_exercise_10_2_4"
+ },
+ "layers": [
+  9,
+  18,
+  27,
+  36
+ ],
+ "min_gain": 0.05,
+ "population": {
+  "test": {
+   "false": 29,
+   "hard_true": 125,
+   "theorems": 154
+  },
+  "valid": {
+   "false": 31,
+   "hard_true": 123,
+   "theorems": 154
+  }
+ },
+ "primary_layer": 27,
+ "reading": "INCONCLUSIVE",
+ "secondary": {
+  "control_state_test": {
+   "high95": 0.9827158331861462,
+   "low95": 0.8877107865488743,
+   "point": 0.9412413793103448
+  },
+  "layers": {
+   "18": {
+    "high95": 0.7720966177677403,
+    "low95": 0.5685414081885857,
+    "point": 0.6755862068965517
+   },
+   "27": {
+    "high95": 0.827152363135856,
+    "low95": 0.61288676761027,
+    "point": 0.7238620689655172
+   },
+   "36": {
+    "high95": 0.7937658850652272,
+    "low95": 0.5727521561811038,
+    "point": 0.6893793103448276
+   },
+   "9": {
+    "high95": 0.7320930392722147,
+    "low95": 0.5053723611909077,
+    "point": 0.6226206896551724
+   }
+  },
+  "pca32": {
+   "high95": 0.8313654761904762,
+   "low95": 0.6350137931034483,
+   "point": 0.7373793103448276
+  },
+  "pooled_loto": {
+   "auroc": {
+    "state": {
+     "high95": 0.6688277813608065,
+     "low95": 0.4964154760269186,
+     "point": 0.583266129032258
+    },
+    "state - text_tfidf": {
+     "high95": 0.11958432083732744,
+     "low95": -0.06677531519140718,
+     "point": 0.022916666666666696
+    },
+    "state - text_tfidf_length": {
+     "high95": 0.13687064413120456,
+     "low95": -0.04576252702217395,
+     "point": 0.043010752688172005
+    },
+    "text_tfidf": {
+     "high95": 0.6378678327532574,
+     "low95": 0.47974831206067337,
+     "point": 0.5603494623655914
+    },
+    "text_tfidf_length": {
+     "high95": 0.6171512603658711,
+     "low95": 0.4597635561132449,
+     "point": 0.540255376344086
+    }
+   },
+   "books": [
+    "proofnet_Artin",
+    "proofnet_Axler",
+    "proofnet_Dummit_Foote",
+    "proofnet_Herstein",
+    "proofnet_Ireland_Rosen",
+    "proofnet_Munkres",
+    "proofnet_Pugh",
+    "proofnet_Putnam",
+    "proofnet_Rudin",
+    "proofnet_Shakarchi"
+   ],
+   "folds": 10,
+   "rows": 308
+  }
+ },
+ "seed": 0,
+ "study": "197-prompt-state",
+ "test": {
+  "auroc_se": 0.059692699644132347,
+  "best_baseline": "textbook",
+  "contrasts": {
+   "state": {
+    "high95": 0.827152363135856,
+    "low95": 0.61288676761027,
+    "point": 0.7238620689655172
+   },
+   "state - text_length": {
+    "high95": 0.3179571855293726,
+    "low95": -0.00837298861852432,
+    "point": 0.15517241379310343
+   },
+   "state - text_tfidf": {
+    "high95": 0.22056480486931607,
+    "low95": -0.011578958435282543,
+    "point": 0.10206896551724132
+   },
+   "state - text_tfidf_length": {
+    "high95": 0.22922248432137093,
+    "low95": -0.006315325609410424,
+    "point": 0.1070344827586206
+   },
+   "state - textbook": {
+    "high95": 0.24969163781641485,
+    "low95": -0.024652839663553187,
+    "point": 0.10827586206896544
+   },
+   "text_length": {
+    "high95": 0.6863608995195024,
+    "low95": 0.43921785317018913,
+    "point": 0.5686896551724138
+   },
+   "text_tfidf": {
+    "high95": 0.7232227097026273,
+    "low95": 0.5102384100123392,
+    "point": 0.6217931034482759
+   },
+   "text_tfidf_length": {
+    "high95": 0.7171839090203388,
+    "low95": 0.5044727932084273,
+    "point": 0.6168275862068966
+   },
+   "textbook": {
+    "high95": 0.7162066055930568,
+    "low95": 0.5038259368460208,
+    "point": 0.6155862068965517
+   }
+  },
+  "detection_floor": 0.6484557440149572,
+  "state_C": 0.003
+ },
+ "valid_oof": {
+  "best_baseline": "textbook",
+  "contrasts": {
+   "state": {
+    "high95": 0.819847209360567,
+    "low95": 0.5932165343384979,
+    "point": 0.7130868082874378
+   },
+   "state - text_length": {
+    "high95": 0.43181618376492303,
+    "low95": 0.1249088623507228,
+    "point": 0.28363493312352483
+   },
+   "state - text_tfidf": {
+    "high95": 0.19806891063266935,
+    "low95": -0.03132014013118669,
+    "point": 0.08864411224757418
+   },
+   "state - text_tfidf_length": {
+    "high95": 0.22117846856999734,
+    "low95": -0.013692048853439654,
+    "point": 0.10647783897193819
+   },
+   "state - textbook": {
+    "high95": 0.21849991555873902,
+    "low95": -0.07342896777847238,
+    "point": 0.07946498819826908
+   },
+   "text_length": {
+    "high95": 0.538454532965498,
+    "low95": 0.31945802798544165,
+    "point": 0.4294518751639129
+   },
+   "text_tfidf": {
+    "high95": 0.7436794099013484,
+    "low95": 0.5070772828362115,
+    "point": 0.6244426960398636
+   },
+   "text_tfidf_length": {
+    "high95": 0.7175652296589705,
+    "low95": 0.4878739157941279,
+    "point": 0.6066089693154996
+   },
+   "textbook": {
+    "high95": 0.7560039179104477,
+    "low95": 0.507106009127789,
+    "point": 0.6336218200891687
+   }
+  },
+  "rows": 154,
+  "state_C": [
+   0.003,
+   0.003,
+   0.01,
+   0.3,
+   0.3
+  ]
+ },
+ "verdict": "INCONCLUSIVE"
+}

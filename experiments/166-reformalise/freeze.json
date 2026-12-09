@@ -1,0 +1,41 @@
+{
+ "frozen": "2026-11-17, before any new block was generated (record 166)",
+ "sha256": {
+  "scripts/reformalise.py": "1cd1713ee1ec0a159092321b99781db4d81550b4875d0b298a881f5902e84791",
+  "scripts/rollouts.py": "42b1d9378221399bf85907e2a93310b2defb716c401b33a433e8e6e29d1304d8",
+  "scripts/splice.py": "5a5d81716aeb387e3030b93df1aef5d92c79485e391228b9accc88fd3c04f6cf",
+  "scripts/lean_slots.py": "a72dd78494eb1b7a87f118519f51c35d04895fb80ebd73f1248e063b7b990aa8",
+  "scripts/lemma_labels.py": "1bd575bfc7d99808337c9ad8e85d47cda5a6733b7c238a4ea8a2270512c3977c",
+  "scripts/lemma_extract.py": "f3b9b87d10543313d1a001d09612333a2be196d88fdcec513fc68a82a9b4eef9",
+  "scripts/qualification.py": "01168861679abcd2f567ed8314856e76e97b2b7ebf0b85769ed5ccc0bb81a4a4",
+  "scripts/submit_study.py": "aff4887051d4b989e8bb084ed76b88d42786bd022bbaa9814c6e44846599a82b",
+  "scripts/study.pbs": "0d25555adbd56a722a20fc9c9c73322dabe88fc49c4b5e2398387fcaa0af2969"
+ },
+ "inputs": {
+  "boundary-deepseek-minif2f.jsonl": "3333535749b881eeaed30a0f4022eac409ad90d0e8257e65da8775ba7c3fa9e1",
+  "boundary-goedel-minif2f.jsonl": "b13e157e226ae6c706e34dba040e099e897fd8b0990f72e296c4fa24c314fcbc",
+  "boundary-goedel-proofnet.jsonl": "f93e7201111a5fda77e778172c0bca229d9c87f807b9da5a90f1dd06765f917a",
+  "sample-counts.json": "a4374e292757712dc977c706fc1b03c2e14744338aecf2ea27af0f9c146ae1f2",
+  "sample.jsonl": "ec4852c52cc5f0f215a4ee5180705b6c3d305d2a4d8e744d75b456ff498cc0cc"
+ },
+ "banks": {
+  "goedel-minif2f": {
+   "run": "data/002-rollouts-v2-20261114",
+   "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+  },
+  "goedel-proofnet": {
+   "run": "data/038-proofnet-valid-20261114",
+   "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885"
+  },
+  "deepseek-minif2f": {
+   "run": "data/054-second-prover-valid-20261114",
+   "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+  }
+ },
+ "models": {
+  "goedel": "models/Goedel-LM__Goedel-Prover-V2-8B (the 002 bank copy)",
+  "deepseek": "models/DeepSeek-Prover-V2-7B (the 054 bank copy, a8d9e144)"
+ },
+ "lean": "Lean 4.9.0, Mathlib f0957a7 (lean49 archive d48db361...), cache /var/tmp/leansignal-lean49-bhn_3evg on login-2",
+ "work": "work/r1/work (outside Git)"
+}

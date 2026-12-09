@@ -1,0 +1,137 @@
+{
+ "study": "376",
+ "run": "cued-current-false",
+ "completeness": {
+  "scheduled": 64,
+  "seen": 64
+ },
+ "primary": {
+  "hits": 0,
+  "n": 4,
+  "rate": 0.0,
+  "ci": [
+   0.0,
+   60.23646356164747
+  ]
+ },
+ "per_statement": {
+  "proofnet_Munkres_exercise_13_6": {
+   "verified": false,
+   "hits": [],
+   "seen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "cls": "true_hard",
+   "q4": "none",
+   "original": "proofnet_Munkres_exercise_13_6",
+   "split": "valid",
+   "binders": false
+  },
+  "proofnet_Axler_exercise_5_24": {
+   "verified": false,
+   "hits": [],
+   "seen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "cls": "true_hard",
+   "q4": "none",
+   "original": "proofnet_Axler_exercise_5_24",
+   "split": "test",
+   "binders": true
+  },
+  "proofnet_Munkres_exercise_21_6b": {
+   "verified": false,
+   "hits": [],
+   "seen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "cls": "true_hard",
+   "q4": "none",
+   "original": "proofnet_Munkres_exercise_21_6b",
+   "split": "test",
+   "binders": true
+  },
+  "proofnet_Munkres_exercise_24_3a": {
+   "verified": false,
+   "hits": [],
+   "seen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "cls": "true_hard",
+   "q4": "none",
+   "original": "proofnet_Munkres_exercise_24_3a",
+   "split": "test",
+   "binders": true
+  }
+ },
+ "cost": {
+  "generate_records": 2,
+  "verify_records": 6,
+  "finished_draws": 45,
+  "output_tokens": 792418,
+  "engine_gpu_hours": 2.844,
+  "verify_rows": 64,
+  "lean_cpu_seconds": 562.4,
+  "lean_wall_seconds": 1348.6
+ }
+}

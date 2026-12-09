@@ -1,0 +1,51 @@
+{
+ "task": "291",
+ "date": "2026-11-24",
+ "split": "test",
+ "question": "how much of 268's sealed check-budget ranking is a free prompt-length order?",
+ "code": {
+  "sealed_length": "704f3b9081d4c34b1f6fa8702e5cb246d68c688120cf4a3a05f06d07e6c8c1c7",
+  "sealed_ranking": "8369c19bf63ec4859e6afa420a7ed1de9027ca3c04d70008b5edba00b82c320d",
+  "check_allocation": "1807714a786ae4bacd36454330da87c1b15ef72b664e63e28fdff823104655fb",
+  "allocation": "44462e8af6ab2c319d8a6778708f2428068c13bdddef330396fb246aba544038",
+  "early_abort": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+  "internal_signals": "ba55e5adcc2f5172d0420d0bf24ce5c7759a8414afef8e3e3733ad232b6928e4"
+ },
+ "reference_268": {
+  "analysis_sha256": "868b3870e110213aa933e93874fd55fee616f795aac746e74935f16cff237d67",
+  "inputs_sha256": "88876854748c4642a1a905db24734e91e5064f9664e50d30f9eaff31de6a8787",
+  "freeze_sha256": "206b76fd90f7745b928700f075302b4a10a8c0a52d127e34bb9f459405b1468f",
+  "check_freeze": "work/leansignal-wt/291/experiments/268-sealed-ranking/check_freeze.py"
+ },
+ "frozen": {
+  "banks": [
+   "goedel-minif2f-test",
+   "goedel-proofnet-test",
+   "deepseek-minif2f-test"
+  ],
+  "modes": [
+   "within",
+   "transfer"
+  ],
+  "budgets": [
+   0.1,
+   0.25,
+   0.5,
+   0.75,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "primary": 0.5,
+  "orders": 200,
+  "boot": 2000,
+  "policy_s_len": "round-robin over prompt_chars ascending (stable), parameter-free",
+  "contrasts": [
+   "S_len - RR",
+   "RANK - S_len"
+  ],
+  "tolerance": 1e-06,
+  "reading": "descriptive, post hoc, no gate; reproduction of 268 required before any S_len number is written"
+ },
+ "note": "268 already opened the sealed split; this record is a disclosed post hoc control, not a confirmatory test"
+}

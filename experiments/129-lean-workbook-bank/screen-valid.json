@@ -1,0 +1,35 @@
+{
+ "run": "data/129-lean-workbook/bank",
+ "theorems": 202,
+ "samples": 1616,
+ "min_samples_per_theorem": 8,
+ "truncated": 70,
+ "loop": 132,
+ "garbage": 49,
+ "degenerate": 182,
+ "degenerate_share": 0.1126,
+ "duplicate_outputs": 0,
+ "all_degenerate_theorems": [],
+ "output_tokens": {
+  "n": 1616,
+  "mean": 8918.6,
+  "p10": 2410,
+  "p25": 4076,
+  "p50": 6663,
+  "p75": 10591,
+  "p90": 15893,
+  "max": 40824
+ },
+ "output_tokens_total": 14412506,
+ "garbage_onset_tokens": {
+  "n": 49,
+  "mean": 7731.6,
+  "p10": 2371,
+  "p25": 4114,
+  "p50": 7695,
+  "p75": 10824,
+  "p90": 13549,
+  "max": 18796
+ },
+ "definition": "005 bank_report: loop < 100 distinct ids in the last 2,000; garbage a 600-char window >= 75% digits, parens, = or spaces; degenerate = truncated, loop or garbage"
+}

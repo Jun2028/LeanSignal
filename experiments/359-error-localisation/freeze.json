@@ -1,0 +1,26 @@
+{
+ "banks": {
+  "deepseek-minif2f-test": {
+   "digest": "7c334a51e6b274b3aab44bcd39160ab6499e16a4e16b8b0f023fa771428859f3",
+   "files": 488
+  },
+  "goedel-minif2f-test": {
+   "digest": "50069367e4d5f9279886ce108615292e8d1a30a385a45c52fead5228243d1983",
+   "files": 488
+  }
+ },
+ "module": "leansignal/analysis/error_localisation.py",
+ "module_sha": "087ffd82ba18cc9309a1326abc997f1a4dd834af0518d297f570980b8c43e43d",
+ "plan": "experiments/359-error-localisation/PLAN.md",
+ "plan_sha": "384a17be0ef2b94f91f6aeee962b7f7961e40074f0a30f2b6c9a8bdbe3761ed8",
+ "rule": {
+  "band": 0.1,
+  "boot": 4000,
+  "gap_bar": 0.1,
+  "seed": 359,
+  "sibs": 2,
+  "stride": 4,
+  "window": 16
+ },
+ "split": "test"
+}

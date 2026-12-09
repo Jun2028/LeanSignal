@@ -1,0 +1,57 @@
+{
+  "definition": "340 policy (keep max text5) and AUROC on the 131 clean-72 subgroup only; sensitivity, no GO rule",
+  "clean_theorems": 72,
+  "split": "test",
+  "banks": {
+    "goedel-minif2f-test": {
+      "count": {
+        "loaded_attempts": 3813,
+        "mixed_theorems": 121
+      },
+      "mixed_theorems": 30,
+      "policy": {
+        "solved": 20.0,
+        "expected": 18.241,
+        "gain": 0.05863247863247865,
+        "ci95": [
+          -0.06473050213675213,
+          0.18299332264957266
+        ]
+      },
+      "auroc": {
+        "point": 0.6470588235294118,
+        "ci95": [
+          0.5615373197625106,
+          0.7339401190117028
+        ],
+        "pairs": 1088,
+        "theorems": 30
+      }
+    },
+    "deepseek-minif2f-test": {
+      "count": {
+        "loaded_attempts": 3875,
+        "mixed_theorems": 94
+      },
+      "mixed_theorems": 21,
+      "policy": {
+        "solved": 16.0,
+        "expected": 13.938,
+        "gain": 0.09821428571428571,
+        "ci95": [
+          -0.050595238095238096,
+          0.24404761904761904
+        ]
+      },
+      "auroc": {
+        "point": 0.6904474002418379,
+        "ci95": [
+          0.5787398487261146,
+          0.7865213637769303
+        ],
+        "pairs": 827,
+        "theorems": 21
+      }
+    }
+  }
+}

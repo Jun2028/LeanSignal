@@ -1,0 +1,91 @@
+{
+ "script": "leansignal/analysis/allocation_currency.py",
+ "mode": "check-inputs",
+ "split": "valid",
+ "banks": {
+  "goedel-minif2f": {
+   "theorems": 244,
+   "attempts_per_theorem": 16,
+   "dropped": 0,
+   "gen_manifest": "555ab77ab6cec3631854142da6251c591065d10cb2e37c469790f950d17b9c2d",
+   "verify_manifest": "df29a726a062017baa7cce4f1dc1e8debbdab3bbd3af2affee7030e0e2af26f3",
+   "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "protocol_json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+   "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+   "layer": 27,
+   "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+   "index_sha": "e0dc29bedd977befc956a3aa0d908a6929c5177225e5b60631a8bd159285b0f2",
+   "npz_manifest_sha256": "226dafaf620a308c4b6e620b6c738802c67e5c600607856cbf6f4facf2ff8214",
+   "feature_files": 3904,
+   "features_dir": "data/002-features-v2-20261114/bank/valid",
+   "runs": "data/002-rollouts-v2-20261114",
+   "label_cache_verified": true,
+   "costs": {
+    "output_tokens": 18535773.0,
+    "prompt_tokens": 947872.0,
+    "lean_cpu_seconds": 31899.141535999996,
+    "zero_cpu_rows": 88,
+    "max_cpu_seconds": 302.54479100000003
+   }
+  },
+  "goedel-proofnet": {
+   "theorems": 154,
+   "attempts_per_theorem": 16,
+   "dropped": 171,
+   "gen_manifest": "e196bd4ede623b88c9de3f2fbee823efd325a73a569abc63228add0f195ec46d",
+   "verify_manifest": "8e51846d3c6cb48516df5f7d3f0b985e6efeeaabc8d612c637cad8011e19c8f3",
+   "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+   "protocol_json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+   "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+   "layer": 27,
+   "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+   "index_sha": "01f7d9e9bb9e8af92913e57eef5943c8cac0717215dfc6d4d8e1a7c6338ca01f",
+   "npz_manifest_sha256": "1917fcc47bfcef425d997992be2c63a89eedecf806459f5029cad5622f27f968",
+   "feature_files": 2464,
+   "features_dir": "data/038-features-20261114/bank/valid",
+   "runs": "data/038-proofnet-valid-20261114",
+   "label_cache_verified": true,
+   "costs": {
+    "output_tokens": 27591730.0,
+    "prompt_tokens": 563776.0,
+    "lean_cpu_seconds": 14875.875244000003,
+    "zero_cpu_rows": 313,
+    "max_cpu_seconds": 300.731889
+   }
+  },
+  "deepseek-minif2f": {
+   "theorems": 244,
+   "attempts_per_theorem": 16,
+   "dropped": 0,
+   "gen_manifest": "662a8e309e204496bae9f80c68c9580a2f7ca94eb12c5b5d12a1948c10099fc3",
+   "verify_manifest": "115ff8da524e7a91a836533ee03e7ec4b96590c5d3e07ea2aab88132b89f0825",
+   "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "protocol_json": "309a4b37b84c96a03036185e7ed89f2fb18544666ff642ef0d78569552097a41",
+   "features_hash": "025d7bea884110f0378c6a9a71584bb878cf537ae891062912c6298c16140c19",
+   "layer": 23,
+   "features_json_sha": "a536f3e293bbf87fc78c387806eef9893e497accfa2e7b752eb437aef57aa22f",
+   "index_sha": "524784897dce99c409dd8373bbeacf8d37ac91c0ddb2e9c46cea84c5ce2e62f5",
+   "npz_manifest_sha256": "9d3227805428641f212a83c4214ea7598a14e339b66a54f5333d6d9db2ddb567",
+   "feature_files": 3904,
+   "features_dir": "data/054-features-20261114/valid/bank/valid",
+   "runs": "data/054-second-prover-valid-20261114",
+   "label_cache_verified": true,
+   "costs": {
+    "output_tokens": 13430422.0,
+    "prompt_tokens": 986176.0,
+    "lean_cpu_seconds": 42638.330065,
+    "zero_cpu_rows": 16,
+    "max_cpu_seconds": 303.54243900000006
+   }
+  }
+ },
+ "compute": {
+  "host": "login-1",
+  "wall_seconds": 31.006672121118754,
+  "cpu_seconds": 13.040922178999999,
+  "peak_rss_mb": 101.59375,
+  "gpu_seconds": 0,
+  "api_calls": 0,
+  "lean_processes": 0
+ }
+}

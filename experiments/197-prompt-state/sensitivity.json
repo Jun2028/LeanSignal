@@ -1,0 +1,66 @@
+{
+ "compute": {
+  "api_calls": 0,
+  "cpu_seconds": 427.5,
+  "gpu_seconds": 0,
+  "host": "login-1",
+  "lean_processes": 0,
+  "peak_rss_mb": 263.6,
+  "tokens_generated": 0,
+  "wall_seconds": 808.6
+ },
+ "control_loto": {
+  "auroc": 0.9019524617996605,
+  "folds": 10,
+  "question": "solved vs hard-true, same layer/head",
+  "rows": 305
+ },
+ "note": "post hoc sensitivity of analysis.json; the truth LOTO must reproduce that file exactly",
+ "per_book": {
+  "proofnet_Artin": {
+   "false": 1,
+   "hard": 23
+  },
+  "proofnet_Axler": {
+   "false": 6,
+   "hard": 16
+  },
+  "proofnet_Dummit_Foote": {
+   "false": 8,
+   "hard": 59
+  },
+  "proofnet_Herstein": {
+   "false": 5,
+   "hard": 39
+  },
+  "proofnet_Ireland_Rosen": {
+   "false": 7,
+   "hard": 9
+  },
+  "proofnet_Munkres": {
+   "false": 11,
+   "hard": 44
+  },
+  "proofnet_Pugh": {
+   "false": 3,
+   "hard": 9
+  },
+  "proofnet_Putnam": {
+   "false": 1,
+   "hard": 11
+  },
+  "proofnet_Rudin": {
+   "false": 11,
+   "hard": 29
+  },
+  "proofnet_Shakarchi": {
+   "false": 7,
+   "hard": 9
+  }
+ },
+ "truth_loto": {
+  "auroc": 0.583266129032258,
+  "folds": 10,
+  "rows": 308
+ }
+}

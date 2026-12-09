@@ -1,0 +1,32 @@
+{
+  "module": "leansignal/analysis/pool_vote.py",
+  "module_sha": "27019c12ecbfca691750bde9805b2cb456f4e053cb6be90342e40da5694f0f32",
+  "plan": "experiments/341-pool-vote-price/PLAN.md",
+  "plan_sha": "7e050d1a98fdd9df5d092d3cec74af6e3657c4f3d8771f84318fdddacd4406f9",
+  "split": "test",
+  "ks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    12,
+    16
+  ],
+  "subsets": 5000,
+  "boot": 2000,
+  "seed": 341,
+  "banks": {
+    "goedel-minif2f-test": {
+      "files": 488,
+      "digest": "7ef3a6e16f4695aa45cf3746ca9c318056cb9ebd88a6d38e05f42220b1baa70d",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    },
+    "deepseek-minif2f-test": {
+      "files": 488,
+      "digest": "65ff82f982a424a5d126f2812a3bf62b5aef0ca16b8e91a355ea9c23f5cc645b",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    }
+  }
+}

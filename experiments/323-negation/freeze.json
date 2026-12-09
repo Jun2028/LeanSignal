@@ -1,0 +1,57 @@
+{
+ "created": "2026-11-24T21:18:34+0800",
+ "analysis": "323-negation",
+ "issue": 323,
+ "module": "ca5d6d88987c4ce5ffb065061ad3b77e97a1892684a8944fbc09047bf2e3aee0",
+ "plan": "7888d6466c772cc3acb6fe9497ea89d8bb9826dbf3566ad0cc65d3bf5abbfedf",
+ "samples_per_run": {
+  "cued-false": 16,
+  "cued-true": 8,
+  "plain-false": 8
+ },
+ "draws": 1920,
+ "classes": {
+  "false": 60,
+  "true_hard": 248,
+  "true_solved": 57,
+  "unaudited": 5,
+  "conflict": 1
+ },
+ "guard_sha256": "50fb5b5c18e8abfa25eaa6edcec6b84a7947cb8dc525d5700a3bae46dbceb0fd",
+ "lean_archive_sha256": "d48db361bccb3696799de620aec8588fb0afc33308ee34ec76541deb5406985e",
+ "inputs": {
+  "plan": "7888d6466c772cc3acb6fe9497ea89d8bb9826dbf3566ad0cc65d3bf5abbfedf",
+  "module": "ca5d6d88987c4ce5ffb065061ad3b77e97a1892684a8944fbc09047bf2e3aee0",
+  "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "bank_197": "d1b96aefc635c6e638ea2899fb2f3c0c70675c1a5885f3051cbe3d9881cc0347",
+  "bank_009": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+  "bank_summary": "a24ba78b36a524c4627b413b4a89af1bfb5614f6ba75883986f459b1a128bb38",
+  "automation": "4c4c9fbc91540eeb8565dc80aac9a24a99ee7ce834b7ef3eb06dbea75a37b4a9",
+  "guard": "49043410e2aaae88742860d7a8356f2ffa7080f4247b0bfc55934d2a871465e0",
+  "audit_jsonl": "270788ed09e8a7750511a0eae166c32e99db150660902447d51a0f9a661d42a7",
+  "audit_index": "381f4a06548a4ff6d9b923633c94a97b9c70f41033e13023aae31e1161b7f142",
+  "amendment": "0e7ac4224369f08382d27f9efd5e594f566cf9cab72110775d7b154c08625d69",
+  "bank/cued-false": "16d52f510dace72e0ace9c304fd9de61892ae949e169b0512151e42ecadc5674",
+  "protocol/cued-false": "bcd2ed37755c015d9a0942bf98c20c26539399932b83602c5b2810bbcdf3aa1d",
+  "bank/cued-true": "aeb3cdc754c5177981030c27e9b215d3cb3224e5b1dd9094bd0f232e7892d46b",
+  "protocol/cued-true": "9abce09c1813d98b6c093c24352c366bb204b9dcc19235688a06c11162ec6593",
+  "bank/plain-false": "222812f4635785c0f86d7716900ea0c6a75ec04903d60371be34787e8d16b311",
+  "protocol/plain-false": "cb2a1c1f41a8d626ce704992cb990f96c6b48f490cbb23e3ae6dbe300aca2923"
+ },
+ "compile_gate": {
+  "passed": 120,
+  "total": 120,
+  "unique_statements": 120
+ },
+ "expected": {
+  "false": 60,
+  "guard": 60,
+  "true_hard": 248,
+  "draws": 1920,
+  "bank_rows": {
+   "cued-false": 60,
+   "cued-true": 60,
+   "plain-false": 60
+  }
+ }
+}

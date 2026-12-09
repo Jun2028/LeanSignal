@@ -1,0 +1,452 @@
+{
+  "script": "leansignal/analysis/eight_statement.py",
+  "mode": "run",
+  "split": "test",
+  "bank_names": [
+    "goedel-minif2f-test",
+    "deepseek-minif2f-test"
+  ],
+  "deploy": 8,
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "primary": 0.5,
+  "orders": 200,
+  "boot": 2000,
+  "policies": [
+    "RR",
+    "LEN",
+    "STMT",
+    "RANK"
+  ],
+  "definition": "STMT = descending predicted pass rate (L2 logistic, Newton, l2=1.0) of a reader fitted on the valid split only: [unigram+bigram TF-IDF of the Lean statement, min_df=2, sublinear tf, smooth idf, L2 rows; log prompt_chars; source-family dummies], blocks centred on the training means, dense columns standardised and each block scaled to unit total variance. One check per theorem, FIRST = sample id 0, B = round(b*n), 122 checks per bank at b=0.5. RR/LEN/RANK are 356's exact policies and draw on the same 200 seeded orders and bootstrap draws. STMT-RR, STMT-LEN, RANK-STMT and RANK-RR are the contrasts; intervals are theorem/statement-clustered paired bootstraps over the 244 unique miniF2F-test statements.",
+  "reader": {
+    "l2": 1.0,
+    "min_df": 2
+  },
+  "freeze": "freeze.json",
+  "reference_356": "analysis.json",
+  "banks": {
+    "goedel-minif2f-test": {
+      "n": 244,
+      "dev_theorems": 244,
+      "never8": 49,
+      "reader": {
+        "vocab": 2348,
+        "features": 2357,
+        "auroc_never": 0.8682365253793826
+      },
+      "budget_checks": {
+        "0.1": 24,
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183,
+        "1": 244
+      },
+      "solved": {
+        "RR": {
+          "0.1": 15.42,
+          "0.25": 38.845,
+          "0.5": 77.89,
+          "0.75": 116.55,
+          "1": 155.0
+        },
+        "LEN": {
+          "0.1": 20.0,
+          "0.25": 52.0,
+          "0.5": 99.0,
+          "0.75": 128.0,
+          "1": 155.0
+        },
+        "STMT": {
+          "0.1": 23.0,
+          "0.25": 58.0,
+          "0.5": 106.0,
+          "0.75": 136.0,
+          "1": 155.0
+        },
+        "RANK": {
+          "0.1": 23.0,
+          "0.25": 60.0,
+          "0.5": 112.0,
+          "0.75": 141.0,
+          "1": 155.0
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "n": 244,
+      "dev_theorems": 244,
+      "never8": 69,
+      "reader": {
+        "vocab": 2348,
+        "features": 2357,
+        "auroc_never": 0.8464596273291926
+      },
+      "budget_checks": {
+        "0.1": 24,
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183,
+        "1": 244
+      },
+      "solved": {
+        "RR": {
+          "0.1": 13.97,
+          "0.25": 35.15,
+          "0.5": 70.705,
+          "0.75": 105.915,
+          "1": 141.0
+        },
+        "LEN": {
+          "0.1": 20.0,
+          "0.25": 50.0,
+          "0.5": 96.0,
+          "0.75": 122.0,
+          "1": 141.0
+        },
+        "STMT": {
+          "0.1": 24.0,
+          "0.25": 57.0,
+          "0.5": 105.0,
+          "0.75": 131.0,
+          "1": 141.0
+        },
+        "RANK": {
+          "0.1": 23.0,
+          "0.25": 59.0,
+          "0.5": 108.0,
+          "0.75": 138.0,
+          "1": 141.0
+        }
+      }
+    }
+  },
+  "gate": {
+    "goedel-minif2f-test": {
+      "bank": "goedel-minif2f-test",
+      "passed": true,
+      "policies": [
+        "RR",
+        "LEN",
+        "RANK"
+      ],
+      "checks_primary": 122,
+      "tolerance": 1e-09
+    },
+    "deepseek-minif2f-test": {
+      "bank": "deepseek-minif2f-test",
+      "passed": true,
+      "policies": [
+        "RR",
+        "LEN",
+        "RANK"
+      ],
+      "checks_primary": 122,
+      "tolerance": 1e-09
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "unique_statements": 244,
+    "seed_rule": "sha256('eightboot-pooled', n_unique)[:63] (same as 355/356)"
+  },
+  "instrument_gate": {
+    "got": {
+      "point": 71.405,
+      "low95": 60.75874999999999,
+      "high95": 79.802125
+    },
+    "want": {
+      "point": 71.405,
+      "low95": 60.75874999999999,
+      "high95": 79.802125
+    },
+    "point_equal": true,
+    "interval_equal": true
+  },
+  "contrasts": {
+    "STMT_minus_RR": {
+      "0.1": {
+        "point": 17.61,
+        "low95": 13.689374999999998,
+        "high95": 20.29,
+        "se": 1.687037897893291,
+        "mde": 4.726380069169376,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 41.005,
+        "low95": 32.749375,
+        "high95": 46.95062499999999,
+        "se": 3.656614953075799,
+        "mde": 10.244317603312863,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 62.405,
+        "low95": 47.654625,
+        "high95": 70.91299999999998,
+        "se": 5.94513872960355,
+        "mde": 16.65581148777636,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 44.535,
+        "low95": 34.644874999999985,
+        "high95": 54.86087500000001,
+        "se": 5.16285900500176,
+        "mde": 14.464188345527857,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    },
+    "STMT_minus_LEN": {
+      "0.1": {
+        "point": 7.0,
+        "low95": 1.0,
+        "high95": 11.0,
+        "se": 2.575918754292215,
+        "mde": 7.2166553432437555,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 13.0,
+        "low95": 3.0,
+        "high95": 20.0,
+        "se": 4.362497758549186,
+        "mde": 12.221908282885023,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 16.0,
+        "low95": 4.975000000000001,
+        "high95": 25.0,
+        "se": 5.359480013304136,
+        "mde": 15.01503881307267,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 17.0,
+        "low95": 6.0,
+        "high95": 29.0,
+        "se": 6.180994527313007,
+        "mde": 17.316581552802212,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    },
+    "RANK_minus_STMT": {
+      "0.1": {
+        "point": -1.0,
+        "low95": -4.0,
+        "high95": 3.0,
+        "se": 1.6353920030077653,
+        "mde": 4.581689704746511,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 4.0,
+        "low95": 1.0,
+        "high95": 10.0,
+        "se": 2.4118664037991175,
+        "mde": 6.757048738887551,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 9.0,
+        "low95": 1.0,
+        "high95": 22.0,
+        "se": 5.384512279328845,
+        "mde": 15.085168834083504,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 12.0,
+        "low95": 2.0,
+        "high95": 22.0,
+        "se": 5.192682637759431,
+        "mde": 14.547741787707256,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    },
+    "RANK_minus_RR": {
+      "0.1": {
+        "point": 16.61,
+        "low95": 12.844624999999999,
+        "high95": 20.340125,
+        "se": 1.8950731632685902,
+        "mde": 5.3092085481158335,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 45.005,
+        "low95": 37.9535,
+        "high95": 51.950499999999984,
+        "se": 3.624321436011956,
+        "mde": 10.153844570309557,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 71.405,
+        "low95": 60.75874999999999,
+        "high95": 79.802125,
+        "se": 4.994072744590744,
+        "mde": 13.99131929015426,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 56.535,
+        "low95": 48.174000000000014,
+        "high95": 64.32524999999998,
+        "se": 4.136140295885601,
+        "mde": 11.587748610848662,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    }
+  },
+  "per_bank": {
+    "goedel-minif2f-test": {
+      "STMT_minus_RR": {
+        "point": 28.11,
+        "low95": 19.779125,
+        "high95": 33.165875,
+        "se": 3.4429889327282472,
+        "mde": 9.645826149097468,
+        "draws_n": 2000
+      },
+      "STMT_minus_LEN": {
+        "point": 7.0,
+        "low95": 1.0,
+        "high95": 12.0,
+        "se": 3.0097841118924293,
+        "mde": 8.432166021116153,
+        "draws_n": 2000
+      },
+      "RANK_minus_STMT": {
+        "point": 6.0,
+        "low95": 1.0,
+        "high95": 14.0,
+        "se": 3.2697861934498773,
+        "mde": 9.160583952776275,
+        "draws_n": 2000
+      },
+      "RANK_minus_RR": {
+        "point": 34.11,
+        "low95": 27.664750000000005,
+        "high95": 39.850249999999996,
+        "se": 3.106680003607735,
+        "mde": 8.703628097907377,
+        "draws_n": 2000
+      }
+    },
+    "deepseek-minif2f-test": {
+      "STMT_minus_RR": {
+        "point": 34.295,
+        "low95": 25.974874999999994,
+        "high95": 39.501124999999995,
+        "se": 3.4279330483449812,
+        "mde": 9.603645809247576,
+        "draws_n": 2000
+      },
+      "STMT_minus_LEN": {
+        "point": 9.0,
+        "low95": 2.0,
+        "high95": 15.0,
+        "se": 3.1905486676119206,
+        "mde": 8.938593288951543,
+        "draws_n": 2000
+      },
+      "RANK_minus_STMT": {
+        "point": 3.0,
+        "low95": -3.0,
+        "high95": 10.0,
+        "se": 3.284517929470702,
+        "mde": 9.201856163436178,
+        "draws_n": 2000
+      },
+      "RANK_minus_RR": {
+        "point": 37.295,
+        "low95": 30.577749999999998,
+        "high95": 42.355250000000005,
+        "se": 3.070607154227246,
+        "mde": 8.60256694417574,
+        "draws_n": 2000
+      }
+    }
+  },
+  "reading": {
+    "rule": "descriptive control on two already-read sealed banks: STMT is fitted on the valid split only and uses no test label; the contrast RANK - STMT is what the hidden state adds over a free statement-text reader; no new frozen claim, no new confirmation",
+    "at_primary": {
+      "STMT_minus_RR": {
+        "point": 62.405,
+        "low95": 47.654625,
+        "high95": 70.91299999999998,
+        "mde": 16.65581148777636
+      },
+      "STMT_minus_LEN": {
+        "point": 16.0,
+        "low95": 4.975000000000001,
+        "high95": 25.0,
+        "mde": 15.01503881307267
+      },
+      "RANK_minus_STMT": {
+        "point": 9.0,
+        "low95": 1.0,
+        "high95": 22.0,
+        "mde": 15.085168834083504
+      },
+      "RANK_minus_RR": {
+        "point": 71.405,
+        "low95": 60.75874999999999,
+        "high95": 79.802125,
+        "mde": 13.99131929015426
+      }
+    }
+  },
+  "compute": {
+    "host": "gpu-login",
+    "wall_seconds": 43.43265767698176,
+    "cpu_seconds": 41.891260184,
+    "peak_rss_mb": 231.5546875,
+    "gpu_seconds": 0,
+    "lean_processes": 0,
+    "api_calls": 0,
+    "gpu": false,
+    "lean": false
+  }
+}

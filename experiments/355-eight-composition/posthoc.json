@@ -1,0 +1,35 @@
+{
+  "question": "Are any SEQ first picks unloaded, so that the +12 gap between RANK+FIRST (220) and RANK+SEQ16 (208) is truncation waste?",
+  "primary": 0.5,
+  "banks": {
+    "goedel-minif2f-test": {
+      "bank": "goedel-minif2f-test",
+      "budget_checks": 122,
+      "rank_seq_first": 109.0,
+      "rank_seq_skip_truncated": 109.0,
+      "unloaded_seq_first_in_budget": 0,
+      "unloaded_seq_first_all": 7,
+      "rr_seq_first": 74.88,
+      "rr_seq_skip_truncated": 74.88,
+      "rr_unloaded_per_budget_mean": 3.64
+    },
+    "deepseek-minif2f-test": {
+      "bank": "deepseek-minif2f-test",
+      "budget_checks": 122,
+      "rank_seq_first": 99.0,
+      "rank_seq_skip_truncated": 100.0,
+      "unloaded_seq_first_in_budget": 2,
+      "unloaded_seq_first_all": 4,
+      "rr_seq_first": 69.615,
+      "rr_seq_skip_truncated": 70.16,
+      "rr_unloaded_per_budget_mean": 2.01
+    }
+  },
+  "pooled": {
+    "rank_seq_first": 208.0,
+    "rank_seq_skip_truncated": 209.0,
+    "delta": 1.0,
+    "unloaded_seq_first_any": true
+  },
+  "reading": "the truncated SEQ picks move the baseline by 1.0 solved; the decomposition must use the skip-truncated cells"
+}

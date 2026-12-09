@@ -1,0 +1,41 @@
+{
+  "module": "leansignal/analysis/attempt_consensus.py",
+  "module_sha": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+  "plan": "experiments/339-attempt-consensus/PLAN.md",
+  "plan_sha": "53c2481064a4b43bf1552472d622357c78e83bc69a2fa9f9d11bc82216a8c872",
+  "banks": {
+    "goedel-minif2f": {
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+      "protocol": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+      "gen_verify_digest": "fd71f7b9689cd0e6055152cf7f1afadd255e9eb9c469833b167898c003bf6a72",
+      "files": 488
+    },
+    "goedel-proofnet": {
+      "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+      "protocol": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+      "gen_verify_digest": "b728faca6b33e9fb09e455c3a043b1fe95044a45c3fab33264aee448406b7541",
+      "files": 308
+    },
+    "goedel-leanworkbook": {
+      "bank_json": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1",
+      "protocol": "9f838ed997fecc1f02154555146945a9ed89ce799bd62effa5dc1a7a208a91aa",
+      "gen_verify_digest": "bdda1fb4417fb5beea7e609047ffa19096615a688c9cab89998a30c786acb191",
+      "files": 404
+    },
+    "deepseek-minif2f": {
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+      "protocol": "309a4b37b84c96a03036185e7ed89f2fb18544666ff642ef0d78569552097a41",
+      "gen_verify_digest": "62f0a1e1d13465cee3bd119356338534834e8f2c0d962762c145b7b9fff59724",
+      "files": 488
+    }
+  },
+  "split": "valid",
+  "go": {
+    "margin": 0.1,
+    "point": 0.6,
+    "floor": 0.55,
+    "gain": 0.03
+  },
+  "amendment": "339-attempt-consensus/AMENDMENT.md",
+  "amendment_sha": "18d73aa495c2ee659cff799084ebe295fb34147da449deee74631ac2beb12448"
+}

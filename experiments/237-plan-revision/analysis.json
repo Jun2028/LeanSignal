@@ -1,0 +1,710 @@
+{
+ "analysis": "237-plan-revision",
+ "date": "2026-11-27T12:57:01+0800",
+ "status": "DONE",
+ "verdict": "NO DETECTABLE EFFECT",
+ "m": 2,
+ "arms": [
+  "B",
+  "D",
+  "G"
+ ],
+ "blocks": 1576,
+ "population": {
+  "attempts": 788,
+  "digest": "7436f99bafcac2190b47f735bbfb3501c0d487ca876c0f4cfb96d46c1ca55211",
+  "counts": {
+   "pooled_attempts": 833,
+   "pooled_theorems": 248,
+   "population_attempts": 788,
+   "population_theorems": 210,
+   "blocks": 1576,
+   "excluded_attempts": 45,
+   "excluded_theorems": 38
+  },
+  "exclusions": {
+   "attempts": 45,
+   "theorems": 38
+  }
+ },
+ "matching": {
+  "goedel-minif2f": {
+   "sha256": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+   "expected": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+   "rows": 246,
+   "source_mismatches": 0,
+   "text_mismatches": 0,
+   "first_text_mismatch": []
+  },
+  "goedel-proofnet": {
+   "sha256": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a",
+   "expected": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a",
+   "rows": 542,
+   "source_mismatches": 0,
+   "text_mismatches": 0,
+   "first_text_mismatch": []
+  }
+ },
+ "primary": {
+  "point_pp": 0.12690355329949238,
+  "lo_pp": -0.7142857142857143,
+  "hi_pp": 1.0256410256410255,
+  "blocks": 1576,
+  "theorems": 210,
+  "banks": [
+   "goedel-minif2f",
+   "goedel-proofnet"
+  ]
+ },
+ "mde": {
+  "reps": 2000,
+  "null_sd_pp": 0.4647178455409568,
+  "mde80_pp": 1.3019466466608502,
+  "method": "theorem-level sign-flip of the paired per-block differences, 2000 replicates; prospective MDE80 = 2.802 x null SD (not the observed interval)",
+  "scope": "H0 design quantity computed at analysis time; the pre-generation bound borrowed from 213b on the same attempts is 1.38 pp"
+ },
+ "sensitivity": {
+  "exclude_no_code": {
+   "point_pp": 0.29048656499636893,
+   "lo_pp": -0.7358622854921176,
+   "hi_pp": 1.3869120032441198,
+   "blocks": 1377,
+   "scope": "attempts where D and G both produced a checkable block"
+  },
+  "exclude_cue_misleading": {
+   "point_pp": 0.1287001287001287,
+   "lo_pp": -0.834403080872914,
+   "hi_pp": 1.0204734067540056,
+   "blocks": 1554,
+   "scope": "the cue-misleading warning attempts removed"
+  }
+ },
+ "fixed_plan": {
+  "point_pp": 0.38071065989847713,
+  "lo_pp": -0.5733402743753062,
+  "hi_pp": 1.3444733083817588,
+  "blocks": 1576,
+  "theorems": 210
+ },
+ "cross_run": {
+  "status": "read",
+  "reproduced": true,
+  "expected": {
+   "point_pp": 0.38071065989847713,
+   "lo_pp": -0.5646350478868621,
+   "hi_pp": 1.2707289634911252
+  },
+  "got": {
+   "point_pp": 0.38071065989847713,
+   "lo_pp": -0.5733402743753062,
+   "hi_pp": 1.3444733083817588,
+   "blocks": 1576,
+   "theorems": 210
+  },
+  "note": "cross-run reference: 213b's fixed-plan cell recomputed on the same 1,576 blocks; descriptive, never a causal plan-freedom interaction"
+ },
+ "hierarchy": {
+  "primary": "D - G per-candidate pass rate (within-run, decides the verdict)",
+  "secondary": "theorem-solved replay (pre-declared; qualifies the primary only; on disagreement report both and do not headline it)",
+  "cross_run": "213b fixed-plan cell on the same blocks (descriptive reference)",
+  "alpha": "one primary contrast; every other contrast is descriptive"
+ },
+ "reading": {
+  "primary": "D - G per-candidate pass rate on the fixed 788 attempts (plan free)",
+  "interval": "theorem-clustered paired bootstrap, stratified by bank, 2,000 reps, 95% percentile",
+  "rule": "HELPS if the 95% interval is entirely above 0; HURTS if entirely below 0; otherwise NO DETECTABLE EFFECT (never \"no effect\")",
+  "secondary": "theorem-solved replay at the 8-candidate policy (E's estimand) with its own interval and prospective MDE80"
+ },
+ "contrasts": {
+  "D-G|goedel": {
+   "point_pp": 0.12690355329949238,
+   "lo_pp": -0.7142857142857143,
+   "hi_pp": 1.0256410256410255,
+   "blocks": 1576,
+   "theorems": 210,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ]
+  },
+  "D-G|goedel-minif2f": {
+   "point_pp": 1.2195121951219512,
+   "lo_pp": -1.200241935483871,
+   "hi_pp": 3.586835443037973
+  },
+  "D-G|goedel-proofnet": {
+   "point_pp": -0.36900369003690037,
+   "lo_pp": -1.1320754716981132,
+   "hi_pp": 0.36564745431290213
+  },
+  "D-B|goedel": {
+   "point_pp": 0.5710659898477157,
+   "lo_pp": -0.249727099919071,
+   "hi_pp": 1.3888888888888888
+  },
+  "B-G|goedel": {
+   "point_pp": -0.44416243654822335,
+   "lo_pp": -1.259525354298654,
+   "hi_pp": 0.38074703352840356
+  },
+  "B-D|goedel": {
+   "point_pp": -0.5710659898477157,
+   "lo_pp": -1.3802190059456632,
+   "hi_pp": 0.1918158567774936
+  },
+  "D-F4|goedel": {
+   "point_pp": 0.19035532994923857,
+   "lo_pp": -0.8862170442634846,
+   "hi_pp": 1.1966250039855872
+  },
+  "B-F4|goedel": {
+   "point_pp": -0.38071065989847713,
+   "lo_pp": -1.2690758454324396,
+   "hi_pp": 0.5000313283208019
+  },
+  "D-E4|goedel": {
+   "point_pp": 0.38071065989847713,
+   "lo_pp": -0.5605217087930312,
+   "hi_pp": 1.4105297157622725
+  },
+  "B-U4|goedel": {
+   "point_pp": 0.19035532994923857,
+   "lo_pp": -0.6962911070312752,
+   "hi_pp": 1.0968096190714343
+  },
+  "E4-F4|goedel": {
+   "point_pp": -0.19035532994923857,
+   "lo_pp": -1.09427158743565,
+   "hi_pp": 0.6410462130937098
+  },
+  "G4P-F4|goedel": {
+   "point_pp": -0.5710659898477157,
+   "lo_pp": -1.5345268542199488,
+   "hi_pp": 0.3841475742070581
+  },
+  "D-G4|goedel": {
+   "point_pp": 2.3477157360406093,
+   "lo_pp": 1.1964359266828255,
+   "hi_pp": 3.6728684782039864
+  }
+ },
+ "replay": {
+  "D-G|goedel": {
+   "point_pp": -0.569047619047619,
+   "lo_pp": -2.7002976190476193,
+   "hi_pp": 1.5167261904761902,
+   "theorems": 210,
+   "point_theorems": -1.195,
+   "mde80_pp": 3.0284380712415007
+  },
+  "D-B|goedel": {
+   "point_pp": 0.49285714285714277,
+   "lo_pp": -1.943095238095238,
+   "hi_pp": 2.873928571428571,
+   "theorems": 210,
+   "point_theorems": 1.035
+  },
+  "B-G|goedel": {
+   "point_pp": -1.061904761904762,
+   "lo_pp": -3.4333928571428576,
+   "hi_pp": 1.290773809523808,
+   "theorems": 210,
+   "point_theorems": -2.23
+  },
+  "D-F4|goedel": {
+   "point_pp": 0.13571428571428568,
+   "lo_pp": -2.23125,
+   "hi_pp": 2.5025595238095226,
+   "theorems": 210,
+   "point_theorems": 0.2849999999999999
+  },
+  "B-F4|goedel": {
+   "point_pp": -0.35714285714285715,
+   "lo_pp": -2.0717261904761903,
+   "hi_pp": 1.195416666666666,
+   "theorems": 210,
+   "point_theorems": -0.75
+  },
+  "D-E4|goedel": {
+   "point_pp": 0.24285714285714283,
+   "lo_pp": -1.1335119047619047,
+   "hi_pp": 1.6859523809523798,
+   "theorems": 210,
+   "point_theorems": 0.5099999999999999
+  },
+  "B-U4|goedel": {
+   "point_pp": -1.0571428571428574,
+   "lo_pp": -3.200357142857143,
+   "hi_pp": 1.040773809523808,
+   "theorems": 210,
+   "point_theorems": -2.2200000000000006
+  },
+  "E4-F4|goedel": {
+   "point_pp": -0.10714285714285708,
+   "lo_pp": -2.0858333333333325,
+   "hi_pp": 1.85,
+   "theorems": 210,
+   "point_theorems": -0.22499999999999987
+  },
+  "D-G|goedel-minif2f": {
+   "point_pp": 2.2028985507246377,
+   "lo_pp": -1.1304347826086953,
+   "hi_pp": 7.246376811594203,
+   "theorems": 69,
+   "point_theorems": 1.52
+  },
+  "D-G|goedel-proofnet": {
+   "point_pp": -1.925531914893617,
+   "lo_pp": -4.716400709219858,
+   "hi_pp": 0.2021276595744681,
+   "theorems": 141,
+   "point_theorems": -2.715
+  }
+ },
+ "replay_mde": {
+  "reps": 2000,
+  "null_sd_pp": 1.0808130161461458,
+  "mde80_pp": 3.0284380712415007,
+  "n_theorems": 210,
+  "method": "theorem-level sign-flip of the paired per-theorem replay scores, 2000 reps; prospective MDE80 = 2.802 x null SD (never the observed interval)"
+ },
+ "replay_totals": {
+  "goedel-minif2f": {
+   "theorems": 69,
+   "B|cand": 28.41,
+   "D|cand": 29.395,
+   "G|cand": 27.875,
+   "U4|cand": 30.865,
+   "F4|cand": 29.435,
+   "E4|cand": 28.169999999999998,
+   "G4|cand": 26.645,
+   "G4P|cand": 28.774999999999995
+  },
+  "goedel-proofnet": {
+   "theorems": 141,
+   "B|cand": 14.085,
+   "D|cand": 14.135000000000002,
+   "G|cand": 16.85,
+   "U4|cand": 13.850000000000001,
+   "F4|cand": 13.810000000000002,
+   "E4|cand": 14.850000000000001,
+   "G4|cand": 13.785000000000002,
+   "G4P|cand": 14.200000000000001
+  }
+ },
+ "rates": {
+  "goedel-minif2f": {
+   "primary": {
+    "B": {
+     "blocks": 492,
+     "passed": 51,
+     "pass_rate": 0.10365853658536585
+    },
+    "D": {
+     "blocks": 492,
+     "passed": 59,
+     "pass_rate": 0.11991869918699187
+    },
+    "G": {
+     "blocks": 492,
+     "passed": 53,
+     "pass_rate": 0.10772357723577236
+    }
+   },
+   "cross": {
+    "U4": {
+     "blocks": 492,
+     "passed": 44,
+     "pass_rate": 0.08943089430894309
+    },
+    "F4": {
+     "blocks": 492,
+     "passed": 51,
+     "pass_rate": 0.10365853658536585
+    },
+    "E4": {
+     "blocks": 492,
+     "passed": 51,
+     "pass_rate": 0.10365853658536585
+    },
+    "G4": {
+     "blocks": 492,
+     "passed": 25,
+     "pass_rate": 0.0508130081300813
+    },
+    "G4P": {
+     "blocks": 492,
+     "passed": 44,
+     "pass_rate": 0.08943089430894309
+    }
+   }
+  },
+  "goedel-proofnet": {
+   "primary": {
+    "B": {
+     "blocks": 1084,
+     "passed": 13,
+     "pass_rate": 0.011992619926199263
+    },
+    "D": {
+     "blocks": 1084,
+     "passed": 14,
+     "pass_rate": 0.012915129151291513
+    },
+    "G": {
+     "blocks": 1084,
+     "passed": 18,
+     "pass_rate": 0.016605166051660517
+    }
+   },
+   "cross": {
+    "U4": {
+     "blocks": 1084,
+     "passed": 17,
+     "pass_rate": 0.015682656826568265
+    },
+    "F4": {
+     "blocks": 1084,
+     "passed": 19,
+     "pass_rate": 0.017527675276752766
+    },
+    "E4": {
+     "blocks": 1084,
+     "passed": 16,
+     "pass_rate": 0.014760147601476014
+    },
+    "G4": {
+     "blocks": 1084,
+     "passed": 11,
+     "pass_rate": 0.01014760147601476
+    },
+    "G4P": {
+     "blocks": 1084,
+     "passed": 17,
+     "pass_rate": 0.015682656826568265
+    }
+   }
+  },
+  "goedel": {
+   "primary": {
+    "B": {
+     "blocks": 1576,
+     "passed": 64,
+     "pass_rate": 0.04060913705583756
+    },
+    "D": {
+     "blocks": 1576,
+     "passed": 73,
+     "pass_rate": 0.04631979695431472
+    },
+    "G": {
+     "blocks": 1576,
+     "passed": 71,
+     "pass_rate": 0.0450507614213198
+    }
+   },
+   "cross": {
+    "U4": {
+     "blocks": 1576,
+     "passed": 61,
+     "pass_rate": 0.038705583756345176
+    },
+    "F4": {
+     "blocks": 1576,
+     "passed": 70,
+     "pass_rate": 0.044416243654822336
+    },
+    "E4": {
+     "blocks": 1576,
+     "passed": 67,
+     "pass_rate": 0.04251269035532995
+    },
+    "G4": {
+     "blocks": 1576,
+     "passed": 36,
+     "pass_rate": 0.02284263959390863
+    },
+    "G4P": {
+     "blocks": 1576,
+     "passed": 61,
+     "pass_rate": 0.038705583756345176
+    }
+   }
+  }
+ },
+ "extraction": {
+  "goedel-minif2f": {
+   "B": {
+    "blocks": 492,
+    "truncated": 20,
+    "no_code_block": 20,
+    "passed": 51,
+    "mean_output_tokens": 5171.465447154472,
+    "mean_appended_tokens": 33.0
+   },
+   "D": {
+    "blocks": 492,
+    "truncated": 22,
+    "no_code_block": 22,
+    "passed": 59,
+    "mean_output_tokens": 5804.961382113821,
+    "mean_appended_tokens": 456.0853658536585
+   },
+   "G": {
+    "blocks": 492,
+    "truncated": 23,
+    "no_code_block": 23,
+    "passed": 53,
+    "mean_output_tokens": 5891.997967479675,
+    "mean_appended_tokens": 467.4918699186992
+   }
+  },
+  "goedel-proofnet": {
+   "B": {
+    "blocks": 1084,
+    "truncated": 58,
+    "no_code_block": 58,
+    "passed": 13,
+    "mean_output_tokens": 4792.348708487085,
+    "mean_appended_tokens": 33.0
+   },
+   "D": {
+    "blocks": 1084,
+    "truncated": 86,
+    "no_code_block": 86,
+    "passed": 14,
+    "mean_output_tokens": 5991.9492619926195,
+    "mean_appended_tokens": 320.4649446494465
+   },
+   "G": {
+    "blocks": 1084,
+    "truncated": 77,
+    "no_code_block": 77,
+    "passed": 18,
+    "mean_output_tokens": 5671.444649446495,
+    "mean_appended_tokens": 321.7343173431734
+   }
+  }
+ },
+ "near_copy": {
+  "goedel-minif2f": {
+   "B": {
+    "measurable": 484,
+    "near_copies": 1,
+    "exact": 0,
+    "mean_similarity": 0.46784034299807425,
+    "mean_plan_share": 0.3910986077230252
+   },
+   "D": {
+    "measurable": 487,
+    "near_copies": 1,
+    "exact": 0,
+    "mean_similarity": 0.47504562033999603,
+    "mean_plan_share": 0.45594766874346027
+   },
+   "G": {
+    "measurable": 480,
+    "near_copies": 0,
+    "exact": 0,
+    "mean_similarity": 0.45875658351284854,
+    "mean_plan_share": 0.47835561326072634
+   }
+  },
+  "goedel-proofnet": {
+   "B": {
+    "measurable": 1061,
+    "near_copies": 16,
+    "exact": 2,
+    "mean_similarity": 0.44404512431672766,
+    "mean_plan_share": 0.444201772360785
+   },
+   "D": {
+    "measurable": 1049,
+    "near_copies": 15,
+    "exact": 3,
+    "mean_similarity": 0.44698476257963726,
+    "mean_plan_share": 0.5091144124648395
+   },
+   "G": {
+    "measurable": 1051,
+    "near_copies": 12,
+    "exact": 1,
+    "mean_similarity": 0.4333271388424203,
+    "mean_plan_share": 0.5038954925592519
+   }
+  }
+ },
+ "diagnostic_distance": {
+  "goedel-minif2f": {
+   "attempts": 246,
+   "exact_match": 0,
+   "mean_jaccard": 0.5289174940211802
+  },
+  "goedel-proofnet": {
+   "attempts": 542,
+   "exact_match": 4,
+   "mean_jaccard": 0.4418764180937626
+  }
+ },
+ "shown_class_agreement": {
+  "goedel-minif2f": {
+   "differ_D": 240,
+   "match_D": 229,
+   "match_G": 208,
+   "differ_G": 261
+  },
+  "goedel-proofnet": {
+   "match_D": 465,
+   "differ_D": 522,
+   "match_G": 440,
+   "differ_G": 557
+  }
+ },
+ "coverage": {
+  "attempts": 788,
+  "blocks_expected": 1576,
+  "blocks_primary": 1576,
+  "missing_primary_count": 0,
+  "blocks_cross": 1576,
+  "missing_cross_count": 0,
+  "primary_coverage": 1.0,
+  "cross_coverage": 1.0,
+  "missing_primary": [],
+  "missing_cross": []
+ },
+ "compute": {
+  "jobs": [
+   {
+    "finished": 1476,
+    "output_tokens": 8299265,
+    "input_tokens": 10246136,
+    "pilot_goedel-minif2f_bad": 0,
+    "pilot_goedel-minif2f_blocks": 100,
+    "model_key": "goedel",
+    "seconds": 15476.585046688095,
+    "gpu": "NVIDIA H200",
+    "job": "redacted",
+    "max_num_seqs": 18,
+    "max_model_len": 40960,
+    "banks": [
+     "goedel-minif2f"
+    ],
+    "pending_at_start": 1476,
+    "unfinished_at_stop": 0,
+    "versions": {
+     "torch": "2.6.0+cu124",
+     "transformers": "4.51.3",
+     "vllm": "0.8.5.post1"
+    }
+   },
+   {
+    "finished": 2854,
+    "output_tokens": 15306067,
+    "input_tokens": 17618501,
+    "pilot_goedel-proofnet_bad": 1,
+    "pilot_goedel-proofnet_blocks": 100,
+    "stopped_early": 1,
+    "model_key": "goedel",
+    "seconds": 27000.066754600033,
+    "gpu": "NVIDIA H200",
+    "job": "redacted",
+    "max_num_seqs": 18,
+    "max_model_len": 40960,
+    "banks": [
+     "goedel-proofnet"
+    ],
+    "pending_at_start": 3252,
+    "unfinished_at_stop": 64,
+    "versions": {
+     "torch": "2.6.0+cu124",
+     "transformers": "4.51.3",
+     "vllm": "0.8.5.post1"
+    }
+   },
+   {
+    "finished": 194,
+    "output_tokens": 1107436,
+    "input_tokens": 1373139,
+    "stopped_early": 1,
+    "model_key": "goedel",
+    "seconds": 14400.041596275987,
+    "gpu": "NVIDIA A40",
+    "job": "redacted",
+    "max_num_seqs": 4,
+    "max_model_len": 40960,
+    "banks": [
+     "goedel-proofnet"
+    ],
+    "pending_at_start": 398,
+    "unfinished_at_stop": 64,
+    "versions": {
+     "torch": "2.6.0+cu124",
+     "transformers": "4.51.3",
+     "vllm": "0.8.5.post1"
+    }
+   },
+   {
+    "finished": 204,
+    "output_tokens": 1424522,
+    "input_tokens": 1243330,
+    "model_key": "goedel",
+    "seconds": 19478.19319392182,
+    "gpu": "NVIDIA A40",
+    "job": "redacted",
+    "max_num_seqs": 4,
+    "max_model_len": 40960,
+    "banks": [
+     "goedel-proofnet"
+    ],
+    "pending_at_start": 204,
+    "unfinished_at_stop": 0,
+    "versions": {
+     "torch": "2.6.0+cu124",
+     "transformers": "4.51.3",
+     "vllm": "0.8.5.post1"
+    }
+   }
+  ],
+  "lean_cpu_h": 42425.1
+ },
+ "freeze": {
+  "created": "2026-11-25T15:52:01+0800",
+  "module_matches_freeze": true,
+  "inputs": {
+   "plan": "80183ff25edc491c770674174fb67cf2ff129b0e3577e78f2d5dfad5e4472d75",
+   "e_sample": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+   "g4_population_digest": "7436f99bafcac2190b47f735bbfb3501c0d487ca876c0f4cfb96d46c1ca55211",
+   "goedel-minif2f/sibling_213b": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+   "goedel-minif2f/protocol.json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+   "goedel-minif2f/gen/valid": "88d870089c6a7db5349e4dc789a642c85576cf716b3a96d224cc8f762a140f65",
+   "goedel-minif2f/verify/valid": "80840183aed6480b5a78abce6a58dbd78dd7d3d8a8c40851a813e840220eb278",
+   "goedel-minif2f/r1-blocks": "621bb8ae46c2fc1a0977705292650cc7217fd68cd2a5938cbd81bdbc3263395c",
+   "e/gen-goedel-minif2f.jsonl": "78592070c7896297047d09e6e6d8390f28194873e481d71bb8e47df0131ef3a9",
+   "g4/gen-goedel-minif2f.jsonl": "f2260c50692fae72ea0c80f64af6000affa7060145a8f462d92fbae09d4ea98c",
+   "e/verify-goedel-minif2f.jsonl": "25ebb512882cb6203b68c8bc5d4c1ecacfc34d39bb4fbba5f8276bfee3d881e6",
+   "g4/verify-goedel-minif2f.jsonl": "1b9ff113d691372dcdd226df6e98bfd343dd894853a579b6ad02d57e4da4a9f8",
+   "goedel-proofnet/sibling_213b": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a",
+   "goedel-proofnet/protocol.json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+   "goedel-proofnet/gen/valid": "2079e99431d36eb3dca6fdceca60bfbd356fb36d694aeb58700dc47f96473854",
+   "goedel-proofnet/verify/valid": "63453683a4a46e0d97509a14553ae137f10d3c053d1f510faeddd5575b2fefef",
+   "goedel-proofnet/r1-blocks": "bddd43131fc98794347b9112d34bdee9e73029ed87c2d93bc3b6d5d6c3661cdb",
+   "e/gen-goedel-proofnet.jsonl": "09a92528a6abb4c5333dcbbbd22556849932de004f45113ca8c120536e9bb94e",
+   "g4/gen-goedel-proofnet.jsonl": "a67ad614d8b8580ee851234946b5ef23b5739cb9cab43b99bbe6918d870f854c",
+   "e/verify-goedel-proofnet.jsonl": "14b6262e1dc6c00dbad15851c2fe50505d2b5171ff7846debf96b204d2e32c13",
+   "g4/verify-goedel-proofnet.jsonl": "2f60a4beaea6492b10d623e1eeeb6394cca40e4a821a6315e0930aaed048deb9",
+   "imports/leansignal/studies/e_revision.py": "ec8d8aab9bd346717b7d3e91b41e778b4866a8846afd0d8876ff8a1266d6ce2f",
+   "imports/leansignal/studies/g4prime.py": "c563c3f99fd6246a2412ff6b8127dcf4c748d3aa79f6680d969e6fd8afeb9179",
+   "imports/leansignal/studies/reformalise.py": "26bad77a1b7e40b26bf155bf448f385f0fcc007fafb40f4c852c99eaab7c9d8d",
+   "imports/leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363",
+   "imports/leansignal/harness/lean.py": "638f170cbc3cd44de5313b088c7b342693d1748f0957cffb82c31dfa90025861",
+   "imports/leansignal/harness/engine.py": "cbd5dd71455c4f4f66b99eed059ed1e5b04bc778ae1f85016a18cae41568561f"
+  }
+ },
+ "not_claimed": [
+  "Development banks only; no test bank.",
+  "The population is conditional on a theorem having two non-empty captures (210 of E's 248 pooled theorems); single-capture theorems are outside it.",
+  "The failed final block is never shown; the diagnostic is the only feedback, so no claim covers a model that can inspect the failing code.",
+  "The B/D/G task is not E's format (a plan heading, no appended code fence); cross-run contrasts bundle format, extraction and run, and are descriptive only.",
+  "A null is a null at the stated MDE, not evidence of exact equality."
+ ]
+}

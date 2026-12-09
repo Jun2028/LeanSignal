@@ -1,0 +1,126 @@
+{
+ "amended": "2026-11-24T12:06:56+0800",
+ "amendment": {
+  "after": "74bfe673805626d9c23819acc072cfe9756b0cb72e52620ac938e36c18de2f46",
+  "before": "leansignal/analysis/misformalised.py at commit 7dedd45",
+  "date": "2026-11-24",
+  "no_leak": "the audit-false class had no generated or verified row when this was measured; the classifier is fitted on the valid split and read once on the test split",
+  "what": "the error-class taxonomy was extended from 7 to 9 named classes before any sample of the audit-false bank existed",
+  "why": "on the 248 hard-true comparator rows only, 22.2% of captured first errors fell in `other`; the extension cut that to 2.2% (hard-true rows only)"
+ },
+ "bank": {
+  "file": "data/197-misformalisation/bank-20261124b/bank.json",
+  "sha256": "d1b96aefc635c6e638ea2899fb2f3c0c70675c1a5885f3051cbe3d9881cc0347",
+  "theorems": 61
+ },
+ "code": {
+  "analysis": "leansignal/analysis/misformalised.py",
+  "generation": "leansignal/harness/rollouts.py",
+  "hashes": {
+   "leansignal/analysis/misformalised.py": "74bfe673805626d9c23819acc072cfe9756b0cb72e52620ac938e36c18de2f46",
+   "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363"
+  }
+ },
+ "commands": {
+  "analyse": "python3 -m leansignal.analysis.misformalised analyse --bank-run $RUN --labels experiments/197-misformalisation/labels.json --valid-run $R038 --test-run $R145 --out experiments/197-misformalisation/analysis.json",
+  "bank": "python3 -m leansignal.harness.rollouts hard-bank --run $RUN --audit unprovable --mobench $S/MOBench.jsonl --proofnet-valid $S/proofnet-sharp-valid.jsonl --proofnet-test $S/proofnet-sharp-test.jsonl --proofnet-audit $S/audit.jsonl --proofnet-audit-index $S/verified-index.jsonl --project $P --workers 3",
+  "generate": "python3 -m leansignal.harness.submit --job-dir $J --module leansignal.harness.rollouts --hours 8 -- generate --run $RUN --split {valid,test} --family proofnet --model models/Goedel-LM__Goedel-Prover-V2-8B --samples-start 0 --samples-end 16",
+  "verify": "python3 -m leansignal.harness.rollouts verify --run $RUN --split {valid,test} --project $P --workers 6 --heartbeats 400000 --cpu-limit 300 --timeout 3600 --silence 300"
+ },
+ "compute": {
+  "generation_draws": 976,
+  "gpu_hours_cap": 8.0,
+  "lean_cpu_hours_cap": 12.0,
+  "lean_wall_hours_cap": 8.0,
+  "lean_workers": 6,
+  "walltime_hours_per_job": 8.0
+ },
+ "created": "2026-11-24T12:12:40+0800",
+ "jobs": [
+  "redacted",
+  "redacted"
+ ],
+ "population": {
+  "classes": {
+   "test/audit_conflict": 1,
+   "test/false": 30,
+   "test/misformalised": 29,
+   "test/none": 2,
+   "test/none/solved": 1,
+   "test/none/unsolved": 1,
+   "test/true": 154,
+   "test/true/solved": 29,
+   "test/true/unsolved": 125,
+   "valid/false": 31,
+   "valid/misformalised": 31,
+   "valid/none": 3,
+   "valid/none/unsolved": 3,
+   "valid/true": 151,
+   "valid/true/solved": 28,
+   "valid/true/unsolved": 123
+  },
+  "primary": {
+   "excluded": {
+    "audit_conflict": 1,
+    "true_solved": 57,
+    "unaudited_kept": 5
+   },
+   "false": {
+    "test": 29,
+    "valid": 31
+   },
+   "hard_true": {
+    "test": 125,
+    "valid": 123
+   }
+  }
+ },
+ "protocol": {
+  "model": "Goedel-LM/Goedel-Prover-V2-8B (local copy models/Goedel-LM__Goedel-Prover-V2-8B, BF16)",
+  "samples_per_statement": 16,
+  "splits": [
+   "valid",
+   "test"
+  ]
+ },
+ "reading": {
+  "baselines": [
+   "statement length",
+   "TF-IDF",
+   "length + TF-IDF",
+   "textbook prior"
+  ],
+  "else_": "INCONCLUSIVE",
+  "helps": "point >= 0.70 and low95 > 0.50",
+  "no_separation": "high95 < 0.70",
+  "primary": "transfer AUROC on the test split (train on valid); 95% theorem bootstrap, 2000 reps"
+ },
+ "record": {
+  "file": "experiments/197-misformalisation",
+  "hashes": {
+   "PLAN.md": "523a481382bdb20e160fd799698cc3c22229c4fce7e9a4c8b7487bfcc1e7880a",
+   "labels.json": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+   "protocol.json": "fb20c0270bf895ade813227f63f23a495a7f57929a631563f9782a59ab4564b1"
+  }
+ },
+ "sources": {
+  "audit.jsonl": {
+   "file": "data/009-hard-bank/sources/audit.jsonl",
+   "sha256": "270788ed09e8a7750511a0eae166c32e99db150660902447d51a0f9a661d42a7"
+  },
+  "proofnet-sharp-test.jsonl": {
+   "file": "data/009-hard-bank/sources/proofnet-sharp-test.jsonl",
+   "sha256": "232bbb8f4b40171fb1ef9b9b7f8dabc2854fb9175eb85937307c43df58798aee"
+  },
+  "proofnet-sharp-valid.jsonl": {
+   "file": "data/009-hard-bank/sources/proofnet-sharp-valid.jsonl",
+   "sha256": "ee4dc7dc8ad996af33167d174a14603312fbd05d46f53ff2c7734e6724b65e8a"
+  },
+  "verified-index.jsonl": {
+   "file": "data/009-hard-bank/sources/verified-index.jsonl",
+   "sha256": "381f4a06548a4ff6d9b923633c94a97b9c70f41033e13023aae31e1161b7f142"
+  }
+ },
+ "study": "197-misformalisation",
+ "units": []
+}

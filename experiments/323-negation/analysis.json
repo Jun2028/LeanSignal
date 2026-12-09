@@ -1,0 +1,311 @@
+{
+ "issue": 323,
+ "reference": "proofnet_Ireland_Rosen_exercise_2_21",
+ "primary": {
+  "arm": "cued-false",
+  "k": 16,
+  "hits": 10,
+  "n": 60,
+  "rate": 16.666666666666668,
+  "ci": [
+   8.292881015906367,
+   28.52192548287028
+  ]
+ },
+ "sensitivity_excluding_reference": {
+  "hits": 10,
+  "n": 59,
+  "rate": 16.949152542372882,
+  "ci": [
+   8.439015107539111,
+   28.96884563738572
+  ]
+ },
+ "plain": {
+  "arm": "plain-false",
+  "k": 8,
+  "hits": 9,
+  "n": 60,
+  "rate": 15.0,
+  "ci": [
+   7.095619525709113,
+   26.5740447757295
+  ]
+ },
+ "cued_at_8": {
+  "arm": "cued-false",
+  "k": 8,
+  "hits": 8,
+  "n": 60,
+  "rate": 13.333333333333334,
+  "ci": [
+   5.936442270535719,
+   24.592222113041988
+  ]
+ },
+ "paired_cued_minus_plain": {
+  "n": 60,
+  "diff": -1.6666666666666663,
+  "ci": [
+   -8.333333333333332,
+   3.3333333333333353
+  ],
+  "cued_only": 1,
+  "plain_only": 2
+ },
+ "guard": {
+  "arm": "cued-true",
+  "k": 8,
+  "hits": 0,
+  "n": 60,
+  "rate": 0.0,
+  "ci": [
+   0.0,
+   5.962949228616693
+  ]
+ },
+ "guard_hits": [],
+ "tactic_floor": {
+  "verified": [],
+  "per_tactic": {
+   "decide": 0,
+   "norm_num": 0,
+   "omega": 0,
+   "aesop": 0
+  },
+  "statements": 60
+ },
+ "q4": {
+  "missing_implicit_premise": {
+   "hits": 3,
+   "n": 18,
+   "rate": 16.666666666666668,
+   "ci": [
+    3.5785083121574637,
+    41.41774913947741
+   ]
+  },
+  "missing_premise": {
+   "hits": 0,
+   "n": 3,
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    70.75982261787135
+   ]
+  },
+  "misunderstanding_of_informal_statement": {
+   "hits": 2,
+   "n": 13,
+   "rate": 15.384615384615385,
+   "ci": [
+    1.9206671982528511,
+    45.447105567655775
+   ]
+  },
+  "misunderstanding_of_lean": {
+   "hits": 1,
+   "n": 7,
+   "rate": 14.285714285714286,
+   "ci": [
+    0.3610296861900564,
+    57.87231970431952
+   ]
+  },
+  "misunderstanding_of_mathlib": {
+   "hits": 4,
+   "n": 19,
+   "rate": 21.05263157894737,
+   "ci": [
+    6.052453770928973,
+    45.56530818915058
+   ]
+  }
+ },
+ "by_negation_status": {
+  "proved": {
+   "hits": 10,
+   "n": 57,
+   "rate": 17.54385964912281,
+   "ci": [
+    8.747322881027381,
+    29.90576594568134
+   ]
+  },
+  "missing": {
+   "hits": 0,
+   "n": 3,
+   "rate": 0.0,
+   "ci": [
+    0.0,
+    70.75982261787135
+   ]
+  }
+ },
+ "clean_subset": {
+  "arm": "cued-false",
+  "k": 16,
+  "hits": 10,
+  "n": 56,
+  "rate": 17.857142857142858,
+  "ci": [
+   8.91009532139771,
+   30.39716069422428
+  ]
+ },
+ "missing_status_hits": [],
+ "curve": [
+  {
+   "k": 1,
+   "statements": 1,
+   "rate": 1.6666666666666667
+  },
+  {
+   "k": 2,
+   "statements": 5,
+   "rate": 8.333333333333334
+  },
+  {
+   "k": 3,
+   "statements": 5,
+   "rate": 8.333333333333334
+  },
+  {
+   "k": 4,
+   "statements": 5,
+   "rate": 8.333333333333334
+  },
+  {
+   "k": 5,
+   "statements": 6,
+   "rate": 10.0
+  },
+  {
+   "k": 6,
+   "statements": 7,
+   "rate": 11.666666666666666
+  },
+  {
+   "k": 7,
+   "statements": 8,
+   "rate": 13.333333333333334
+  },
+  {
+   "k": 8,
+   "statements": 8,
+   "rate": 13.333333333333334
+  },
+  {
+   "k": 9,
+   "statements": 8,
+   "rate": 13.333333333333334
+  },
+  {
+   "k": 10,
+   "statements": 8,
+   "rate": 13.333333333333334
+  },
+  {
+   "k": 11,
+   "statements": 9,
+   "rate": 15.0
+  },
+  {
+   "k": 12,
+   "statements": 9,
+   "rate": 15.0
+  },
+  {
+   "k": 13,
+   "statements": 9,
+   "rate": 15.0
+  },
+  {
+   "k": 14,
+   "statements": 9,
+   "rate": 15.0
+  },
+  {
+   "k": 15,
+   "statements": 10,
+   "rate": 16.666666666666668
+  },
+  {
+   "k": 16,
+   "statements": 10,
+   "rate": 16.666666666666668
+  }
+ ],
+ "per_sample_verified": {
+  "0": 1,
+  "1": 5,
+  "2": 2,
+  "3": 2,
+  "4": 2,
+  "5": 3,
+  "6": 4,
+  "7": 6,
+  "8": 3,
+  "9": 1,
+  "10": 4,
+  "11": 1,
+  "12": 1,
+  "13": 1,
+  "14": 5,
+  "15": 2
+ },
+ "false_rows": [
+  "proofnet_Artin_exercise_13_4_10",
+  "proofnet_Axler_exercise_4_4",
+  "proofnet_Ireland_Rosen_exercise_18_4",
+  "proofnet_Ireland_Rosen_exercise_1_30",
+  "proofnet_Ireland_Rosen_exercise_4_6",
+  "proofnet_Ireland_Rosen_exercise_4_8",
+  "proofnet_Ireland_Rosen_exercise_5_13",
+  "proofnet_Munkres_exercise_29_4",
+  "proofnet_Pugh_exercise_3_63b",
+  "proofnet_Rudin_exercise_5_2"
+ ],
+ "seen": {
+  "cued-false": 960,
+  "cued-true": 480,
+  "plain-false": 480
+ },
+ "cost": {
+  "cued-false": {
+   "generate_records": 2,
+   "verify_records": 90,
+   "finished_draws": 166,
+   "output_tokens": 2874632,
+   "engine_gpu_hours": 7.745,
+   "verify_rows": 960,
+   "lean_cpu_seconds": 6278.0,
+   "lean_wall_seconds": 10366.4
+  },
+  "cued-true": {
+   "generate_records": 2,
+   "verify_records": 6,
+   "finished_draws": 265,
+   "output_tokens": 4818669,
+   "engine_gpu_hours": 3.804,
+   "verify_rows": 480,
+   "lean_cpu_seconds": 2370.5,
+   "lean_wall_seconds": 6394.5
+  },
+  "plain-false": {
+   "generate_records": 2,
+   "verify_records": 167,
+   "finished_draws": 454,
+   "output_tokens": 6571140,
+   "engine_gpu_hours": 21.847,
+   "verify_rows": 480,
+   "lean_cpu_seconds": 3963.3,
+   "lean_wall_seconds": 6596.0
+  }
+ },
+ "reading": "USABLE",
+ "cost_per_verified_disproof": {
+  "gpu_hours": 0.7745,
+  "lean_cpu_hours": 0.17438888888888887
+ }
+}

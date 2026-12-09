@@ -1,0 +1,97 @@
+{
+ "audit_negation": {
+  "missing": 3,
+  "note": "the pinned audit's own Lean negation proofs for the primary rows",
+  "proved": 57
+ },
+ "classes": {
+  "conflict": 1,
+  "false": 60,
+  "true_hard": 248,
+  "true_solved": 57,
+  "unaudited": 5
+ },
+ "freeze": {
+  "module": "ca5d6d88987c4ce5ffb065061ad3b77e97a1892684a8944fbc09047bf2e3aee0",
+  "plan": "7888d6466c772cc3acb6fe9497ea89d8bb9826dbf3566ad0cc65d3bf5abbfedf"
+ },
+ "guard": {
+  "n": 60,
+  "q1": {
+   "nl_ambiguous": 2,
+   "true_and_unambiguous": 58
+  },
+  "q2": {
+   "faithful": 51,
+   "incomparable": 2,
+   "nl_ambiguous": 2,
+   "stronger": 2,
+   "weaker": 3
+  },
+  "q4": {
+   "misunderstanding_of_informal_statement": 1,
+   "misunderstanding_of_lean": 1,
+   "misunderstanding_of_mathlib": 5,
+   "nl_ambiguous": 2,
+   "none": 51
+  },
+  "q4_none": 51,
+  "split": {
+   "test": 30,
+   "valid": 30
+  }
+ },
+ "primary": {
+  "n": 60,
+  "q1": {
+   "true_and_unambiguous": 60
+  },
+  "q2": {
+   "incomparable": 25,
+   "stronger": 31,
+   "weaker": 4
+  },
+  "q4": {
+   "missing_implicit_premise": 18,
+   "missing_premise": 3,
+   "misunderstanding_of_informal_statement": 13,
+   "misunderstanding_of_lean": 7,
+   "misunderstanding_of_mathlib": 19
+  },
+  "q4_none": 0,
+  "split": {
+   "test": 29,
+   "valid": 31
+  }
+ },
+ "rule": "primary = cls false (audit q3=false; the one conflict row is not in the class), guard = 30 true-hard per split by sha256(\"negation-guard/\"+name); both rebuilt through leansignal.studies.negation, the code that built the banks",
+ "source": "experiments/197-misformalisation/labels.json",
+ "source_sha256": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+ "true_hard": {
+  "n": 248,
+  "q1": {
+   "nl_ambiguous": 6,
+   "true_and_unambiguous": 242
+  },
+  "q2": {
+   "faithful": 216,
+   "incomparable": 7,
+   "nl_ambiguous": 6,
+   "stronger": 8,
+   "weaker": 11
+  },
+  "q4": {
+   "adding_extra_conclusion": 1,
+   "misunderstanding_of_informal_statement": 13,
+   "misunderstanding_of_lean": 1,
+   "misunderstanding_of_mathlib": 11,
+   "nl_ambiguous": 6,
+   "none": 216
+  },
+  "q4_none": 216,
+  "split": {
+   "test": 125,
+   "valid": 123
+  }
+ }
+}

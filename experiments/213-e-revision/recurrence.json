@@ -1,0 +1,186 @@
+{
+ "analysis": "e-recurrence",
+ "computability": {
+  "arms": {
+   "E4": {
+    "computable": 1507,
+    "failed": 1516,
+    "share": 0.9940633245382586
+   },
+   "F4": {
+    "computable": 1484,
+    "failed": 1493,
+    "share": 0.9939718687206965
+   },
+   "G4": {
+    "computable": 1546,
+    "failed": 1555,
+    "share": 0.9942122186495177
+   }
+  },
+  "complete": true,
+  "computable": true,
+  "generated": 4998,
+  "minimum": 0.95,
+  "primary_allowed": true,
+  "verified": 4998
+ },
+ "coverage": {
+  "computable|E4": 1507,
+  "computable|F4": 1484,
+  "computable|G4": 1546,
+  "failed|E4": 1516,
+  "failed|F4": 1493,
+  "failed|G4": 1555,
+  "not_lean_error|E4|cpu_limit": 5,
+  "not_lean_error|E4|silence": 4,
+  "not_lean_error|E4|truncated": 31,
+  "not_lean_error|E4|verified": 110,
+  "not_lean_error|F4|cpu_limit": 5,
+  "not_lean_error|F4|silence": 6,
+  "not_lean_error|F4|truncated": 47,
+  "not_lean_error|F4|verified": 115,
+  "not_lean_error|G4|cpu_limit": 5,
+  "not_lean_error|G4|silence": 3,
+  "not_lean_error|G4|truncated": 41,
+  "not_lean_error|G4|verified": 62,
+  "recovered_message|E4": 4,
+  "recovered_message|F4": 5,
+  "recovered_message|G4": 6,
+  "uncomputable|E4": 9,
+  "uncomputable|F4": 9,
+  "uncomputable|G4": 9,
+  "verified|E4": 1666,
+  "verified|F4": 1666,
+  "verified|G4": 1666
+ },
+ "date": "2026-11-24",
+ "definitions": {
+  "not_computed": "F4 - U4: U4 is 166's rows and carries no compile messages here",
+  "own_class": "pre-declared first-error class of the row's own original attempt (e_revision.ERROR_CLASSES), None when its capture is empty",
+  "primary": "E4 - G4 in P(recurs | failed revision), pooled Goedel, theorem-clustered paired bootstrap",
+  "reading": "descriptive only; negative = the cited class is specifically suppressed, positive = priming, no GO/KILL",
+  "recurs": "the revision's first error class equals own_class",
+  "unit": "verified revision row with kind == lean_error"
+ },
+ "inputs": {
+  "goedel-minif2f": {
+   "diag": "11e8ee6292dd80185338e006eb7d0251553c27aa9ec513553f46c28b90739aa1",
+   "verify": "59677999bbbaf5cf47cb194cb09f8dded18ce635e61a7a05f2b8b406c5ab8bcc"
+  },
+  "goedel-proofnet": {
+   "diag": "a52c890111c93fa13497ef01dff716044d4000dbdc621e262c2884d90e6afab3",
+   "verify": "d05c213c6ff3e8d83d787131e56a1d6cc118b3e4f3c0424da6de1ad0c89e1196"
+  }
+ },
+ "pre_registration": "213 comment, turn be2bca, before any revision was generated",
+ "primary": {
+  "hi_pp": 13.556746917517005,
+  "lo_pp": 6.738387542517006,
+  "point_pp": 10.16422193877551,
+  "point_theorems": 22.767857142857142,
+  "theorems": 224
+ },
+ "question": "After a failed revision, does the cited error class recur less than a wrong diagnostic control predicts?",
+ "rates": {
+  "goedel": {
+   "E4": {
+    "failed": 1507,
+    "mean_errors": 7.6111479761114795,
+    "norm_recurs": 0.3735899137358991,
+    "recurs": 0.5228931652289317
+   },
+   "F4": {
+    "failed": 1484,
+    "mean_errors": 7.340296495956873,
+    "norm_recurs": 0.3591644204851752,
+    "recurs": 0.5121293800539084
+   },
+   "G4": {
+    "failed": 1546,
+    "mean_errors": 8.041397153945667,
+    "norm_recurs": 0.2664941785252264,
+    "recurs": 0.43272962483829236
+   }
+  },
+  "goedel-minif2f": {
+   "E4": {
+    "failed": 456,
+    "mean_errors": 6.925438596491228,
+    "norm_recurs": 0.4649122807017544,
+    "recurs": 0.5482456140350878
+   },
+   "F4": {
+    "failed": 455,
+    "mean_errors": 6.041758241758242,
+    "norm_recurs": 0.45494505494505494,
+    "recurs": 0.5252747252747253
+   },
+   "G4": {
+    "failed": 496,
+    "mean_errors": 9.201612903225806,
+    "norm_recurs": 0.34274193548387094,
+    "recurs": 0.4274193548387097
+   }
+  },
+  "goedel-proofnet": {
+   "E4": {
+    "failed": 1051,
+    "mean_errors": 7.9086584205518555,
+    "norm_recurs": 0.3339676498572788,
+    "recurs": 0.5118934348239772
+   },
+   "F4": {
+    "failed": 1029,
+    "mean_errors": 7.914480077745384,
+    "norm_recurs": 0.31681243926141883,
+    "recurs": 0.5063168124392614
+   },
+   "G4": {
+    "failed": 1050,
+    "mean_errors": 7.493333333333333,
+    "norm_recurs": 0.23047619047619047,
+    "recurs": 0.43523809523809526
+   }
+  }
+ },
+ "script": "7e147a777115a2b02fa32c6bae7c79fbf61d69e609158e4599137294ec11059d",
+ "secondaries": {
+  "E4_F4": {
+   "hi_pp": 6.525115815556992,
+   "lo_pp": -0.6644176901529837,
+   "point_pp": 2.881921999569059,
+   "point_theorems": 6.36904761904762,
+   "theorems": 221
+  },
+  "E4_G4_minif2f": {
+   "hi_pp": 18.51450892857142,
+   "lo_pp": 6.83028273809524,
+   "point_pp": 12.938988095238093,
+   "point_theorems": 10.351190476190474,
+   "theorems": 80
+  },
+  "E4_G4_proofnet": {
+   "hi_pp": 12.737826554232804,
+   "lo_pp": 4.594080687830688,
+   "point_pp": 8.622685185185185,
+   "point_theorems": 12.416666666666668,
+   "theorems": 144
+  },
+  "errors_E4_G4": {
+   "hi_pp": 34.14478369472786,
+   "lo_pp": -225.4295280612245,
+   "point_pp": -92.59141156462583,
+   "point_theorems": -207.40476190476187,
+   "theorems": 224
+  },
+  "normalised_E4_G4": {
+   "hi_pp": 15.013352997448981,
+   "lo_pp": 8.533256271258503,
+   "point_pp": 11.73841411564626,
+   "point_theorems": 26.294047619047618,
+   "theorems": 224
+  }
+ },
+ "status": "DONE"
+}

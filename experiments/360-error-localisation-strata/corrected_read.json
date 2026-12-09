@@ -1,0 +1,58 @@
+{
+ "banks": {
+  "deepseek-minif2f-test": {
+   "fail_mean": 0.6611163884242833,
+   "hi": 0.19897968614235625,
+   "lo": 0.1433645574337179,
+   "n_failed": 367,
+   "n_sib": 685,
+   "point": 0.1718147508103695,
+   "sib_mean": 0.4893016376139138,
+   "theorems": 83
+  },
+  "goedel-minif2f-test": {
+   "fail_mean": 0.6874395793878081,
+   "hi": 0.2105357963563801,
+   "lo": 0.13938264113604668,
+   "n_failed": 424,
+   "n_sib": 778,
+   "point": 0.17692959448012902,
+   "sib_mean": 0.5105099849076791,
+   "theorems": 100
+  }
+ },
+ "pooled_primary": {
+  "fail_mean": 0.6752264174616215,
+  "hi": 0.19740695650733797,
+  "lo": 0.15120998374828926,
+  "n_failed": 791,
+  "n_sib": 1463,
+  "point": 0.17464651997446823,
+  "sib_mean": 0.5005798974871533,
+  "theorems": 183
+ },
+ "primary_yield": 791,
+ "primary_yield_rate": 0.6343223736968725,
+ "usable_rate": 0.4151131824234354,
+ "usable_rows": 1247,
+ "yield": {
+  "deepseek-minif2f-test": {
+   "failed": 1606,
+   "no_alignment": 12,
+   "no_error_line": 170,
+   "no_sibling": 871,
+   "ok": 553
+  },
+  "goedel-minif2f-test": {
+   "failed": 1398,
+   "no_alignment": 13,
+   "no_error_line": 245,
+   "no_sibling": 446,
+   "ok": 694
+  }
+ },
+ "yield_total": {
+  "failed": 3004,
+  "ok": 1247
+ }
+}

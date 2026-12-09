@@ -1,0 +1,457 @@
+{
+ "issue": 323,
+ "run": "cued-false",
+ "split": "valid",
+ "primary_k": 16,
+ "statements": 31,
+ "verified_statements": 7,
+ "method": "descriptive post-hoc subsampling read of the frozen verify rows; samples are exchangeable within a theorem, so a k-sample budget catches a theorem with probability 1 - C(N-h,k)/C(N,k); the interval is the exact Poisson-binomial 95% interval conditional on the observed per-theorem hit counts",
+ "budgets": {
+  "1": {
+   "k": 1,
+   "statements": 1.3125,
+   "rate": 4.233870967741935,
+   "ci95": [
+    0,
+    3
+   ],
+   "seed_order_statements": 0
+  },
+  "2": {
+   "k": 2,
+   "statements": 2.3666666666666667,
+   "rate": 7.634408602150537,
+   "ci95": [
+    0,
+    5
+   ],
+   "seed_order_statements": 3
+  },
+  "4": {
+   "k": 4,
+   "statements": 3.9104395604395608,
+   "rate": 12.614321162708261,
+   "ci95": [
+    2,
+    6
+   ],
+   "seed_order_statements": 3
+  },
+  "6": {
+   "k": 6,
+   "statements": 4.951798201798201,
+   "rate": 15.973542586445811,
+   "ci95": [
+    3,
+    7
+   ],
+   "seed_order_statements": 5
+  },
+  "8": {
+   "k": 8,
+   "statements": 5.683682983682984,
+   "rate": 18.334461237687044,
+   "ci95": [
+    4,
+    7
+   ],
+   "seed_order_statements": 6
+  },
+  "10": {
+   "k": 10,
+   "statements": 6.212787212787212,
+   "rate": 20.04124907350714,
+   "ci95": [
+    5,
+    7
+   ],
+   "seed_order_statements": 6
+  },
+  "12": {
+   "k": 12,
+   "statements": 6.592857142857143,
+   "rate": 21.267281105990786,
+   "ci95": [
+    5,
+    7
+   ],
+   "seed_order_statements": 7
+  },
+  "14": {
+   "k": 14,
+   "statements": 6.85,
+   "rate": 22.096774193548388,
+   "ci95": [
+    6,
+    7
+   ],
+   "seed_order_statements": 7
+  },
+  "16": {
+   "k": 16,
+   "statements": 7.0,
+   "rate": 22.580645161290324,
+   "ci95": [
+    7,
+    7
+   ],
+   "seed_order_statements": 7
+  }
+ },
+ "curve": [
+  {
+   "k": 1,
+   "statements": 1.3125,
+   "rate": 4.233870967741935,
+   "ci95": [
+    0,
+    3
+   ],
+   "seed_order_statements": 0
+  },
+  {
+   "k": 2,
+   "statements": 2.3666666666666667,
+   "rate": 7.634408602150537,
+   "ci95": [
+    0,
+    5
+   ],
+   "seed_order_statements": 3
+  },
+  {
+   "k": 3,
+   "statements": 3.217857142857143,
+   "rate": 10.380184331797235,
+   "ci95": [
+    1,
+    6
+   ],
+   "seed_order_statements": 3
+  },
+  {
+   "k": 4,
+   "statements": 3.9104395604395608,
+   "rate": 12.614321162708261,
+   "ci95": [
+    2,
+    6
+   ],
+   "seed_order_statements": 3
+  },
+  {
+   "k": 5,
+   "statements": 4.479395604395604,
+   "rate": 14.449663239985819,
+   "ci95": [
+    2,
+    7
+   ],
+   "seed_order_statements": 4
+  },
+  {
+   "k": 6,
+   "statements": 4.951798201798201,
+   "rate": 15.973542586445811,
+   "ci95": [
+    3,
+    7
+   ],
+   "seed_order_statements": 5
+  },
+  {
+   "k": 7,
+   "statements": 5.348164335664334,
+   "rate": 17.252143018272044,
+   "ci95": [
+    3,
+    7
+   ],
+   "seed_order_statements": 6
+  },
+  {
+   "k": 8,
+   "statements": 5.683682983682984,
+   "rate": 18.334461237687044,
+   "ci95": [
+    4,
+    7
+   ],
+   "seed_order_statements": 6
+  },
+  {
+   "k": 9,
+   "statements": 5.969318181818181,
+   "rate": 19.255865102639294,
+   "ci95": [
+    4,
+    7
+   ],
+   "seed_order_statements": 6
+  },
+  {
+   "k": 10,
+   "statements": 6.212787212787212,
+   "rate": 20.04124907350714,
+   "ci95": [
+    5,
+    7
+   ],
+   "seed_order_statements": 6
+  },
+  {
+   "k": 11,
+   "statements": 6.41941391941392,
+   "rate": 20.707786836819096,
+   "ci95": [
+    5,
+    7
+   ],
+   "seed_order_statements": 7
+  },
+  {
+   "k": 12,
+   "statements": 6.592857142857143,
+   "rate": 21.267281105990786,
+   "ci95": [
+    5,
+    7
+   ],
+   "seed_order_statements": 7
+  },
+  {
+   "k": 13,
+   "statements": 6.735714285714286,
+   "rate": 21.72811059907834,
+   "ci95": [
+    6,
+    7
+   ],
+   "seed_order_statements": 7
+  },
+  {
+   "k": 14,
+   "statements": 6.85,
+   "rate": 22.096774193548388,
+   "ci95": [
+    6,
+    7
+   ],
+   "seed_order_statements": 7
+  },
+  {
+   "k": 15,
+   "statements": 6.9375,
+   "rate": 22.379032258064516,
+   "ci95": [
+    6,
+    7
+   ],
+   "seed_order_statements": 7
+  },
+  {
+   "k": 16,
+   "statements": 7.0,
+   "rate": 22.580645161290324,
+   "ci95": [
+    7,
+    7
+   ],
+   "seed_order_statements": 7
+  }
+ ],
+ "per_theorem": {
+  "proofnet_Artin_exercise_13_4_10": {
+   "hits": 2,
+   "samples": 16,
+   "hit_at_8": 0.7667,
+   "hit_at_16": 1.0
+  },
+  "proofnet_Axler_exercise_4_4": {
+   "hits": 2,
+   "samples": 16,
+   "hit_at_8": 0.7667,
+   "hit_at_16": 1.0
+  },
+  "proofnet_Axler_exercise_5_4": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Axler_exercise_6_16": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Axler_exercise_6_2": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Axler_exercise_6_7": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Dummit_Foote_exercise_1_1_5": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Dummit_Foote_exercise_1_6_4": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Dummit_Foote_exercise_2_4_4": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Dummit_Foote_exercise_8_3_6a": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Herstein_exercise_2_3_17": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Herstein_exercise_4_3_25": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Ireland_Rosen_exercise_18_4": {
+   "hits": 1,
+   "samples": 16,
+   "hit_at_8": 0.5,
+   "hit_at_16": 1.0
+  },
+  "proofnet_Ireland_Rosen_exercise_2_21": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Ireland_Rosen_exercise_4_5": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Ireland_Rosen_exercise_4_8": {
+   "hits": 3,
+   "samples": 16,
+   "hit_at_8": 0.9,
+   "hit_at_16": 1.0
+  },
+  "proofnet_Ireland_Rosen_exercise_5_13": {
+   "hits": 5,
+   "samples": 16,
+   "hit_at_8": 0.9872,
+   "hit_at_16": 1.0
+  },
+  "proofnet_Munkres_exercise_23_4": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Munkres_exercise_24_2": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Munkres_exercise_26_11": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Munkres_exercise_33_8": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Pugh_exercise_2_57": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Pugh_exercise_3_63b": {
+   "hits": 6,
+   "samples": 16,
+   "hit_at_8": 0.9965,
+   "hit_at_16": 1.0
+  },
+  "proofnet_Rudin_exercise_2_24": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Rudin_exercise_4_19": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Rudin_exercise_5_15": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Rudin_exercise_5_2": {
+   "hits": 2,
+   "samples": 16,
+   "hit_at_8": 0.7667,
+   "hit_at_16": 1.0
+  },
+  "proofnet_Shakarchi_exercise_1_13a": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Shakarchi_exercise_1_13c": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Shakarchi_exercise_1_26": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  },
+  "proofnet_Shakarchi_exercise_2_9": {
+   "hits": 0,
+   "samples": 16,
+   "hit_at_8": 0.0,
+   "hit_at_16": 0.0
+  }
+ },
+ "half_budget": {
+  "k": 8,
+  "share_of_full_recall": 81.1954711954712,
+  "statements_lost": 1.316317016317016
+ },
+ "note": "the frozen analysis reports the seed-order curve; this file adds the exchangeable curve for a stopping budget. Neither is a verdict on the study; the 16-sample statement rate remains the primary."
+}

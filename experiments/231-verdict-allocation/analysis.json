@@ -1,0 +1,2724 @@
+{
+ "design": {
+  "question": "does the failed check allocate re-formalisation retries within a theorem better than verifier-only round-robin at equal generated tokens?",
+  "banks": {
+   "goedel-minif2f": "Goedel miniF2F-valid",
+   "goedel-proofnet": "Goedel ProofNet#-valid",
+   "deepseek-minif2f": "DeepSeek miniF2F-valid"
+  },
+  "population": "theorem rows with >=1 failed in-scope sampled attempt (samples 0-7) and its four saved re-formalisation blocks",
+  "fresh_basket": "the theorem's 16 saved attempts, already paid and identical under every policy; the retry budget is additional",
+  "outcome": "retry_solved: a compiling block is reached within the retry budget",
+  "budgets": [
+   4,
+   16
+  ],
+  "charges": [
+   0.0,
+   0.1,
+   0.3,
+   1.0
+  ],
+  "primary": {
+   "policy": "NERR",
+   "base": "RR",
+   "budget": 16,
+   "charge": 0.3
+  },
+  "policies": {
+   "RR": "frozen attempt order",
+   "NERR": "ascending visible error sites, missing last, ties by attempt order",
+   "CLASS": "class priority ('tactic', 'instance', 'heartbeat', 'type', 'unsolved', 'unknown', 'cpu_limit', 'other', 'missing'), ties by attempt order",
+   "ORACLE": "budget-optimal order per block permutation; upper bound only"
+  },
+  "block_orderings": "all 24 within-attempt orders",
+  "cluster": "292 unique theorem names; 388 bank rows as sensitivity",
+  "currency": "charge 0 is pure generated tokens; charge 0.3 adds 0.3*prefix (prefill)",
+  "bootstrap": 2000,
+  "effect_pp": 1.0
+ },
+ "population": {
+  "rows": 388,
+  "unique_names": 292,
+  "by_bank": {
+   "goedel-minif2f": 120,
+   "goedel-proofnet": 150,
+   "deepseek-minif2f": 118
+  },
+  "failed_attempts": 2107,
+  "retry_compiles": 291,
+  "retry_compile_rate": 0.1381110583768391,
+  "both_outcome_rows": 77,
+  "both_outcome_names": 65,
+  "both_outcome_never": 15,
+  "fresh_solved": 169,
+  "never_solved": 219,
+  "flow": {
+   "bank_rows_total": 642,
+   "with_pool": 388,
+   "excluded": 254,
+   "excluded_always_solved": 206,
+   "excluded_mixed_solved": 48,
+   "excluded_never_solved": 0,
+   "fresh_solved": 169,
+   "never_solved": 219
+  },
+  "coverage": {
+   "4|0": 157,
+   "4|0.1": 128,
+   "4|0.3": 87,
+   "4|1": 35,
+   "16|0": 373,
+   "16|0.1": 366,
+   "16|0.3": 331,
+   "16|1": 168
+  },
+  "pool_cut": {
+   "4|0": {
+    "rows": 67,
+    "by_bank": {
+     "goedel-minif2f": 34,
+     "goedel-proofnet": 10,
+     "deepseek-minif2f": 23
+    }
+   },
+   "4|0.1": {
+    "rows": 77,
+    "by_bank": {
+     "goedel-minif2f": 37,
+     "goedel-proofnet": 13,
+     "deepseek-minif2f": 27
+    }
+   },
+   "4|0.3": {
+    "rows": 94,
+    "by_bank": {
+     "goedel-minif2f": 45,
+     "goedel-proofnet": 15,
+     "deepseek-minif2f": 34
+    }
+   },
+   "4|1": {
+    "rows": 127,
+    "by_bank": {
+     "goedel-minif2f": 59,
+     "goedel-proofnet": 22,
+     "deepseek-minif2f": 46
+    }
+   },
+   "16|0": {
+    "rows": 2,
+    "by_bank": {
+     "goedel-proofnet": 2
+    }
+   },
+   "16|0.1": {
+    "rows": 4,
+    "by_bank": {
+     "goedel-minif2f": 1,
+     "goedel-proofnet": 2,
+     "deepseek-minif2f": 1
+    }
+   },
+   "16|0.3": {
+    "rows": 11,
+    "by_bank": {
+     "goedel-minif2f": 4,
+     "goedel-proofnet": 3,
+     "deepseek-minif2f": 4
+    }
+   },
+   "16|1": {
+    "rows": 56,
+    "by_bank": {
+     "goedel-minif2f": 23,
+     "goedel-proofnet": 11,
+     "deepseek-minif2f": 22
+    }
+   }
+  },
+  "variable": {
+   "4|0": {
+    "primary": 15,
+    "family": 21,
+    "max_primary_pp": 3.865979381443299,
+    "max_family_pp": 5.412371134020619,
+    "mde_primary_pp": 2.7949364354074144,
+    "primary_never": 5
+   },
+   "4|0.1": {
+    "primary": 18,
+    "family": 26,
+    "max_primary_pp": 4.639175257731959,
+    "max_family_pp": 6.701030927835052,
+    "mde_primary_pp": 3.0616994649314426,
+    "primary_never": 5
+   },
+   "4|0.3": {
+    "primary": 25,
+    "family": 32,
+    "max_primary_pp": 6.443298969072165,
+    "max_family_pp": 8.24742268041237,
+    "mde_primary_pp": 3.6082474226804124,
+    "primary_never": 8
+   },
+   "4|1": {
+    "primary": 27,
+    "family": 43,
+    "max_primary_pp": 6.958762886597938,
+    "max_family_pp": 11.082474226804123,
+    "mde_primary_pp": 3.7498007174171573,
+    "primary_never": 4
+   },
+   "16|0": {
+    "primary": 1,
+    "family": 2,
+    "max_primary_pp": 0.25773195876288657,
+    "max_family_pp": 0.5154639175257731,
+    "mde_primary_pp": 0.7216494845360825,
+    "primary_never": 1
+   },
+   "16|0.1": {
+    "primary": 1,
+    "family": 2,
+    "max_primary_pp": 0.25773195876288657,
+    "max_family_pp": 0.5154639175257731,
+    "mde_primary_pp": 0.7216494845360825,
+    "primary_never": 1
+   },
+   "16|0.3": {
+    "primary": 2,
+    "family": 3,
+    "max_primary_pp": 0.5154639175257731,
+    "max_family_pp": 0.7731958762886598,
+    "mde_primary_pp": 1.020566488310481,
+    "primary_never": 2
+   },
+   "16|1": {
+    "primary": 14,
+    "family": 18,
+    "max_primary_pp": 3.6082474226804124,
+    "max_family_pp": 4.639175257731959,
+    "mde_primary_pp": 2.7001651244760403,
+    "primary_never": 6
+   }
+  },
+  "primary_variable_rows": [
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "imo_1966_p4",
+    "fresh": false,
+    "nerr": 0.5
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Dummit_Foote_exercise_1_1_18",
+    "fresh": false,
+    "nerr": -0.5
+   }
+  ],
+  "both_outcome": {
+   "rows": 77,
+   "names": 65,
+   "pairs": 452.0,
+   "pairs_missing0": 455.0
+  }
+ },
+ "diagnostics": {
+  "bucket_rates": {
+   "with_missing_zero": {
+    "<=1": {
+     "passed": 128,
+     "n": 508,
+     "rate": 0.25196850393700787
+    },
+    "2": {
+     "passed": 83,
+     "n": 390,
+     "rate": 0.2128205128205128
+    },
+    "3-4": {
+     "passed": 44,
+     "n": 414,
+     "rate": 0.10628019323671498
+    },
+    "5-8": {
+     "passed": 29,
+     "n": 447,
+     "rate": 0.06487695749440715
+    },
+    "9+": {
+     "passed": 7,
+     "n": 348,
+     "rate": 0.020114942528735632
+    },
+    "missing": {
+     "passed": 0,
+     "n": 0,
+     "rate": null
+    }
+   },
+   "without_missing": {
+    "<=1": {
+     "passed": 128,
+     "n": 501,
+     "rate": 0.2554890219560878
+    },
+    "2": {
+     "passed": 83,
+     "n": 390,
+     "rate": 0.2128205128205128
+    },
+    "3-4": {
+     "passed": 44,
+     "n": 414,
+     "rate": 0.10628019323671498
+    },
+    "5-8": {
+     "passed": 29,
+     "n": 447,
+     "rate": 0.06487695749440715
+    },
+    "9+": {
+     "passed": 7,
+     "n": 348,
+     "rate": 0.020114942528735632
+    },
+    "missing": {
+     "passed": 0,
+     "n": 7,
+     "rate": 0.0
+    }
+   }
+  },
+  "class_rates": {
+   "tactic": {
+    "passed": 161,
+    "n": 750,
+    "rate": 0.21466666666666667
+   },
+   "instance": {
+    "passed": 5,
+    "n": 142,
+    "rate": 0.035211267605633804
+   },
+   "heartbeat": {
+    "passed": 21,
+    "n": 113,
+    "rate": 0.18584070796460178
+   },
+   "type": {
+    "passed": 30,
+    "n": 216,
+    "rate": 0.1388888888888889
+   },
+   "unsolved": {
+    "passed": 33,
+    "n": 329,
+    "rate": 0.10030395136778116
+   },
+   "unknown": {
+    "passed": 21,
+    "n": 332,
+    "rate": 0.06325301204819277
+   },
+   "cpu_limit": {
+    "passed": 1,
+    "n": 26,
+    "rate": 0.038461538461538464
+   },
+   "other": {
+    "passed": 19,
+    "n": 192,
+    "rate": 0.09895833333333333
+   },
+   "missing": {
+    "passed": 0,
+    "n": 7,
+    "rate": 0.0
+   }
+  },
+  "between_auroc": {
+   "pooled_missing_zero": {
+    "fewer_wins": 0.7023035030352575,
+    "nerr_score": 0.29769649696474254,
+    "pos": 291,
+    "neg": 1816
+   },
+   "pooled_without_missing": {
+    "fewer_wins": 0.7050144466670086,
+    "nerr_score": 0.29498555333299137,
+    "pos": 291,
+    "neg": 1809
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "fewer_wins": 0.7099145765176299,
+     "nerr_score": 0.2900854234823701,
+     "pos": 140,
+     "neg": 393
+    },
+    "goedel-proofnet": {
+     "fewer_wins": 0.6667649619456848,
+     "nerr_score": 0.3332350380543152,
+     "pos": 39,
+     "neg": 913
+    },
+    "deepseek-minif2f": {
+     "fewer_wins": 0.6436274509803922,
+     "nerr_score": 0.3563725490196078,
+     "pos": 112,
+     "neg": 510
+    }
+   }
+  },
+  "auroc_within_missing_zero": {
+   "auroc": 0.5461538461538461,
+   "pairs": 455,
+   "both_rows": 77,
+   "by_bank": {
+    "goedel-minif2f": 0.5979381443298969,
+    "goedel-proofnet": 0.6190476190476191,
+    "deepseek-minif2f": 0.4548022598870056
+   }
+  },
+  "auroc_within_missing_dropped": {
+   "auroc": 0.5497787610619469,
+   "pairs": 452,
+   "both_rows": 77,
+   "by_bank": {
+    "goedel-minif2f": 0.5979381443298969,
+    "goedel-proofnet": 0.6190476190476191,
+    "deepseek-minif2f": 0.46264367816091956
+   }
+  },
+  "auroc_within_missing0_by_name": {
+   "auroc": 0.5461538461538461,
+   "lo": 0.4835605148276381,
+   "hi": 0.6120909924633161,
+   "pairs": 455,
+   "rows": 388,
+   "units": 292
+  },
+  "auroc_within_missing0_by_row": {
+   "auroc": 0.5461538461538461,
+   "lo": 0.4802776987231744,
+   "hi": 0.606760064596526,
+   "pairs": 455,
+   "rows": 388,
+   "units": 388
+  },
+  "auroc_within_dropped_by_name": {
+   "auroc": 0.5497787610619469,
+   "lo": 0.48900655211316496,
+   "hi": 0.6148993076156976,
+   "pairs": 452,
+   "rows": 388,
+   "units": 292
+  },
+  "auroc_equal_weight_missing0": {
+   "auroc": 0.5623556998556999,
+   "rows": 77
+  },
+  "auroc_equal_weight_by_bank": {
+   "goedel-minif2f": {
+    "auroc": 0.5917267917267917,
+    "rows": 33
+   },
+   "goedel-proofnet": {
+    "auroc": 0.6074776785714285,
+    "rows": 16
+   },
+   "deepseek-minif2f": {
+    "auroc": 0.501955782312925,
+    "rows": 28
+   }
+  }
+ },
+ "primary": {
+  "point_pp": 0.0,
+  "lo_pp": -0.3865979381443299,
+  "hi_pp": 0.3865979381443299,
+  "theorems": 388,
+  "point_theorems": 0.0,
+  "se_pp": 0.1840271797172825,
+  "p_boot": 1.0,
+  "policy": "NERR",
+  "base": "RR",
+  "budget": 16,
+  "charge": 0.3,
+  "clears_effect_pp": false,
+  "read": "NULL",
+  "by_name": {
+   "point_pp": 0.0,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.3865979381443299,
+   "theorems": 388,
+   "point_theorems": 0.0,
+   "se_pp": 0.1840271797172825,
+   "p_boot": 1.0
+  },
+  "by_row": {
+   "point_pp": 0.0,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.3865979381443299,
+   "theorems": 388,
+   "point_theorems": 0.0,
+   "se_pp": 0.18328654381697224,
+   "p_boot": 1.0
+  },
+  "sign_flip": {
+   "p_two_sided": 1.0,
+   "nonzero": 2,
+   "mean": 0.0
+  }
+ },
+ "secondary": {
+  "NERR|4|0": {
+   "point_pp": 0.23625429553264587,
+   "lo_pp": -1.5039733676975944,
+   "hi_pp": 1.9335266323024025,
+   "theorems": 388,
+   "point_theorems": 0.916666666666666,
+   "se_pp": 0.8748862930913616,
+   "p_boot": 0.8065967016491754,
+   "p_holm": 1.0
+  },
+  "NERR|4|0.1": {
+   "point_pp": 0.9020618556701032,
+   "lo_pp": -1.1597938144329898,
+   "hi_pp": 3.006872852233677,
+   "theorems": 388,
+   "point_theorems": 3.5000000000000004,
+   "se_pp": 1.040056117116312,
+   "p_boot": 0.3748125937031484,
+   "p_holm": 1.0
+  },
+  "NERR|4|0.3": {
+   "point_pp": 0.8805841924398624,
+   "lo_pp": -1.3106743986254294,
+   "hi_pp": 3.136275773195873,
+   "theorems": 388,
+   "point_theorems": 3.416666666666666,
+   "se_pp": 1.1130689342021785,
+   "p_boot": 0.43478260869565216,
+   "p_holm": 1.0
+  },
+  "NERR|4|1": {
+   "point_pp": 1.3101374570446735,
+   "lo_pp": -0.6872852233676975,
+   "hi_pp": 3.3725300687285196,
+   "theorems": 388,
+   "point_theorems": 5.083333333333333,
+   "se_pp": 1.0352173018300803,
+   "p_boot": 0.2028985507246377,
+   "p_holm": 1.0
+  },
+  "NERR|16|0": {
+   "point_pp": -0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": -0.49999999999999994,
+   "se_pp": 0.13087986616921882,
+   "p_boot": 0.7476261869065467,
+   "p_holm": 1.0
+  },
+  "NERR|16|0.1": {
+   "point_pp": -0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": -0.49999999999999994,
+   "se_pp": 0.13087986616921882,
+   "p_boot": 0.7476261869065467,
+   "p_holm": 1.0
+  },
+  "NERR|16|1": {
+   "point_pp": 1.4175257731958764,
+   "lo_pp": -0.12886597938144329,
+   "hi_pp": 3.0927835051546393,
+   "theorems": 388,
+   "point_theorems": 5.5,
+   "se_pp": 0.8495027472343358,
+   "p_boot": 0.0879560219890055,
+   "p_holm": 1.0
+  },
+  "CLASS|4|0": {
+   "point_pp": 0.0,
+   "lo_pp": -1.288659793814433,
+   "hi_pp": 1.3530927835051547,
+   "theorems": 388,
+   "point_theorems": 0.0,
+   "se_pp": 0.6728633501704523,
+   "p_boot": 1.0,
+   "p_holm": 1.0
+  },
+  "CLASS|4|0.1": {
+   "point_pp": 0.3006872852233677,
+   "lo_pp": -1.245704467353952,
+   "hi_pp": 1.8041237113402062,
+   "theorems": 388,
+   "point_theorems": 1.1666666666666665,
+   "se_pp": 0.7785925381050296,
+   "p_boot": 0.6846576711644178,
+   "p_holm": 1.0
+  },
+  "CLASS|4|0.3": {
+   "point_pp": 0.5798969072164949,
+   "lo_pp": -0.7952104810996564,
+   "hi_pp": 2.040378006872852,
+   "theorems": 388,
+   "point_theorems": 2.2500000000000004,
+   "se_pp": 0.7377734145760723,
+   "p_boot": 0.42278860569715143,
+   "p_holm": 1.0
+  },
+  "CLASS|4|1": {
+   "point_pp": -0.42955326460481097,
+   "lo_pp": -2.384557560137457,
+   "hi_pp": 1.5034364261168383,
+   "theorems": 388,
+   "point_theorems": -1.6666666666666665,
+   "se_pp": 0.9802421694143238,
+   "p_boot": 0.6856571714142928,
+   "p_holm": 1.0
+  },
+  "CLASS|16|0": {
+   "point_pp": 0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.7731958762886598,
+   "theorems": 388,
+   "point_theorems": 0.49999999999999994,
+   "se_pp": 0.29171777564129475,
+   "p_boot": 0.9165417291354323,
+   "p_holm": 1.0
+  },
+  "CLASS|16|0.1": {
+   "point_pp": 0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.7731958762886598,
+   "theorems": 388,
+   "point_theorems": 0.49999999999999994,
+   "se_pp": 0.29171777564129475,
+   "p_boot": 0.9165417291354323,
+   "p_holm": 1.0
+  },
+  "CLASS|16|0.3": {
+   "point_pp": 0.25773195876288657,
+   "lo_pp": -0.25773195876288657,
+   "hi_pp": 0.9020618556701031,
+   "theorems": 388,
+   "point_theorems": 0.9999999999999999,
+   "se_pp": 0.31490198241311873,
+   "p_boot": 0.55872063968016,
+   "p_holm": 1.0
+  },
+  "CLASS|16|1": {
+   "point_pp": 0.32216494845360827,
+   "lo_pp": -1.0309278350515463,
+   "hi_pp": 1.675257731958763,
+   "theorems": 388,
+   "point_theorems": 1.2500000000000002,
+   "se_pp": 0.682399334769341,
+   "p_boot": 0.6836581709145427,
+   "p_holm": 1.0
+  }
+ },
+ "per_bank": {
+  "NERR": {
+   "goedel-minif2f": {
+    "point_pp": 0.4166666666666667,
+    "lo_pp": 0.0,
+    "hi_pp": 1.25,
+    "theorems": 120,
+    "point_theorems": 0.5,
+    "se_pp": 0.412153311090167,
+    "p_boot": 0.7326336831584208,
+    "rows": 120
+   },
+   "goedel-proofnet": {
+    "point_pp": -0.3333333333333333,
+    "lo_pp": -1.0,
+    "hi_pp": 0.0,
+    "theorems": 150,
+    "point_theorems": -0.5,
+    "se_pp": 0.33171258468988335,
+    "p_boot": 0.7176411794102948,
+    "rows": 150
+   },
+   "deepseek-minif2f": {
+    "point_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "theorems": 118,
+    "point_theorems": 0.0,
+    "se_pp": 0.0,
+    "p_boot": 1.0,
+    "rows": 118
+   }
+  },
+  "CLASS": {
+   "goedel-minif2f": {
+    "point_pp": 0.4166666666666667,
+    "lo_pp": 0.0,
+    "hi_pp": 1.25,
+    "theorems": 120,
+    "point_theorems": 0.5,
+    "se_pp": 0.412153311090167,
+    "p_boot": 0.7326336831584208,
+    "rows": 120
+   },
+   "goedel-proofnet": {
+    "point_pp": 0.3333333333333333,
+    "lo_pp": -1.0,
+    "hi_pp": 2.0,
+    "theorems": 150,
+    "point_theorems": 0.5,
+    "se_pp": 0.742364912925633,
+    "p_boot": 0.9205397301349325,
+    "rows": 150
+   },
+   "deepseek-minif2f": {
+    "point_pp": 0.0,
+    "lo_pp": 0.0,
+    "hi_pp": 0.0,
+    "theorems": 118,
+    "point_theorems": 0.0,
+    "se_pp": 0.0,
+    "p_boot": 1.0,
+    "rows": 118
+   }
+  }
+ },
+ "per_bank_secondary": {
+  "NERR": {
+   "4|0": {
+    "goedel-minif2f": {
+     "point_pp": -0.2777777777777779,
+     "lo_pp": -4.166666666666667,
+     "hi_pp": 3.3333333333333326,
+     "theorems": 120,
+     "point_theorems": -0.3333333333333335,
+     "se_pp": 1.8958882271384323,
+     "p_boot": 0.8975512243878061,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": -0.5,
+     "lo_pp": -2.0,
+     "hi_pp": 0.5,
+     "theorems": 150,
+     "point_theorems": -0.75,
+     "se_pp": 0.6855890529377546,
+     "p_boot": 0.7296351824087957,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 1.694915254237288,
+     "lo_pp": -1.694915254237288,
+     "hi_pp": 5.508474576271187,
+     "theorems": 118,
+     "point_theorems": 2.0,
+     "se_pp": 1.8313264852477418,
+     "p_boot": 0.41679160419790107,
+     "rows": 118
+    }
+   },
+   "4|0.1": {
+    "goedel-minif2f": {
+     "point_pp": 1.6666666666666672,
+     "lo_pp": -2.5694444444444446,
+     "hi_pp": 6.041666666666667,
+     "theorems": 120,
+     "point_theorems": 2.0000000000000004,
+     "se_pp": 2.1988561416622194,
+     "p_boot": 0.4707646176911544,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.6666666666666666,
+     "lo_pp": -1.3333333333333333,
+     "hi_pp": 2.6666666666666665,
+     "theorems": 150,
+     "point_theorems": 1.0,
+     "se_pp": 1.1487275127550447,
+     "p_boot": 0.782608695652174,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.423728813559322,
+     "lo_pp": -3.389830508474576,
+     "hi_pp": 4.661016949152542,
+     "theorems": 118,
+     "point_theorems": 0.5,
+     "se_pp": 2.015688004236058,
+     "p_boot": 0.9235382308845578,
+     "rows": 118
+    }
+   },
+   "4|0.3": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": -4.375,
+     "hi_pp": 4.166666666666667,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 2.2173591094220964,
+     "p_boot": 1.0,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 1.6666666666666667,
+     "lo_pp": -1.3333333333333333,
+     "hi_pp": 5.0,
+     "theorems": 150,
+     "point_theorems": 2.5,
+     "se_pp": 1.600131777044475,
+     "p_boot": 0.3028485757121439,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.7768361581920903,
+     "lo_pp": -3.389830508474576,
+     "hi_pp": 5.084745762711864,
+     "theorems": 118,
+     "point_theorems": 0.9166666666666665,
+     "se_pp": 2.0744573187776445,
+     "p_boot": 0.7786106946526736,
+     "rows": 118
+    }
+   },
+   "4|1": {
+    "goedel-minif2f": {
+     "point_pp": -0.6944444444444445,
+     "lo_pp": -4.585069444444444,
+     "hi_pp": 3.3333333333333335,
+     "theorems": 120,
+     "point_theorems": -0.8333333333333335,
+     "se_pp": 2.0463847551137575,
+     "p_boot": 0.7536231884057971,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 2.2777777777777777,
+     "lo_pp": -0.16666666666666666,
+     "hi_pp": 5.112499999999993,
+     "theorems": 150,
+     "point_theorems": 3.416666666666666,
+     "se_pp": 1.365803925800204,
+     "p_boot": 0.08295852073963018,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 2.1186440677966103,
+     "lo_pp": -1.694915254237288,
+     "hi_pp": 6.3559322033898304,
+     "theorems": 118,
+     "point_theorems": 2.5000000000000004,
+     "se_pp": 2.0291470918440297,
+     "p_boot": 0.3268365817091454,
+     "rows": 118
+    }
+   },
+   "16|0": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": -0.3333333333333333,
+     "lo_pp": -1.0,
+     "hi_pp": 0.0,
+     "theorems": 150,
+     "point_theorems": -0.5,
+     "se_pp": 0.33171258468988335,
+     "p_boot": 0.7176411794102948,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 118
+    }
+   },
+   "16|0.1": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": -0.3333333333333333,
+     "lo_pp": -1.0,
+     "hi_pp": 0.0,
+     "theorems": 150,
+     "point_theorems": -0.5,
+     "se_pp": 0.33171258468988335,
+     "p_boot": 0.7176411794102948,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 118
+    }
+   },
+   "16|0.3": {
+    "goedel-minif2f": {
+     "point_pp": 0.4166666666666667,
+     "lo_pp": 0.0,
+     "hi_pp": 1.25,
+     "theorems": 120,
+     "point_theorems": 0.5,
+     "se_pp": 0.412153311090167,
+     "p_boot": 0.7326336831584208,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": -0.3333333333333333,
+     "lo_pp": -1.0,
+     "hi_pp": 0.0,
+     "theorems": 150,
+     "point_theorems": -0.5,
+     "se_pp": 0.33171258468988335,
+     "p_boot": 0.7176411794102948,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 118
+    }
+   },
+   "16|1": {
+    "goedel-minif2f": {
+     "point_pp": 1.6666666666666667,
+     "lo_pp": -1.6666666666666667,
+     "hi_pp": 5.416666666666667,
+     "theorems": 120,
+     "point_theorems": 2.0,
+     "se_pp": 1.7747676478687022,
+     "p_boot": 0.3918040979510245,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.3333333333333333,
+     "lo_pp": -1.6666666666666667,
+     "hi_pp": 2.3333333333333335,
+     "theorems": 150,
+     "point_theorems": 0.5,
+     "se_pp": 0.9946368885975264,
+     "p_boot": 0.879560219890055,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 2.542372881355932,
+     "lo_pp": 0.0,
+     "hi_pp": 6.3559322033898304,
+     "theorems": 118,
+     "point_theorems": 3.0,
+     "se_pp": 1.6007406492641225,
+     "p_boot": 0.10194902548725637,
+     "rows": 118
+    }
+   }
+  },
+  "CLASS": {
+   "4|0": {
+    "goedel-minif2f": {
+     "point_pp": 0.20833333333333334,
+     "lo_pp": -2.2916666666666665,
+     "hi_pp": 2.7083333333333335,
+     "theorems": 120,
+     "point_theorems": 0.25,
+     "se_pp": 1.2050453890528265,
+     "p_boot": 0.8885557221389305,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": -1.1666666666666667,
+     "lo_pp": -3.6666666666666665,
+     "hi_pp": 1.3333333333333333,
+     "theorems": 150,
+     "point_theorems": -1.75,
+     "se_pp": 1.2541508426249681,
+     "p_boot": 0.44377811094452774,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 1.271186440677966,
+     "lo_pp": 0.0,
+     "hi_pp": 3.1779661016949152,
+     "theorems": 118,
+     "point_theorems": 1.5,
+     "se_pp": 0.8629082372063848,
+     "p_boot": 0.26186906546726635,
+     "rows": 118
+    }
+   },
+   "4|0.1": {
+    "goedel-minif2f": {
+     "point_pp": 0.5555555555555555,
+     "lo_pp": -2.2934027777777777,
+     "hi_pp": 3.472222222222222,
+     "theorems": 120,
+     "point_theorems": 0.6666666666666665,
+     "se_pp": 1.4344460571672064,
+     "p_boot": 0.7116441779110445,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.0,
+     "lo_pp": -2.6666666666666665,
+     "hi_pp": 2.6666666666666665,
+     "theorems": 150,
+     "point_theorems": 0.0,
+     "se_pp": 1.3525639615894882,
+     "p_boot": 1.0,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.423728813559322,
+     "lo_pp": -1.694915254237288,
+     "hi_pp": 2.9661016949152543,
+     "theorems": 118,
+     "point_theorems": 0.5,
+     "se_pp": 1.23963522011589,
+     "p_boot": 0.8725637181409296,
+     "rows": 118
+    }
+   },
+   "4|0.3": {
+    "goedel-minif2f": {
+     "point_pp": -0.4166666666666667,
+     "lo_pp": -3.5416666666666665,
+     "hi_pp": 2.2916666666666665,
+     "theorems": 120,
+     "point_theorems": -0.5,
+     "se_pp": 1.5085080559240678,
+     "p_boot": 0.8675662168915542,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.7222222222222223,
+     "lo_pp": -1.8333333333333333,
+     "hi_pp": 3.5583333333333185,
+     "theorems": 150,
+     "point_theorems": 1.0833333333333335,
+     "se_pp": 1.3785667412813647,
+     "p_boot": 0.6046976511744128,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 1.4124293785310733,
+     "lo_pp": 0.0,
+     "hi_pp": 3.1797316384180694,
+     "theorems": 118,
+     "point_theorems": 1.6666666666666665,
+     "se_pp": 0.8181480619797752,
+     "p_boot": 0.10094952523738131,
+     "rows": 118
+    }
+   },
+   "4|1": {
+    "goedel-minif2f": {
+     "point_pp": 0.20833333333333334,
+     "lo_pp": -3.9583333333333335,
+     "hi_pp": 4.375,
+     "theorems": 120,
+     "point_theorems": 0.25,
+     "se_pp": 2.1212895454674547,
+     "p_boot": 0.960519740129935,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.22222222222222224,
+     "lo_pp": -2.2777777777777777,
+     "hi_pp": 3.056944444444437,
+     "theorems": 150,
+     "point_theorems": 0.33333333333333337,
+     "se_pp": 1.3893621293695269,
+     "p_boot": 0.8705647176411794,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": -1.9067796610169492,
+     "lo_pp": -5.296610169491525,
+     "hi_pp": 1.4830508474576272,
+     "theorems": 118,
+     "point_theorems": -2.25,
+     "se_pp": 1.6907847474630295,
+     "p_boot": 0.2708645677161419,
+     "rows": 118
+    }
+   },
+   "16|0": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.3333333333333333,
+     "lo_pp": -1.0,
+     "hi_pp": 2.0,
+     "theorems": 150,
+     "point_theorems": 0.5,
+     "se_pp": 0.742364912925633,
+     "p_boot": 0.9205397301349325,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 118
+    }
+   },
+   "16|0.1": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.3333333333333333,
+     "lo_pp": -1.0,
+     "hi_pp": 2.0,
+     "theorems": 150,
+     "point_theorems": 0.5,
+     "se_pp": 0.742364912925633,
+     "p_boot": 0.9205397301349325,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 118
+    }
+   },
+   "16|0.3": {
+    "goedel-minif2f": {
+     "point_pp": 0.4166666666666667,
+     "lo_pp": 0.0,
+     "hi_pp": 1.25,
+     "theorems": 120,
+     "point_theorems": 0.5,
+     "se_pp": 0.412153311090167,
+     "p_boot": 0.7326336831584208,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.3333333333333333,
+     "lo_pp": -1.0,
+     "hi_pp": 2.0,
+     "theorems": 150,
+     "point_theorems": 0.5,
+     "se_pp": 0.742364912925633,
+     "p_boot": 0.9205397301349325,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0,
+     "rows": 118
+    }
+   },
+   "16|1": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": -2.5,
+     "hi_pp": 2.5,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 1.1795742978511208,
+     "p_boot": 1.0,
+     "rows": 120
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.3333333333333333,
+     "lo_pp": -1.6666666666666667,
+     "hi_pp": 2.3333333333333335,
+     "theorems": 150,
+     "point_theorems": 0.5,
+     "se_pp": 1.0056493196765819,
+     "p_boot": 0.8925537231384307,
+     "rows": 150
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.635593220338983,
+     "lo_pp": -1.694915254237288,
+     "hi_pp": 3.389830508474576,
+     "theorems": 118,
+     "point_theorems": 0.75,
+     "se_pp": 1.3473433682333058,
+     "p_boot": 0.7766116941529235,
+     "rows": 118
+    }
+   }
+  }
+ },
+ "oracle": {
+  "4|0": {
+   "vs_rr": {
+    "point_pp": 2.8565292096219927,
+    "lo_pp": 1.4175257731958764,
+    "hi_pp": 4.57527920962199,
+    "theorems": 388,
+    "point_theorems": 11.083333333333332,
+    "se_pp": 0.8064773112343057,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_nerr": {
+    "point_pp": 2.620274914089347,
+    "lo_pp": 1.2236898625429555,
+    "hi_pp": 4.29553264604811,
+    "theorems": 388,
+    "point_theorems": 10.166666666666666,
+    "se_pp": 0.7896089602046045,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_class": {
+    "point_pp": 2.8565292096219927,
+    "lo_pp": 1.3530927835051547,
+    "hi_pp": 4.553264604810996,
+    "theorems": 388,
+    "point_theorems": 11.083333333333332,
+    "se_pp": 0.8166259103616883,
+    "p_boot": 0.0009995002498750624
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 3.0555555555555554,
+     "lo_pp": 0.5555555555555555,
+     "hi_pp": 6.388888888888888,
+     "theorems": 120,
+     "point_theorems": 3.666666666666666,
+     "se_pp": 1.4867144149595732,
+     "p_boot": 0.014992503748125937
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.8333333333333334,
+     "lo_pp": 0.0,
+     "hi_pp": 2.3333333333333335,
+     "theorems": 150,
+     "point_theorems": 1.25,
+     "se_pp": 0.6794907148692869,
+     "p_boot": 0.2748625687156422
+    },
+    "deepseek-minif2f": {
+     "point_pp": 5.2259887005649714,
+     "lo_pp": 1.694915254237288,
+     "hi_pp": 9.606285310734453,
+     "theorems": 118,
+     "point_theorems": 6.166666666666666,
+     "se_pp": 2.0086933253435952,
+     "p_boot": 0.0009995002498750624
+    }
+   }
+  },
+  "4|0.1": {
+   "vs_rr": {
+    "point_pp": 4.037800687285223,
+    "lo_pp": 2.2981099656357387,
+    "hi_pp": 6.100193298969069,
+    "theorems": 388,
+    "point_theorems": 15.666666666666664,
+    "se_pp": 0.984070941896938,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_nerr": {
+    "point_pp": 3.1357388316151207,
+    "lo_pp": 1.5463917525773196,
+    "hi_pp": 5.025773195876289,
+    "theorems": 388,
+    "point_theorems": 12.166666666666668,
+    "se_pp": 0.8738958860105351,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_class": {
+    "point_pp": 3.7371134020618557,
+    "lo_pp": 1.9329896907216495,
+    "hi_pp": 5.798969072164948,
+    "theorems": 388,
+    "point_theorems": 14.5,
+    "se_pp": 0.9784093682000562,
+    "p_boot": 0.0009995002498750624
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 5.138888888888889,
+     "lo_pp": 1.6666666666666667,
+     "hi_pp": 9.098958333333323,
+     "theorems": 120,
+     "point_theorems": 6.166666666666668,
+     "se_pp": 1.9507277761118333,
+     "p_boot": 0.0009995002498750624
+    },
+    "goedel-proofnet": {
+     "point_pp": 2.0,
+     "lo_pp": 0.0,
+     "hi_pp": 4.666666666666667,
+     "theorems": 150,
+     "point_theorems": 3.0,
+     "se_pp": 1.1448653110792022,
+     "p_boot": 0.10694652673663169
+    },
+    "deepseek-minif2f": {
+     "point_pp": 5.508474576271187,
+     "lo_pp": 1.694915254237288,
+     "hi_pp": 10.169491525423728,
+     "theorems": 118,
+     "point_theorems": 6.5,
+     "se_pp": 2.0970563544755128,
+     "p_boot": 0.0009995002498750624
+    }
+   }
+  },
+  "4|0.3": {
+   "vs_rr": {
+    "point_pp": 6.164089347079037,
+    "lo_pp": 3.9089347079037804,
+    "hi_pp": 8.827319587628866,
+    "theorems": 388,
+    "point_theorems": 23.916666666666664,
+    "se_pp": 1.240857743248763,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_nerr": {
+    "point_pp": 5.283505154639175,
+    "lo_pp": 3.286082474226804,
+    "hi_pp": 7.538659793814433,
+    "theorems": 388,
+    "point_theorems": 20.5,
+    "se_pp": 1.1096297125744208,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_class": {
+    "point_pp": 5.5841924398625435,
+    "lo_pp": 3.4579037800687282,
+    "hi_pp": 8.054123711340207,
+    "theorems": 388,
+    "point_theorems": 21.66666666666667,
+    "se_pp": 1.202861890990332,
+    "p_boot": 0.0009995002498750624
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 7.291666666666667,
+     "lo_pp": 3.125,
+     "hi_pp": 12.083333333333334,
+     "theorems": 120,
+     "point_theorems": 8.75,
+     "se_pp": 2.301544171460956,
+     "p_boot": 0.0009995002498750624
+    },
+    "goedel-proofnet": {
+     "point_pp": 4.333333333333333,
+     "lo_pp": 1.5,
+     "hi_pp": 7.670833333333311,
+     "theorems": 150,
+     "point_theorems": 6.5,
+     "se_pp": 1.6135619520275506,
+     "p_boot": 0.001999000499750125
+    },
+    "deepseek-minif2f": {
+     "point_pp": 7.344632768361581,
+     "lo_pp": 3.3192090395480225,
+     "hi_pp": 12.288135593220339,
+     "theorems": 118,
+     "point_theorems": 8.666666666666666,
+     "se_pp": 2.3124535232011802,
+     "p_boot": 0.0009995002498750624
+    }
+   }
+  },
+  "4|1": {
+   "vs_rr": {
+    "point_pp": 11.640893470790376,
+    "lo_pp": 8.526632302405499,
+    "hi_pp": 14.92697594501718,
+    "theorems": 388,
+    "point_theorems": 45.16666666666666,
+    "se_pp": 1.6242064144507942,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_nerr": {
+    "point_pp": 10.330756013745708,
+    "lo_pp": 7.3883161512027495,
+    "hi_pp": 13.552942439862539,
+    "theorems": 388,
+    "point_theorems": 40.08333333333334,
+    "se_pp": 1.5421417092911052,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_class": {
+    "point_pp": 12.070446735395189,
+    "lo_pp": 8.891752577319588,
+    "hi_pp": 15.592783505154639,
+    "theorems": 388,
+    "point_theorems": 46.83333333333333,
+    "se_pp": 1.706286921786783,
+    "p_boot": 0.0009995002498750624
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 14.652777777777779,
+     "lo_pp": 8.819444444444445,
+     "hi_pp": 20.97395833333332,
+     "theorems": 120,
+     "point_theorems": 17.583333333333336,
+     "se_pp": 3.079066216994344,
+     "p_boot": 0.0009995002498750624
+    },
+    "goedel-proofnet": {
+     "point_pp": 7.888888888888888,
+     "lo_pp": 4.0,
+     "hi_pp": 12.333333333333334,
+     "theorems": 150,
+     "point_theorems": 11.833333333333332,
+     "se_pp": 2.1341567046957626,
+     "p_boot": 0.0009995002498750624
+    },
+    "deepseek-minif2f": {
+     "point_pp": 13.347457627118644,
+     "lo_pp": 7.627118644067797,
+     "hi_pp": 19.491525423728813,
+     "theorems": 118,
+     "point_theorems": 15.75,
+     "se_pp": 3.012576511861208,
+     "p_boot": 0.0009995002498750624
+    }
+   }
+  },
+  "16|0": {
+   "vs_rr": {
+    "point_pp": 0.25773195876288657,
+    "lo_pp": 0.0,
+    "hi_pp": 0.7731958762886598,
+    "theorems": 388,
+    "point_theorems": 0.9999999999999999,
+    "se_pp": 0.2597428744946452,
+    "p_boot": 0.7236381809095452
+   },
+   "vs_nerr": {
+    "point_pp": 0.3865979381443299,
+    "lo_pp": 0.0,
+    "hi_pp": 1.0309278350515463,
+    "theorems": 388,
+    "point_theorems": 1.5,
+    "se_pp": 0.2899871373239209,
+    "p_boot": 0.2688655672163918
+   },
+   "vs_class": {
+    "point_pp": 0.12886597938144329,
+    "lo_pp": 0.0,
+    "hi_pp": 0.3865979381443299,
+    "theorems": 388,
+    "point_theorems": 0.49999999999999994,
+    "se_pp": 0.13087986616921882,
+    "p_boot": 0.7476261869065467
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.6666666666666666,
+     "lo_pp": 0.0,
+     "hi_pp": 2.0,
+     "theorems": 150,
+     "point_theorems": 1.0,
+     "se_pp": 0.6574847939216771,
+     "p_boot": 0.7236381809095452
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0
+    }
+   }
+  },
+  "16|0.1": {
+   "vs_rr": {
+    "point_pp": 0.25773195876288657,
+    "lo_pp": 0.0,
+    "hi_pp": 0.7731958762886598,
+    "theorems": 388,
+    "point_theorems": 0.9999999999999999,
+    "se_pp": 0.2597428744946452,
+    "p_boot": 0.7236381809095452
+   },
+   "vs_nerr": {
+    "point_pp": 0.3865979381443299,
+    "lo_pp": 0.0,
+    "hi_pp": 1.0309278350515463,
+    "theorems": 388,
+    "point_theorems": 1.5,
+    "se_pp": 0.2899871373239209,
+    "p_boot": 0.2688655672163918
+   },
+   "vs_class": {
+    "point_pp": 0.12886597938144329,
+    "lo_pp": 0.0,
+    "hi_pp": 0.3865979381443299,
+    "theorems": 388,
+    "point_theorems": 0.49999999999999994,
+    "se_pp": 0.13087986616921882,
+    "p_boot": 0.7476261869065467
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 120,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.6666666666666666,
+     "lo_pp": 0.0,
+     "hi_pp": 2.0,
+     "theorems": 150,
+     "point_theorems": 1.0,
+     "se_pp": 0.6574847939216771,
+     "p_boot": 0.7236381809095452
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0
+    }
+   }
+  },
+  "16|0.3": {
+   "vs_rr": {
+    "point_pp": 0.3865979381443299,
+    "lo_pp": 0.0,
+    "hi_pp": 1.0309278350515463,
+    "theorems": 388,
+    "point_theorems": 1.5,
+    "se_pp": 0.2865427674737536,
+    "p_boot": 0.27586206896551724
+   },
+   "vs_nerr": {
+    "point_pp": 0.3865979381443299,
+    "lo_pp": 0.0,
+    "hi_pp": 1.0309278350515463,
+    "theorems": 388,
+    "point_theorems": 1.5,
+    "se_pp": 0.2899871373239209,
+    "p_boot": 0.2688655672163918
+   },
+   "vs_class": {
+    "point_pp": 0.12886597938144329,
+    "lo_pp": 0.0,
+    "hi_pp": 0.3865979381443299,
+    "theorems": 388,
+    "point_theorems": 0.49999999999999994,
+    "se_pp": 0.13087986616921882,
+    "p_boot": 0.7476261869065467
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 0.4166666666666667,
+     "lo_pp": 0.0,
+     "hi_pp": 1.25,
+     "theorems": 120,
+     "point_theorems": 0.5,
+     "se_pp": 0.412153311090167,
+     "p_boot": 0.7326336831584208
+    },
+    "goedel-proofnet": {
+     "point_pp": 0.6666666666666666,
+     "lo_pp": 0.0,
+     "hi_pp": 2.0,
+     "theorems": 150,
+     "point_theorems": 1.0,
+     "se_pp": 0.6574847939216771,
+     "p_boot": 0.7236381809095452
+    },
+    "deepseek-minif2f": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 118,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0
+    }
+   }
+  },
+  "16|1": {
+   "vs_rr": {
+    "point_pp": 2.8350515463917527,
+    "lo_pp": 1.288659793814433,
+    "hi_pp": 4.510309278350515,
+    "theorems": 388,
+    "point_theorems": 11.0,
+    "se_pp": 0.8148869268355252,
+    "p_boot": 0.0009995002498750624
+   },
+   "vs_nerr": {
+    "point_pp": 1.4175257731958764,
+    "lo_pp": 0.3865979381443299,
+    "hi_pp": 2.577319587628866,
+    "theorems": 388,
+    "point_theorems": 5.5,
+    "se_pp": 0.5616438974229645,
+    "p_boot": 0.001999000499750125
+   },
+   "vs_class": {
+    "point_pp": 2.5128865979381443,
+    "lo_pp": 1.0953608247422681,
+    "hi_pp": 4.188144329896907,
+    "theorems": 388,
+    "point_theorems": 9.75,
+    "se_pp": 0.8083169719225332,
+    "p_boot": 0.0009995002498750624
+   },
+   "by_bank": {
+    "goedel-minif2f": {
+     "point_pp": 2.9166666666666665,
+     "lo_pp": 0.4166666666666667,
+     "hi_pp": 6.25,
+     "theorems": 120,
+     "point_theorems": 3.5,
+     "se_pp": 1.4987946887911177,
+     "p_boot": 0.02798600699650175
+    },
+    "goedel-proofnet": {
+     "point_pp": 1.6666666666666667,
+     "lo_pp": 0.0,
+     "hi_pp": 3.6666666666666665,
+     "theorems": 150,
+     "point_theorems": 2.5,
+     "se_pp": 0.9899464616829029,
+     "p_boot": 0.10694652673663169
+    },
+    "deepseek-minif2f": {
+     "point_pp": 4.237288135593221,
+     "lo_pp": 0.847457627118644,
+     "hi_pp": 8.474576271186441,
+     "theorems": 118,
+     "point_theorems": 5.000000000000001,
+     "se_pp": 1.888132880225707,
+     "p_boot": 0.013993003498250875
+    }
+   }
+  }
+ },
+ "total_solved": {
+  "NERR|4|0": {
+   "point_pp": 0.06443298969072164,
+   "lo_pp": -0.7731958762886598,
+   "hi_pp": 0.9020618556701031,
+   "theorems": 388,
+   "point_theorems": 0.24999999999999997,
+   "se_pp": 0.4176633320539343,
+   "p_boot": 0.9505247376311844
+  },
+  "NERR|4|0.1": {
+   "point_pp": -0.17182130584192437,
+   "lo_pp": -1.2038230240549828,
+   "hi_pp": 0.816151202749141,
+   "theorems": 388,
+   "point_theorems": -0.6666666666666665,
+   "se_pp": 0.5171829775372986,
+   "p_boot": 0.768615692153923
+  },
+  "NERR|4|0.3": {
+   "point_pp": -0.4080756013745705,
+   "lo_pp": -1.6108247422680413,
+   "hi_pp": 0.6878221649484506,
+   "theorems": 388,
+   "point_theorems": -1.5833333333333335,
+   "se_pp": 0.5797150779288878,
+   "p_boot": 0.4817591204397801
+  },
+  "NERR|4|1": {
+   "point_pp": 0.5798969072164949,
+   "lo_pp": -0.12886597938144329,
+   "hi_pp": 1.481958762886598,
+   "theorems": 388,
+   "point_theorems": 2.2500000000000004,
+   "se_pp": 0.4261092257129867,
+   "p_boot": 0.19590204897551225
+  },
+  "NERR|16|0": {
+   "point_pp": -0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": -0.49999999999999994,
+   "se_pp": 0.13087986616921882,
+   "p_boot": 0.7476261869065467
+  },
+  "NERR|16|0.1": {
+   "point_pp": -0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": -0.49999999999999994,
+   "se_pp": 0.13087986616921882,
+   "p_boot": 0.7476261869065467
+  },
+  "NERR|16|0.3": {
+   "point_pp": 0.0,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.3865979381443299,
+   "theorems": 388,
+   "point_theorems": 0.0,
+   "se_pp": 0.1840271797172825,
+   "p_boot": 1.0
+  },
+  "NERR|16|1": {
+   "point_pp": 0.5154639175257731,
+   "lo_pp": -0.5154639175257731,
+   "hi_pp": 1.675257731958763,
+   "theorems": 388,
+   "point_theorems": 1.9999999999999998,
+   "se_pp": 0.5548451921706632,
+   "p_boot": 0.41679160419790107
+  },
+  "CLASS|4|0": {
+   "point_pp": -0.45103092783505155,
+   "lo_pp": -1.481958762886598,
+   "hi_pp": 0.5154639175257731,
+   "theorems": 388,
+   "point_theorems": -1.75,
+   "se_pp": 0.49420421824792543,
+   "p_boot": 0.4607696151924038
+  },
+  "CLASS|4|0.1": {
+   "point_pp": -0.25773195876288657,
+   "lo_pp": -1.288659793814433,
+   "hi_pp": 0.5219072164948102,
+   "theorems": 388,
+   "point_theorems": -0.9999999999999999,
+   "se_pp": 0.45956186382668357,
+   "p_boot": 0.782608695652174
+  },
+  "CLASS|4|0.3": {
+   "point_pp": -0.08591065292096224,
+   "lo_pp": -0.9235395189003437,
+   "hi_pp": 0.7302405498281787,
+   "theorems": 388,
+   "point_theorems": -0.3333333333333335,
+   "se_pp": 0.41768935138861907,
+   "p_boot": 0.8875562218890555
+  },
+  "CLASS|4|1": {
+   "point_pp": 0.3865979381443299,
+   "lo_pp": -0.6443298969072165,
+   "hi_pp": 1.420747422680395,
+   "theorems": 388,
+   "point_theorems": 1.5,
+   "se_pp": 0.5245455677921512,
+   "p_boot": 0.5577211394302849
+  },
+  "CLASS|16|0": {
+   "point_pp": -0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": -0.49999999999999994,
+   "se_pp": 0.13087986616921882,
+   "p_boot": 0.7476261869065467
+  },
+  "CLASS|16|0.1": {
+   "point_pp": -0.12886597938144329,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": -0.49999999999999994,
+   "se_pp": 0.13087986616921882,
+   "p_boot": 0.7476261869065467
+  },
+  "CLASS|16|0.3": {
+   "point_pp": 0.0,
+   "lo_pp": -0.3865979381443299,
+   "hi_pp": 0.3865979381443299,
+   "theorems": 388,
+   "point_theorems": 0.0,
+   "se_pp": 0.1840271797172825,
+   "p_boot": 1.0
+  },
+  "CLASS|16|1": {
+   "point_pp": -0.06443298969072164,
+   "lo_pp": -1.0309278350515463,
+   "hi_pp": 0.9020618556701031,
+   "theorems": 388,
+   "point_theorems": -0.24999999999999997,
+   "se_pp": 0.49374625445164155,
+   "p_boot": 0.9485257371314343
+  },
+  "ORACLE|4|0": {
+   "point_pp": 0.8376288659793815,
+   "lo_pp": 0.06443298969072164,
+   "hi_pp": 1.8685567010309279,
+   "theorems": 388,
+   "point_theorems": 3.25,
+   "se_pp": 0.45233958885341236,
+   "p_boot": 0.03698150924537731
+  },
+  "ORACLE|4|0.1": {
+   "point_pp": 1.0309278350515463,
+   "lo_pp": 0.25773195876288657,
+   "hi_pp": 2.0618556701030926,
+   "theorems": 388,
+   "point_theorems": 3.9999999999999996,
+   "se_pp": 0.5139625277698577,
+   "p_boot": 0.03698150924537731
+  },
+  "ORACLE|4|0.3": {
+   "point_pp": 1.524914089347079,
+   "lo_pp": 0.5573453608247423,
+   "hi_pp": 2.749677835051543,
+   "theorems": 388,
+   "point_theorems": 5.916666666666666,
+   "se_pp": 0.5740007361525054,
+   "p_boot": 0.0009995002498750624
+  },
+  "ORACLE|4|1": {
+   "point_pp": 3.4149484536082473,
+   "lo_pp": 1.8041237113402062,
+   "hi_pp": 5.219072164948454,
+   "theorems": 388,
+   "point_theorems": 13.25,
+   "se_pp": 0.8819061653216815,
+   "p_boot": 0.0009995002498750624
+  },
+  "ORACLE|16|0": {
+   "point_pp": 0.0,
+   "lo_pp": 0.0,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": 0.0,
+   "se_pp": 0.0,
+   "p_boot": 1.0
+  },
+  "ORACLE|16|0.1": {
+   "point_pp": 0.0,
+   "lo_pp": 0.0,
+   "hi_pp": 0.0,
+   "theorems": 388,
+   "point_theorems": 0.0,
+   "se_pp": 0.0,
+   "p_boot": 1.0
+  },
+  "ORACLE|16|0.3": {
+   "point_pp": 0.12886597938144329,
+   "lo_pp": 0.0,
+   "hi_pp": 0.3865979381443299,
+   "theorems": 388,
+   "point_theorems": 0.49999999999999994,
+   "se_pp": 0.1315783505915528,
+   "p_boot": 0.7146426786606697
+  },
+  "ORACLE|16|1": {
+   "point_pp": 1.0309278350515463,
+   "lo_pp": 0.25773195876288657,
+   "hi_pp": 2.0618556701030926,
+   "theorems": 388,
+   "point_theorems": 3.9999999999999996,
+   "se_pp": 0.5139625277698577,
+   "p_boot": 0.03698150924537731
+  }
+ },
+ "total_solved_never": {
+  "NERR|4|0": {
+   "point_pp": 0.1141552511415525,
+   "lo_pp": -1.36986301369863,
+   "hi_pp": 1.5981735159817352,
+   "theorems": 219,
+   "point_theorems": 0.25,
+   "se_pp": 0.7421993572708415,
+   "p_boot": 0.9475262368815592
+  },
+  "NERR|4|0.1": {
+   "point_pp": -0.30441400304414,
+   "lo_pp": -2.208904109589041,
+   "hi_pp": 1.4459665144596652,
+   "theorems": 219,
+   "point_theorems": -0.6666666666666665,
+   "se_pp": 0.9199435126576349,
+   "p_boot": 0.769615192403798
+  },
+  "NERR|4|0.3": {
+   "point_pp": -0.7229832572298326,
+   "lo_pp": -2.778729071537291,
+   "hi_pp": 1.21765601217656,
+   "theorems": 219,
+   "point_theorems": -1.5833333333333335,
+   "se_pp": 1.0109473725506917,
+   "p_boot": 0.48575712143928035
+  },
+  "NERR|4|1": {
+   "point_pp": 1.0273972602739727,
+   "lo_pp": -0.228310502283105,
+   "hi_pp": 2.625570776255708,
+   "theorems": 219,
+   "point_theorems": 2.2500000000000004,
+   "se_pp": 0.7474782773141715,
+   "p_boot": 0.19390304847576212
+  },
+  "NERR|16|0": {
+   "point_pp": -0.228310502283105,
+   "lo_pp": -0.684931506849315,
+   "hi_pp": 0.0,
+   "theorems": 219,
+   "point_theorems": -0.5,
+   "se_pp": 0.232721908730795,
+   "p_boot": 0.7566216891554223
+  },
+  "NERR|16|0.1": {
+   "point_pp": -0.228310502283105,
+   "lo_pp": -0.684931506849315,
+   "hi_pp": 0.0,
+   "theorems": 219,
+   "point_theorems": -0.5,
+   "se_pp": 0.232721908730795,
+   "p_boot": 0.7566216891554223
+  },
+  "NERR|16|0.3": {
+   "point_pp": 0.0,
+   "lo_pp": -0.684931506849315,
+   "hi_pp": 0.684931506849315,
+   "theorems": 219,
+   "point_theorems": 0.0,
+   "se_pp": 0.33126812497731445,
+   "p_boot": 1.0
+  },
+  "NERR|16|1": {
+   "point_pp": 0.91324200913242,
+   "lo_pp": -0.91324200913242,
+   "hi_pp": 2.9680365296803655,
+   "theorems": 219,
+   "point_theorems": 2.0,
+   "se_pp": 0.9661876094203419,
+   "p_boot": 0.4027986006996502
+  },
+  "CLASS|4|0": {
+   "point_pp": -0.7990867579908676,
+   "lo_pp": -2.5114155251141552,
+   "hi_pp": 0.684931506849315,
+   "theorems": 219,
+   "point_theorems": -1.75,
+   "se_pp": 0.8289407326645056,
+   "p_boot": 0.47976011994003
+  },
+  "CLASS|4|0.1": {
+   "point_pp": -0.45662100456621,
+   "lo_pp": -1.82648401826484,
+   "hi_pp": 0.91324200913242,
+   "theorems": 219,
+   "point_theorems": -1.0,
+   "se_pp": 0.7659025487968295,
+   "p_boot": 0.7976011994002998
+  },
+  "CLASS|4|0.3": {
+   "point_pp": -0.15220700152207003,
+   "lo_pp": -1.6362252663622527,
+   "hi_pp": 1.293759512937595,
+   "theorems": 219,
+   "point_theorems": -0.33333333333333337,
+   "se_pp": 0.7273535087006548,
+   "p_boot": 0.9005497251374313
+  },
+  "CLASS|4|1": {
+   "point_pp": 0.684931506849315,
+   "lo_pp": -1.1415525114155252,
+   "hi_pp": 2.73972602739726,
+   "theorems": 219,
+   "point_theorems": 1.5,
+   "se_pp": 0.9472185920278926,
+   "p_boot": 0.5787106446776612
+  },
+  "CLASS|16|0": {
+   "point_pp": -0.228310502283105,
+   "lo_pp": -0.684931506849315,
+   "hi_pp": 0.0,
+   "theorems": 219,
+   "point_theorems": -0.5,
+   "se_pp": 0.232721908730795,
+   "p_boot": 0.7566216891554223
+  },
+  "CLASS|16|0.1": {
+   "point_pp": -0.228310502283105,
+   "lo_pp": -0.684931506849315,
+   "hi_pp": 0.0,
+   "theorems": 219,
+   "point_theorems": -0.5,
+   "se_pp": 0.232721908730795,
+   "p_boot": 0.7566216891554223
+  },
+  "CLASS|16|0.3": {
+   "point_pp": 0.0,
+   "lo_pp": -0.684931506849315,
+   "hi_pp": 0.684931506849315,
+   "theorems": 219,
+   "point_theorems": 0.0,
+   "se_pp": 0.33126812497731445,
+   "p_boot": 1.0
+  },
+  "CLASS|16|1": {
+   "point_pp": -0.1141552511415525,
+   "lo_pp": -1.82648401826484,
+   "hi_pp": 1.4840182648401827,
+   "theorems": 219,
+   "point_theorems": -0.25,
+   "se_pp": 0.84088285817678,
+   "p_boot": 0.9705147426286856
+  },
+  "ORACLE|4|0": {
+   "point_pp": 1.4840182648401827,
+   "lo_pp": 0.1141552511415525,
+   "hi_pp": 3.1963470319634704,
+   "theorems": 219,
+   "point_theorems": 3.25,
+   "se_pp": 0.7866181427243246,
+   "p_boot": 0.029985007496251874
+  },
+  "ORACLE|4|0.1": {
+   "point_pp": 1.82648401826484,
+   "lo_pp": 0.45662100456621,
+   "hi_pp": 3.65296803652968,
+   "theorems": 219,
+   "point_theorems": 4.0,
+   "se_pp": 0.902785971835361,
+   "p_boot": 0.029985007496251874
+  },
+  "ORACLE|4|0.3": {
+   "point_pp": 2.701674277016743,
+   "lo_pp": 0.91324200913242,
+   "hi_pp": 4.795471841704713,
+   "theorems": 219,
+   "point_theorems": 5.916666666666668,
+   "se_pp": 0.9964723679897297,
+   "p_boot": 0.001999000499750125
+  },
+  "ORACLE|4|1": {
+   "point_pp": 6.050228310502283,
+   "lo_pp": 2.9680365296803655,
+   "hi_pp": 9.132420091324201,
+   "theorems": 219,
+   "point_theorems": 13.25,
+   "se_pp": 1.5850445901511103,
+   "p_boot": 0.0009995002498750624
+  },
+  "ORACLE|16|0": {
+   "point_pp": 0.0,
+   "lo_pp": 0.0,
+   "hi_pp": 0.0,
+   "theorems": 219,
+   "point_theorems": 0.0,
+   "se_pp": 0.0,
+   "p_boot": 1.0
+  },
+  "ORACLE|16|0.1": {
+   "point_pp": 0.0,
+   "lo_pp": 0.0,
+   "hi_pp": 0.0,
+   "theorems": 219,
+   "point_theorems": 0.0,
+   "se_pp": 0.0,
+   "p_boot": 1.0
+  },
+  "ORACLE|16|0.3": {
+   "point_pp": 0.228310502283105,
+   "lo_pp": 0.0,
+   "hi_pp": 0.684931506849315,
+   "theorems": 219,
+   "point_theorems": 0.5,
+   "se_pp": 0.23151989754022606,
+   "p_boot": 0.7326336831584208
+  },
+  "ORACLE|16|1": {
+   "point_pp": 1.82648401826484,
+   "lo_pp": 0.45662100456621,
+   "hi_pp": 3.65296803652968,
+   "theorems": 219,
+   "point_theorems": 4.0,
+   "se_pp": 0.902785971835361,
+   "p_boot": 0.029985007496251874
+  }
+ },
+ "cost": {
+  "16|0.3": {
+   "RR": {
+    "vs_rr": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 388,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0
+    },
+    "mean_charged_tokens": 72128.86217783506,
+    "mean_units": 7.228452819676737
+   },
+   "NERR": {
+    "vs_rr": {
+     "point_pp": -56917.371134020665,
+     "lo_pp": -211793.71123281802,
+     "hi_pp": 107676.51825601392,
+     "theorems": 388,
+     "point_theorems": -220839.4000000002,
+     "se_pp": 79696.68876234608,
+     "p_boot": 0.44177911044477763
+    },
+    "mean_charged_tokens": 71559.68846649484,
+    "mean_units": 7.1399580872517445
+   },
+   "CLASS": {
+    "vs_rr": {
+     "point_pp": 52032.18213058434,
+     "lo_pp": -80225.06276847087,
+     "hi_pp": 207683.16580756055,
+     "theorems": 388,
+     "point_theorems": 201884.86666666725,
+     "se_pp": 73417.07235041796,
+     "p_boot": 0.5077461269365318
+    },
+    "mean_charged_tokens": 72649.18399914092,
+    "mean_units": 7.259056821440676
+   }
+  },
+  "4|0.3": {
+   "RR": {
+    "vs_rr": {
+     "point_pp": 0.0,
+     "lo_pp": 0.0,
+     "hi_pp": 0.0,
+     "theorems": 388,
+     "point_theorems": 0.0,
+     "se_pp": 0.0,
+     "p_boot": 1.0
+    },
+    "mean_charged_tokens": 26063.558848797253,
+    "mean_units": 2.665452836686686
+   },
+   "NERR": {
+    "vs_rr": {
+     "point_pp": -22881.774054982834,
+     "lo_pp": -95156.02700816159,
+     "hi_pp": 44683.862328178664,
+     "theorems": 388,
+     "point_theorems": -88781.2833333334,
+     "se_pp": 35102.161662303304,
+     "p_boot": 0.5207396301849075
+    },
+    "mean_charged_tokens": 25834.74110824744,
+    "mean_units": 2.613165386163007
+   },
+   "CLASS": {
+    "vs_rr": {
+     "point_pp": 26425.34793814433,
+     "lo_pp": -36912.221166237025,
+     "hi_pp": 92602.49930197599,
+     "theorems": 388,
+     "point_theorems": 102530.35,
+     "se_pp": 33138.29046210945,
+     "p_boot": 0.4397801099450275
+    },
+    "mean_charged_tokens": 26327.812328178694,
+    "mean_units": 2.6712070763818443
+   }
+  }
+ },
+ "effective": {
+  "4|0": {
+   "NERR": {
+    "loose": 67,
+    "differing": 15
+   },
+   "CLASS": {
+    "loose": 67,
+    "differing": 9
+   }
+  },
+  "4|0.1": {
+   "NERR": {
+    "loose": 77,
+    "differing": 18
+   },
+   "CLASS": {
+    "loose": 77,
+    "differing": 13
+   }
+  },
+  "4|0.3": {
+   "NERR": {
+    "loose": 94,
+    "differing": 25
+   },
+   "CLASS": {
+    "loose": 94,
+    "differing": 16
+   }
+  },
+  "4|1": {
+   "NERR": {
+    "loose": 127,
+    "differing": 27
+   },
+   "CLASS": {
+    "loose": 127,
+    "differing": 22
+   }
+  },
+  "16|0": {
+   "NERR": {
+    "loose": 2,
+    "differing": 1
+   },
+   "CLASS": {
+    "loose": 2,
+    "differing": 2
+   }
+  },
+  "16|0.1": {
+   "NERR": {
+    "loose": 4,
+    "differing": 1
+   },
+   "CLASS": {
+    "loose": 4,
+    "differing": 2
+   }
+  },
+  "16|0.3": {
+   "NERR": {
+    "loose": 11,
+    "differing": 2
+   },
+   "CLASS": {
+    "loose": 11,
+    "differing": 3
+   }
+  },
+  "16|1": {
+   "NERR": {
+    "loose": 56,
+    "differing": 14
+   },
+   "CLASS": {
+    "loose": 56,
+    "differing": 8
+   }
+  }
+ },
+ "examples": [
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeII_2001_p3",
+   "unit_tokens": 13527.7,
+   "fresh_pass16": false,
+   "attempts": [
+    {
+     "sample": 1,
+     "visible_error_sites": 6,
+     "error_class": "tactic",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: linarith failed to find a contradiction"
+    },
+    {
+     "sample": 2,
+     "visible_error_sites": 12,
+     "error_class": "unsolved",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: unsolved goals"
+    },
+    {
+     "sample": 3,
+     "visible_error_sites": 15,
+     "error_class": "heartbeat",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached"
+    },
+    {
+     "sample": 4,
+     "visible_error_sites": 0,
+     "error_class": "other",
+     "retry_blocks_pass": 0,
+     "first_error_line": ""
+    },
+    {
+     "sample": 5,
+     "visible_error_sites": 6,
+     "error_class": "tactic",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: omega could not prove the goal:"
+    },
+    {
+     "sample": 6,
+     "visible_error_sites": 3,
+     "error_class": "tactic",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: omega could not prove the goal:"
+    },
+    {
+     "sample": 7,
+     "visible_error_sites": 6,
+     "error_class": "tactic",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: tactic 'simp' failed, nested "
+    }
+   ],
+   "order": {
+    "RR": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "NERR": [
+     4,
+     6,
+     1,
+     5,
+     7,
+     2,
+     3
+    ],
+    "CLASS": [
+     1,
+     5,
+     6,
+     7,
+     3,
+     2,
+     4
+    ]
+   },
+   "primary": {
+    "NERR": 1.0,
+    "RR": 1.0,
+    "CLASS": 1.0,
+    "ORACLE": 1.0
+   }
+  },
+  {
+   "bank": "goedel-minif2f",
+   "theorem": "aimeI_2000_p7",
+   "unit_tokens": 6147.3,
+   "fresh_pass16": true,
+   "attempts": [
+    {
+     "sample": 0,
+     "visible_error_sites": 1,
+     "error_class": "tactic",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: tactic 'rewrite' failed, did not find instance of the pattern in the target expression"
+    },
+    {
+     "sample": 1,
+     "visible_error_sites": 5,
+     "error_class": "heartbeat",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached"
+    },
+    {
+     "sample": 3,
+     "visible_error_sites": 7,
+     "error_class": "heartbeat",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached"
+    },
+    {
+     "sample": 7,
+     "visible_error_sites": 1,
+     "error_class": "unsolved",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: unsolved goals"
+    }
+   ],
+   "order": {
+    "RR": [
+     0,
+     1,
+     3,
+     7
+    ],
+    "NERR": [
+     0,
+     7,
+     1,
+     3
+    ],
+    "CLASS": [
+     0,
+     1,
+     3,
+     7
+    ]
+   },
+   "primary": {
+    "NERR": 1.0,
+    "RR": 1.0,
+    "CLASS": 1.0,
+    "ORACLE": 1.0
+   }
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Artin_exercise_2_11_3",
+   "unit_tokens": 10929.0,
+   "fresh_pass16": true,
+   "attempts": [
+    {
+     "sample": 2,
+     "visible_error_sites": 3,
+     "error_class": "tactic",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: omega could not prove the goal:"
+    },
+    {
+     "sample": 4,
+     "visible_error_sites": 16,
+     "error_class": "other",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: simp made no progress"
+    },
+    {
+     "sample": 7,
+     "visible_error_sites": 1,
+     "error_class": "type",
+     "retry_blocks_pass": 2,
+     "first_error_line": "error: type mismatch"
+    }
+   ],
+   "order": {
+    "RR": [
+     2,
+     4,
+     7
+    ],
+    "NERR": [
+     7,
+     2,
+     4
+    ],
+    "CLASS": [
+     2,
+     7,
+     4
+    ]
+   },
+   "primary": {
+    "NERR": 1.0,
+    "RR": 1.0,
+    "CLASS": 1.0,
+    "ORACLE": 1.0
+   }
+  },
+  {
+   "bank": "goedel-proofnet",
+   "theorem": "proofnet_Axler_exercise_1_8",
+   "unit_tokens": 1667.4,
+   "fresh_pass16": true,
+   "attempts": [
+    {
+     "sample": 0,
+     "visible_error_sites": 2,
+     "error_class": "tactic",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: unexpected token '\u27e9'; expected ')', ',' or ':'"
+    },
+    {
+     "sample": 2,
+     "visible_error_sites": 1,
+     "error_class": "unknown",
+     "retry_blocks_pass": 3,
+     "first_error_line": "error: unknown constant 'Submodule.ext_iff'"
+    },
+    {
+     "sample": 5,
+     "visible_error_sites": 4,
+     "error_class": "unknown",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: unknown constant 'Submodule.inf'"
+    },
+    {
+     "sample": 6,
+     "visible_error_sites": 1,
+     "error_class": "type",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: application type mismatch"
+    }
+   ],
+   "order": {
+    "RR": [
+     0,
+     2,
+     5,
+     6
+    ],
+    "NERR": [
+     2,
+     6,
+     0,
+     5
+    ],
+    "CLASS": [
+     0,
+     6,
+     2,
+     5
+    ]
+   },
+   "primary": {
+    "NERR": 1.0,
+    "RR": 1.0,
+    "CLASS": 1.0,
+    "ORACLE": 1.0
+   }
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "aimeI_2000_p7",
+   "unit_tokens": 6036.5,
+   "fresh_pass16": true,
+   "attempts": [
+    {
+     "sample": 0,
+     "visible_error_sites": 1,
+     "error_class": "tactic",
+     "retry_blocks_pass": 2,
+     "first_error_line": "error: linarith failed to find a contradiction"
+    },
+    {
+     "sample": 1,
+     "visible_error_sites": 2,
+     "error_class": "tactic",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: linarith failed to find a contradiction"
+    },
+    {
+     "sample": 3,
+     "visible_error_sites": 1,
+     "error_class": "tactic",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: linarith failed to find a contradiction"
+    },
+    {
+     "sample": 4,
+     "visible_error_sites": 1,
+     "error_class": "unsolved",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: unsolved goals"
+    },
+    {
+     "sample": 5,
+     "visible_error_sites": 2,
+     "error_class": "tactic",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: linarith failed to find a contradiction"
+    },
+    {
+     "sample": 6,
+     "visible_error_sites": 4,
+     "error_class": "tactic",
+     "retry_blocks_pass": 2,
+     "first_error_line": "error: linarith failed to find a contradiction"
+    }
+   ],
+   "order": {
+    "RR": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "NERR": [
+     0,
+     3,
+     4,
+     1,
+     5,
+     6
+    ],
+    "CLASS": [
+     0,
+     1,
+     3,
+     5,
+     6,
+     4
+    ]
+   },
+   "primary": {
+    "NERR": 1.0,
+    "RR": 1.0,
+    "CLASS": 1.0,
+    "ORACLE": 1.0
+   }
+  },
+  {
+   "bank": "deepseek-minif2f",
+   "theorem": "aime_1988_p4",
+   "unit_tokens": 5882.5,
+   "fresh_pass16": true,
+   "attempts": [
+    {
+     "sample": 0,
+     "visible_error_sites": 5,
+     "error_class": "tactic",
+     "retry_blocks_pass": 4,
+     "first_error_line": "error: tactic 'simp' failed, nested "
+    },
+    {
+     "sample": 1,
+     "visible_error_sites": 2,
+     "error_class": "heartbeat",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: (deterministic) timeout at `whnf`, maximum number of heartbeats (400000) has been reached"
+    },
+    {
+     "sample": 2,
+     "visible_error_sites": 1,
+     "error_class": "tactic",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: omega could not prove the goal:"
+    },
+    {
+     "sample": 4,
+     "visible_error_sites": 5,
+     "error_class": "tactic",
+     "retry_blocks_pass": 0,
+     "first_error_line": "error: tactic 'simp' failed, nested "
+    },
+    {
+     "sample": 5,
+     "visible_error_sites": 2,
+     "error_class": "tactic",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: omega could not prove the goal:"
+    },
+    {
+     "sample": 6,
+     "visible_error_sites": 5,
+     "error_class": "tactic",
+     "retry_blocks_pass": 1,
+     "first_error_line": "error: tactic 'simp' failed, nested "
+    }
+   ],
+   "order": {
+    "RR": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "NERR": [
+     2,
+     1,
+     5,
+     0,
+     4,
+     6
+    ],
+    "CLASS": [
+     0,
+     2,
+     4,
+     5,
+     6,
+     1
+    ]
+   },
+   "primary": {
+    "NERR": 1.0,
+    "RR": 1.0,
+    "CLASS": 1.0,
+    "ORACLE": 1.0
+   }
+  }
+ ],
+ "compute": {
+  "wall_seconds": 8.696215629577637,
+  "cpu_user_seconds": 7.7124559999999995,
+  "cpu_sys_seconds": 1.384561,
+  "max_rss_kib": 1139460
+ },
+ "inputs": {
+  "module_sha256": "a464d6ed4264a9f8405e3248460369e2bf839ab950326f21d30c5410c37c256b",
+  "freeze": "work/leansignal-wt/231/experiments/231-verdict-allocation/freeze.json"
+ }
+}

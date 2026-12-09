@@ -1,0 +1,32 @@
+{
+ "module": "91421a0860be9d2b113e18a5e121bb76ec3d353fa3e245e8429dc99e50b29cce",
+ "plan": "7cca99fbf4aab26548936a1dad3560911121446d94d3fe2de3d9c1109e91cd69",
+ "tokenizers": {
+  "goedel": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "deepseek": "091b9dadb9845f0e8386c38bdb87e98db8adc7b0aacf36cb9257c00d0a668714"
+ },
+ "pairs": "d19b580c2313f1c36f9230aad598eed09a69142fdd2018409a17d8ae6132e7a5",
+ "definition": "attention mass from the query tokens of a raw code line (its first 16 tokens; `dec` is the last token before the line) to six contiguous key groups -- prompt_pre, statement (theorem declaration, with binder/type sub-masses), prompt_post, own_far, own_recent (the 20 tokens before the line) and own_line -- plus the entropy (nats) of the full key distribution and the largest single-key mass, per quarter-depth layer and head. Failed attempts (Lean first error line) are compared with the same theorem's passing siblings planted at the same relative position (+-2%, line boundary). Observation only: no AUROC, no bar, no verdict.",
+ "max_query": 16,
+ "recent": 20,
+ "groups": [
+  "prompt_pre",
+  "statement",
+  "prompt_post",
+  "own_far",
+  "own_recent",
+  "own_line"
+ ],
+ "subs": [
+  "binders",
+  "type"
+ ],
+ "query_labels": [
+  "dec",
+  "-2",
+  "-1",
+  "0",
+  "+1"
+ ],
+ "freeze_sha256": "3aab3154c327ec9b4af9ff84152299f64eeb0713be3fb5e10b6d2673f71db011"
+}

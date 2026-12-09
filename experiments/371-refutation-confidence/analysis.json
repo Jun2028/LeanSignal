@@ -1,0 +1,8036 @@
+{
+ "compute": {
+  "analyse_process_cpu_seconds": 14.143724119000002,
+  "analyse_wall_seconds": 25.915828983066604,
+  "feature_bytes": 730519912,
+  "feature_files": 960,
+  "feature_jobs": [
+   {
+    "gpu": "NVIDIA A40",
+    "host": "gpu-node",
+    "job": "redacted",
+    "split": "valid",
+    "tokens": 6654629,
+    "wall_seconds": 2320.097857126966
+   },
+   {
+    "gpu": "NVIDIA A40",
+    "host": "gpu-node",
+    "job": "redacted",
+    "split": "test",
+    "tokens": 6742458,
+    "wall_seconds": 2375.2078410800004
+   }
+  ],
+  "feature_tokens": 13397087.0,
+  "feature_wall_seconds": 4695.305698206967,
+  "gpu": [
+   "NVIDIA A40"
+  ]
+ },
+ "created": "2026-11-28T09:06:50+0800",
+ "experiment": 371,
+ "module": "f84d98703c0e32c4f844d263e771991f8dc74671c43c634f19061dc684e07d70",
+ "plan": "94254c1dfb421f290abef84fbda5d02dcbc8fcf266b841e7457e68e019a3e9f6",
+ "population": {
+  "aligned": 822,
+  "attempts": 960,
+  "reasons": {
+   "no_align": 113,
+   "ok": 822,
+   "short_body": 25
+  },
+  "statements": 60,
+  "verified": 43,
+  "verified_statements": 10
+ },
+ "read1": {
+  "auroc": {
+   "body_tokens": {
+    "ci95": [
+     0.5117647058823529,
+     0.7044673539518901
+    ],
+    "pairs": 342,
+    "point": 0.6052631578947368,
+    "reps": 2000,
+    "seed": 371,
+    "statements": 10
+   },
+   "code_frac": {
+    "ci95": [
+     0.2921686746987952,
+     0.4758842443729904
+    ],
+    "pairs": 342,
+    "point": 0.3830409356725146,
+    "reps": 2000,
+    "seed": 371,
+    "statements": 10
+   },
+   "confidence_body": {
+    "ci95": [
+     0.4629080118694362,
+     0.7075471698113207
+    ],
+    "pairs": 342,
+    "point": 0.5935672514619883,
+    "reps": 2000,
+    "seed": 371,
+    "statements": 10
+   },
+   "gain_over_body_tokens": {
+    "ci95": [
+     -0.22096317280453256,
+     0.1703470031545741
+    ],
+    "pairs": 342,
+    "point": -0.011695906432748537,
+    "reps": 2000,
+    "seed": 382,
+    "statements": 10
+   },
+   "gain_over_code_frac": {
+    "ci95": [
+     0.09316770186335402,
+     0.32344213649851633
+    ],
+    "pairs": 342,
+    "point": 0.21052631578947367,
+    "reps": 2000,
+    "seed": 380,
+    "statements": 10
+   },
+   "gain_over_output_tokens": {
+    "ci95": [
+     -0.11764705882352941,
+     0.28052805280528054
+    ],
+    "pairs": 342,
+    "point": 0.10526315789473682,
+    "reps": 2000,
+    "seed": 384,
+    "statements": 10
+   },
+   "output_tokens": {
+    "ci95": [
+     0.3711340206185567,
+     0.6176470588235294
+    ],
+    "pairs": 342,
+    "point": 0.48830409356725146,
+    "reps": 2000,
+    "seed": 371,
+    "statements": 10
+   }
+  },
+  "verdict": "NOT DETECTED"
+ },
+ "read2": {
+  "routers": {
+   "body_tokens": [
+    {
+     "budget": 1,
+     "key": "body_tokens",
+     "null_mean": 2.8211080586080586,
+     "observed": 2,
+     "p_one_sided": 0.8636803036644347,
+     "seed_observed": 1,
+     "seed_p_one_sided": 0.9837908063616073,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.15384615384615385
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.1333333333333333
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.0625
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.8125
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.1875
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.33333333333333337
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.0714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.4
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.16666666666666663
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 2,
+     "key": "body_tokens",
+     "null_mean": 4.458291708291708,
+     "observed": 4,
+     "p_one_sided": 0.7649722504343627,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.4788529127516778,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.2948717948717948
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.2571428571428571
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.125
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.975
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.7666666666666666
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.35
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.1428571428571429
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.6571428571428571
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.31818181818181823
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 4,
+     "key": "body_tokens",
+     "null_mean": 6.4486513486513495,
+     "observed": 7,
+     "p_one_sided": 0.48714302337029985,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.9396809377527519,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.5384615384615384
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.47619047619047616
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.25
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9615384615384616
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.6071428571428572
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.8461538461538461
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.2857142857142857
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9076923076923077
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.5757575757575757
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 8,
+     "key": "body_tokens",
+     "null_mean": 8.543845043845044,
+     "observed": 10,
+     "p_one_sided": 0.16165785345747233,
+     "seed_observed": 8,
+     "seed_p_one_sided": 0.862087471545603,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.8717948717948718
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.8
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9999222999223
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.9
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.993006993006993
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": true,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9986013986013986
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.9090909090909091
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    }
+   ],
+   "code_frac": [
+    {
+     "budget": 1,
+     "key": "code_frac",
+     "null_mean": 2.8211080586080586,
+     "observed": 2,
+     "p_one_sided": 0.8636803036644347,
+     "seed_observed": 1,
+     "seed_p_one_sided": 0.9837908063616073,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.15384615384615385
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.1333333333333333
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.0625
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.8125
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.1875
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.33333333333333337
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.0714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.4
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.16666666666666663
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 2,
+     "key": "code_frac",
+     "null_mean": 4.458291708291708,
+     "observed": 4,
+     "p_one_sided": 0.7649722504343627,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.4788529127516778,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.2948717948717948
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.2571428571428571
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.125
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.975
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.7666666666666666
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.35
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.1428571428571429
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.6571428571428571
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.31818181818181823
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 4,
+     "key": "code_frac",
+     "null_mean": 6.4486513486513495,
+     "observed": 4,
+     "p_one_sided": 0.9914192211387832,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.9396809377527519,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.5384615384615384
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.47619047619047616
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.25
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9615384615384616
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.6071428571428572
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.8461538461538461
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.2857142857142857
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9076923076923077
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.5757575757575757
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 8,
+     "key": "code_frac",
+     "null_mean": 8.543845043845044,
+     "observed": 7,
+     "p_one_sided": 0.9777343023713053,
+     "seed_observed": 8,
+     "seed_p_one_sided": 0.862087471545603,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.8717948717948718
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.8
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9999222999223
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.9
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.993006993006993
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9986013986013986
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.9090909090909091
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    }
+   ],
+   "confidence_body": [
+    {
+     "budget": 1,
+     "key": "confidence_body",
+     "null_mean": 2.8211080586080586,
+     "observed": 5,
+     "p_one_sided": 0.08843582271316645,
+     "seed_observed": 1,
+     "seed_p_one_sided": 0.9837908063616073,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.15384615384615385
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.1333333333333333
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.0625
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.8125
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.1875
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.33333333333333337
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.0714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.4
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.16666666666666663
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 2,
+     "key": "confidence_body",
+     "null_mean": 4.458291708291708,
+     "observed": 6,
+     "p_one_sided": 0.21061569832145904,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.4788529127516778,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.2948717948717948
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.2571428571428571
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.125
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.975
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.7666666666666666
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.35
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.1428571428571429
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.6571428571428571
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.31818181818181823
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 4,
+     "key": "confidence_body",
+     "null_mean": 6.4486513486513495,
+     "observed": 7,
+     "p_one_sided": 0.48714302337029985,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.9396809377527519,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.5384615384615384
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.47619047619047616
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.25
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9615384615384616
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.6071428571428572
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.8461538461538461
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.2857142857142857
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9076923076923077
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.5757575757575757
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 8,
+     "key": "confidence_body",
+     "null_mean": 8.543845043845044,
+     "observed": 9,
+     "p_one_sided": 0.5442519521304275,
+     "seed_observed": 8,
+     "seed_p_one_sided": 0.862087471545603,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.8717948717948718
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.8
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9999222999223
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.9
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.993006993006993
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": true,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9986013986013986
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.9090909090909091
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    }
+   ],
+   "output_tokens": [
+    {
+     "budget": 1,
+     "key": "output_tokens",
+     "null_mean": 2.8211080586080586,
+     "observed": 3,
+     "p_one_sided": 0.5858881099640378,
+     "seed_observed": 1,
+     "seed_p_one_sided": 0.9837908063616073,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.15384615384615385
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.1333333333333333
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.0625
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.8125
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.1875
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.33333333333333337
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.0714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.4
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.16666666666666663
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 2,
+     "key": "output_tokens",
+     "null_mean": 4.458291708291708,
+     "observed": 4,
+     "p_one_sided": 0.7649722504343627,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.4788529127516778,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.2948717948717948
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.2571428571428571
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.125
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 0.975
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.7666666666666666
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.35
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.1428571428571429
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.6571428571428571
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.31818181818181823
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 4,
+     "key": "output_tokens",
+     "null_mean": 6.4486513486513495,
+     "observed": 5,
+     "p_one_sided": 0.9396809377527519,
+     "seed_observed": 5,
+     "seed_p_one_sided": 0.9396809377527519,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.5384615384615384
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.47619047619047616
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.25
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9615384615384616
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.6071428571428572
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.8461538461538461
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.2857142857142857
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9076923076923077
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.5757575757575757
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    },
+    {
+     "budget": 8,
+     "key": "output_tokens",
+     "null_mean": 8.543845043845044,
+     "observed": 8,
+     "p_one_sided": 0.862087471545603,
+     "seed_observed": 8,
+     "seed_p_one_sided": 0.862087471545603,
+     "statements": [
+      {
+       "aligned": 13,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Artin_exercise_13_4_10",
+       "p_null": 0.8717948717948718
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 2,
+       "name": "proofnet_Axler_exercise_4_4",
+       "p_null": 0.8
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_5_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Axler_exercise_6_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_1_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_1_6_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_2_4_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_16",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_3_17",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_5_52",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_2_7_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Herstein_exercise_4_3_25",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 1,
+       "name": "proofnet_Ireland_Rosen_exercise_18_4",
+       "p_null": 0.5
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 13,
+       "name": "proofnet_Ireland_Rosen_exercise_1_30",
+       "p_null": 1.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_2_21",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Ireland_Rosen_exercise_4_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 8,
+       "name": "proofnet_Ireland_Rosen_exercise_4_6",
+       "p_null": 0.9999222999223
+      },
+      {
+       "aligned": 16,
+       "certified": true,
+       "hits": 3,
+       "name": "proofnet_Ireland_Rosen_exercise_4_8",
+       "p_null": 0.9
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 5,
+       "name": "proofnet_Ireland_Rosen_exercise_5_13",
+       "p_null": 0.993006993006993
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_16_6",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_23_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_24_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_26_11",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_28_4",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 1,
+       "name": "proofnet_Munkres_exercise_29_4",
+       "p_null": 0.5714285714285714
+      },
+      {
+       "aligned": 9,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_1",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_31_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_33_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Munkres_exercise_43_2",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_57",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Pugh_exercise_2_92",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": true,
+       "hits": 6,
+       "name": "proofnet_Pugh_exercise_3_63b",
+       "p_null": 0.9986013986013986
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Putnam_exercise_2014_a5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_1_8",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_24",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_2_29",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_3_5",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_4_19",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_15",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": true,
+       "hits": 2,
+       "name": "proofnet_Rudin_exercise_5_2",
+       "p_null": 0.9090909090909091
+      },
+      {
+       "aligned": 11,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_3",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 10,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Rudin_exercise_5_7",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 16,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13a",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 12,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13b",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_13c",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_1_26",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 13,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_13",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 14,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_2_9",
+       "p_null": 0.0
+      },
+      {
+       "aligned": 15,
+       "certified": false,
+       "hits": 0,
+       "name": "proofnet_Shakarchi_exercise_5_1",
+       "p_null": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  "verdict": "NO ROUTING DETECTED"
+ },
+ "secondaries": {
+  "confidence_early": {
+   "ci95": [
+    0.5403508771929825,
+    0.7167630057803468
+   ],
+   "pairs": 342,
+   "point": 0.6345029239766082,
+   "reps": 2000,
+   "seed": 371,
+   "statements": 10
+  },
+  "confidence_whole": {
+   "ci95": [
+    0.36363636363636365,
+    0.6538461538461539
+   ],
+   "pairs": 342,
+   "point": 0.5029239766081871,
+   "reps": 2000,
+   "seed": 371,
+   "statements": 10
+  },
+  "first_verified_vs_max": {
+   "proofnet_Artin_exercise_13_4_10": {
+    "first": -0.03642030184843515,
+    "first_is_max": false,
+    "max": -0.022883649418616602
+   },
+   "proofnet_Axler_exercise_4_4": {
+    "first": -0.06765534579825708,
+    "first_is_max": false,
+    "max": -0.03092546259147478
+   },
+   "proofnet_Ireland_Rosen_exercise_18_4": {
+    "first": -0.08194942846987467,
+    "first_is_max": false,
+    "max": -0.018211462164345764
+   },
+   "proofnet_Ireland_Rosen_exercise_1_30": {
+    "first": -0.026951878472392804,
+    "first_is_max": false,
+    "max": -0.019011080035664735
+   },
+   "proofnet_Ireland_Rosen_exercise_4_6": {
+    "first": -0.0792384698464707,
+    "first_is_max": false,
+    "max": -0.045592937753909914
+   },
+   "proofnet_Ireland_Rosen_exercise_4_8": {
+    "first": -0.04092823223467868,
+    "first_is_max": false,
+    "max": -0.0362380122066444
+   },
+   "proofnet_Ireland_Rosen_exercise_5_13": {
+    "first": -0.03188271192484554,
+    "first_is_max": true,
+    "max": -0.03188271192484554
+   },
+   "proofnet_Munkres_exercise_29_4": {
+    "first": -0.1400213242786306,
+    "first_is_max": false,
+    "max": -0.01664239352623704
+   },
+   "proofnet_Pugh_exercise_3_63b": {
+    "first": -0.08377980305600953,
+    "first_is_max": false,
+    "max": -0.03582695364814342
+   },
+   "proofnet_Rudin_exercise_5_2": {
+    "first": -0.08160588101796583,
+    "first_is_max": false,
+    "max": -0.037359599198185156
+   }
+  },
+  "per_statement": {
+   "proofnet_Artin_exercise_13_4_10": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.0689969193508484,
+    "confidence_mean_verified": -0.05208170050287522,
+    "paired_outcomes": {
+     "ci95": [
+      0.6818181818181818,
+      0.6818181818181818
+     ],
+     "pairs": 22,
+     "point": 0.6818181818181818,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     2,
+     8
+    ],
+    "verified": 2
+   },
+   "proofnet_Axler_exercise_4_4": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.0563826276098855,
+    "confidence_mean_verified": -0.049290404194865925,
+    "paired_outcomes": {
+     "ci95": [
+      0.6153846153846154,
+      0.6153846153846154
+     ],
+     "pairs": 26,
+     "point": 0.6153846153846154,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     1,
+     12
+    ],
+    "verified": 2
+   },
+   "proofnet_Axler_exercise_5_11": {
+    "aligned": 11,
+    "attempts": 16,
+    "confidence_mean_failed": -0.08506881473299263,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_5_4": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.09406575703306884,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_16": {
+    "aligned": 12,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10078056683311887,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_2": {
+    "aligned": 11,
+    "attempts": 16,
+    "confidence_mean_failed": -0.07032768260551257,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Axler_exercise_6_7": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.06305009927908756,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_1_5": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.16531721652869302,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_6_23": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.13840261986459196,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_1_6_4": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.11667210872767647,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_2_1_13": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10069213136555231,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_2_4_4": {
+    "aligned": 11,
+    "attempts": 16,
+    "confidence_mean_failed": -0.09150645824174948,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_7_2_2": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10039388580698737,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_8_3_6a": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.11672056029984024,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Dummit_Foote_exercise_8_3_6b": {
+    "aligned": 10,
+    "attempts": 16,
+    "confidence_mean_failed": -0.07878176981247245,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_3_16": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.11473327569541254,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_3_17": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10773516830895008,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_5_52": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.13626095792109938,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_2_7_7": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.14168789525778125,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Herstein_exercise_4_3_25": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.0722380252082191,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_18_4": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.04710206059199696,
+    "confidence_mean_verified": -0.08194942846987467,
+    "paired_outcomes": {
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "pairs": 15,
+     "point": 0.0,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     16
+    ],
+    "verified": 1
+   },
+   "proofnet_Ireland_Rosen_exercise_1_30": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.07108758117760873,
+    "confidence_mean_verified": -0.050073625783221394,
+    "paired_outcomes": {
+     "ci95": [
+      0.6923076923076923,
+      0.6923076923076923
+     ],
+     "pairs": 39,
+     "point": 0.6923076923076923,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "verified": 13
+   },
+   "proofnet_Ireland_Rosen_exercise_2_21": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.081124745838188,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_4_5": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.06289316106322224,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Ireland_Rosen_exercise_4_6": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.08949532162948477,
+    "confidence_mean_verified": -0.07164906237824248,
+    "paired_outcomes": {
+     "ci95": [
+      0.65625,
+      0.65625
+     ],
+     "pairs": 64,
+     "point": 0.65625,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     1,
+     2,
+     3,
+     7,
+     9,
+     10,
+     11,
+     15
+    ],
+    "verified": 8
+   },
+   "proofnet_Ireland_Rosen_exercise_4_8": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.06942781481859986,
+    "confidence_mean_verified": -0.04346821943996504,
+    "paired_outcomes": {
+     "ci95": [
+      0.9487179487179487,
+      0.9487179487179487
+     ],
+     "pairs": 39,
+     "point": 0.9487179487179487,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     1,
+     2,
+     5
+    ],
+    "verified": 3
+   },
+   "proofnet_Ireland_Rosen_exercise_5_13": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.07199677549585791,
+    "confidence_mean_verified": -0.059806129519400605,
+    "paired_outcomes": {
+     "ci95": [
+      0.62,
+      0.62
+     ],
+     "pairs": 50,
+     "point": 0.62,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     1,
+     2,
+     6,
+     11,
+     14
+    ],
+    "verified": 5
+   },
+   "proofnet_Munkres_exercise_16_1": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.09553107053456923,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_16_6": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.09174924488032174,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_23_4": {
+    "aligned": 11,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10565957101863396,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_24_2": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.08888198935552216,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_26_11": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.1108238738029952,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_28_4": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10433992974306529,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_29_4": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.13443475777205052,
+    "confidence_mean_verified": -0.1400213242786306,
+    "paired_outcomes": {
+     "ci95": [
+      0.46153846153846156,
+      0.46153846153846156
+     ],
+     "pairs": 13,
+     "point": 0.46153846153846156,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     8
+    ],
+    "verified": 1
+   },
+   "proofnet_Munkres_exercise_31_1": {
+    "aligned": 9,
+    "attempts": 16,
+    "confidence_mean_failed": -0.12490315980046088,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_31_3": {
+    "aligned": 10,
+    "attempts": 16,
+    "confidence_mean_failed": -0.1743367031494476,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_33_8": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.061830427392387324,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Munkres_exercise_43_2": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.07941120903638411,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_2_57": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.11162292342030278,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_2_92": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10117725536908243,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Pugh_exercise_3_63b": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.06438968668967479,
+    "confidence_mean_verified": -0.07150273088999817,
+    "paired_outcomes": {
+     "ci95": [
+      0.3888888888888889,
+      0.3888888888888889
+     ],
+     "pairs": 54,
+     "point": 0.3888888888888889,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     3,
+     4,
+     9,
+     11,
+     13,
+     14
+    ],
+    "verified": 6
+   },
+   "proofnet_Putnam_exercise_2014_a5": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.08806085346952461,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_1_8": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.12138588239219518,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_24": {
+    "aligned": 12,
+    "attempts": 16,
+    "confidence_mean_failed": -0.15708669507956888,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_2_29": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.06334387031885916,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_13": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.06411749204046119,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_3_5": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.0884612395222722,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_15": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.1389104132248999,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_4_19": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.08454274810666372,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_15": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.055370365006634836,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_2": {
+    "aligned": 12,
+    "attempts": 16,
+    "confidence_mean_failed": -0.0641648472681404,
+    "confidence_mean_verified": -0.07225999458243275,
+    "paired_outcomes": {
+     "ci95": [
+      0.4,
+      0.4
+     ],
+     "pairs": 20,
+     "point": 0.4,
+     "reps": 2000,
+     "seed": 371,
+     "statements": 1
+    },
+    "router_ranks": [
+     6,
+     9
+    ],
+    "verified": 2
+   },
+   "proofnet_Rudin_exercise_5_3": {
+    "aligned": 11,
+    "attempts": 16,
+    "confidence_mean_failed": -0.0717174029553595,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Rudin_exercise_5_7": {
+    "aligned": 10,
+    "attempts": 16,
+    "confidence_mean_failed": -0.06730380966573787,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13a": {
+    "aligned": 16,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10479062626307038,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13b": {
+    "aligned": 12,
+    "attempts": 16,
+    "confidence_mean_failed": -0.08314289721004998,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_13c": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.10734348165537785,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_1_26": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.07041486039738565,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_2_13": {
+    "aligned": 13,
+    "attempts": 16,
+    "confidence_mean_failed": -0.0706386485824687,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_2_9": {
+    "aligned": 14,
+    "attempts": 16,
+    "confidence_mean_failed": -0.08234180320397458,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   },
+   "proofnet_Shakarchi_exercise_5_1": {
+    "aligned": 15,
+    "attempts": 16,
+    "confidence_mean_failed": -0.07829150377108922,
+    "confidence_mean_verified": null,
+    "paired_outcomes": null,
+    "router_ranks": [],
+    "verified": 0
+   }
+  },
+  "test_half": {
+   "read1": {
+    "ci95": [
+     0.46153846153846156,
+     0.6923076923076923
+    ],
+    "pairs": 116,
+    "point": 0.646551724137931,
+    "reps": 2000,
+    "seed": 371,
+    "statements": 3
+   },
+   "read2": {
+    "budget": 1,
+    "key": "confidence_body",
+    "null_mean": 1.3839285714285714,
+    "observed": 2,
+    "p_one_sided": 0.4419642857142857,
+    "seed_observed": 1,
+    "seed_p_one_sided": 0.9129464285714285,
+    "statements": [
+     {
+      "aligned": 11,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Axler_exercise_5_11",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 14,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Dummit_Foote_exercise_1_6_23",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 14,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Dummit_Foote_exercise_2_1_13",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 15,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Dummit_Foote_exercise_7_2_2",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 10,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Dummit_Foote_exercise_8_3_6b",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 14,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Herstein_exercise_2_3_16",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 13,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Herstein_exercise_2_5_52",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 13,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Herstein_exercise_2_7_7",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 16,
+      "certified": true,
+      "hits": 13,
+      "name": "proofnet_Ireland_Rosen_exercise_1_30",
+      "p_null": 0.8125
+     },
+     {
+      "aligned": 16,
+      "certified": true,
+      "hits": 8,
+      "name": "proofnet_Ireland_Rosen_exercise_4_6",
+      "p_null": 0.5
+     },
+     {
+      "aligned": 13,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Munkres_exercise_16_1",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 15,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Munkres_exercise_16_6",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 13,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Munkres_exercise_28_4",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 14,
+      "certified": false,
+      "hits": 1,
+      "name": "proofnet_Munkres_exercise_29_4",
+      "p_null": 0.0714285714285714
+     },
+     {
+      "aligned": 9,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Munkres_exercise_31_1",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 10,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Munkres_exercise_31_3",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 15,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Munkres_exercise_43_2",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 13,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Pugh_exercise_2_92",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 16,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Putnam_exercise_2014_a5",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 16,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Rudin_exercise_1_8",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 16,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Rudin_exercise_2_29",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 14,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Rudin_exercise_3_13",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 13,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Rudin_exercise_3_5",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 16,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Rudin_exercise_4_15",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 11,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Rudin_exercise_5_3",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 10,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Rudin_exercise_5_7",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 12,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Shakarchi_exercise_1_13b",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 13,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Shakarchi_exercise_2_13",
+      "p_null": 0.0
+     },
+     {
+      "aligned": 15,
+      "certified": false,
+      "hits": 0,
+      "name": "proofnet_Shakarchi_exercise_5_1",
+      "p_null": 0.0
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "definition": "text5 = mean Jaccard of the attempt proof body's 5-word shingles with each sibling's; policy = keep the max-text5 attempt and count a mixed theorem solved, the random reference is the theorem's own pass rate; auroc = within-theorem pass-vs-fail pair AUROC, ties 1/2.",
+  "split": "test",
+  "bank": "129-lean-workbook",
+  "rule": {
+    "auroc_bar": 0.6,
+    "auroc_floor": 0.55,
+    "policy_ci_lower": "> 0 (secondary)"
+  },
+  "count": {
+    "theorems": 650,
+    "gen_files": 448,
+    "verify_files": 448,
+    "loaded_attempts": 3453,
+    "skipped": {
+      "finish:length": 131
+    },
+    "mixed_theorems": 85
+  },
+  "auroc": {
+    "point": 0.6207253886010363,
+    "ci95": [
+      0.5599884088514226,
+      0.6793606365957722
+    ],
+    "pairs": 965,
+    "theorems": 85,
+    "verdict": "REPLICATES"
+  },
+  "policy": {
+    "key": "text5",
+    "point": 0.09012605042016807,
+    "solved": 52.0,
+    "expected": 44.339,
+    "mixed": 85,
+    "ci95": [
+      0.015330882352941179,
+      0.1649159663865546
+    ],
+    "verdict": "RESOLVED"
+  },
+  "secondary": {
+    "support": {
+      "policy": {
+        "solved": 41.0,
+        "expected": 44.339285714285715
+      },
+      "auroc": {
+        "point": 0.550259067357513,
+        "ci95": [
+          0.4903743315508021,
+          0.6054001385123188
+        ],
+        "pairs": 965,
+        "theorems": 85
+      }
+    },
+    "jacc": {
+      "policy": {
+        "solved": 46.0,
+        "expected": 44.339285714285715
+      },
+      "auroc": {
+        "point": 0.5673575129533679,
+        "ci95": [
+          0.5073368118424769,
+          0.6244922700211254
+        ],
+        "pairs": 965,
+        "theorems": 85
+      }
+    },
+    "body": {
+      "policy": {
+        "solved": 31.0,
+        "expected": 44.339285714285715
+      },
+      "auroc": {
+        "point": 0.5694300518134715,
+        "ci95": [
+          0.4979567281458038,
+          0.6377854184820682
+        ],
+        "pairs": 965,
+        "theorems": 85
+      }
+    }
+  }
+}

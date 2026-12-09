@@ -1,0 +1,5616 @@
+{
+ "script": "scripts/internal_signals.py",
+ "command": "analyze",
+ "split": "valid",
+ "pilot": false,
+ "bank": {
+  "theorems": 244,
+  "names": [
+   "aimeII_2001_p3",
+   "aimeII_2020_p6",
+   "aimeI_2000_p7",
+   "aime_1983_p9",
+   "aime_1984_p15",
+   "aime_1984_p5",
+   "aime_1987_p8",
+   "aime_1988_p3",
+   "aime_1988_p4",
+   "aime_1990_p2",
+   "aime_1991_p1",
+   "aime_1991_p6",
+   "aime_1994_p4",
+   "aime_1996_p5",
+   "aime_1997_p11",
+   "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+   "algebra_2rootsintpoly_am10tap11eqasqpam110",
+   "algebra_2rootspoly_apatapbeq2asqp2ab",
+   "algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4",
+   "algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+   "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+   "algebra_amgm_prod1toneq1_sum1tongeqn",
+   "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+   "algebra_amgm_sumasqdivbsqgeqsumbdiva",
+   "algebra_apb4leq8ta4pb4",
+   "algebra_binomnegdiscrineq_10alt28asqp1",
+   "algebra_manipexpr_2erprsqpesqeqnrpnesq",
+   "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+   "algebra_sqineq_2at2pclta2c2p41pc",
+   "algebra_sqineq_2unitcircatblt1",
+   "algebra_sqineq_36azm9asqle36zsq",
+   "algebra_sqineq_4bap1lt4bsqpap1sq",
+   "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+   "amc12_2000_p11",
+   "amc12_2000_p15",
+   "amc12_2000_p5",
+   "amc12_2001_p2",
+   "amc12_2001_p9",
+   "amc12a_2002_p1",
+   "amc12a_2002_p12",
+   "amc12a_2002_p21",
+   "amc12a_2003_p1",
+   "amc12a_2003_p24",
+   "amc12a_2003_p25",
+   "amc12a_2008_p15",
+   "amc12a_2008_p2",
+   "amc12a_2008_p4",
+   "amc12a_2008_p8",
+   "amc12a_2009_p15",
+   "amc12a_2009_p2",
+   "amc12a_2009_p25",
+   "amc12a_2009_p5",
+   "amc12a_2009_p9",
+   "amc12a_2010_p10",
+   "amc12a_2010_p11",
+   "amc12a_2010_p22",
+   "amc12a_2011_p18",
+   "amc12a_2013_p7",
+   "amc12a_2013_p8",
+   "amc12a_2015_p10",
+   "amc12a_2016_p2",
+   "amc12a_2016_p3",
+   "amc12a_2017_p2",
+   "amc12a_2017_p7",
+   "amc12a_2019_p21",
+   "amc12a_2019_p9",
+   "amc12a_2020_p13",
+   "amc12a_2020_p21",
+   "amc12a_2021_p7",
+   "amc12b_2002_p11",
+   "amc12b_2002_p3",
+   "amc12b_2002_p6",
+   "amc12b_2003_p17",
+   "amc12b_2003_p6",
+   "amc12b_2003_p9",
+   "amc12b_2004_p3",
+   "amc12b_2020_p5",
+   "amc12b_2021_p21",
+   "imo_1961_p1",
+   "imo_1962_p4",
+   "imo_1964_p1_1",
+   "imo_1964_p1_2",
+   "imo_1965_p1",
+   "imo_1966_p4",
+   "imo_1966_p5",
+   "imo_1967_p3",
+   "imo_1973_p3",
+   "imo_1974_p5",
+   "imo_1977_p5",
+   "imo_1978_p5",
+   "imo_1979_p1",
+   "imo_1984_p2",
+   "imo_1987_p4",
+   "imo_1987_p6",
+   "imo_1988_p6",
+   "imo_1990_p3",
+   "imo_1993_p5",
+   "imo_2006_p3",
+   "induction_divisibility_3div2tooddnp1",
+   "induction_divisibility_3divnto3m2n",
+   "induction_divisibility_9div10tonm1",
+   "induction_ineq_nsqlefactn",
+   "induction_seq_mul2pnp1",
+   "induction_sum2kp1npqsqm1",
+   "induction_sum_1oktkp1",
+   "induction_sum_odd",
+   "mathd_algebra_10",
+   "mathd_algebra_101",
+   "mathd_algebra_104",
+   "mathd_algebra_109",
+   "mathd_algebra_11",
+   "mathd_algebra_110",
+   "mathd_algebra_116",
+   "mathd_algebra_119",
+   "mathd_algebra_123",
+   "mathd_algebra_126",
+   "mathd_algebra_13",
+   "mathd_algebra_131",
+   "mathd_algebra_132",
+   "mathd_algebra_140",
+   "mathd_algebra_144",
+   "mathd_algebra_149",
+   "mathd_algebra_15",
+   "mathd_algebra_151",
+   "mathd_algebra_159",
+   "mathd_algebra_181",
+   "mathd_algebra_182",
+   "mathd_algebra_185",
+   "mathd_algebra_190",
+   "mathd_algebra_192",
+   "mathd_algebra_206",
+   "mathd_algebra_214",
+   "mathd_algebra_22",
+   "mathd_algebra_224",
+   "mathd_algebra_234",
+   "mathd_algebra_245",
+   "mathd_algebra_247",
+   "mathd_algebra_251",
+   "mathd_algebra_267",
+   "mathd_algebra_28",
+   "mathd_algebra_282",
+   "mathd_algebra_31",
+   "mathd_algebra_323",
+   "mathd_algebra_327",
+   "mathd_algebra_35",
+   "mathd_algebra_37",
+   "mathd_algebra_393",
+   "mathd_algebra_405",
+   "mathd_algebra_410",
+   "mathd_algebra_421",
+   "mathd_algebra_422",
+   "mathd_algebra_43",
+   "mathd_algebra_433",
+   "mathd_algebra_437",
+   "mathd_algebra_451",
+   "mathd_algebra_455",
+   "mathd_algebra_462",
+   "mathd_algebra_48",
+   "mathd_algebra_480",
+   "mathd_algebra_482",
+   "mathd_algebra_493",
+   "mathd_algebra_509",
+   "mathd_algebra_51",
+   "mathd_algebra_510",
+   "mathd_algebra_536",
+   "mathd_algebra_547",
+   "mathd_algebra_55",
+   "mathd_algebra_568",
+   "mathd_algebra_59",
+   "mathd_algebra_616",
+   "mathd_algebra_67",
+   "mathd_algebra_69",
+   "mathd_algebra_73",
+   "mathd_algebra_77",
+   "mathd_algebra_89",
+   "mathd_algebra_96",
+   "mathd_numbertheory_101",
+   "mathd_numbertheory_102",
+   "mathd_numbertheory_109",
+   "mathd_numbertheory_110",
+   "mathd_numbertheory_126",
+   "mathd_numbertheory_13",
+   "mathd_numbertheory_132",
+   "mathd_numbertheory_136",
+   "mathd_numbertheory_149",
+   "mathd_numbertheory_155",
+   "mathd_numbertheory_156",
+   "mathd_numbertheory_169",
+   "mathd_numbertheory_188",
+   "mathd_numbertheory_198",
+   "mathd_numbertheory_200",
+   "mathd_numbertheory_202",
+   "mathd_numbertheory_211",
+   "mathd_numbertheory_22",
+   "mathd_numbertheory_221",
+   "mathd_numbertheory_232",
+   "mathd_numbertheory_236",
+   "mathd_numbertheory_24",
+   "mathd_numbertheory_252",
+   "mathd_numbertheory_257",
+   "mathd_numbertheory_269",
+   "mathd_numbertheory_284",
+   "mathd_numbertheory_30",
+   "mathd_numbertheory_301",
+   "mathd_numbertheory_303",
+   "mathd_numbertheory_32",
+   "mathd_numbertheory_326",
+   "mathd_numbertheory_33",
+   "mathd_numbertheory_335",
+   "mathd_numbertheory_35",
+   "mathd_numbertheory_37",
+   "mathd_numbertheory_370",
+   "mathd_numbertheory_403",
+   "mathd_numbertheory_405",
+   "mathd_numbertheory_412",
+   "mathd_numbertheory_42",
+   "mathd_numbertheory_43",
+   "mathd_numbertheory_45",
+   "mathd_numbertheory_458",
+   "mathd_numbertheory_461",
+   "mathd_numbertheory_466",
+   "mathd_numbertheory_48",
+   "mathd_numbertheory_530",
+   "mathd_numbertheory_543",
+   "mathd_numbertheory_629",
+   "mathd_numbertheory_64",
+   "mathd_numbertheory_640",
+   "mathd_numbertheory_668",
+   "mathd_numbertheory_690",
+   "mathd_numbertheory_709",
+   "mathd_numbertheory_739",
+   "mathd_numbertheory_780",
+   "mathd_numbertheory_81",
+   "mathd_numbertheory_84",
+   "mathd_numbertheory_92",
+   "mathd_numbertheory_961",
+   "numbertheory_2dvd4expn",
+   "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+   "numbertheory_nckeqnm1ckpnm1ckm1",
+   "numbertheory_prmdvsneqnsqmodpeq0",
+   "numbertheory_sqmod3in01d",
+   "numbertheory_sqmod4in01d",
+   "numbertheory_sumkmulnckeqnmul2pownm1",
+   "numbertheory_xsqpysqintdenomeq"
+  ],
+  "incomplete_excluded": [],
+  "verdict_kinds": {
+   "lean_error": 1043,
+   "truncated": 88,
+   "verified": 2765,
+   "cpu_limit": 8
+  },
+  "verifier_policies": {
+   "{\"cpu_limit\": 300, \"heartbeats\": 400000, \"wall_limit\": 3600.0}": 3816,
+   "null": 88
+  },
+  "input_sha256": {
+   "bank.json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "protocol.json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+   "gen/valid/aimeII_2001_p3.jsonl": "0d7d2fccc132f2a6e78dd8190e33f63b14a74257fe2e8e8f2687db02e96bbe93",
+   "verify/valid/aimeII_2001_p3.jsonl": "584d10ae9ad1ebd61465c9a54b14d4838d49da87fb5710844281ccc2fa9c5e67",
+   "gen/valid/aimeII_2020_p6.jsonl": "efb17731e795f298c7b467ea2933fc8a23a21d7419bbfbe6e1a71d00bc39a59b",
+   "verify/valid/aimeII_2020_p6.jsonl": "d0569ae86627760b27962f911de49ee48d1722fd233d624b708bd181809c677a",
+   "gen/valid/aimeI_2000_p7.jsonl": "8a8feffa6db0073b57107d2232a760a9a669a03d9bef36c1df6ea24f42ba18ff",
+   "verify/valid/aimeI_2000_p7.jsonl": "fe90a93eafee256494857dd190d05565986213c267b44eb932e97ecd3624e5b4",
+   "gen/valid/aime_1983_p9.jsonl": "ac696a613e9df9db4bab473c9219d7814d3c56d47a4473df1a0a6fe38b34fbfc",
+   "verify/valid/aime_1983_p9.jsonl": "20698c3c9d97d69148971a168c1009ca0a28903f0c9b0a14f7d2a7fe22f508e5",
+   "gen/valid/aime_1984_p15.jsonl": "92fe6b3eae141173873eddf1d6285becb51419c00d40d03d6d3d28fb6c97201e",
+   "verify/valid/aime_1984_p15.jsonl": "fba96599e8ab62554c3128aea878bd1c18bf0e65606edfecbea9a314956f61de",
+   "gen/valid/aime_1984_p5.jsonl": "523ef120902aa89037cd6c70f3ae33dc4102ba49e0b4e00155969807bed14422",
+   "verify/valid/aime_1984_p5.jsonl": "0c6f150b3130b3ac64caee8bb84f8db778e761e0df68735c9874f0124970afe3",
+   "gen/valid/aime_1987_p8.jsonl": "2c8666ecb2d7617f65d32e43006ab2cb1a758f487e4c312ee999c60e3e5e9719",
+   "verify/valid/aime_1987_p8.jsonl": "0cbaf9db763dc863c43ca18a38511b8e424161c6768610e9420af1ac133fcc43",
+   "gen/valid/aime_1988_p3.jsonl": "e6525a0e5b54287fae4b36d961e4e749c2d1c7f2daa1dcc1808ac0d50de62488",
+   "verify/valid/aime_1988_p3.jsonl": "bdc2e1ebd115b838997b69b923f5126b243a9e3d4ece534c90fc8f7f3fd233d2",
+   "gen/valid/aime_1988_p4.jsonl": "6be9bbd0ed8d5ef7795c1d23dea0a2ef4ced485eeca1405eef41e95f362f264f",
+   "verify/valid/aime_1988_p4.jsonl": "796d9e9c5006d43efde0c096ef8a68101dffa9e86ff47d66bb0d2b8c74383771",
+   "gen/valid/aime_1990_p2.jsonl": "edbc45e3961178b33efdf384af4b797a489aefbd2465fc4e7c608bb047c1507f",
+   "verify/valid/aime_1990_p2.jsonl": "2128a7c7b5fa6d51d2bd0c58ffe209bf4e9a003d77ed3f7dbddacb51654deba8",
+   "gen/valid/aime_1991_p1.jsonl": "9efd4ad8838fd1e3cea35452c5229df9ac3b3f8957ded26e05803fd45fcc97f1",
+   "verify/valid/aime_1991_p1.jsonl": "bdf5644eb02bbbb4111d3fe1ccda6793bc8a381e809851ea107633d1f4c475d9",
+   "gen/valid/aime_1991_p6.jsonl": "7aed1da0d3c1b3782cf22c13031738615831a9be39e78d816a1683f44424b7c3",
+   "verify/valid/aime_1991_p6.jsonl": "7852c9fcf9b28add0a03e38d7d80f4a899a355d77ee4d55606c5576bb3b341db",
+   "gen/valid/aime_1994_p4.jsonl": "d19d3d64b3d8bf361ba3dc0e88fee6d9e1cf3e1629657ead390f0ec0d5cdaced",
+   "verify/valid/aime_1994_p4.jsonl": "d7fe69e6f2a2ef8f6fc1fff36ced2abb0013560b000a6ae9268c93566b311347",
+   "gen/valid/aime_1996_p5.jsonl": "7eb1831791e99420d7b103268507b0dfe8d7c787f73deb0af3833f6286f45a49",
+   "verify/valid/aime_1996_p5.jsonl": "3e07edaa95f8e93e29ac289efee7abfa709b1425db5ed5f7a023b0c6813a7810",
+   "gen/valid/aime_1997_p11.jsonl": "5f5c7c066a3ee36c31464e425a54a1287edab0bab3f006eb4367ba0bbfd44f46",
+   "verify/valid/aime_1997_p11.jsonl": "7dddabd512d380965bfc2ba7a3c6d18470f2a770984909a9b52f0deffa20b738",
+   "gen/valid/algebra_2complexrootspoly_xsqp49eqxp7itxpn7i.jsonl": "2cb98cf013e2351b9add6cc6fe3db2271e3e23c3a9ef25ae8b3d43ba215ddd2f",
+   "verify/valid/algebra_2complexrootspoly_xsqp49eqxp7itxpn7i.jsonl": "7d3896dcb22a486f8d8223c6c31f95435e794cc59fb48282a4c2a097c35f348b",
+   "gen/valid/algebra_2rootsintpoly_am10tap11eqasqpam110.jsonl": "d3a1e5bde41227f4ceee8f056719939c6272a6ead0c5a6fea3b71f54fec5c62e",
+   "verify/valid/algebra_2rootsintpoly_am10tap11eqasqpam110.jsonl": "790743e548b7965612b82e84fa2aadb7ec63420a1d8e58fc33f5ffd2abc0f944",
+   "gen/valid/algebra_2rootspoly_apatapbeq2asqp2ab.jsonl": "03d87c72bf24a09d9dfbfd50db84e5c423daeb1e5856bfbb696488476b0fe48b",
+   "verify/valid/algebra_2rootspoly_apatapbeq2asqp2ab.jsonl": "9261a412ba09b2ef87ec73fcc8eb7f7d3138f569ddbdc375f4f5d0ef8e1cb74b",
+   "gen/valid/algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4.jsonl": "223cdd3045d864e638cdab290370fd53f37b5b15ea654b3a379bf64670afc439",
+   "verify/valid/algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4.jsonl": "a8b468df9d4c6b9aceb7a516bcc5d4e178c8fa31d78026639a1a81fefbed38bd",
+   "gen/valid/algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta.jsonl": "db45d454b76f4028efb85f84f94af33fb65f1fb6d60b458ab0c454a0b836995b",
+   "verify/valid/algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta.jsonl": "b6ac4be132d52bab121bb59f03596e53ee5b57da01cd27d87a0cc4e31e1f4ffd",
+   "gen/valid/algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x.jsonl": "5994cc961be5de91e81eabec81984ab4f22a9a6eaaada5e5807c92a5d66d249d",
+   "verify/valid/algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x.jsonl": "548a473d3f8b7e2827409dbdfb2b6d8524a6c3fbdbdad3ae082c41ee90b59c09",
+   "gen/valid/algebra_amgm_prod1toneq1_sum1tongeqn.jsonl": "1e530da5c8361c8600258dfb87e5ab3429ad78ea04008cd645d05b61f2601af0",
+   "verify/valid/algebra_amgm_prod1toneq1_sum1tongeqn.jsonl": "025cb3678224baea914c4b29d035e9c2bace01d9cf848db50340eba69eaa619c",
+   "gen/valid/algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4.jsonl": "db8048f4033b1f0dbb9ea3b4c8340b072611cdfdacf8442ec434046eab0d3d4c",
+   "verify/valid/algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4.jsonl": "025763447e6ae2b03e15d1255c854ae0c4d32d1c1d036240aa074c737743c3ee",
+   "gen/valid/algebra_amgm_sumasqdivbsqgeqsumbdiva.jsonl": "43b4ec99581b37fba8c6f25ddfb5dc6671fe4ed4ca617c17a74767b8c8771fc5",
+   "verify/valid/algebra_amgm_sumasqdivbsqgeqsumbdiva.jsonl": "90044b94abaa97fc5f0f7a5d2334226a3b9aaf235da45f1177928d8c02ba0e01",
+   "gen/valid/algebra_apb4leq8ta4pb4.jsonl": "18e284771c8e7e5e7b6b0a4a58e8a25faf56d14650d3e69d770fec256ea4d5de",
+   "verify/valid/algebra_apb4leq8ta4pb4.jsonl": "74fe1046c32b38b033107d597c3174a0a739c886796eeeb6849ab31ab913eb02",
+   "gen/valid/algebra_binomnegdiscrineq_10alt28asqp1.jsonl": "bac4f0f381a68eec423f15741de6d1e4428a48238e75ff2f1bca06f688a24c72",
+   "verify/valid/algebra_binomnegdiscrineq_10alt28asqp1.jsonl": "92ae2183e631e35f2ad7063ae3d66ec737de50b0c8bbc1e5453a361e04492545",
+   "gen/valid/algebra_manipexpr_2erprsqpesqeqnrpnesq.jsonl": "637070d3465ea20b48a0f48e25e78c8100e62f83284e28a125559ec70b91c5a7",
+   "verify/valid/algebra_manipexpr_2erprsqpesqeqnrpnesq.jsonl": "ecf6ef94890b16b1c8536c282512b883b2815922792eae3c8bfa700615a9c2dd",
+   "gen/valid/algebra_manipexpr_apbeq2cceqiacpbceqm2.jsonl": "38d9b9ab33b38e3db1f8324d70675f5ed89a1bbd820f00f55be64a899f501f8c",
+   "verify/valid/algebra_manipexpr_apbeq2cceqiacpbceqm2.jsonl": "3028abea3b05f91232a4c0bdbdc19f4a0f938657641e10a14426b9969f1279ca",
+   "gen/valid/algebra_sqineq_2at2pclta2c2p41pc.jsonl": "ce1a09f1aec6f9d4ffbf8eefbf0023937969144db5df0d137091caf7c54cf724",
+   "verify/valid/algebra_sqineq_2at2pclta2c2p41pc.jsonl": "5a3a62a20c872a14cd71486bccbe8dff4f25abee27bdd3aef53878482675a9c8",
+   "gen/valid/algebra_sqineq_2unitcircatblt1.jsonl": "0319556759c1f0de90d26d1718015618d4c9b5829ed39b60c59754d59e0ebc6e",
+   "verify/valid/algebra_sqineq_2unitcircatblt1.jsonl": "9cf25bf5c88e2c0913085e99369332141398d7433c0c66193c29a552b1158305",
+   "gen/valid/algebra_sqineq_36azm9asqle36zsq.jsonl": "55f7ed54efc1bcf4b0bff0ea59df0eba366673b4c64753a38e2c5faa55b60d82",
+   "verify/valid/algebra_sqineq_36azm9asqle36zsq.jsonl": "801825bae60c0b462c4b81d76889bc58bf654d36c91b27fc92be0e4d04c7bead",
+   "gen/valid/algebra_sqineq_4bap1lt4bsqpap1sq.jsonl": "fadcf28199dc36dc1e02bca52c5ca637b3e4687ed7640cc13c23d4203c3fe087",
+   "verify/valid/algebra_sqineq_4bap1lt4bsqpap1sq.jsonl": "b8aadf492e69d1b103898a4d5c34e00b570133b748063bb37a6df9b3f601423f",
+   "gen/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "6330ad7d84500848d42253b22bbe714d1341aeae09d5f33e73ee0b02b315d42c",
+   "verify/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "67a976b82964de1e7ae827d8a5a31dc1deb061ea81074c1284dcc0851e77b4bf",
+   "gen/valid/amc12_2000_p11.jsonl": "5f4c156f816f243402253820fd4c1db18186a39e849d15c7ef20b5780851575c",
+   "verify/valid/amc12_2000_p11.jsonl": "657cca0e326b04301ec38cce7c7f1b53ab8f150f4d173fa684f9cc94c9b885e1",
+   "gen/valid/amc12_2000_p15.jsonl": "547983adb9926887e4a1c78a2566c8a8f8ebf9da2b7b422d1ab85731264018d7",
+   "verify/valid/amc12_2000_p15.jsonl": "278bc885b91a01b0fc1b31b8aefcb00402108702f6ba6b890b093a7b619a93ac",
+   "gen/valid/amc12_2000_p5.jsonl": "12fc6bef748cee589b348d72b0ee87dd11e8396a4570f8655bfd9e747fdae2cd",
+   "verify/valid/amc12_2000_p5.jsonl": "6f9721e0e5562bafe054b67c6b46cbfe85af79a93d8272fbe78ee63e23b4a880",
+   "gen/valid/amc12_2001_p2.jsonl": "6152abb15b57a8f5c2ad80c947b13699bc25fd07e3ff8459d12fdc5cf42c1ffb",
+   "verify/valid/amc12_2001_p2.jsonl": "206496452ee3fdd4cf60c933ed4c1aad41350cff313a0548ad079b2f6d78076d",
+   "gen/valid/amc12_2001_p9.jsonl": "be8b3bbab515bed2d83ad28bca7f5f4ee783831412ad820918a78e6f9c330f16",
+   "verify/valid/amc12_2001_p9.jsonl": "969796dd42cb75cda2c7d09e6bcdbb9cb59fe2aabcd15bbe9f941345138b77c7",
+   "gen/valid/amc12a_2002_p1.jsonl": "b65c2b00b1ad1debd241f875b8c6908515a537baaeed583e807b8d26e5d18793",
+   "verify/valid/amc12a_2002_p1.jsonl": "b549232515c71032304e91ce8e184a4f22a976d21af6fdda757e47807171d675",
+   "gen/valid/amc12a_2002_p12.jsonl": "97def6d7e2ab3292efae59eb777819a03c21530a3603e136040eb2f20aa411cf",
+   "verify/valid/amc12a_2002_p12.jsonl": "3ed8e98257746674fe5dd3f9c25ec07ef56ae5ac1fe4e4e248e4de6b6492a7f8",
+   "gen/valid/amc12a_2002_p21.jsonl": "c6ce2d276033a4e2b1a6027b92a8d0896fff1a134b569edb0b4335b0f422829c",
+   "verify/valid/amc12a_2002_p21.jsonl": "e77c63cdfcf1875e12c493525af9dbb6e36a4557d3388439d361634b34bfb8b4",
+   "gen/valid/amc12a_2003_p1.jsonl": "7947939c5ddce305ce4ec07b20b6efb5752644bbb19e53ec0017b89517a81226",
+   "verify/valid/amc12a_2003_p1.jsonl": "184bf326ed4a82c05538729e054634bab88eb330010167d34c9a50b0537fb9e5",
+   "gen/valid/amc12a_2003_p24.jsonl": "6c015639899c580ba3d73a4a91af3d2bd0c8db13ccc17f78997f9e04ae6d7d61",
+   "verify/valid/amc12a_2003_p24.jsonl": "d9f7a6d0c78c9ca625fd99cb450d67a2cdf7dac24d134739ba47036b673f046b",
+   "gen/valid/amc12a_2003_p25.jsonl": "056f0b3848912376aaa3a3247fd5e029549ae36dacf5718e467650a5a39ee907",
+   "verify/valid/amc12a_2003_p25.jsonl": "029e6210e3f6ecfa637a03fdcc7f38010fa52115230081a0d9a0fea74bc37eea",
+   "gen/valid/amc12a_2008_p15.jsonl": "04f9aff91cd8b6967d81501e69ee6b146056ea965ccafaf87fc996282a34d580",
+   "verify/valid/amc12a_2008_p15.jsonl": "c0e71eebc9dda1760763696115d7ec25b2ea8e70bc21e7a875c6fccea154066d",
+   "gen/valid/amc12a_2008_p2.jsonl": "bc1db7afdb560f6f3bba0152922e7129f0e3a55806fae8d071f082ad96b36fbf",
+   "verify/valid/amc12a_2008_p2.jsonl": "e6e635f12eb81eecb19239eecb9fdd1488c87d0f343b00666b7a7a61bae6300e",
+   "gen/valid/amc12a_2008_p4.jsonl": "7e1affc2f3c0f31fd67bbee48e49f3b5bef1b7744bd11b9add777f6bceaef206",
+   "verify/valid/amc12a_2008_p4.jsonl": "021e40d348a1d5c35e48aca302db064fa7f9069ef2a3aec09c7809a4c3b02c06",
+   "gen/valid/amc12a_2008_p8.jsonl": "75629b112c7fccc1c66ea917b78691a1d68d0cd1c6836e6f44165cfce26e020e",
+   "verify/valid/amc12a_2008_p8.jsonl": "293858b9421918bea7e1867f4f9481ed695cd5824ea35094dbf1c44960a3b52e",
+   "gen/valid/amc12a_2009_p15.jsonl": "f535914c825094664085c55e845ce799fbc7cd4431a0245ca73a058792729634",
+   "verify/valid/amc12a_2009_p15.jsonl": "8ed8e9773b915fd9a7a823d2bdfe49fc2e416f5bb1fd5aa35bcabaacbb2d7c47",
+   "gen/valid/amc12a_2009_p2.jsonl": "dead94f64c11b130db2049a4e5732463a24a8225e3dc9027347eefb8b69b978b",
+   "verify/valid/amc12a_2009_p2.jsonl": "47420eec9df75c99a83ebaf0ea2b7a4dd89f545e0a09e657a2e0260132c552ba",
+   "gen/valid/amc12a_2009_p25.jsonl": "77b15e7af13dd52ec4da9857cbc4bd56fd4d064ef663c01004263021ee0a50ca",
+   "verify/valid/amc12a_2009_p25.jsonl": "15225da72eb2b2c14dce478746465f2f34a8296422c3b9493555dc5bad4bfac3",
+   "gen/valid/amc12a_2009_p5.jsonl": "f6fd20716407b2f0d79b5a5ece75082fe9349b2c47f9e5554e5e8257f5005863",
+   "verify/valid/amc12a_2009_p5.jsonl": "c5de94012f1ec521af2a813371bb99f1d04d1e20946f5baa82a97d104ea9b905",
+   "gen/valid/amc12a_2009_p9.jsonl": "845a559d372ba7c653ff60a2059e0d3b0bea1207dad06975d37258aba972c45c",
+   "verify/valid/amc12a_2009_p9.jsonl": "40d303e1546b20eaaae538108dd23c2e4e4c44e22564388ac6c68bada7f9513d",
+   "gen/valid/amc12a_2010_p10.jsonl": "3e4d7eb272c192d4bd15ce8d7e989286a16d7713cdf9705f57c13e336394fa7f",
+   "verify/valid/amc12a_2010_p10.jsonl": "08f5c062a33153cb2d2b9113a7b42d3e9ba2c6d7cedf509eedf202b0034d6e52",
+   "gen/valid/amc12a_2010_p11.jsonl": "e0502677692e88f061656ff783ee173de699a4d45aefadbd9c383365fc21d867",
+   "verify/valid/amc12a_2010_p11.jsonl": "8c48db6ed5ec1db3c1bd9c23a8d49a6cee8a20c7e990a7e05930419ebb5fd81b",
+   "gen/valid/amc12a_2010_p22.jsonl": "8ffc35be6002cf500c68d11d055e9383cb144d2dd1d0671e646a5bb5be94ad4e",
+   "verify/valid/amc12a_2010_p22.jsonl": "345b32e9fbe88fa02075a120846b4b0d40d8adb8997e2b0205697659a4682bcd",
+   "gen/valid/amc12a_2011_p18.jsonl": "7776c3fb686769f8205ea876645d814d358bd95db4ac1c0084f422f11ee3160f",
+   "verify/valid/amc12a_2011_p18.jsonl": "51583d32aac1a3d40f50882011e30c7da0d30f46581acb61c705b6ea418a8c8a",
+   "gen/valid/amc12a_2013_p7.jsonl": "c7410de9c63ec59fee1b252e73596835df2dec9e66a166a16cbd1af235081001",
+   "verify/valid/amc12a_2013_p7.jsonl": "4aff2a87fa8210c7ebb7779ed6b4910fd0591e3bb573cdef969b7b549cc062ff",
+   "gen/valid/amc12a_2013_p8.jsonl": "fb492f646a455738905ab6174b5113a7ba30f8a47896847fcbeb8018eccef19b",
+   "verify/valid/amc12a_2013_p8.jsonl": "4493fc38d30c2b65cac8d0105df8b1b239381eac2950480e402c46afcaa83831",
+   "gen/valid/amc12a_2015_p10.jsonl": "37190c5e639d75b6f3e5bc40796a192b55c66e5944b7657aeb31ed73bbf6417e",
+   "verify/valid/amc12a_2015_p10.jsonl": "82461dd1fb8e182da178ec04211f66e5dec13ac7f57ed98e4441e2a3a10f3fa3",
+   "gen/valid/amc12a_2016_p2.jsonl": "6e05c0fbec7b76c35c02ad451aa9e4ae2f4021c42e13cd71a67f3c252ae94119",
+   "verify/valid/amc12a_2016_p2.jsonl": "4976fdd95d1b306932b6ae4ca993f3d216d9260e49933cc8895c6514312e408a",
+   "gen/valid/amc12a_2016_p3.jsonl": "c59c195a8d41fa9242b03e08e5f3adcd47b558c12921affa1ef42e3277c25ef0",
+   "verify/valid/amc12a_2016_p3.jsonl": "03fff03079427c65d4b83912b013cb889e336b7cfd945e51d87181a8f0005233",
+   "gen/valid/amc12a_2017_p2.jsonl": "f99cb8196528f24bea2e890f8c49876db691668e40de38cd6d8be3ec3d9c42b7",
+   "verify/valid/amc12a_2017_p2.jsonl": "b028bd49991450c53cbc071cbc97d34af1396b6b05bcc45faa31b09a17e3be21",
+   "gen/valid/amc12a_2017_p7.jsonl": "d059d621590b0c1042cbc400103f49644e6f1a9f9e666b69361a92fcb52dd728",
+   "verify/valid/amc12a_2017_p7.jsonl": "efef983396e071ff509f02dcb1cf99ea5e75489144b797b2f3354827276b6638",
+   "gen/valid/amc12a_2019_p21.jsonl": "7f1da29415a43937898f32f4bbc9c4a17166288a4c5b2fbdf8f367fee2c5c0f9",
+   "verify/valid/amc12a_2019_p21.jsonl": "9b5a9d7d437ad98f45d954fbdb7f0b03d3473458579c233132a2e2d1993320c4",
+   "gen/valid/amc12a_2019_p9.jsonl": "54497073f1875b354ec17b7d548408770adfedab032e8f1cbe78b06781c8f28d",
+   "verify/valid/amc12a_2019_p9.jsonl": "ddc9c87065f90b7bab5f4ac52125e36adb34d151d7e50d155df4def178df433f",
+   "gen/valid/amc12a_2020_p13.jsonl": "1e6ee34944b9304125e7fff7dc60c2650e3c3072d1d8f6b7e3f0d405c33d717e",
+   "verify/valid/amc12a_2020_p13.jsonl": "1c0409b256cefb330874613651aef7daa66b94ec8587699edb6734a6a8fef3e6",
+   "gen/valid/amc12a_2020_p21.jsonl": "1463800587413afb38d5c7fad35e05b01d003194397bae7def65e18f69b84163",
+   "verify/valid/amc12a_2020_p21.jsonl": "a6955141a5c495f455ccf5e7d0371e60776130ea4767d45818505b700888837f",
+   "gen/valid/amc12a_2021_p7.jsonl": "50156fd15f3b2a199e3adbb28f199e76c65546944bfd82e8810ce1c0693f242b",
+   "verify/valid/amc12a_2021_p7.jsonl": "5f656d465f8fed1f811001fbb885ec293a3c6f9c1b0523fc5fcbfab7a83de4e9",
+   "gen/valid/amc12b_2002_p11.jsonl": "114295affad78fa1fedb4043b5b42f7d8c42b6919dca0dd7f23441aa392439d1",
+   "verify/valid/amc12b_2002_p11.jsonl": "e7c259a2177acdc40ef230c82379f201b347898f7336ed237513fe3adec86456",
+   "gen/valid/amc12b_2002_p3.jsonl": "aafb04ce22797814f7b99a5a24b60e564487635736b6262feb0ea72ace370ba0",
+   "verify/valid/amc12b_2002_p3.jsonl": "3ed56c1065f7ea7e8ae2e6a8157f1d5198993d0c9dafd79a17d6cc7591434bfe",
+   "gen/valid/amc12b_2002_p6.jsonl": "2e93c74eba50390dd359bc6c15b733ecacdd4581b6b969d590c3180a4afea1f2",
+   "verify/valid/amc12b_2002_p6.jsonl": "4d363d15e61ed897467dde1a2ab7a665b8022fecb78100c0381e63e9326c775a",
+   "gen/valid/amc12b_2003_p17.jsonl": "4fe678f3dd2f5f38f23c5e089e6346f1872ddc47e105ebabfca482d06d555220",
+   "verify/valid/amc12b_2003_p17.jsonl": "6fc44d93349b6aa230c23e3ba1f007530aebcd3c82b52af42406f96e072dbcae",
+   "gen/valid/amc12b_2003_p6.jsonl": "73546b0cbc477178aad240ba79f0d81bb01214f2b742be678ee9e2145c2b96d7",
+   "verify/valid/amc12b_2003_p6.jsonl": "745c1dd4e71f2b253fa2215c4e07d3f708fab4e278ab8c652841421f97706612",
+   "gen/valid/amc12b_2003_p9.jsonl": "0055a4b5a173d4b42ed19c27b763f97726ca520fd9e82e18dc18ab6331547082",
+   "verify/valid/amc12b_2003_p9.jsonl": "3b06abe600d6d9d6554f5db2396079bdb9b9ca50043f0e9f30dc56526e92375a",
+   "gen/valid/amc12b_2004_p3.jsonl": "c20fb339d0125c405fc99401797a454dc9ba43d9462f614df49dd9721638b3d7",
+   "verify/valid/amc12b_2004_p3.jsonl": "0ab2f4e6639e174f9723bf79701b6980c32f25ef3964666f3342458fe95074e9",
+   "gen/valid/amc12b_2020_p5.jsonl": "e1e7d63af650b5eb50ba7b3e76f2bcb6270e87e171ea8453de39d2e78739dca5",
+   "verify/valid/amc12b_2020_p5.jsonl": "534721cf06327f5e184c50b6df0976004941628f3bb1c32c2052e3ec616b1799",
+   "gen/valid/amc12b_2021_p21.jsonl": "233e24ef9da7c2eac1f3c81a0dd74d55ffbb10c4091ec36233119c034604f980",
+   "verify/valid/amc12b_2021_p21.jsonl": "db750eb3c8e9e61d6fbfabe4cbb259559e78e6a9b9076b1d3f024335512f7d1e",
+   "gen/valid/imo_1961_p1.jsonl": "1ba5a5efda3d363a2e48015d55f32f5432916e6000a5f632d87a97915895c1b5",
+   "verify/valid/imo_1961_p1.jsonl": "568d99b8856c6362c4d789b99adadc3a3c573e4138376166bfdc1251be2d55a8",
+   "gen/valid/imo_1962_p4.jsonl": "e9cd6479ed91a789d08c287a93b8be2a03d309d1edd94a109b865e6b65cc191f",
+   "verify/valid/imo_1962_p4.jsonl": "c6ff50ec693f540b84c699016dce8405b080d916f1c6ba3b6d96521f57e5f2ab",
+   "gen/valid/imo_1964_p1_1.jsonl": "5689b12e07928964471e17f3726fc3e314466075b31a876de5f2bdcaae06babd",
+   "verify/valid/imo_1964_p1_1.jsonl": "96c23526ccefc45ee2ceb24fc8131f7d5588d178efabe15defd216bf556d96e1",
+   "gen/valid/imo_1964_p1_2.jsonl": "2194a3cb8ab30caaaefab2303b50c5833843292fbba768f711c2410aef8b4ca3",
+   "verify/valid/imo_1964_p1_2.jsonl": "50f26e047048a3480cc4afe06cb8ba9df887bd78a05eb87ee87fdf78b51311bf",
+   "gen/valid/imo_1965_p1.jsonl": "dad7c148c2897561e74fc9dfb42d0b6206228b7b441bb7f15e04c5b1922ed5af",
+   "verify/valid/imo_1965_p1.jsonl": "dcf03f00a5c7a748716b9a5c71f8fb7c46eb17ffcc02aef3c6d2f364b09e8bf4",
+   "gen/valid/imo_1966_p4.jsonl": "d054788526fa751b57b0d69d9a038086417dbfa332e6ff27b5e331cebc8fa17f",
+   "verify/valid/imo_1966_p4.jsonl": "a912b3db6f6d3fffe15436e584552405e743c394e9d948fcc78fde5f4a40b56d",
+   "gen/valid/imo_1966_p5.jsonl": "d2694194878e8b5cedf274e2b6ed9ee142c39e8cd2908d3f69b86a61ed5db13b",
+   "verify/valid/imo_1966_p5.jsonl": "145b3536401c51591384a79b4877733b10c44914a365211459a4a5e5f9d10324",
+   "gen/valid/imo_1967_p3.jsonl": "86f372687342b1c9e7a1904a79e854a50f50dc4697dcc54068acd565e243a865",
+   "verify/valid/imo_1967_p3.jsonl": "04c8fdc332cef1c7594dfbd3dfaf7974713beda1215095e3fd49e71e9cb564bb",
+   "gen/valid/imo_1973_p3.jsonl": "04ee29ea32da7e41666af5938ec4e556119a4cb3f02e92615624b44161f726f3",
+   "verify/valid/imo_1973_p3.jsonl": "c82a28053c761a4bb538694214d9ac98e61019091fcb8f293d19088191f342fd",
+   "gen/valid/imo_1974_p5.jsonl": "6f2e99675b25fbb478b927c7abc9ec50e7841173c81c8e284c8b937a773371cf",
+   "verify/valid/imo_1974_p5.jsonl": "c0e6daf44c969f2fa9e17212586b1bf09ef70b59ca3bdafec44c05dd87829225",
+   "gen/valid/imo_1977_p5.jsonl": "2888e0e487e7a0d6ca1d3f00aa4c3cdcd941b36a5797ca02d9858e723759f50e",
+   "verify/valid/imo_1977_p5.jsonl": "29d6d7ee18ff7a75cb27d952401a9645efd784572b9e7b68c656d370a8f3fa00",
+   "gen/valid/imo_1978_p5.jsonl": "a262c8a291212ead6b4da71ad7b7d1424204187eb665c3ecc66f8c4fccac2973",
+   "verify/valid/imo_1978_p5.jsonl": "9a4c34ba943c31ee721e032546d31938a57450d1c70bff163e69a5a461544984",
+   "gen/valid/imo_1979_p1.jsonl": "10108d87c4b26ccc213187797f6ffcdf3527b8f99d7519b4862c9ef0f7df94d6",
+   "verify/valid/imo_1979_p1.jsonl": "276da9e2ec7a50f069d7157c0a5698b4664c26e9932c66801b924d598760dc42",
+   "gen/valid/imo_1984_p2.jsonl": "ad79da402b2d30be2107a3f81755fcc8b19dd44c099c9a2009a0db5f153847aa",
+   "verify/valid/imo_1984_p2.jsonl": "e2822de544aec2b9f13c05e80c94ca9104a3ea83a1170c230ed799b2b2de4482",
+   "gen/valid/imo_1987_p4.jsonl": "7e246ef29c6c99723b83b4ac6591d29211bffcb8afe0e788ac69af07df39ab96",
+   "verify/valid/imo_1987_p4.jsonl": "d704e696f2c5b496ebb14b6ce1aa0ab24febf3e7e885300840b902a7260bdecd",
+   "gen/valid/imo_1987_p6.jsonl": "d29753054be11ff385600278a532c24df6aa57298e2b0917cbee05e884f686e6",
+   "verify/valid/imo_1987_p6.jsonl": "ed7002460c2c26f72e3879de7fdb0ee39589cb25a1e03a6ed6bcf14eda94a8d2",
+   "gen/valid/imo_1988_p6.jsonl": "aee1e5940532d0979d29a69545c751b2d1184a5bee807473a2a1ef0ca27017a8",
+   "verify/valid/imo_1988_p6.jsonl": "d113a5350afe1ff2d92ff0a078dd1838d40123d46ffd88c03a7aeffd5e06b4bb",
+   "gen/valid/imo_1990_p3.jsonl": "9375049503067f4aa08dd77bcb8720d65fad79d4ffb205a8df856220803417a6",
+   "verify/valid/imo_1990_p3.jsonl": "80882b6e182f82862bf44cc0adda73d11298dcee40835d5a595684e789e17126",
+   "gen/valid/imo_1993_p5.jsonl": "1c5c2c825fa8e007a788402dd305883e81da3b4a3d9e0cde8687a2b5c8b3d7ad",
+   "verify/valid/imo_1993_p5.jsonl": "2942daa01c9ed3f239e45c0d23bc23e182af9efe0a325bb14c734b5ca7c0cdcc",
+   "gen/valid/imo_2006_p3.jsonl": "41fa3f19f0d85f331b041d6be77be44b112471a14e93c06b2749ae65d48ed2f0",
+   "verify/valid/imo_2006_p3.jsonl": "2d8f083b9c00caa81a29b6a204d8bc689f5124c73b5fa5e1d3d787dace336ce5",
+   "gen/valid/induction_divisibility_3div2tooddnp1.jsonl": "31ab97e66287f6f3fa8e0c664803efecf38a5e8e0093e30fb195510b50f3580f",
+   "verify/valid/induction_divisibility_3div2tooddnp1.jsonl": "52aa43db4f8c35363bb28a13559e6f43127259869da07dbdfaf7dff3878e47a8",
+   "gen/valid/induction_divisibility_3divnto3m2n.jsonl": "bcb3907b40d4682ccfb3aa3f3b65409541d2cb764db9f5701b143ac3950af10b",
+   "verify/valid/induction_divisibility_3divnto3m2n.jsonl": "c0f80cc8a471da730bfeec09518acd0eb9933d7d90b7e7473fd545e7a4695d0f",
+   "gen/valid/induction_divisibility_9div10tonm1.jsonl": "b2b2c354c8e18e11d271108b2444ba14edb4215d606a06ba2d6283ad2acffcef",
+   "verify/valid/induction_divisibility_9div10tonm1.jsonl": "ddb1d40bc5de1867f448b814b6f9ea2f6a4536152b63f7c6ebaa5c53456cc4f4",
+   "gen/valid/induction_ineq_nsqlefactn.jsonl": "6cc7b6d74dd46246acd193533b5150ce05b76cddfa3dad62d19d392320d1d396",
+   "verify/valid/induction_ineq_nsqlefactn.jsonl": "a443b37456dae0f5c87b2578b4cfdf6bf70c1bc5b5a8fef257cfbca4e0e619fc",
+   "gen/valid/induction_seq_mul2pnp1.jsonl": "5bc4fee745847cddd0723cfadfe3d773533565ca819afb192203592e9595ce04",
+   "verify/valid/induction_seq_mul2pnp1.jsonl": "d268709fc9cd4a63296605410e62758cde0ab4f7b08c6321c88ef9fca9c97f0b",
+   "gen/valid/induction_sum2kp1npqsqm1.jsonl": "6a34b6723ac9b714326e8af45972ae56c980fcef98f5cf1444b1d0ec97918d52",
+   "verify/valid/induction_sum2kp1npqsqm1.jsonl": "4f29dac154612c29a6ed358e51dbb05e359285030cb6aff63108932ec6b5a9ce",
+   "gen/valid/induction_sum_1oktkp1.jsonl": "de6e4c084493ff57ba12940b146302792bc09bf7cb65471e882c51383b2de139",
+   "verify/valid/induction_sum_1oktkp1.jsonl": "b4016682ab8c33473629f73d408f801171f555238d7312803fc935a4ae420910",
+   "gen/valid/induction_sum_odd.jsonl": "79761c4059da118a7c7c23d28fb35edee9018f4a5b1dc37c4be7244b8f1613c7",
+   "verify/valid/induction_sum_odd.jsonl": "3895749c3f114cb22a43ea1ab053f6534354dbca20bbd24b6c435780e1f2d303",
+   "gen/valid/mathd_algebra_10.jsonl": "bf47bfa69b918c9883828ff0b7014135a4e4275231486b7e1aed48bbc133ef35",
+   "verify/valid/mathd_algebra_10.jsonl": "92be3d569eb2d35c9ccad94e09f61940954ed9ce4a9c6cf631ad05884728e0d6",
+   "gen/valid/mathd_algebra_101.jsonl": "695f80b653a0d47371946032ab923ada82c477219180efaa0adadc98d1005cd0",
+   "verify/valid/mathd_algebra_101.jsonl": "0eb98a813e6683abb8e411cc5410438d354734f08fe5c5246e7f99c83937155b",
+   "gen/valid/mathd_algebra_104.jsonl": "1dd3cbabefab7a393e7a8d825fae67d59e15b2127f12fd3abb63f7c836c23111",
+   "verify/valid/mathd_algebra_104.jsonl": "07aa5fbc908c1d9a3eabf875010600c26a927b8a5545382acd54e9fdddfa51c1",
+   "gen/valid/mathd_algebra_109.jsonl": "321567364522a69c29d12f334f29047fb9f7a61b63074b35045740e8455aaec3",
+   "verify/valid/mathd_algebra_109.jsonl": "5ed1e1750c1163c9a11a7a090eedae0a13adec640f1fcb90132c5b90285988b5",
+   "gen/valid/mathd_algebra_11.jsonl": "441cb89ff3efae51f7c35d4c6a75bb54bf1ef1ec3eb275d3c29bf43886a95098",
+   "verify/valid/mathd_algebra_11.jsonl": "996bb69e0d66f5c12a3b851cca94eb76adc3f3f6eb1ef57815e1a3bb377ccb2e",
+   "gen/valid/mathd_algebra_110.jsonl": "ded063a0c5c0df8ee4e2efb93931dbc1d925fa29220e9711e774645a5d352aa4",
+   "verify/valid/mathd_algebra_110.jsonl": "111d5aba5700a3d1c3f7b3ec386ddb79956fa8ddf99c7836d42832bbcf44f0df",
+   "gen/valid/mathd_algebra_116.jsonl": "ad0f9fc67ee065f331ffeb348884632e77741e01729a20b6d04f3c8e16de6866",
+   "verify/valid/mathd_algebra_116.jsonl": "289921ce28314e4635c250e7e8ed1c10d04dee0d54819100f20ac0b08246b741",
+   "gen/valid/mathd_algebra_119.jsonl": "f5eba4126482cd672ab6d8d84070896df58bf483149bbb8a425bb8b066874a74",
+   "verify/valid/mathd_algebra_119.jsonl": "44e6ca1d989263fe759515332194eff85249daacfdbba7fbc85b128e6d170b03",
+   "gen/valid/mathd_algebra_123.jsonl": "ff67fbe1f2eb817f6199f2b20c0c17d7ddb6c8e59ecdedeecf8d5ed90ea74f84",
+   "verify/valid/mathd_algebra_123.jsonl": "a1a3ee9fda9ef8e5f368cba9697940f96bde00b2c0ddc1d6919aed6e2af75e4d",
+   "gen/valid/mathd_algebra_126.jsonl": "87be4ff1451ddee636647968e2be4d7957def0d927188f0533a331c7e83c7ef6",
+   "verify/valid/mathd_algebra_126.jsonl": "1c113ed17c8eca09e99658faadbfdee176b59269bde55dd7356c8a9c187e0065",
+   "gen/valid/mathd_algebra_13.jsonl": "42e5283647f0dc54195480459d9e2b91d951298a7f10f783e0d68938c3261f48",
+   "verify/valid/mathd_algebra_13.jsonl": "51bb3703ce24719ddbaff30423ae7324e475b8a4bdacfb17aa51514e5464dc4c",
+   "gen/valid/mathd_algebra_131.jsonl": "08997c8f8a56f8c240f301bac770bce4a98217e35e5347322d08cb88110ec6af",
+   "verify/valid/mathd_algebra_131.jsonl": "3be4a8a4155e194c8c140985f1d08a870df6ed668cc7a3b708aa87bbf7449468",
+   "gen/valid/mathd_algebra_132.jsonl": "dbb4b3077290fff7ae0a1c338eb1a412c06e771d85cde90de8a2ff091a13802b",
+   "verify/valid/mathd_algebra_132.jsonl": "c54b714593b794880456c3f9b88ad3bbe0518995a6bfd9980c137fff31f36378",
+   "gen/valid/mathd_algebra_140.jsonl": "7bcbe8caebd8863213daf3c1fbb5d43d986bc94e2bb86e85d7051f379ea5ad07",
+   "verify/valid/mathd_algebra_140.jsonl": "93241732e91964e3a9592c4fd748f7606c668cd781b040fe627267ff67c7f373",
+   "gen/valid/mathd_algebra_144.jsonl": "116ad490a84f08d9b35edd61dd1a2fe301cc2bc90db0687c93881eac75cb39b7",
+   "verify/valid/mathd_algebra_144.jsonl": "77b27ace82d0f1bfd3be36cd95bbf5d3897c1d039f582bf1eaa00aa784a4aada",
+   "gen/valid/mathd_algebra_149.jsonl": "6230ab84387869c90514ae4e07d3940d5975961a6e1cf7afb3cdb53c6ae1a3fe",
+   "verify/valid/mathd_algebra_149.jsonl": "fd69b426492aab5c52c4a260130df41873c28dab4e5e34a7a2890c6333e9a779",
+   "gen/valid/mathd_algebra_15.jsonl": "690a72ab8a0cc3be8ab266e62f04b14dcc44a5c247a1caab58c8065c7c62953c",
+   "verify/valid/mathd_algebra_15.jsonl": "e5c76a09b2b84425a7d01217d4073bcf5817b866d048a3d949afef101db1fa87",
+   "gen/valid/mathd_algebra_151.jsonl": "0e1e9c8d3eb66d459e8189f9dc4e9307b5a111a97892b624a17659398d8a6477",
+   "verify/valid/mathd_algebra_151.jsonl": "4e58fac1882b97539ff4623e1495d502736ff18c0c690ea71e36a4b3c5e00962",
+   "gen/valid/mathd_algebra_159.jsonl": "05681f1159e8701525f232b8df4ee881e266aeaa05643d71105fd5898fc0f555",
+   "verify/valid/mathd_algebra_159.jsonl": "a87d228846b19b7b2c7030b69c155ec254254f065d4c49f5bc24e67b6c45d576",
+   "gen/valid/mathd_algebra_181.jsonl": "aeb6c39bd25ac4419cbf9ce4aea810df03518f5632cc3ffd20217f2e93be33cb",
+   "verify/valid/mathd_algebra_181.jsonl": "eed4e1cb4894c87d11976ea05ca125fd4334083baf2608415524a4746a914921",
+   "gen/valid/mathd_algebra_182.jsonl": "9dbcae4f0853cb5c5152f21d7846199ae557284571693c29e78615e52ad62957",
+   "verify/valid/mathd_algebra_182.jsonl": "ca516c2353f9dd2ba5ea26bce17b606798016ceeffc0b77a05412fa65ff743b0",
+   "gen/valid/mathd_algebra_185.jsonl": "b8d9235a92ffca7452876c06a24f53e34e82e1d6515bd3791381b36b1a1e3b67",
+   "verify/valid/mathd_algebra_185.jsonl": "9e7fcf181cadc1be5668eccaedd9ff4ac0c3e663234aa7dbdfb00d1d818917b1",
+   "gen/valid/mathd_algebra_190.jsonl": "b50a83cad63e95eb9e262678e9205a814a06c8a4f162e3c5dd0724cb27aaaee8",
+   "verify/valid/mathd_algebra_190.jsonl": "2f91cb7adf2abbbfa4e0b5e990d156b8ef23e501bfc5fb3ccff3065a4ccb284d",
+   "gen/valid/mathd_algebra_192.jsonl": "8fdbaebed4f99ae7828740cb2da48f13f0121d5e4abfaf87efbd14a64241e67e",
+   "verify/valid/mathd_algebra_192.jsonl": "7a47478d631b1af38f324554e6cd4b7da8c4a1980579b6b2d6f314f7117b575c",
+   "gen/valid/mathd_algebra_206.jsonl": "1e0ce94ff2c48c124283324ebeb76b6019f4993fce96297481f8ca27907f7dee",
+   "verify/valid/mathd_algebra_206.jsonl": "822dc3aa4ece7bdfed1be69fd0f3cc4decbed5ab57b549f9e42cfca6d228df2d",
+   "gen/valid/mathd_algebra_214.jsonl": "b6642b88bb7f2a82785ce9462f9504f9d9b7c520bc82b7156d461cdf3c38694c",
+   "verify/valid/mathd_algebra_214.jsonl": "8b2917fb8d2383553d981422f17e63297c59c33166bf8dd41d36f6968be6b37c",
+   "gen/valid/mathd_algebra_22.jsonl": "f4977a306b735cd80053211b11d7d40c1c662f44e40300a4eba5f1c042938259",
+   "verify/valid/mathd_algebra_22.jsonl": "1bcc043cb3265a58dab5539d5537c9661b8e4a90eeff2e44e72d8e82ddd497d3",
+   "gen/valid/mathd_algebra_224.jsonl": "ce346b53d9ca39bc24d708155daa83164edb494f8558e7313f311b42ac3447d5",
+   "verify/valid/mathd_algebra_224.jsonl": "8925d0bc1f542b8678408d38101a08e40dc31f1c52a9eedf65b84e162283b20b",
+   "gen/valid/mathd_algebra_234.jsonl": "98b402d755349a30190a89e89cafc949d0bcc9a8dde0154dbe5a3c45fc8c2d2d",
+   "verify/valid/mathd_algebra_234.jsonl": "8cdc539a98ea9bf5fdd37017760ad842b3c684f6ccf2c58edf2f5979b27f110a",
+   "gen/valid/mathd_algebra_245.jsonl": "9cc2719ff5dcec77b1a2941e32a27eee420081f7b1dfa7509fdd4ebe5171d982",
+   "verify/valid/mathd_algebra_245.jsonl": "5f9f6721d2115d015288ed8368f87728ebba748d0b78dae5854946c3cedfb401",
+   "gen/valid/mathd_algebra_247.jsonl": "270555bd04eaac1ad15c6ddc2c3db679b7ace09ea3d9a0d15fb0a60d188eeacd",
+   "verify/valid/mathd_algebra_247.jsonl": "c12d2276df1a25a5facdae92c9eef7055971beadd297127a3d99da95a42c2c37",
+   "gen/valid/mathd_algebra_251.jsonl": "ab3b9f9dfef77e238757b9ede886a3b318a3a2b476141b56a2ae50050201cabe",
+   "verify/valid/mathd_algebra_251.jsonl": "083ddf2c96a005516cf7a61674ebd6a2cfd7030cbe0652bbd862e1b097979082",
+   "gen/valid/mathd_algebra_267.jsonl": "67107f36e36adaec2ffe30d7838f939cfbf5d068095793638f7d21ef1f26366c",
+   "verify/valid/mathd_algebra_267.jsonl": "607ebe4ae0d67353b6c4ebf9a09b6ff1f1c8502e8f39fd6ec4c4d30ecc74a25e",
+   "gen/valid/mathd_algebra_28.jsonl": "d8bef2efa325e845b20078e77b75c650ab660f988b57c71130ab949e46c1a04b",
+   "verify/valid/mathd_algebra_28.jsonl": "c0c6e83aa4cf6a379b7fb83fb0140fcddbfc85f02c8e047e81c946c1bcc85104",
+   "gen/valid/mathd_algebra_282.jsonl": "6f57ba00a3ce07e63f69fcb16f24ca6fdedfcb0e69bc218162ccec5c2b656101",
+   "verify/valid/mathd_algebra_282.jsonl": "fe34c7f4c7e5eb889e3d0e75b842f3fc9adb02979734c81f17c0fc5b32fce492",
+   "gen/valid/mathd_algebra_31.jsonl": "2f2480203c6451bac391c728965f668bb634f77be1ad526717296283ba846210",
+   "verify/valid/mathd_algebra_31.jsonl": "b8db54b6060193c1b78f41a0355e4c02a74800bcae34ed78a95ff82c98aa37d1",
+   "gen/valid/mathd_algebra_323.jsonl": "5a0da9f2a8ab835ccc718f401991056119266bca0074b279275b2afab8e204a3",
+   "verify/valid/mathd_algebra_323.jsonl": "f1b22489e35e56c8296dc79234b8a9d265b7641658f9196e6b73d160e38f3d74",
+   "gen/valid/mathd_algebra_327.jsonl": "736ff28eddb0e04caadfce4d09a112fc4c3ae333e7356cb3f527cd3f5e116018",
+   "verify/valid/mathd_algebra_327.jsonl": "fe59a9f9d2a2e517b1e908f7da73f1ce7a550e2476303454fe3715fc48b66f6c",
+   "gen/valid/mathd_algebra_35.jsonl": "e6b8547aaa193965ec19efb70a33bcf3972ec90a149d5c83fe6a5fdcf5eb52fc",
+   "verify/valid/mathd_algebra_35.jsonl": "ee1542ed464653e368aee04a6819cd951438bab75b582f4ab3126161a7fdd83f",
+   "gen/valid/mathd_algebra_37.jsonl": "95b07e49e31d525ecdc2df1443ca6529c98c1ffb4e849ec21d70a864ff77a97a",
+   "verify/valid/mathd_algebra_37.jsonl": "98205483e70b1b3c69bf530908ce1a46004e34527cf36db2f3a75e12072d56e8",
+   "gen/valid/mathd_algebra_393.jsonl": "61a0f3780ffdef35809f7b3c8f6c86df4b7c8c6fb4ac6a8cd120c46abd8f15cc",
+   "verify/valid/mathd_algebra_393.jsonl": "1c3e745eff726997cf7634888928cf94e6aaf82f50aeae7f1af74b68f02eb172",
+   "gen/valid/mathd_algebra_405.jsonl": "8613a87f2cecd10c1b40b10b225d2d31cf93a3224f5ff7c1a2f81fe9bd09e93e",
+   "verify/valid/mathd_algebra_405.jsonl": "50280063716f68856fdf01ac4847b657582966532286a33169d1443b123ed0c3",
+   "gen/valid/mathd_algebra_410.jsonl": "ebbdf2ce2d3fd1a04043e84927577a666e03324ee9176b29d77dc7c5e47d93be",
+   "verify/valid/mathd_algebra_410.jsonl": "dfa7de85bf2f636b04e81b9f4d1d22fe1c4a231e1f658c6e18f799246b92fd47",
+   "gen/valid/mathd_algebra_421.jsonl": "cf2b7b262733fe8bddf34e50d0d3999833d4f86974c06c325c4fbd01e9bec543",
+   "verify/valid/mathd_algebra_421.jsonl": "db329da5ffe11957f76539a7d2ec150fde146036e5a89af14b6d075d753f13da",
+   "gen/valid/mathd_algebra_422.jsonl": "4aa8668156674020c0cf134968474d0561f9f0242c88d5eaf3f6787406b8223e",
+   "verify/valid/mathd_algebra_422.jsonl": "753798e3cd4f3ce57537c2d3a124aaa18672a7533dca31e8bab5f32592e55939",
+   "gen/valid/mathd_algebra_43.jsonl": "d325006e837f0971e3c3b8cbd46004ded9e06539e09927ca34c7fae23b3af66a",
+   "verify/valid/mathd_algebra_43.jsonl": "6f74ea1c2dc2f1967a96486d3c55c90ed7b76411e1ff662025a424182cd24231",
+   "gen/valid/mathd_algebra_433.jsonl": "c845ecca8d1ac40e3325318a0a116bb5a43ee90a4210ae7c587cade5b3c45934",
+   "verify/valid/mathd_algebra_433.jsonl": "9ab3f1565267cf97f44c0913772d9d1037d2727dd88415e67fe377afdfae69c4",
+   "gen/valid/mathd_algebra_437.jsonl": "06cbfe9d5e249d3729e44a09c102aab61f8ae6c35faed30b5b1d7b14c3c82c78",
+   "verify/valid/mathd_algebra_437.jsonl": "c38473c47d809063bd5f89b1727b03d39ba734bf9332b1ecb877be0d64a9bd80",
+   "gen/valid/mathd_algebra_451.jsonl": "a920356138f6ad87d25931f5117229547cf774fed9950d1be076774818deb9bb",
+   "verify/valid/mathd_algebra_451.jsonl": "1be5df6be9869f9f771f94eade95886969aca880b26d445a963cb8b0fcd7d2c6",
+   "gen/valid/mathd_algebra_455.jsonl": "5b1d92e3b7c7c5142fd5d67212b77e87686beb42f493acb0cb7def2552f5efea",
+   "verify/valid/mathd_algebra_455.jsonl": "cac9fe6b56c241ba9775509fdc84871ce774d7dd5acc3be5df2853452aef31e5",
+   "gen/valid/mathd_algebra_462.jsonl": "b65b32c2d939279383915908fa8a97f67a606f44b1ad0a87aade2c93d8096f9f",
+   "verify/valid/mathd_algebra_462.jsonl": "21c0bb26b2d19d7ca514adb23250d96859578bc2c42a64cab565c64660ae51fd",
+   "gen/valid/mathd_algebra_48.jsonl": "2dde0f4e822bf735cf44001a9813628b125e8989650e7a1e3acf44b9cf5ac57a",
+   "verify/valid/mathd_algebra_48.jsonl": "dca7ad76eed40faddaa578919ebea874085244aa2fcd9449ac08108812dcc451",
+   "gen/valid/mathd_algebra_480.jsonl": "6857024feb752f874f6739e47e274e2e274023abebd7c5f4ab45b0cbddf02cb4",
+   "verify/valid/mathd_algebra_480.jsonl": "32d3ff8717b315a5d39f016f07f95859727ee83640e7a733b2fd1cbcaaf72289",
+   "gen/valid/mathd_algebra_482.jsonl": "46a16391f6dad538aaadd1e64a92ea066ac39c992a53b5991858ba8f3b2c604e",
+   "verify/valid/mathd_algebra_482.jsonl": "19a193294dad95526827d109e4812c8e73ca339b11340acf513c90726a45ef66",
+   "gen/valid/mathd_algebra_493.jsonl": "b3d177a51ff6ff87533ef62b5d920304c50908f5c8718a3b6987a075127cae61",
+   "verify/valid/mathd_algebra_493.jsonl": "df945218837a3ede1c88c14bbaff6b0dfeed3dc3e6c9e161c75a8d9489ca7aa8",
+   "gen/valid/mathd_algebra_509.jsonl": "5a11770b1f4e8e35c79b562f435d1fb6b040390d74fa12bb7edf9985e33954db",
+   "verify/valid/mathd_algebra_509.jsonl": "2e92fc64d4c29aef527593fd39c3dd2e7cf06c0144c706929f609ecd41d033c7",
+   "gen/valid/mathd_algebra_51.jsonl": "25c2886ff2fd0629ac87d0b0adf207094903d9e597c81a787a42795dbfbcfdc5",
+   "verify/valid/mathd_algebra_51.jsonl": "bb680c79c608fa8334fa1162147d1cee96c8529e605b652b723da8581839dd3b",
+   "gen/valid/mathd_algebra_510.jsonl": "f54fecb27f3cde1f457b22daca3a7d949be20bdd6db8555691224b9a1776f9b3",
+   "verify/valid/mathd_algebra_510.jsonl": "4f993bca54412378d0c3facb814295b23bf74902468dcb2fefd23f21e0a62848",
+   "gen/valid/mathd_algebra_536.jsonl": "89c2e1d7c14fb681662d4a48f25d42663fa07d7cf00be2fb2886dbb6879a514f",
+   "verify/valid/mathd_algebra_536.jsonl": "4de0eb226cdb842360943d51f43a2a29faf138bae6f8661aba7667264cb50593",
+   "gen/valid/mathd_algebra_547.jsonl": "42a7de92121da1c1db02852802f2f7cf93fed3ee1a09e14eb93da815a658e139",
+   "verify/valid/mathd_algebra_547.jsonl": "011676b5182da9d983d905a4cf57b4dad0d12590690db57aa63c1da3b7b36870",
+   "gen/valid/mathd_algebra_55.jsonl": "438830efe5c2a941e69b26cb6b9c840755687fc37646bba2550a761afbb79b0d",
+   "verify/valid/mathd_algebra_55.jsonl": "d289fc222899b618576c8fbbdb578917deb957fa899922565cc1cb0188516ac5",
+   "gen/valid/mathd_algebra_568.jsonl": "f92cf23dd3ab846efe744ddb53f2f2a27e93d39a1cf6147420f47a9d558ad611",
+   "verify/valid/mathd_algebra_568.jsonl": "2394b764dc6e648830f984f2ed47abdfa8b19c5bb712c6374e72b3d3bf9361d0",
+   "gen/valid/mathd_algebra_59.jsonl": "4c88dc44b34d2af2451ba2cb083670aa28a31fde67fd17a92947a7dd4225875b",
+   "verify/valid/mathd_algebra_59.jsonl": "82c2c5c8441510a12556b10de605f67d07e1feefe2811618246ab0921c91888a",
+   "gen/valid/mathd_algebra_616.jsonl": "8f5811b4a380b83cbb1419f5183d5d5462f1996d40f754517bf7338f1e558dd9",
+   "verify/valid/mathd_algebra_616.jsonl": "71102f43ac26b0442bb28c92bcbc8540dbfd1b1e7fb5ec79acdd114b4f4bc1eb",
+   "gen/valid/mathd_algebra_67.jsonl": "cdb5a4561e7532c1271b163c885a6ccd6ccd0a0d20e0568cc0b88e2d9093f3ed",
+   "verify/valid/mathd_algebra_67.jsonl": "c44ac31215c5aabd30ed8fc9c4ac85ae0ca6959eefdbde9f36fc0d79f20ad623",
+   "gen/valid/mathd_algebra_69.jsonl": "6773f633ae5e5840cacf8ddcfd793fbbf2af666de19451045598598066ecbef1",
+   "verify/valid/mathd_algebra_69.jsonl": "6542b5b7dab4635a17974fff11f21f0ab5ea15e18677f7a4eb81f8428c24f5ed",
+   "gen/valid/mathd_algebra_73.jsonl": "7b5ad056fb189e008c9643125e8f387fcff59a4f05dd29206e4c8c367d227eaa",
+   "verify/valid/mathd_algebra_73.jsonl": "5fbd29344f0375e0586aa74ffcae1861a332fe1fca3357254fdd9fe629e0be7a",
+   "gen/valid/mathd_algebra_77.jsonl": "f98bb79dc3c4e65268009fac72cf7c74cdbecfbdf0cb593f0de4e9b2321ee01c",
+   "verify/valid/mathd_algebra_77.jsonl": "c459d7be15b8512bae9c815dd1fff26b705f61dfaba84d62d69540a8707a1452",
+   "gen/valid/mathd_algebra_89.jsonl": "2230e2e929ef1dc2bccd5d9455ea1e5b5ab1bbd346bbd9b111b5edb3182b7bba",
+   "verify/valid/mathd_algebra_89.jsonl": "0ec983f5a44068f89bdbc9f17db4b0961556bf1bf729662c4d42cf02df804f4e",
+   "gen/valid/mathd_algebra_96.jsonl": "4893587ec0f98beec6d83d4d3795b07d005eb93138c4cea37812b3ac7026df4d",
+   "verify/valid/mathd_algebra_96.jsonl": "7a5c215292a9eddb2521509639d5b8c4d36ef5abcb007e61ae45d38418fc0537",
+   "gen/valid/mathd_numbertheory_101.jsonl": "a2c3a73dbcf66bfa58367f13a59154a5d70fc1e5d678ce47095369cb3324a27d",
+   "verify/valid/mathd_numbertheory_101.jsonl": "d176d72372a937ce4eb02889ab5d54b0706ba752ede9099ddba90ffb915b42ae",
+   "gen/valid/mathd_numbertheory_102.jsonl": "79bbbbfe537bc2f2c6fd66be4f651e069e97e41ba9176fce4fc4e67bbc968544",
+   "verify/valid/mathd_numbertheory_102.jsonl": "49d16118d79204bce4dd76360823e913c088da8b4a879fd2dfc3135eebf37af5",
+   "gen/valid/mathd_numbertheory_109.jsonl": "626cbc784d82c35f4bbf0a9c514a9914dbfdf02217ad0325dc1544aec37a0e41",
+   "verify/valid/mathd_numbertheory_109.jsonl": "535125deb3d386b315c62762f81734412179e8c6f7171a58f11f7bb0d1c50142",
+   "gen/valid/mathd_numbertheory_110.jsonl": "c75f47692658f8227e6a11459776573b3307c013f23e3201fdc1b02c1bd8478e",
+   "verify/valid/mathd_numbertheory_110.jsonl": "7080b08983cf8e13404792ce34649d1e23cacd90fc16c60e54f71119323e7077",
+   "gen/valid/mathd_numbertheory_126.jsonl": "12e1d00fcc6ee86165f07bffdde4079fb9fb643d09b1ece3279c5956f9b1f2fc",
+   "verify/valid/mathd_numbertheory_126.jsonl": "9d6d16c23c57ef7696ce15fd6f94e1c9bda5cbeaa66f0221ce6629945485c0bc",
+   "gen/valid/mathd_numbertheory_13.jsonl": "a057138f034b54aef68db84f4433673cdc57f7e380e582be02e5a08ec22aa396",
+   "verify/valid/mathd_numbertheory_13.jsonl": "ad38e491d2cf2186d5a2dfb05d3a79545a8f03632f90cc0b903c9435ab267c44",
+   "gen/valid/mathd_numbertheory_132.jsonl": "672c4253a1c0950468571d9ea1ce3f07cfc05f79021da7e51db519882fa67844",
+   "verify/valid/mathd_numbertheory_132.jsonl": "8c23cd9eadd15ec56a465b314a0a8e32b85e60f93f1388720e219fc8fbaf84da",
+   "gen/valid/mathd_numbertheory_136.jsonl": "43b9fa0cce06d9b3d49746b1703cfe035ef4dac9da922791adeb581b4c0ff666",
+   "verify/valid/mathd_numbertheory_136.jsonl": "239f9387c78655beec7fc3e22154ce0fb55779e89feaf1c3b3e1530a08883d7f",
+   "gen/valid/mathd_numbertheory_149.jsonl": "1a54f013e0ba8c8e86d27b705a252169340f09fd9b0d33975874bec60e411e15",
+   "verify/valid/mathd_numbertheory_149.jsonl": "05f7b4120ef7f17598263489a61801d3747c6d7ddae0e3dcb72759cc9147ab79",
+   "gen/valid/mathd_numbertheory_155.jsonl": "6293f1a7f10d0d7e20a4fae3a1006f7d4fcf12181b3aa67b344720d3015ff1b6",
+   "verify/valid/mathd_numbertheory_155.jsonl": "70e28b35037f1fce5febc3993e1b4b39d674415ce837abe000fdd4d464526226",
+   "gen/valid/mathd_numbertheory_156.jsonl": "0549df04d38d62a1e06a462e55412452d7e8d31d77a597e9e3877c470d97c78b",
+   "verify/valid/mathd_numbertheory_156.jsonl": "47da96b894859aee416ad38bb576a71136968ffd641b265c55fceacb3ba7ec63",
+   "gen/valid/mathd_numbertheory_169.jsonl": "c8bc3c86d6de027ce644dbe97b0e7968445de47e575f7798b4c3038e0ed91562",
+   "verify/valid/mathd_numbertheory_169.jsonl": "926b3c0e82858255289d87869bf1314f9a1242adfc0ff9c7466a0aefa9bfad48",
+   "gen/valid/mathd_numbertheory_188.jsonl": "a8c27be911c5aafc379ccd9639b05a62f1632389c4a0c26208f3c6b6d5898902",
+   "verify/valid/mathd_numbertheory_188.jsonl": "2b7ca43474ef258bd1ca2f54a4210c0a3fc6d15673ee952aa47249b82324c7fc",
+   "gen/valid/mathd_numbertheory_198.jsonl": "0d7be9471f89dba2a7b882d5298e1ddfb6aa6644a3e64205a062f12d51c79e6f",
+   "verify/valid/mathd_numbertheory_198.jsonl": "671cb5dc7617d4c87db90ebf71de3f4e9d82b022b4cb98f06b8bcec9ed7f21b8",
+   "gen/valid/mathd_numbertheory_200.jsonl": "8316dbe5fb5b133e4e9cb1889db9a5d859072ca5a1eb46cc2c035bedc1adb419",
+   "verify/valid/mathd_numbertheory_200.jsonl": "23ee678324b9efd23c03117f2e8b8a44e712afe1992ae31a26ffaaa1d54feff2",
+   "gen/valid/mathd_numbertheory_202.jsonl": "9926c621d27d0a6a4ee1a7c0e8bbeeb86b7c69ce34666c85694ec817e30bc3d4",
+   "verify/valid/mathd_numbertheory_202.jsonl": "b9ec12c89db49de05365e5975821bbc48cd8c44b9c4e117fb06d34308e68ffdf",
+   "gen/valid/mathd_numbertheory_211.jsonl": "e240efdabc1cfc9b7d0a10483f344b916fec053d84663ea1da0c52630caf834c",
+   "verify/valid/mathd_numbertheory_211.jsonl": "037950f01c2905442192cbb8b1cdde616eb9911c715b05462a20b8f1ee799751",
+   "gen/valid/mathd_numbertheory_22.jsonl": "b39a6d52a566239297ad9f286ded6a040d88ae90eec55d26277e50e10f184d8f",
+   "verify/valid/mathd_numbertheory_22.jsonl": "38610a51a550bd047bd5cd3aa7f0b4299f7b330d54bb975336f1ae7cc4c981b2",
+   "gen/valid/mathd_numbertheory_221.jsonl": "8b7153492f37ff0a91ef5d46be24c6e331b5336693850625d49a6c8f92308e0e",
+   "verify/valid/mathd_numbertheory_221.jsonl": "e8b8a6ad551509c5ede2c2fd4decb901def9437bf3a2da5d75485b98c6190aea",
+   "gen/valid/mathd_numbertheory_232.jsonl": "77fa5127f17914f432a573690f15f7409de9d4617c238c631402490a3f5c136d",
+   "verify/valid/mathd_numbertheory_232.jsonl": "c2e074e243ced65ed3c322a52ba977ef581798fd8674e5aa4b2f60d16b2c5554",
+   "gen/valid/mathd_numbertheory_236.jsonl": "c3fc78a353fd4923bd47c5f75e3b84ea01441190e892842274e3967e65ea0697",
+   "verify/valid/mathd_numbertheory_236.jsonl": "e6f577de31f8c58f9e0940a28b926cb6506f20843863a0c3ff97c88df237282a",
+   "gen/valid/mathd_numbertheory_24.jsonl": "8dfb628c7bc1b1f74c95ea0d100aeba2369b3b81246c2801c35fd86e01f7ddfd",
+   "verify/valid/mathd_numbertheory_24.jsonl": "b8d288ce6380488c86f0c50abd8dfc39ef2918402b6b09058e84124d952dc8c7",
+   "gen/valid/mathd_numbertheory_252.jsonl": "06d1cd466111c0143fab146ea4607208bff98597fed6c774f92a2c3a18bf3969",
+   "verify/valid/mathd_numbertheory_252.jsonl": "e31fe3cc8441ad5986e230934aca6e95c078ab690641208fd6b6d84edfae0e23",
+   "gen/valid/mathd_numbertheory_257.jsonl": "f9f9bd40f1f1d03e4a15c0eb6717a7372a0a8cd92af0da7f936cf5ff2ef7ef8f",
+   "verify/valid/mathd_numbertheory_257.jsonl": "8fc978f7f7e93e74f9804a21a7062f489b6466e21a1ebc0ff8758fa46a4aa999",
+   "gen/valid/mathd_numbertheory_269.jsonl": "d525ab675307daceaf443af165120aba15b495df02d2fc7b5091589d485ca5c7",
+   "verify/valid/mathd_numbertheory_269.jsonl": "bbdcf40546b3bed1d112236566218608936f2d6b9491ec981ec4e9bfb3df535c",
+   "gen/valid/mathd_numbertheory_284.jsonl": "e7f27ce64485676d81bd5cf2563097611d4394f596182b4e09ef6ee3cba4115f",
+   "verify/valid/mathd_numbertheory_284.jsonl": "5223adc6d479f00f107c2129fdecec635641b758f1501e8ca29216273ff14073",
+   "gen/valid/mathd_numbertheory_30.jsonl": "3e5fb70e2fa0b8c3141be37249b3ad74b8379af1e52b89c7a9dc9370e099082e",
+   "verify/valid/mathd_numbertheory_30.jsonl": "6c3efadfd0dcb208475ce47b878d75fcf915a72b71f080fc44787ef81e007999",
+   "gen/valid/mathd_numbertheory_301.jsonl": "de663e3b0a56b433ec3a04ae014f524a844ad3ded0142f0bbbaf0508e82fb053",
+   "verify/valid/mathd_numbertheory_301.jsonl": "15c99010e0e16fff413e1113efe8499af7788d709217c57a17cd97b81ba2b4fd",
+   "gen/valid/mathd_numbertheory_303.jsonl": "f757257e029a9f361f1378dc6d729fe785d9876e7640937e5040db5b915b4fce",
+   "verify/valid/mathd_numbertheory_303.jsonl": "e5f5fcf4c1b37d7feb11b3d1bc12830eba0825186926a9721788783e51cae79b",
+   "gen/valid/mathd_numbertheory_32.jsonl": "dd83460a38d507d9d44ce0d3303af013053273567c4134fd99fa37f440ea4b13",
+   "verify/valid/mathd_numbertheory_32.jsonl": "ca8c3935a32a93a0b83ce7d49836c296a1a1a543b2c63835cc0de57d3cd6a00e",
+   "gen/valid/mathd_numbertheory_326.jsonl": "4f3738d99b3b86c1d407451d6f0afe2d38ed45880831b5023e1c06b174e25ec6",
+   "verify/valid/mathd_numbertheory_326.jsonl": "081d6958fbdc4054f6f04d3513ccbbdcc51e1f40b951a1e3bdc6367294b539b1",
+   "gen/valid/mathd_numbertheory_33.jsonl": "ab4141cdca34e41e9bea88b1cce3f42526f08297dae656f4c9e697e99a278706",
+   "verify/valid/mathd_numbertheory_33.jsonl": "d4a48eb25bef66927e223d9842b0470cb48480a79d38c0020d95c3b65b4fb8e7",
+   "gen/valid/mathd_numbertheory_335.jsonl": "a9be853eeb984abf32ab6bfa4e15b2d4a0efe094e3ff32133762db2d292b664a",
+   "verify/valid/mathd_numbertheory_335.jsonl": "dc4c8fd4375d42c1cf5ba6502c66a3a69ae9f37b66951557c66e0743e0e8c600",
+   "gen/valid/mathd_numbertheory_35.jsonl": "1bf37280c418d9ed3a18e120d45848aa4679679da3aa957944aa0c7ac0ba68f9",
+   "verify/valid/mathd_numbertheory_35.jsonl": "dc6c9d35bbee7c2b36320a437262bf583e484f718734e2f8266282cae29373e8",
+   "gen/valid/mathd_numbertheory_37.jsonl": "423a44e82f5ff3bf2b896e39531fa793188aaaccab07d5a6dad89ef888ad3244",
+   "verify/valid/mathd_numbertheory_37.jsonl": "c49f23487c881b3740037154d3473fc7112b94347a315ec0cac10534d1a379b9",
+   "gen/valid/mathd_numbertheory_370.jsonl": "cf79a26e34c45957e565e835e8ca3341163b55a169c5d34c520e59d5508dee22",
+   "verify/valid/mathd_numbertheory_370.jsonl": "ac36479ae9a4929a8adb1ebd9fbd10eed722abe087daa3dcd876fa39428e6f1d",
+   "gen/valid/mathd_numbertheory_403.jsonl": "0b973e83c66175f6c61f190e37df1380a6caf637c3542bc79748f3ffd1726288",
+   "verify/valid/mathd_numbertheory_403.jsonl": "4052b62f4225333e2aea5a066e14624cfbd63370ca6cdc3bad6447b1003562c8",
+   "gen/valid/mathd_numbertheory_405.jsonl": "62910f3dfa06960374318c3d64a241cb07c0a34c3b2a9b39463089a0c9597b74",
+   "verify/valid/mathd_numbertheory_405.jsonl": "2a0818d5d4c5b1e7d638101a2eb14303152ce6d13cd8ae27e8fe4a733430ea45",
+   "gen/valid/mathd_numbertheory_412.jsonl": "fc8e509b4cdf270d089c5262d7f60bf9a36035376176eb22084a8dac2064e44d",
+   "verify/valid/mathd_numbertheory_412.jsonl": "2194d86259108a73978505d6d24417823bf81516a897623d3b74a4bcccb86b7f",
+   "gen/valid/mathd_numbertheory_42.jsonl": "80bd4b7fcf45e96252544c32447199fb508223efb40f53d1517f94aec18fcb16",
+   "verify/valid/mathd_numbertheory_42.jsonl": "03ad6a95838036e890b0e80a65c0a95660624cc62b219480238a15eef476785a",
+   "gen/valid/mathd_numbertheory_43.jsonl": "84e7247f6cec76637629b4061a733fe4fe73ac21c7ab0632a4a285b664f95133",
+   "verify/valid/mathd_numbertheory_43.jsonl": "9bc6f2c6113c7eaf70f5002730357d7f2ae87e4ac8b6355b9dc23cff3fc9be9e",
+   "gen/valid/mathd_numbertheory_45.jsonl": "2ed3cf8afe94bff354ac0b2058effb5016bf76b819c8ead66767baaa325719b2",
+   "verify/valid/mathd_numbertheory_45.jsonl": "750521e64d9cfd30317513686574915da05eb700cb384e4763ebe049d953a27b",
+   "gen/valid/mathd_numbertheory_458.jsonl": "fa346f470c626e3f86e2f2137aa48f74e10072f783e462d89b1423858b6c7ae6",
+   "verify/valid/mathd_numbertheory_458.jsonl": "80329df93900866f3d0c6e0f1827fa015eb4e99be82a331f7e9629272e0fc4f7",
+   "gen/valid/mathd_numbertheory_461.jsonl": "f56634c2ae011f418811710a67dae2ad81dcf72681edd2941f8bac25e9a03473",
+   "verify/valid/mathd_numbertheory_461.jsonl": "43db3c6c435b761c60c2b2ff73621f3df93181eb47fa806bd6339e99c54dc477",
+   "gen/valid/mathd_numbertheory_466.jsonl": "209c583cb4add57bd82e17f292f9e0e11b2f959135bb71856c36d36a86ca0618",
+   "verify/valid/mathd_numbertheory_466.jsonl": "7760a293cb14c65f2d2f3d0fa9b4343c71bc8df519a296344dd66356000fda4c",
+   "gen/valid/mathd_numbertheory_48.jsonl": "73a8b5bf239a48ef49b969fb0f8d9353a9ac65ed8130b5e5839241dab7be94b9",
+   "verify/valid/mathd_numbertheory_48.jsonl": "7e335d886da112be7a072a7285ea15f5e740fc320c13b8038185e4e300235447",
+   "gen/valid/mathd_numbertheory_530.jsonl": "9feeccb8bbb73a86641b9034d7e9d88f582dcdd03c3bfb33eae79b68a58e0528",
+   "verify/valid/mathd_numbertheory_530.jsonl": "e42eb5dc21f57b33d4f40b96062541c8f0c10b0c61614a2ffe276577fe57b407",
+   "gen/valid/mathd_numbertheory_543.jsonl": "5cd3183ec35be57a15c69696e0d99fc628d1b0ec964221c9dc880aa41d6c7701",
+   "verify/valid/mathd_numbertheory_543.jsonl": "9ea25c56a15916d6fa7ed3763b2e36d12fb2d5bfd688ce635560d52e9cba738a",
+   "gen/valid/mathd_numbertheory_629.jsonl": "40ac0e9271d6328b608f8a919aebd664e36c391f43aa6db7c3abdf487bc4234a",
+   "verify/valid/mathd_numbertheory_629.jsonl": "3001edde54044ddf96c000feaef493fdbd55b79f264abfa38bd8bc499511a753",
+   "gen/valid/mathd_numbertheory_64.jsonl": "10f08da64c3eda222dae17e8c9894216ac7ccb1e06cee118d3f261da7fd29475",
+   "verify/valid/mathd_numbertheory_64.jsonl": "09a56c7094ecb50ed01abdc0a722027db545af369a7eb7db4574edca7fb8c4b0",
+   "gen/valid/mathd_numbertheory_640.jsonl": "fd5fd235708299ad1d4cf14e8f0bf2ebac0b4fbfd861b3e3b4ee6609ad85f62c",
+   "verify/valid/mathd_numbertheory_640.jsonl": "5715ea765cae0abb8e6f2779d22a088eecbb2f6f2d28952333ebe9c68f334d1e",
+   "gen/valid/mathd_numbertheory_668.jsonl": "cde8a60bd5c7d343315bff1b9ababb5e4ef86dedbf480afca19d0e2b1022fe61",
+   "verify/valid/mathd_numbertheory_668.jsonl": "12565c7ca9e895b7202b7437f2b91f8533558c1fdf24a56422b1d41a4159f60d",
+   "gen/valid/mathd_numbertheory_690.jsonl": "9668523861d47e10a5fb38703f51d5463e23aeebb3e7b2632c3479c08466aa8f",
+   "verify/valid/mathd_numbertheory_690.jsonl": "217e70bc13d23595c47221b9d4dc7ef38ee0a960e55de4c4e1348112ab54b1d2",
+   "gen/valid/mathd_numbertheory_709.jsonl": "4a87118fa3110393933eecb555ed24815c2dd891186fad993f9ac683cd5a6446",
+   "verify/valid/mathd_numbertheory_709.jsonl": "8bd4a5789fab7150f67dbe3d7182a56ed0f096e0df66240a8093b71dd246fd40",
+   "gen/valid/mathd_numbertheory_739.jsonl": "e374bb1fcf18dda4cdc285067062755054ced71bd64dff0c8f8eb5b14cf132c9",
+   "verify/valid/mathd_numbertheory_739.jsonl": "675cf12aaefe656f1bc7d0794fe6a9bb770a73b2881a63294a8b97faaf39cb8d",
+   "gen/valid/mathd_numbertheory_780.jsonl": "d2968f1493206e9f579b45a47c4f300c2105f0f7ecdca0c2e9638b2f0b1288ec",
+   "verify/valid/mathd_numbertheory_780.jsonl": "96b9efe5f00b18f72334541484dde244144b64382666dc563ee06d49b3949eed",
+   "gen/valid/mathd_numbertheory_81.jsonl": "81ee4675e3a760932ce2c75dfad2960a3347948e1864c00dead30102c64809f1",
+   "verify/valid/mathd_numbertheory_81.jsonl": "645c9a8b8dfb0d7ac1d00b8d051122073b685ff9b3d482ad6e4bd90b2ef53c90",
+   "gen/valid/mathd_numbertheory_84.jsonl": "ae5dd154b43a35d6f57e128096c5faf9cd6db157419707ca931b842d03d50323",
+   "verify/valid/mathd_numbertheory_84.jsonl": "2fa1c8b8aa80368ffc299c8c8357391afb049c31854efd0caa9fd002678a86f5",
+   "gen/valid/mathd_numbertheory_92.jsonl": "ce2ddf16bd77ce880cb0a1285e1648722326eb9f3c818d7eef4a281052112f71",
+   "verify/valid/mathd_numbertheory_92.jsonl": "4bc089f26a75392df74fdf07cd91c811101a3e05799409245a320a2258e5dc45",
+   "gen/valid/mathd_numbertheory_961.jsonl": "05c4995491297f7199f3780ddef45382b4c3437e6c1251898cab6404af7c1fe9",
+   "verify/valid/mathd_numbertheory_961.jsonl": "977275d41c039f40ebbf316f8399004985102b3ac72a88901ff0da0a076d0f9b",
+   "gen/valid/numbertheory_2dvd4expn.jsonl": "d9189a9380a2bf6771d6e7c2b70aa2cc146d0f44220d028e3fd8e10e9b62d1fc",
+   "verify/valid/numbertheory_2dvd4expn.jsonl": "0cf35b93fe703f047a2457889dfbb9ce85a6a174ff6777b6596edfec40e0156d",
+   "gen/valid/numbertheory_aneqprodakp4_anmsqrtanp1eq2.jsonl": "3204757a385033561e0d56c0c660030dce8845f3596f7d87abe31aad04b2132d",
+   "verify/valid/numbertheory_aneqprodakp4_anmsqrtanp1eq2.jsonl": "1853382aa4aa13d1d2ca8103ab64300013dc14e12a208b5644afbcfccd01daa8",
+   "gen/valid/numbertheory_nckeqnm1ckpnm1ckm1.jsonl": "5e758bad7ba6d3d28e2e3ed70f82c33f9c2deb8fce7b507d8df7422e364018c2",
+   "verify/valid/numbertheory_nckeqnm1ckpnm1ckm1.jsonl": "dd54cac4399588ae91e05f849e375023706c53f67115c07f5c5a464c8dc4b60c",
+   "gen/valid/numbertheory_prmdvsneqnsqmodpeq0.jsonl": "b270d8e0075695bafd30644370484726b0a292f14e8857bea3e46e3367a3a43f",
+   "verify/valid/numbertheory_prmdvsneqnsqmodpeq0.jsonl": "5f01b7d911a0df87025eb7dbbae8e1801dbae9ea0c76feca9454e5382a4c5b43",
+   "gen/valid/numbertheory_sqmod3in01d.jsonl": "d4b58b9907630da337583fbfc83055ff5ccdf2647de680327a69229258059ea3",
+   "verify/valid/numbertheory_sqmod3in01d.jsonl": "34b4d7aba0d2160e8f48eb3095751137ddcbe47c01d5d5ad30e37fd5dc09e01a",
+   "gen/valid/numbertheory_sqmod4in01d.jsonl": "3d2a4409799235561fc6fc9095bfe896dffde8902c004a1fee5dde90ee51227b",
+   "verify/valid/numbertheory_sqmod4in01d.jsonl": "8deb6bd61f9c4ff4a5c2b172941a0402bd69378c52c907017dac9537d022201e",
+   "gen/valid/numbertheory_sumkmulnckeqnmul2pownm1.jsonl": "44e9c00bfe0082b14a5e4487e4b9d70431a96c04819d3831b9d910374132127f",
+   "verify/valid/numbertheory_sumkmulnckeqnmul2pownm1.jsonl": "84dfac08a0ce19fb45ace9f88f877b560b1d82740644dd35730f0c27e8e35c7c",
+   "gen/valid/numbertheory_xsqpysqintdenomeq.jsonl": "7fe2ab144c6620a77151486b8f3f72940e6c38e60e634f511843dca1fd89a50b",
+   "verify/valid/numbertheory_xsqpysqintdenomeq.jsonl": "a28e64627a50e75669b59b1a493040eac04d1db44149c969b5d7c4b1b1b642bd"
+  }
+ },
+ "features": {
+  "theorems_with_features": 244,
+  "excluded_missing_features": [],
+  "dir": "data/002-features-v2-20261114/bank/valid",
+  "index_sha256": "e0dc29bedd977befc956a3aa0d908a6929c5177225e5b60631a8bd159285b0f2"
+ },
+ "consistency_gate": {
+  "passed": true,
+  "median_abs_nucleus": 5.115907697472721e-13,
+  "mean_abs_nucleus": 0.004613523371517658,
+  "outside_share": 4.993508439029262e-05,
+  "thresholds": {
+   "median_abs_nucleus": 0.05,
+   "mean_abs_nucleus": 0.1,
+   "outside_share": 0.01
+  },
+  "tokens": 20026
+ },
+ "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+ "analysis": {
+  "reference": {
+   "s_max": 202,
+   "target_solved": 192,
+   "best_cap": 11264,
+   "best_cap_tokens": 1398195.0,
+   "oracle_tokens": 1286633.0,
+   "oracle_headroom": 0.07979001498360383
+  },
+  "signals": {
+   "any_failure": {
+    "512": {
+     "samples": 3903,
+     "successes": 2764,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.48111332007952284,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4332275651381293,
+       "high95": 0.5339939047931822,
+       "low_bonferroni": 0.4275478296256716,
+       "high_bonferroni": 0.5423056463233276
+      },
+      "pooled": 0.8565943797654275
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.48111332007952284,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4332275651381293,
+       "high95": 0.5339939047931822,
+       "low_bonferroni": 0.4275478296256716,
+       "high_bonferroni": 0.5423056463233276
+      },
+      "pooled": 0.8565943797654275
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.48111332007952284,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4332275651381293,
+       "high95": 0.5339939047931822,
+       "low_bonferroni": 0.4275478296256716,
+       "high_bonferroni": 0.5423056463233276
+      },
+      "pooled": 0.8565943797654275
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.477989207611474,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4308946574303913,
+       "high95": 0.5213591483607075,
+       "low_bonferroni": 0.4271882651750984,
+       "high_bonferroni": 0.5292292061218785
+      },
+      "pooled": 0.6762784146857438
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.4799772791820506,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.433472544988531,
+       "high95": 0.5245215845496506,
+       "low_bonferroni": 0.4281564091192509,
+       "high_bonferroni": 0.5300075531765764
+      },
+      "pooled": 0.6908880514427945
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5041181482533371,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4930948369150692,
+       "high95": 0.5151843043933811,
+       "low_bonferroni": 0.4916328933272721,
+       "high_bonferroni": 0.5168389341079856
+      },
+      "pooled": 0.5113798505556834
+     },
+     "probe_pooled_L9": {
+      "within": {
+       "within": 0.48253337120136325,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4456650915978836,
+       "high95": 0.5181346623385867,
+       "low_bonferroni": 0.4413836189848643,
+       "high_bonferroni": 0.5241237378917711
+      },
+      "pooled": 0.69574924814084
+     },
+     "probe_demeaned_L9": {
+      "within": {
+       "within": 0.4757171258165294,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.43928343556457256,
+       "high95": 0.515307205507938,
+       "low_bonferroni": 0.4330265282163633,
+       "high_bonferroni": 0.5209742683416302
+      },
+      "pooled": 0.4762060557855991
+     },
+     "probe_pooled_L18": {
+      "within": {
+       "within": 0.485373473445044,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4441223262271511,
+       "high95": 0.53114886469269,
+       "low_bonferroni": 0.4385304751867515,
+       "high_bonferroni": 0.5375384998722208
+      },
+      "pooled": 0.8279821205541206
+     },
+     "probe_demeaned_L18": {
+      "within": {
+       "within": 0.46662879863675094,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4246082255791786,
+       "high95": 0.5042220572227066,
+       "low_bonferroni": 0.4210005817186998,
+       "high_bonferroni": 0.5128877866530387
+      },
+      "pooled": 0.4737907042636481
+     },
+     "probe_pooled_L27": {
+      "within": {
+       "within": 0.49247372905424597,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4476083359408019,
+       "high95": 0.5414122136779962,
+       "low_bonferroni": 0.44110014526062413,
+       "high_bonferroni": 0.5485380510258334
+      },
+      "pooled": 0.8343861055664895
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.4916216983811417,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.44815622965597585,
+       "high95": 0.5315721888908372,
+       "low_bonferroni": 0.4404115481399877,
+       "high_bonferroni": 0.5361581994364819
+      },
+      "pooled": 0.48328693639150805
+     },
+     "probe_pooled_L36": {
+      "within": {
+       "within": 0.5089463220675944,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.46652406479704106,
+       "high95": 0.5554203010165869,
+       "low_bonferroni": 0.46102623819937555,
+       "high_bonferroni": 0.5635915569777555
+      },
+      "pooled": 0.7898539353966526
+     },
+     "probe_demeaned_L36": {
+      "within": {
+       "within": 0.48792956546435673,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.442680430719943,
+       "high95": 0.5293997682069103,
+       "low_bonferroni": 0.43819265157885773,
+       "high_bonferroni": 0.5352344381438671
+      },
+      "pooled": 0.47940058369936306
+     },
+     "text_lean_probe": {
+      "within": {
+       "within": 0.5032661175802329,
+       "pairs": 3521,
+       "mixed_theorems": 97,
+       "samples": 3903,
+       "positives": 2764,
+       "low95": 0.4561257746987863,
+       "high95": 0.5544797410200721,
+       "low_bonferroni": 0.4474118047623232,
+       "high_bonferroni": 0.5629352866459171
+      },
+      "pooled": 0.7892068981727949
+     }
+    },
+    "1024": {
+     "samples": 3384,
+     "successes": 2256,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.48526812021213905,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.436583520932733,
+       "high95": 0.5365970047828275,
+       "low_bonferroni": 0.43215219228723545,
+       "high_bonferroni": 0.543188224708785
+      },
+      "pooled": 0.8432709779437654
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.48526812021213905,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.436583520932733,
+       "high95": 0.5365970047828275,
+       "low_bonferroni": 0.43215219228723545,
+       "high_bonferroni": 0.543188224708785
+      },
+      "pooled": 0.8432709779437654
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.48526812021213905,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.436583520932733,
+       "high95": 0.5365970047828275,
+       "low_bonferroni": 0.43215219228723545,
+       "high_bonferroni": 0.543188224708785
+      },
+      "pooled": 0.8432709779437654
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.497348261638185,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4543778650156099,
+       "high95": 0.5414955880080234,
+       "low_bonferroni": 0.44976141079539084,
+       "high_bonferroni": 0.5483189102574827
+      },
+      "pooled": 0.6908342921633721
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.4979375368296995,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4555011986482798,
+       "high95": 0.5434793834272005,
+       "low_bonferroni": 0.4488530339635999,
+       "high_bonferroni": 0.5490246067049349
+      },
+      "pooled": 0.7052509305366933
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.4995580436063642,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4805229764194604,
+       "high95": 0.519132122481404,
+       "low_bonferroni": 0.4786659715566334,
+       "high_bonferroni": 0.5220202989636062
+      },
+      "pooled": 0.5099899087068055
+     },
+     "probe_pooled_L9": {
+      "within": {
+       "within": 0.5082498526812022,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4797009414860443,
+       "high95": 0.539819857561793,
+       "low_bonferroni": 0.47492481741560877,
+       "high_bonferroni": 0.5450204745057521
+      },
+      "pooled": 0.7392351679995977
+     },
+     "probe_demeaned_L9": {
+      "within": {
+       "within": 0.5235710076605775,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4839778238258331,
+       "high95": 0.5602117515856081,
+       "low_bonferroni": 0.47886325160729104,
+       "high_bonferroni": 0.5643462118674532
+      },
+      "pooled": 0.49721546325637545
+     },
+     "probe_pooled_L18": {
+      "within": {
+       "within": 0.5038302887448438,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4623315324009487,
+       "high95": 0.5485874934857174,
+       "low_bonferroni": 0.45571078827026057,
+       "high_bonferroni": 0.5563109573993753
+      },
+      "pooled": 0.8245160266083195
+     },
+     "probe_demeaned_L18": {
+      "within": {
+       "within": 0.4616971125515616,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.42343677690204135,
+       "high95": 0.49783780216657314,
+       "low_bonferroni": 0.41862535422157876,
+       "high_bonferroni": 0.5042808255779964
+      },
+      "pooled": 0.4727884820934561
+     },
+     "probe_pooled_L27": {
+      "within": {
+       "within": 0.5023571007660578,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4614649886611659,
+       "high95": 0.5469973624311385,
+       "low_bonferroni": 0.4534905893487372,
+       "high_bonferroni": 0.5548877118144853
+      },
+      "pooled": 0.8243179731904834
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.45167943429581614,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.41466348016826904,
+       "high95": 0.4899251194828926,
+       "low_bonferroni": 0.4081474218864717,
+       "high_bonferroni": 0.49471746002132516
+      },
+      "pooled": 0.4694019258337106
+     },
+     "probe_pooled_L36": {
+      "within": {
+       "within": 0.5073659398939304,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4707265161483907,
+       "high95": 0.5485288640223199,
+       "low_bonferroni": 0.46372915962573485,
+       "high_bonferroni": 0.5543693865142231
+      },
+      "pooled": 0.7897128539811881
+     },
+     "probe_demeaned_L36": {
+      "within": {
+       "within": 0.5106069534472599,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.47159940600978334,
+       "high95": 0.5482671922559296,
+       "low_bonferroni": 0.46710718778929794,
+       "high_bonferroni": 0.555111669854111
+      },
+      "pooled": 0.4952608646446356
+     },
+     "text_lean_probe": {
+      "within": {
+       "within": 0.4902769593400118,
+       "pairs": 3394,
+       "mixed_theorems": 93,
+       "samples": 3384,
+       "positives": 2256,
+       "low95": 0.4430103023112698,
+       "high95": 0.5404107594391448,
+       "low_bonferroni": 0.43635886317629735,
+       "high_bonferroni": 0.5470828100112967
+      },
+      "pooled": 0.8027576580654897
+     }
+    },
+    "2048": {
+     "samples": 2076,
+     "successes": 1009,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.48303393213572854,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4338464170520566,
+       "high95": 0.5364854885818272,
+       "low_bonferroni": 0.42720595723014254,
+       "high_bonferroni": 0.5453830987863588
+      },
+      "pooled": 0.7724685886998272
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.48303393213572854,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4338464170520566,
+       "high95": 0.5364854885818272,
+       "low_bonferroni": 0.42720595723014254,
+       "high_bonferroni": 0.5453830987863588
+      },
+      "pooled": 0.7724685886998272
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.48303393213572854,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4338464170520566,
+       "high95": 0.5364854885818272,
+       "low_bonferroni": 0.42720595723014254,
+       "high_bonferroni": 0.5453830987863588
+      },
+      "pooled": 0.7724685886998272
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.48502994011976047,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4321346245652322,
+       "high95": 0.5436941474737553,
+       "low_bonferroni": 0.424461946910491,
+       "high_bonferroni": 0.5522990262131219
+      },
+      "pooled": 0.6447297657539501
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.48263473053892214,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.42930117215323665,
+       "high95": 0.5423219331918708,
+       "low_bonferroni": 0.4234918128929571,
+       "high_bonferroni": 0.5505963720381084
+      },
+      "pooled": 0.6589615670771863
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.49840319361277446,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.46443733153638816,
+       "high95": 0.5348805913556784,
+       "low_bonferroni": 0.45872174115295045,
+       "high_bonferroni": 0.5397992033033515
+      },
+      "pooled": 0.5087618184233186
+     },
+     "probe_pooled_L9": {
+      "within": {
+       "within": 0.4502994011976048,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4094138662740343,
+       "high95": 0.49330021175349936,
+       "low_bonferroni": 0.4012410455648634,
+       "high_bonferroni": 0.4984175307689919
+      },
+      "pooled": 0.667952810831848
+     },
+     "probe_demeaned_L9": {
+      "within": {
+       "within": 0.4802395209580838,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4325653798256538,
+       "high95": 0.5284221306136702,
+       "low_bonferroni": 0.42671990530577697,
+       "high_bonferroni": 0.534841736687
+      },
+      "pooled": 0.48055643538054416
+     },
+     "probe_pooled_L18": {
+      "within": {
+       "within": 0.493812375249501,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.44670514941881484,
+       "high95": 0.5471231559721637,
+       "low_bonferroni": 0.4377063922364904,
+       "high_bonferroni": 0.5560541755915738
+      },
+      "pooled": 0.7661849353940124
+     },
+     "probe_demeaned_L18": {
+      "within": {
+       "within": 0.48902195608782434,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.44607274343773384,
+       "high95": 0.5328893664651891,
+       "low_bonferroni": 0.4388175399481418,
+       "high_bonferroni": 0.5404194209710999
+      },
+      "pooled": 0.4887869530365418
+     },
+     "probe_pooled_L27": {
+      "within": {
+       "within": 0.5017964071856288,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4554284004969372,
+       "high95": 0.5535967274516772,
+       "low_bonferroni": 0.4478054181171965,
+       "high_bonferroni": 0.5614867217244475
+      },
+      "pooled": 0.7692139070762388
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.4946107784431138,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.451102460273121,
+       "high95": 0.5357714829933795,
+       "low_bonferroni": 0.44439650074000236,
+       "high_bonferroni": 0.5419132858590705
+      },
+      "pooled": 0.4878673940161787
+     },
+     "probe_pooled_L36": {
+      "within": {
+       "within": 0.4934131736526946,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4439488092655608,
+       "high95": 0.5405944707461141,
+       "low_bonferroni": 0.4377869711330099,
+       "high_bonferroni": 0.5482357033506052
+      },
+      "pooled": 0.7164358635448722
+     },
+     "probe_demeaned_L36": {
+      "within": {
+       "within": 0.46187624750499,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4142916632290547,
+       "high95": 0.5083324528844454,
+       "low_bonferroni": 0.40842040707830185,
+       "high_bonferroni": 0.5155618070553528
+      },
+      "pooled": 0.47809684721294665
+     },
+     "text_lean_probe": {
+      "within": {
+       "within": 0.4682634730538922,
+       "pairs": 2505,
+       "mixed_theorems": 79,
+       "samples": 2076,
+       "positives": 1009,
+       "low95": 0.4150091387376376,
+       "high95": 0.5213156356826264,
+       "low_bonferroni": 0.40643441695996113,
+       "high_bonferroni": 0.5295960927717936
+      },
+      "pooled": 0.733133754968173
+     }
+    },
+    "4096": {
+     "samples": 1174,
+     "successes": 293,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.45866141732283466,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.3882160858294931,
+       "high95": 0.5297477831466043,
+       "low_bonferroni": 0.3800492238061606,
+       "high_bonferroni": 0.5417081254816416
+      },
+      "pooled": 0.6668655305598277
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.4970472440944882,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.4245250053942605,
+       "high95": 0.5728703308963591,
+       "low_bonferroni": 0.41396092518470395,
+       "high_bonferroni": 0.5803540915717177
+      },
+      "pooled": 0.6963735748625709
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.4596456692913386,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.38959092770031417,
+       "high95": 0.5334033252652537,
+       "low_bonferroni": 0.3800483538072046,
+       "high_bonferroni": 0.5463957657047052
+      },
+      "pooled": 0.6648820569241437
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.5049212598425197,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.42491390923157935,
+       "high95": 0.5883176326029079,
+       "low_bonferroni": 0.4088824788123333,
+       "high_bonferroni": 0.6018455966391747
+      },
+      "pooled": 0.6116653043198661
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.49606299212598426,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.4145594055983338,
+       "high95": 0.5783017214283988,
+       "low_bonferroni": 0.4039793213149523,
+       "high_bonferroni": 0.59128880071623
+      },
+      "pooled": 0.6240620145428907
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5078740157480315,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.4575609803314233,
+       "high95": 0.5596179321589158,
+       "low_bonferroni": 0.45085257836409404,
+       "high_bonferroni": 0.5672291615349515
+      },
+      "pooled": 0.5207606156516215
+     },
+     "probe_pooled_L9": {
+      "within": {
+       "within": 0.5236220472440944,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.45133666177653686,
+       "high95": 0.6019536790780141,
+       "low_bonferroni": 0.4407412686451988,
+       "high_bonferroni": 0.6141322414566988
+      },
+      "pooled": 0.6429476277732796
+     },
+     "probe_demeaned_L9": {
+      "within": {
+       "within": 0.5679133858267716,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.5165084435410939,
+       "high95": 0.6180749185446703,
+       "low_bonferroni": 0.505103622972839,
+       "high_bonferroni": 0.627302095905895
+      },
+      "pooled": 0.5230753138885769
+     },
+     "probe_pooled_L18": {
+      "within": {
+       "within": 0.4498031496062992,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.37223062100376636,
+       "high95": 0.5322050431644149,
+       "low_bonferroni": 0.3606548198189929,
+       "high_bonferroni": 0.5405208283727797
+      },
+      "pooled": 0.6741524717877994
+     },
+     "probe_demeaned_L18": {
+      "within": {
+       "within": 0.5433070866141733,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.48210312929949356,
+       "high95": 0.6100635031019527,
+       "low_bonferroni": 0.4733005381360242,
+       "high_bonferroni": 0.6205856561336835
+      },
+      "pooled": 0.5045267362173763
+     },
+     "probe_pooled_L27": {
+      "within": {
+       "within": 0.45866141732283466,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.3821889982798375,
+       "high95": 0.5406735616651939,
+       "low_bonferroni": 0.3739388605946418,
+       "high_bonferroni": 0.5528793636455225
+      },
+      "pooled": 0.6440323399177943
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.49015748031496065,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.4198227405380239,
+       "high95": 0.5644086517453998,
+       "low_bonferroni": 0.40823120256608114,
+       "high_bonferroni": 0.574230429790462
+      },
+      "pooled": 0.48124803880170297
+     },
+     "probe_pooled_L36": {
+      "within": {
+       "within": 0.49311023622047245,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.420250445994472,
+       "high95": 0.5662895480847506,
+       "low_bonferroni": 0.41130631425115904,
+       "high_bonferroni": 0.5768131051455123
+      },
+      "pooled": 0.670840225775085
+     },
+     "probe_demeaned_L36": {
+      "within": {
+       "within": 0.49311023622047245,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.42735010688616204,
+       "high95": 0.5639586983272847,
+       "low_bonferroni": 0.4206221254697403,
+       "high_bonferroni": 0.5755703116838846
+      },
+      "pooled": 0.5011641285693809
+     },
+     "text_lean_probe": {
+      "within": {
+       "within": 0.5482283464566929,
+       "pairs": 1016,
+       "mixed_theorems": 49,
+       "samples": 1174,
+       "positives": 293,
+       "low95": 0.4712934524553293,
+       "high95": 0.6229741971304169,
+       "low_bonferroni": 0.46112444847458817,
+       "high_bonferroni": 0.6333333333333333
+      },
+      "pooled": 0.6938245013229615
+     }
+    },
+    "8192": {
+     "samples": 560,
+     "successes": 34,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.5569620253164557,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.4090909090909091,
+       "high95": 0.7307692307692307,
+       "low_bonferroni": 0.3943546525051951,
+       "high_bonferroni": 0.7611961499321573
+      },
+      "pooled": 0.6634980988593155
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.379746835443038,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.14705882352941177,
+       "high95": 0.5844603672189876,
+       "low_bonferroni": 0.10584087481146305,
+       "high_bonferroni": 0.6119696162046909
+      },
+      "pooled": 0.5138112279132185
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.5443037974683544,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.4081286751988931,
+       "high95": 0.6981603773584902,
+       "low_bonferroni": 0.3892429119298726,
+       "high_bonferroni": 0.7200384615384616
+      },
+      "pooled": 0.6331357638112279
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.5189873417721519,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.27582035595105675,
+       "high95": 0.6710571377072818,
+       "low_bonferroni": 0.24136206896551726,
+       "high_bonferroni": 0.6860530197847969
+      },
+      "pooled": 0.497316036680832
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.5316455696202531,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.28299467827769714,
+       "high95": 0.678926605504587,
+       "low_bonferroni": 0.25,
+       "high_bonferroni": 0.6951249798094007
+      },
+      "pooled": 0.5079959740550213
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5886075949367089,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.45390820802005016,
+       "high95": 0.6785714285714286,
+       "low_bonferroni": 0.4213446185688941,
+       "high_bonferroni": 0.6914995908346973
+      },
+      "pooled": 0.47290874524714827
+     },
+     "probe_pooled_L9": {
+      "within": {
+       "within": 0.5569620253164557,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.4565057544757033,
+       "high95": 0.6666666666666666,
+       "low_bonferroni": 0.436763015551048,
+       "high_bonferroni": 0.687572916666667
+      },
+      "pooled": 0.4424625363453366
+     },
+     "probe_demeaned_L9": {
+      "within": {
+       "within": 0.6075949367088608,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.30120481927710846,
+       "high95": 0.8085184605757195,
+       "low_bonferroni": 0.2666421568627451,
+       "high_bonferroni": 0.8333333333333334
+      },
+      "pooled": 0.4604394989935138
+     },
+     "probe_pooled_L18": {
+      "within": {
+       "within": 0.569620253164557,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.35375,
+       "high95": 0.7142857142857143,
+       "low_bonferroni": 0.2999264705882353,
+       "high_bonferroni": 0.7460396825396826
+      },
+      "pooled": 0.45230373518228584
+     },
+     "probe_demeaned_L18": {
+      "within": {
+       "within": 0.6582278481012658,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.3610833333333333,
+       "high95": 0.886381964809384,
+       "low_bonferroni": 0.2984995236583042,
+       "high_bonferroni": 0.9091112012987014
+      },
+      "pooled": 0.5076325206888839
+     },
+     "probe_pooled_L27": {
+      "within": {
+       "within": 0.6582278481012658,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.5063113355141516,
+       "high95": 0.7534296208060354,
+       "low_bonferroni": 0.46937978316326534,
+       "high_bonferroni": 0.7625082236842106
+      },
+      "pooled": 0.5011183180496533
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.5189873417721519,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.42045042819499345,
+       "high95": 0.6373860182370819,
+       "low_bonferroni": 0.41024868705591594,
+       "high_bonferroni": 0.6610875706214692
+      },
+      "pooled": 0.46077499440840974
+     },
+     "probe_pooled_L36": {
+      "within": {
+       "within": 0.6455696202531646,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.3460526315789474,
+       "high95": 0.8666666666666667,
+       "low_bonferroni": 0.29822124756335283,
+       "high_bonferroni": 0.88
+      },
+      "pooled": 0.48406396779244015
+     },
+     "probe_demeaned_L36": {
+      "within": {
+       "within": 0.4050632911392405,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.2222222222222222,
+       "high95": 0.5738201689021358,
+       "low_bonferroni": 0.20406684412895593,
+       "high_bonferroni": 0.6
+      },
+      "pooled": 0.38925855513307983
+     },
+     "text_lean_probe": {
+      "within": {
+       "within": 0.8734177215189873,
+       "pairs": 79,
+       "mixed_theorems": 12,
+       "samples": 560,
+       "positives": 34,
+       "low95": 0.7692307692307693,
+       "high95": 0.9433962264150944,
+       "low_bonferroni": 0.75,
+       "high_bonferroni": 0.9516129032258065
+      },
+      "pooled": 0.5698948781033326
+     }
+    },
+    "16384": {
+     "samples": 187,
+     "successes": 1,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.22580645161290322
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.9086021505376344
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.21505376344086022
+     },
+     "mean_logprob": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.1774193548387097
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.1989247311827957
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.8440860215053764
+     },
+     "probe_pooled_L9": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "probe_demeaned_L9": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "probe_pooled_L18": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "probe_demeaned_L18": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "probe_pooled_L27": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "probe_pooled_L36": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "probe_demeaned_L36": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     },
+     "text_lean_probe": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 187
+      },
+      "pooled": 0.043010752688172046
+     }
+    }
+   },
+   "reaches_cap": {
+    "512": {
+     "samples": 3903,
+     "successes": 3815,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.5924295774647887,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3903,
+       "positives": 3815,
+       "low95": 0.5266779475712421,
+       "high95": 0.6542678898168917,
+       "low_bonferroni": 0.5190118632484623,
+       "high_bonferroni": 0.6625131918101865
+      },
+      "pooled": 0.8579560347908972
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.5924295774647887,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3903,
+       "positives": 3815,
+       "low95": 0.5266779475712421,
+       "high95": 0.6542678898168917,
+       "low_bonferroni": 0.5190118632484623,
+       "high_bonferroni": 0.6625131918101865
+      },
+      "pooled": 0.8579560347908972
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.5924295774647887,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3903,
+       "positives": 3815,
+       "low95": 0.5266779475712421,
+       "high95": 0.6542678898168917,
+       "low_bonferroni": 0.5190118632484623,
+       "high_bonferroni": 0.6625131918101865
+      },
+      "pooled": 0.8579560347908972
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.5501760563380281,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3903,
+       "positives": 3815,
+       "low95": 0.48258890385719877,
+       "high95": 0.6133601306006315,
+       "low_bonferroni": 0.47209113899300537,
+       "high_bonferroni": 0.6208477783712507
+      },
+      "pooled": 0.706967115453354
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.5616197183098591,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3903,
+       "positives": 3815,
+       "low95": 0.4932260583196759,
+       "high95": 0.6255802427416856,
+       "low_bonferroni": 0.4824220459028151,
+       "high_bonferroni": 0.6339939046520632
+      },
+      "pooled": 0.7186047897057072
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5074823943661971,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3903,
+       "positives": 3815,
+       "low95": 0.47774987113595535,
+       "high95": 0.5404333545746302,
+       "low_bonferroni": 0.47354111117844305,
+       "high_bonferroni": 0.5450858428812466
+      },
+      "pooled": 0.5186167043965209
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.5748239436619719,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3903,
+       "positives": 3815,
+       "low95": 0.5074502191369674,
+       "high95": 0.6455562381610608,
+       "low_bonferroni": 0.4984500506416561,
+       "high_bonferroni": 0.6563917746071405
+      },
+      "pooled": 0.5175294888597641
+     }
+    },
+    "1024": {
+     "samples": 3384,
+     "successes": 3296,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.5809859154929577,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3384,
+       "positives": 3296,
+       "low95": 0.5179283489096573,
+       "high95": 0.6473918212722867,
+       "low_bonferroni": 0.5021148607392795,
+       "high_bonferroni": 0.6543110704646283
+      },
+      "pooled": 0.8324173929832304
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.5809859154929577,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3384,
+       "positives": 3296,
+       "low95": 0.5179283489096573,
+       "high95": 0.6473918212722867,
+       "low_bonferroni": 0.5021148607392795,
+       "high_bonferroni": 0.6543110704646283
+      },
+      "pooled": 0.8324173929832304
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.5809859154929577,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3384,
+       "positives": 3296,
+       "low95": 0.5179283489096573,
+       "high95": 0.6473918212722867,
+       "low_bonferroni": 0.5021148607392795,
+       "high_bonferroni": 0.6543110704646283
+      },
+      "pooled": 0.8324173929832304
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.5492957746478874,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3384,
+       "positives": 3296,
+       "low95": 0.4714979280439686,
+       "high95": 0.6185347324232976,
+       "low_bonferroni": 0.46044463762516497,
+       "high_bonferroni": 0.6317894496598115
+      },
+      "pooled": 0.6923819505736981
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.5492957746478874,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3384,
+       "positives": 3296,
+       "low95": 0.4704402797110095,
+       "high95": 0.6244205625990491,
+       "low_bonferroni": 0.4604131480439884,
+       "high_bonferroni": 0.6339396311570802
+      },
+      "pooled": 0.7049695222859664
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5110035211267606,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3384,
+       "positives": 3296,
+       "low95": 0.4702809177159418,
+       "high95": 0.5523601046698873,
+       "low_bonferroni": 0.46572241576894347,
+       "high_bonferroni": 0.5584354155437273
+      },
+      "pooled": 0.5172833462047661
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.5316901408450704,
+       "pairs": 1136,
+       "mixed_theorems": 38,
+       "samples": 3384,
+       "positives": 3296,
+       "low95": 0.4658103187061916,
+       "high95": 0.5964016300896197,
+       "low_bonferroni": 0.4567128568774385,
+       "high_bonferroni": 0.6055529741776161
+      },
+      "pooled": 0.4801170840688438
+     }
+    },
+    "2048": {
+     "samples": 2076,
+     "successes": 1988,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.556049822064057,
+       "pairs": 1124,
+       "mixed_theorems": 38,
+       "samples": 2076,
+       "positives": 1988,
+       "low95": 0.4820139955623826,
+       "high95": 0.6273919701724201,
+       "low_bonferroni": 0.4725271927665003,
+       "high_bonferroni": 0.6362394693826229
+      },
+      "pooled": 0.7469475946588623
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.556049822064057,
+       "pairs": 1124,
+       "mixed_theorems": 38,
+       "samples": 2076,
+       "positives": 1988,
+       "low95": 0.4820139955623826,
+       "high95": 0.6273919701724201,
+       "low_bonferroni": 0.4725271927665003,
+       "high_bonferroni": 0.6362394693826229
+      },
+      "pooled": 0.7469475946588623
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.556049822064057,
+       "pairs": 1124,
+       "mixed_theorems": 38,
+       "samples": 2076,
+       "positives": 1988,
+       "low95": 0.4820139955623826,
+       "high95": 0.6273919701724201,
+       "low_bonferroni": 0.4725271927665003,
+       "high_bonferroni": 0.6362394693826229
+      },
+      "pooled": 0.7469475946588623
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.556049822064057,
+       "pairs": 1124,
+       "mixed_theorems": 38,
+       "samples": 2076,
+       "positives": 1988,
+       "low95": 0.48347379457773365,
+       "high95": 0.6250119183829137,
+       "low_bonferroni": 0.47279272007795853,
+       "high_bonferroni": 0.6338700554817867
+      },
+      "pooled": 0.6553068410462777
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.5613879003558719,
+       "pairs": 1124,
+       "mixed_theorems": 38,
+       "samples": 2076,
+       "positives": 1988,
+       "low95": 0.4871014436852546,
+       "high95": 0.6320184292175993,
+       "low_bonferroni": 0.4734665971025747,
+       "high_bonferroni": 0.6420666178080543
+      },
+      "pooled": 0.6674192884580209
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.505338078291815,
+       "pairs": 1124,
+       "mixed_theorems": 38,
+       "samples": 2076,
+       "positives": 1988,
+       "low95": 0.45783570722290234,
+       "high95": 0.5520138801125442,
+       "low_bonferroni": 0.4539585608626529,
+       "high_bonferroni": 0.5580427332606231
+      },
+      "pooled": 0.5180572068776295
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.6023131672597865,
+       "pairs": 1124,
+       "mixed_theorems": 38,
+       "samples": 2076,
+       "positives": 1988,
+       "low95": 0.5200773276569487,
+       "high95": 0.6816044107498549,
+       "low_bonferroni": 0.5068898759311652,
+       "high_bonferroni": 0.6913714475819723
+      },
+      "pooled": 0.5694965246021584
+     }
+    },
+    "4096": {
+     "samples": 1174,
+     "successes": 1086,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.5406464250734574,
+       "pairs": 1021,
+       "mixed_theorems": 38,
+       "samples": 1174,
+       "positives": 1086,
+       "low95": 0.4608286388307141,
+       "high95": 0.6179279538291166,
+       "low_bonferroni": 0.4486784819352872,
+       "high_bonferroni": 0.6258059788316674
+      },
+      "pooled": 0.6082056755399297
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.5416258570029383,
+       "pairs": 1021,
+       "mixed_theorems": 38,
+       "samples": 1174,
+       "positives": 1086,
+       "low95": 0.4739508052356566,
+       "high95": 0.6124245727452768,
+       "low_bonferroni": 0.46280262639041786,
+       "high_bonferroni": 0.624442477685657
+      },
+      "pooled": 0.638864473463921
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.5406464250734574,
+       "pairs": 1021,
+       "mixed_theorems": 38,
+       "samples": 1174,
+       "positives": 1086,
+       "low95": 0.46153474903474906,
+       "high95": 0.6184772833665952,
+       "low_bonferroni": 0.44977066692407314,
+       "high_bonferroni": 0.6263752813451609
+      },
+      "pooled": 0.6069814163736815
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.4887365328109696,
+       "pairs": 1021,
+       "mixed_theorems": 38,
+       "samples": 1174,
+       "positives": 1086,
+       "low95": 0.4087480699737188,
+       "high95": 0.5670820930847534,
+       "low_bonferroni": 0.3945255245352584,
+       "high_bonferroni": 0.5761819096429571
+      },
+      "pooled": 0.5853633015235226
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.49559255631733595,
+       "pairs": 1021,
+       "mixed_theorems": 38,
+       "samples": 1174,
+       "positives": 1086,
+       "low95": 0.4136275451688339,
+       "high95": 0.5755436847704934,
+       "low_bonferroni": 0.4016561079122054,
+       "high_bonferroni": 0.585470520476628
+      },
+      "pooled": 0.594686505943412
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5112634671890304,
+       "pairs": 1021,
+       "mixed_theorems": 38,
+       "samples": 1174,
+       "positives": 1086,
+       "low95": 0.45589826794453625,
+       "high95": 0.5634289939208063,
+       "low_bonferroni": 0.44580479074889867,
+       "high_bonferroni": 0.5712784361057515
+      },
+      "pooled": 0.520163653105642
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.46620959843290893,
+       "pairs": 1021,
+       "mixed_theorems": 38,
+       "samples": 1174,
+       "positives": 1086,
+       "low95": 0.39847589278751716,
+       "high95": 0.5362736970234298,
+       "low_bonferroni": 0.38851591766368104,
+       "high_bonferroni": 0.5460355129559493
+      },
+      "pooled": 0.4385045203415369
+     }
+    },
+    "8192": {
+     "samples": 560,
+     "successes": 472,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.5303265940902022,
+       "pairs": 643,
+       "mixed_theorems": 34,
+       "samples": 560,
+       "positives": 472,
+       "low95": 0.45932123774813344,
+       "high95": 0.602011017651937,
+       "low_bonferroni": 0.4497132752557545,
+       "high_bonferroni": 0.6129242271505377
+      },
+      "pooled": 0.49780912942989214
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.583203732503888,
+       "pairs": 643,
+       "mixed_theorems": 34,
+       "samples": 560,
+       "positives": 472,
+       "low95": 0.5054021626425714,
+       "high95": 0.6638951628082062,
+       "low_bonferroni": 0.4898155327259805,
+       "high_bonferroni": 0.676646320093458
+      },
+      "pooled": 0.5942796610169492
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.5163297045101088,
+       "pairs": 643,
+       "mixed_theorems": 34,
+       "samples": 560,
+       "positives": 472,
+       "low95": 0.44216896060749883,
+       "high95": 0.5875126303780964,
+       "low_bonferroni": 0.43332954052882533,
+       "high_bonferroni": 0.5980890394435286
+      },
+      "pooled": 0.4907790832049307
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.4105754276827372,
+       "pairs": 643,
+       "mixed_theorems": 34,
+       "samples": 560,
+       "positives": 472,
+       "low95": 0.3248572080403484,
+       "high95": 0.48760642446974467,
+       "low_bonferroni": 0.31097673586256264,
+       "high_bonferroni": 0.4982514256408326
+      },
+      "pooled": 0.3938992681047766
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.40746500777604977,
+       "pairs": 643,
+       "mixed_theorems": 34,
+       "samples": 560,
+       "positives": 472,
+       "low95": 0.3244416517528161,
+       "high95": 0.48203962469761724,
+       "low_bonferroni": 0.3121511558715897,
+       "high_bonferroni": 0.49051534744108594
+      },
+      "pooled": 0.39476598613251157
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.4976671850699845,
+       "pairs": 643,
+       "mixed_theorems": 34,
+       "samples": 560,
+       "positives": 472,
+       "low95": 0.4044374538282481,
+       "high95": 0.5869342756848241,
+       "low_bonferroni": 0.39476086565721796,
+       "high_bonferroni": 0.5987862433849613
+      },
+      "pooled": 0.46584890215716485
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.6469673405909798,
+       "pairs": 643,
+       "mixed_theorems": 34,
+       "samples": 560,
+       "positives": 472,
+       "low95": 0.5669068489080374,
+       "high95": 0.7299850783258811,
+       "low_bonferroni": 0.552667251722665,
+       "high_bonferroni": 0.7422481302543946
+      },
+      "pooled": 0.5954352850539292
+     }
+    },
+    "16384": {
+     "samples": 187,
+     "successes": 99,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.4900662251655629,
+       "pairs": 151,
+       "mixed_theorems": 19,
+       "samples": 187,
+       "positives": 99,
+       "low95": 0.35241619770002447,
+       "high95": 0.6138657286781309,
+       "low_bonferroni": 0.3271440213621862,
+       "high_bonferroni": 0.6379430076628353
+      },
+      "pooled": 0.4700413223140496
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.6887417218543046,
+       "pairs": 151,
+       "mixed_theorems": 19,
+       "samples": 187,
+       "positives": 99,
+       "low95": 0.5797662374020156,
+       "high95": 0.794981651690788,
+       "low_bonferroni": 0.5639097744360902,
+       "high_bonferroni": 0.8130103636201197
+      },
+      "pooled": 0.8081955922865014
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.47019867549668876,
+       "pairs": 151,
+       "mixed_theorems": 19,
+       "samples": 187,
+       "positives": 99,
+       "low95": 0.320183702893507,
+       "high95": 0.602435604486913,
+       "low_bonferroni": 0.3014348447712418,
+       "high_bonferroni": 0.6233814452873859
+      },
+      "pooled": 0.4491505968778696
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.37748344370860926,
+       "pairs": 151,
+       "mixed_theorems": 19,
+       "samples": 187,
+       "positives": 99,
+       "low95": 0.226843487394958,
+       "high95": 0.5250105932203389,
+       "low_bonferroni": 0.19867432248367853,
+       "high_bonferroni": 0.5549379564570281
+      },
+      "pooled": 0.24540863177226813
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.3708609271523179,
+       "pairs": 151,
+       "mixed_theorems": 19,
+       "samples": 187,
+       "positives": 99,
+       "low95": 0.2205680349062702,
+       "high95": 0.5176688453159041,
+       "low_bonferroni": 0.19204815121412805,
+       "high_bonferroni": 0.5409921448087432
+      },
+      "pooled": 0.2474747474747475
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5,
+       "pairs": 151,
+       "mixed_theorems": 19,
+       "samples": 187,
+       "positives": 99,
+       "low95": 0.33599041095890414,
+       "high95": 0.6407185628742516,
+       "low_bonferroni": 0.3135115119244038,
+       "high_bonferroni": 0.6548987606044538
+      },
+      "pooled": 0.3941689623507805
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.6754966887417219,
+       "pairs": 151,
+       "mixed_theorems": 19,
+       "samples": 187,
+       "positives": 99,
+       "low95": 0.5384615384615384,
+       "high95": 0.792762171883698,
+       "low_bonferroni": 0.5110799808429118,
+       "high_bonferroni": 0.8092552305855744
+      },
+      "pooled": 0.5041896235078053
+     }
+    }
+   },
+   "lean_given_completed": {
+    "512": {
+     "samples": 3815,
+     "successes": 2764,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.47784256559766763,
+       "pairs": 3430,
+       "mixed_theorems": 97,
+       "samples": 3815,
+       "positives": 2764,
+       "low95": 0.42958816740895595,
+       "high95": 0.5321139158859004,
+       "low_bonferroni": 0.42235673282739833,
+       "high_bonferroni": 0.5386467249906232
+      },
+      "pooled": 0.8498752480237277
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.47784256559766763,
+       "pairs": 3430,
+       "mixed_theorems": 97,
+       "samples": 3815,
+       "positives": 2764,
+       "low95": 0.42958816740895595,
+       "high95": 0.5321139158859004,
+       "low_bonferroni": 0.42235673282739833,
+       "high_bonferroni": 0.5386467249906232
+      },
+      "pooled": 0.8498752480237277
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.47784256559766763,
+       "pairs": 3430,
+       "mixed_theorems": 97,
+       "samples": 3815,
+       "positives": 2764,
+       "low95": 0.42958816740895595,
+       "high95": 0.5321139158859004,
+       "low_bonferroni": 0.42235673282739833,
+       "high_bonferroni": 0.5386467249906232
+      },
+      "pooled": 0.8498752480237277
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.47784256559766763,
+       "pairs": 3430,
+       "mixed_theorems": 97,
+       "samples": 3815,
+       "positives": 2764,
+       "low95": 0.43111633298171864,
+       "high95": 0.5216410062681438,
+       "low_bonferroni": 0.4258673896293244,
+       "high_bonferroni": 0.5291368513283509
+      },
+      "pooled": 0.6699325705929574
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.47988338192419827,
+       "pairs": 3430,
+       "mixed_theorems": 97,
+       "samples": 3815,
+       "positives": 2764,
+       "low95": 0.4335590055432264,
+       "high95": 0.5246460211837428,
+       "low_bonferroni": 0.42755946088395025,
+       "high_bonferroni": 0.5302196211502278
+      },
+      "pooled": 0.6845151953690304
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5036443148688047,
+       "pairs": 3430,
+       "mixed_theorems": 97,
+       "samples": 3815,
+       "positives": 2764,
+       "low95": 0.49270567245951985,
+       "high95": 0.5149681427942182,
+       "low_bonferroni": 0.491134570108127,
+       "high_bonferroni": 0.5167915598445907
+      },
+      "pooled": 0.5105292182622573
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.49271137026239065,
+       "pairs": 3430,
+       "mixed_theorems": 97,
+       "samples": 3815,
+       "positives": 2764,
+       "low95": 0.45028133584466457,
+       "high95": 0.5327011731412298,
+       "low_bonferroni": 0.443770827483221,
+       "high_bonferroni": 0.5370727711479839
+      },
+      "pooled": 0.48572856668791764
+     }
+    },
+    "1024": {
+     "samples": 3296,
+     "successes": 2256,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.48047229791099,
+       "pairs": 3303,
+       "mixed_theorems": 93,
+       "samples": 3296,
+       "positives": 2256,
+       "low95": 0.431524644400496,
+       "high95": 0.5331171085906693,
+       "low_bonferroni": 0.4253150696921333,
+       "high_bonferroni": 0.5396527994910473
+      },
+      "pooled": 0.8365597722313148
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.48047229791099,
+       "pairs": 3303,
+       "mixed_theorems": 93,
+       "samples": 3296,
+       "positives": 2256,
+       "low95": 0.431524644400496,
+       "high95": 0.5331171085906693,
+       "low_bonferroni": 0.4253150696921333,
+       "high_bonferroni": 0.5396527994910473
+      },
+      "pooled": 0.8365597722313148
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.48047229791099,
+       "pairs": 3303,
+       "mixed_theorems": 93,
+       "samples": 3296,
+       "positives": 2256,
+       "low95": 0.431524644400496,
+       "high95": 0.5331171085906693,
+       "low_bonferroni": 0.4253150696921333,
+       "high_bonferroni": 0.5396527994910473
+      },
+      "pooled": 0.8365597722313148
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.4986376021798365,
+       "pairs": 3303,
+       "mixed_theorems": 93,
+       "samples": 3296,
+       "positives": 2256,
+       "low95": 0.4544767152467355,
+       "high95": 0.5444035405531441,
+       "low_bonferroni": 0.44895899809930145,
+       "high_bonferroni": 0.550960667375491
+      },
+      "pooled": 0.686358173076923
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.49954586739327883,
+       "pairs": 3303,
+       "mixed_theorems": 93,
+       "samples": 3296,
+       "positives": 2256,
+       "low95": 0.4566756761365574,
+       "high95": 0.5462305111268084,
+       "low_bonferroni": 0.4487012880763141,
+       "high_bonferroni": 0.5527480518131707
+      },
+      "pooled": 0.7006717130387343
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5,
+       "pairs": 3303,
+       "mixed_theorems": 93,
+       "samples": 3296,
+       "positives": 2256,
+       "low95": 0.48056102292386493,
+       "high95": 0.5203293976189978,
+       "low_bonferroni": 0.47896174601896097,
+       "high_bonferroni": 0.5226535329015737
+      },
+      "pooled": 0.5091269435351882
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.4517105661519831,
+       "pairs": 3303,
+       "mixed_theorems": 93,
+       "samples": 3296,
+       "positives": 2256,
+       "low95": 0.41193468146937506,
+       "high95": 0.4925868004609762,
+       "low_bonferroni": 0.4044280303030303,
+       "high_bonferroni": 0.497842256200789
+      },
+      "pooled": 0.4692529323513366
+     }
+    },
+    "2048": {
+     "samples": 1988,
+     "successes": 1009,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.48041237113402063,
+       "pairs": 2425,
+       "mixed_theorems": 78,
+       "samples": 1988,
+       "positives": 1009,
+       "low95": 0.4310555007194345,
+       "high95": 0.5305738420362027,
+       "low_bonferroni": 0.4247710565185945,
+       "high_bonferroni": 0.5406948917385663
+      },
+      "pooled": 0.7641350420272705
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.48041237113402063,
+       "pairs": 2425,
+       "mixed_theorems": 78,
+       "samples": 1988,
+       "positives": 1009,
+       "low95": 0.4310555007194345,
+       "high95": 0.5305738420362027,
+       "low_bonferroni": 0.4247710565185945,
+       "high_bonferroni": 0.5406948917385663
+      },
+      "pooled": 0.7641350420272705
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.48041237113402063,
+       "pairs": 2425,
+       "mixed_theorems": 78,
+       "samples": 1988,
+       "positives": 1009,
+       "low95": 0.4310555007194345,
+       "high95": 0.5305738420362027,
+       "low_bonferroni": 0.4247710565185945,
+       "high_bonferroni": 0.5406948917385663
+      },
+      "pooled": 0.7641350420272705
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.4865979381443299,
+       "pairs": 2425,
+       "mixed_theorems": 78,
+       "samples": 1988,
+       "positives": 1009,
+       "low95": 0.43105545731113337,
+       "high95": 0.5472828110947715,
+       "low_bonferroni": 0.42449415098067184,
+       "high_bonferroni": 0.5573360320933626
+      },
+      "pooled": 0.6383954015494867
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.4828865979381443,
+       "pairs": 2425,
+       "mixed_theorems": 78,
+       "samples": 1988,
+       "positives": 1009,
+       "low95": 0.4273753844280016,
+       "high95": 0.5455401187079206,
+       "low_bonferroni": 0.42043635141192287,
+       "high_bonferroni": 0.5546585368903587
+      },
+      "pooled": 0.6523191177259617
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.4995876288659794,
+       "pairs": 2425,
+       "mixed_theorems": 78,
+       "samples": 1988,
+       "positives": 1009,
+       "low95": 0.4650398286229561,
+       "high95": 0.5372482317531979,
+       "low_bonferroni": 0.4594948036070265,
+       "high_bonferroni": 0.5423534922849377
+      },
+      "pooled": 0.5075920393678548
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.5002061855670104,
+       "pairs": 2425,
+       "mixed_theorems": 78,
+       "samples": 1988,
+       "positives": 1009,
+       "low95": 0.45394096111466553,
+       "high95": 0.5448352315947872,
+       "low_bonferroni": 0.4469730713554233,
+       "high_bonferroni": 0.5515769400895897
+      },
+      "pooled": 0.48708457387091253
+     }
+    },
+    "4096": {
+     "samples": 1086,
+     "successes": 293,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.4571129707112971,
+       "pairs": 956,
+       "mixed_theorems": 47,
+       "samples": 1086,
+       "positives": 293,
+       "low95": 0.39014456271576525,
+       "high95": 0.5275673927897442,
+       "low_bonferroni": 0.38056216677638477,
+       "high_bonferroni": 0.5372596457938014
+      },
+      "pooled": 0.6610788081721892
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.5010460251046025,
+       "pairs": 956,
+       "mixed_theorems": 47,
+       "samples": 1086,
+       "positives": 293,
+       "low95": 0.42659124693474537,
+       "high95": 0.5756655083165915,
+       "low_bonferroni": 0.4158501861560306,
+       "high_bonferroni": 0.5844650369709332
+      },
+      "pooled": 0.6875433076966115
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.4581589958158996,
+       "pairs": 956,
+       "mixed_theorems": 47,
+       "samples": 1086,
+       "positives": 293,
+       "low95": 0.39042979084444696,
+       "high95": 0.5318875763564498,
+       "low_bonferroni": 0.38101135784774365,
+       "high_bonferroni": 0.5424913452646932
+      },
+      "pooled": 0.6590775084033071
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.5146443514644351,
+       "pairs": 956,
+       "mixed_theorems": 47,
+       "samples": 1086,
+       "positives": 293,
+       "low95": 0.42430599041181327,
+       "high95": 0.6074233230414439,
+       "low_bonferroni": 0.41109824130391,
+       "high_bonferroni": 0.6196568686239433
+      },
+      "pooled": 0.6067553550908332
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.502092050209205,
+       "pairs": 956,
+       "mixed_theorems": 47,
+       "samples": 1086,
+       "positives": 293,
+       "low95": 0.41349662964362904,
+       "high95": 0.5929764078416297,
+       "low_bonferroni": 0.3972182398457826,
+       "high_bonferroni": 0.6080154685264665
+      },
+      "pooled": 0.6185135292168247
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.50418410041841,
+       "pairs": 956,
+       "mixed_theorems": 47,
+       "samples": 1086,
+       "positives": 293,
+       "low95": 0.4504162851096365,
+       "high95": 0.5587773515203183,
+       "low_bonferroni": 0.4437952181805671,
+       "high_bonferroni": 0.5672227960007158
+      },
+      "pooled": 0.5193136187373305
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.5345188284518828,
+       "pairs": 956,
+       "mixed_theorems": 47,
+       "samples": 1086,
+       "positives": 293,
+       "low95": 0.46001727383045643,
+       "high95": 0.6092653693445441,
+       "low_bonferroni": 0.4488467635610246,
+       "high_bonferroni": 0.6213307869164076
+      },
+      "pooled": 0.4937787552345825
+     }
+    },
+    "8192": {
+     "samples": 472,
+     "successes": 34,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": 0.5384615384615384,
+       "pairs": 65,
+       "mixed_theorems": 10,
+       "samples": 472,
+       "positives": 34,
+       "low95": 0.38461538461538464,
+       "high95": 0.7368993135011438,
+       "low_bonferroni": 0.3720847176079734,
+       "high_bonferroni": 0.7727904040404042
+      },
+      "pooled": 0.6702256244963739
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": 0.38461538461538464,
+       "pairs": 65,
+       "mixed_theorems": 10,
+       "samples": 472,
+       "positives": 34,
+       "low95": 0.1111111111111111,
+       "high95": 0.6216366366366365,
+       "low_bonferroni": 0.08570668693009119,
+       "high_bonferroni": 0.64
+      },
+      "pooled": 0.4975825946817083
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": 0.5384615384615384,
+       "pairs": 65,
+       "mixed_theorems": 10,
+       "samples": 472,
+       "positives": 34,
+       "low95": 0.40540540540540543,
+       "high95": 0.7209397636294318,
+       "low_bonferroni": 0.3939331843020367,
+       "high_bonferroni": 0.756494601889339
+      },
+      "pooled": 0.639873757722267
+     },
+     "mean_logprob": {
+      "within": {
+       "within": 0.6307692307692307,
+       "pairs": 65,
+       "mixed_theorems": 10,
+       "samples": 472,
+       "positives": 34,
+       "low95": 0.47823616600790514,
+       "high95": 0.7368421052631579,
+       "low_bonferroni": 0.4444444444444444,
+       "high_bonferroni": 0.75
+      },
+      "pooled": 0.5167875369325813
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": 0.6461538461538462,
+       "pairs": 65,
+       "mixed_theorems": 10,
+       "samples": 472,
+       "positives": 34,
+       "low95": 0.5,
+       "high95": 0.7391586674195367,
+       "low_bonferroni": 0.4814629629629629,
+       "high_bonferroni": 0.750029761904762
+      },
+      "pooled": 0.5273301101262423
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": 0.5769230769230769,
+       "pairs": 65,
+       "mixed_theorems": 10,
+       "samples": 472,
+       "positives": 34,
+       "low95": 0.43331081081081085,
+       "high95": 0.6785824514991181,
+       "low_bonferroni": 0.3977035984848485,
+       "high_bonferroni": 0.6944444444444444
+      },
+      "pooled": 0.478310502283105
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": 0.5538461538461539,
+       "pairs": 65,
+       "mixed_theorems": 10,
+       "samples": 472,
+       "positives": 34,
+       "low95": 0.31427170868347337,
+       "high95": 0.6829454952712792,
+       "low_bonferroni": 0.24990530303030303,
+       "high_bonferroni": 0.7111284722222223
+      },
+      "pooled": 0.4400013430029546
+     }
+    },
+    "16384": {
+     "samples": 99,
+     "successes": 1,
+     "deepconf_lowest_group": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 99
+      },
+      "pooled": 0.22448979591836735
+     },
+     "deepconf_tail": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 99
+      },
+      "pooled": 0.8571428571428571
+     },
+     "deepconf_bottom10_group": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 99
+      },
+      "pooled": 0.21428571428571427
+     },
+     "mean_logprob": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 99
+      },
+      "pooled": 0.2653061224489796
+     },
+     "neg_mean_entropy": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 99
+      },
+      "pooled": 0.29591836734693877
+     },
+     "neg_frac_outside_nucleus": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 99
+      },
+      "pooled": 0.8826530612244898
+     },
+     "probe_demeaned_L27": {
+      "within": {
+       "within": null,
+       "pairs": 0,
+       "mixed_theorems": 0,
+       "samples": 99
+      },
+      "pooled": 0.04591836734693878
+     }
+    }
+   }
+  },
+  "decision": {
+   "confidence": {
+    "verdict": "not supported",
+    "within": 0.45866141732283466,
+    "low_bonferroni": 0.3800492238061606,
+    "floor": null,
+    "power_at_floor": null
+   },
+   "probe": {
+    "verdict": "not supported",
+    "within": 0.49015748031496065,
+    "low_bonferroni": 0.40823120256608114,
+    "floor": null,
+    "power_at_floor": null
+   },
+   "C4": "not supported",
+   "C5_probe_minus": {
+    "deepconf": {
+     "diff": 0.031496062992125984,
+     "low95": -0.07264115495733205,
+     "high95": 0.14187027354715614
+    },
+    "text_lean": {
+     "diff": -0.058070866141732284,
+     "low95": -0.14786496279875944,
+     "high95": 0.04005952460040116
+    }
+   },
+   "C5": "not supported"
+  },
+  "permutation_confidence": {
+   "perms": 1000,
+   "results": {
+    "('deepconf_lowest_group', 512)": {
+     "within": 0.48111332007952284,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_tail', 512)": {
+     "within": 0.48111332007952284,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_bottom10_group', 512)": {
+     "within": 0.48111332007952284,
+     "adjusted_p": 1.0
+    },
+    "('mean_logprob', 512)": {
+     "within": 0.477989207611474,
+     "adjusted_p": 1.0
+    },
+    "('neg_mean_entropy', 512)": {
+     "within": 0.4799772791820506,
+     "adjusted_p": 1.0
+    },
+    "('neg_frac_outside_nucleus', 512)": {
+     "within": 0.5041181482533371,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_lowest_group', 1024)": {
+     "within": 0.48526812021213905,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_tail', 1024)": {
+     "within": 0.48526812021213905,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_bottom10_group', 1024)": {
+     "within": 0.48526812021213905,
+     "adjusted_p": 1.0
+    },
+    "('mean_logprob', 1024)": {
+     "within": 0.497348261638185,
+     "adjusted_p": 1.0
+    },
+    "('neg_mean_entropy', 1024)": {
+     "within": 0.4979375368296995,
+     "adjusted_p": 1.0
+    },
+    "('neg_frac_outside_nucleus', 1024)": {
+     "within": 0.4995580436063642,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_lowest_group', 2048)": {
+     "within": 0.48303393213572854,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_tail', 2048)": {
+     "within": 0.48303393213572854,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_bottom10_group', 2048)": {
+     "within": 0.48303393213572854,
+     "adjusted_p": 1.0
+    },
+    "('mean_logprob', 2048)": {
+     "within": 0.48502994011976047,
+     "adjusted_p": 1.0
+    },
+    "('neg_mean_entropy', 2048)": {
+     "within": 0.48263473053892214,
+     "adjusted_p": 1.0
+    },
+    "('neg_frac_outside_nucleus', 2048)": {
+     "within": 0.49840319361277446,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_lowest_group', 4096)": {
+     "within": 0.45866141732283466,
+     "adjusted_p": 0.997002997002997
+    },
+    "('deepconf_tail', 4096)": {
+     "within": 0.4970472440944882,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_bottom10_group', 4096)": {
+     "within": 0.4596456692913386,
+     "adjusted_p": 0.997002997002997
+    },
+    "('mean_logprob', 4096)": {
+     "within": 0.5049212598425197,
+     "adjusted_p": 1.0
+    },
+    "('neg_mean_entropy', 4096)": {
+     "within": 0.49606299212598426,
+     "adjusted_p": 1.0
+    },
+    "('neg_frac_outside_nucleus', 4096)": {
+     "within": 0.5078740157480315,
+     "adjusted_p": 1.0
+    },
+    "('deepconf_lowest_group', 8192)": {
+     "within": 0.5569620253164557,
+     "adjusted_p": 0.9920079920079921
+    },
+    "('deepconf_tail', 8192)": {
+     "within": 0.379746835443038,
+     "adjusted_p": 0.7942057942057942
+    },
+    "('deepconf_bottom10_group', 8192)": {
+     "within": 0.5443037974683544,
+     "adjusted_p": 0.997002997002997
+    },
+    "('mean_logprob', 8192)": {
+     "within": 0.5189873417721519,
+     "adjusted_p": 1.0
+    },
+    "('neg_mean_entropy', 8192)": {
+     "within": 0.5316455696202531,
+     "adjusted_p": 1.0
+    },
+    "('neg_frac_outside_nucleus', 8192)": {
+     "within": 0.5886075949367089,
+     "adjusted_p": 0.929070929070929
+    },
+    "('deepconf_lowest_group', 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('deepconf_tail', 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('deepconf_bottom10_group', 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('mean_logprob', 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('neg_mean_entropy', 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('neg_frac_outside_nucleus', 16384)": {
+     "within": null,
+     "adjusted_p": null
+    }
+   }
+  },
+  "permutation_probe": {
+   "perms": 200,
+   "results": {
+    "('pooled', 9, 512)": {
+     "within": 0.48253337120136325,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 9, 512)": {
+     "within": 0.4757171258165294,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 18, 512)": {
+     "within": 0.485373473445044,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 18, 512)": {
+     "within": 0.46662879863675094,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 27, 512)": {
+     "within": 0.49247372905424597,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 27, 512)": {
+     "within": 0.4916216983811417,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 36, 512)": {
+     "within": 0.5089463220675944,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 36, 512)": {
+     "within": 0.48792956546435673,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 9, 1024)": {
+     "within": 0.5082498526812022,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 9, 1024)": {
+     "within": 0.5235710076605775,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 18, 1024)": {
+     "within": 0.5038302887448438,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 18, 1024)": {
+     "within": 0.4616971125515616,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 27, 1024)": {
+     "within": 0.5023571007660578,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 27, 1024)": {
+     "within": 0.45167943429581614,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 36, 1024)": {
+     "within": 0.5073659398939304,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 36, 1024)": {
+     "within": 0.5106069534472599,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 9, 2048)": {
+     "within": 0.4502994011976048,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 9, 2048)": {
+     "within": 0.4802395209580838,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 18, 2048)": {
+     "within": 0.493812375249501,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 18, 2048)": {
+     "within": 0.48902195608782434,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 27, 2048)": {
+     "within": 0.5017964071856288,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 27, 2048)": {
+     "within": 0.4946107784431138,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 36, 2048)": {
+     "within": 0.4934131736526946,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 36, 2048)": {
+     "within": 0.46187624750499,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 9, 4096)": {
+     "within": 0.5236220472440944,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 9, 4096)": {
+     "within": 0.5679133858267716,
+     "adjusted_p": 0.9950248756218906
+    },
+    "('pooled', 18, 4096)": {
+     "within": 0.4498031496062992,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 18, 4096)": {
+     "within": 0.5433070866141733,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 27, 4096)": {
+     "within": 0.45866141732283466,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 27, 4096)": {
+     "within": 0.49015748031496065,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 36, 4096)": {
+     "within": 0.49311023622047245,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 36, 4096)": {
+     "within": 0.49311023622047245,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 9, 8192)": {
+     "within": 0.5569620253164557,
+     "adjusted_p": 1.0
+    },
+    "('demeaned', 9, 8192)": {
+     "within": 0.6075949367088608,
+     "adjusted_p": 0.945273631840796
+    },
+    "('pooled', 18, 8192)": {
+     "within": 0.569620253164557,
+     "adjusted_p": 0.9950248756218906
+    },
+    "('demeaned', 18, 8192)": {
+     "within": 0.6582278481012658,
+     "adjusted_p": 0.7512437810945274
+    },
+    "('pooled', 27, 8192)": {
+     "within": 0.6582278481012658,
+     "adjusted_p": 0.7512437810945274
+    },
+    "('demeaned', 27, 8192)": {
+     "within": 0.5189873417721519,
+     "adjusted_p": 1.0
+    },
+    "('pooled', 36, 8192)": {
+     "within": 0.6455696202531646,
+     "adjusted_p": 0.8109452736318408
+    },
+    "('demeaned', 36, 8192)": {
+     "within": 0.4050632911392405,
+     "adjusted_p": 0.9751243781094527
+    },
+    "('pooled', 9, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('demeaned', 9, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('pooled', 18, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('demeaned', 18, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('pooled', 27, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('demeaned', 27, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('pooled', 36, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    },
+    "('demeaned', 36, 16384)": {
+     "within": null,
+     "adjusted_p": null
+    }
+   }
+  },
+  "replay": {
+   "confidence_primary": {
+    "relative_within": {
+     "within": 0.4489795918367347,
+     "pairs": 686,
+     "mixed_theorems": 40,
+     "samples": 942,
+     "positives": 200,
+     "low95": 0.36293291021551893,
+     "high95": 0.543911467984743,
+     "low_bonferroni": 0.3521981834791469,
+     "high_bonferroni": 0.5597039217972637
+    },
+    "scored": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": 13.435378594766371,
+       "tokens": 1393586.0,
+       "vs_best_cap": 0.0032963928493522365
+      },
+      {
+       "quantile": 0.1,
+       "threshold": 13.967541010002606,
+       "tokens": 1402689.0,
+       "vs_best_cap": -0.0032141439498782898
+      },
+      {
+       "quantile": 0.15,
+       "threshold": 14.309811285079922,
+       "tokens": 1405277.0,
+       "vs_best_cap": -0.005065101791953186
+      },
+      {
+       "quantile": 0.2,
+       "threshold": 14.600299387099222,
+       "tokens": 1578070.0,
+       "vs_best_cap": -0.12864800689460343
+      },
+      {
+       "quantile": 0.25,
+       "threshold": 14.789180063584354,
+       "tokens": 1578316.0,
+       "vs_best_cap": -0.12882394801869546
+      },
+      {
+       "quantile": 0.3,
+       "threshold": 14.985867163003423,
+       "tokens": 1581045.0,
+       "vs_best_cap": -0.13077575016360377
+      },
+      {
+       "quantile": 0.35,
+       "threshold": 15.197990179085172,
+       "tokens": 1583248.0,
+       "vs_best_cap": -0.13235135299439627
+      },
+      {
+       "quantile": 0.4,
+       "threshold": 15.389841110282578,
+       "tokens": 1583248.0,
+       "vs_best_cap": -0.13235135299439627
+      },
+      {
+       "quantile": 0.45,
+       "threshold": 15.602559727628249,
+       "tokens": 2147783.0,
+       "vs_best_cap": -0.5361112005120887
+      },
+      {
+       "quantile": 0.5,
+       "threshold": 15.784019424056169,
+       "tokens": 2150259.0,
+       "vs_best_cap": -0.5378820550781542
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 15.990747095138067,
+       "tokens": 2223424.0,
+       "vs_best_cap": -0.5902102353391336
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 16.13861695525702,
+       "tokens": 2407316.0,
+       "vs_best_cap": -0.7217312320527538
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 16.35820350102731,
+       "tokens": 2753179.0,
+       "vs_best_cap": -0.9690951548246132
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 16.611442320037167,
+       "tokens": 2798503.0,
+       "vs_best_cap": -1.0015112341268564
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 17.02292905905051,
+       "tokens": 3083941.0,
+       "vs_best_cap": -1.2056587242838086
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 17.60233961381018,
+       "tokens": 3166245.0,
+       "vs_best_cap": -1.264523188825593
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 18.268039926415074,
+       "tokens": 3609206.0,
+       "vs_best_cap": -1.5813323606506962
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 19.122180514095817,
+       "tokens": 3888215.0,
+       "vs_best_cap": -1.7808817797231429
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 20.14644165941281,
+       "tokens": 3935918.0,
+       "vs_best_cap": -1.8149993384327652
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": 13.435378594766371,
+      "tokens": 1393586.0,
+      "vs_best_cap": 0.0032963928493522365
+     }
+    },
+    "relative": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -1.881053903102949,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -1.3951506168149974,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -1.177307383361481,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -0.9847572780663797,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -0.7950503972971682,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -0.5874070994048213,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -0.428159188323888,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -0.3008457508937317,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -0.1853152390718311,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -0.03449144884247898,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 0.08148228506927689,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 0.21220999964328158,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 0.34947578066860885,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 0.4870701649557413,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 0.6342164698213091,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 0.8490887360273183,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 1.0971170977941842,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 1.5308739985595825,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 2.0411867372859804,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -1.881053903102949,
+      "tokens": 1398195.0,
+      "vs_best_cap": 0.0
+     }
+    },
+    "scored_with_cap": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": 13.435378594766371,
+       "tokens": 1393586.0,
+       "vs_best_cap": 0.0032963928493522365
+      },
+      {
+       "quantile": 0.1,
+       "threshold": 13.967541010002606,
+       "tokens": 1402689.0,
+       "vs_best_cap": -0.0032141439498782898
+      },
+      {
+       "quantile": 0.15,
+       "threshold": 14.309811285079922,
+       "tokens": 1405277.0,
+       "vs_best_cap": -0.005065101791953186
+      },
+      {
+       "quantile": 0.2,
+       "threshold": 14.600299387099222,
+       "tokens": 1578070.0,
+       "vs_best_cap": -0.12864800689460343
+      },
+      {
+       "quantile": 0.25,
+       "threshold": 14.789180063584354,
+       "tokens": 1578316.0,
+       "vs_best_cap": -0.12882394801869546
+      },
+      {
+       "quantile": 0.3,
+       "threshold": 14.985867163003423,
+       "tokens": 1581045.0,
+       "vs_best_cap": -0.13077575016360377
+      },
+      {
+       "quantile": 0.35,
+       "threshold": 15.197990179085172,
+       "tokens": 1583248.0,
+       "vs_best_cap": -0.13235135299439627
+      },
+      {
+       "quantile": 0.4,
+       "threshold": 15.389841110282578,
+       "tokens": 1583248.0,
+       "vs_best_cap": -0.13235135299439627
+      },
+      {
+       "quantile": 0.45,
+       "threshold": 15.602559727628249,
+       "tokens": 1950911.0,
+       "vs_best_cap": -0.3953068062752334
+      },
+      {
+       "quantile": 0.5,
+       "threshold": 15.784019424056169,
+       "tokens": 1953387.0,
+       "vs_best_cap": -0.3970776608412989
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 15.990747095138067,
+       "tokens": 2222858.0,
+       "vs_best_cap": -0.5898054277121574
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 16.13861695525702,
+       "tokens": 2410536.0,
+       "vs_best_cap": -0.7240342012380248
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 16.35820350102731,
+       "tokens": 2654431.0,
+       "vs_best_cap": -0.8984698128658735
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 16.611442320037167,
+       "tokens": 2699755.0,
+       "vs_best_cap": -0.9308858921681167
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 17.02292905905051,
+       "tokens": 3083941.0,
+       "vs_best_cap": -1.2056587242838086
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 17.60233961381018,
+       "tokens": 3166245.0,
+       "vs_best_cap": -1.264523188825593
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 18.268039926415074,
+       "tokens": 3609206.0,
+       "vs_best_cap": -1.5813323606506962
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 19.122180514095817,
+       "tokens": 3888208.0,
+       "vs_best_cap": -1.7808767732683926
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 20.14644165941281,
+       "tokens": 3935918.0,
+       "vs_best_cap": -1.8149993384327652
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": 13.435378594766371,
+      "tokens": 1393586.0,
+      "vs_best_cap": 0.0032963928493522365
+     }
+    },
+    "theorem_level": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": 14.02863852113951,
+       "tokens": 1393750.0,
+       "vs_best_cap": 0.0031790987666241444
+      },
+      {
+       "quantile": 0.1,
+       "threshold": 14.340337713685585,
+       "tokens": 1407863.0,
+       "vs_best_cap": -0.006914629218385038
+      },
+      {
+       "quantile": 0.15,
+       "threshold": 14.758662062507938,
+       "tokens": 1397715.0,
+       "vs_best_cap": 0.0003432997543261207
+      },
+      {
+       "quantile": 0.2,
+       "threshold": 14.84617262937827,
+       "tokens": 1384600.0,
+       "vs_best_cap": 0.00972325033346566
+      },
+      {
+       "quantile": 0.25,
+       "threshold": 14.983737563554314,
+       "tokens": 1379808.0,
+       "vs_best_cap": 0.01315052621415469
+      },
+      {
+       "quantile": 0.3,
+       "threshold": 15.029658597323579,
+       "tokens": 1531026.0,
+       "vs_best_cap": -0.09500177013935818
+      },
+      {
+       "quantile": 0.35,
+       "threshold": 15.184482397619286,
+       "tokens": 1493854.0,
+       "vs_best_cap": -0.06841606499808672
+      },
+      {
+       "quantile": 0.4,
+       "threshold": 15.415792827727273,
+       "tokens": 1856069.0,
+       "vs_best_cap": -0.32747506606732246
+      },
+      {
+       "quantile": 0.45,
+       "threshold": 15.62351415072917,
+       "tokens": 2306278.0,
+       "vs_best_cap": -0.6494680641827499
+      },
+      {
+       "quantile": 0.5,
+       "threshold": 15.756803400727222,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 16.087475259782515,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 16.27923493568087,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 16.467074391039205,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 16.874952377099543,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 17.160113359510433,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 17.47898947703652,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 17.874609798414166,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 18.852706297289114,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 20.045416922721778,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.25,
+      "threshold": 14.983737563554314,
+      "tokens": 1379808.0,
+      "vs_best_cap": 0.01315052621415469
+     }
+    }
+   },
+   "probe_primary": {
+    "relative_within": {
+     "within": 0.532069970845481,
+     "pairs": 686,
+     "mixed_theorems": 40,
+     "samples": 942,
+     "positives": 200,
+     "low95": 0.4551328649269723,
+     "high95": 0.6078866071726161,
+     "low_bonferroni": 0.4437947056787171,
+     "high_bonferroni": 0.6199818740581581
+    },
+    "scored": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -1.5756981216365182,
+       "tokens": 1407983.0,
+       "vs_best_cap": -0.007000454156966596
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -1.458209201240572,
+       "tokens": 1425855.0,
+       "vs_best_cap": -0.01978264834304233
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -1.366483543718831,
+       "tokens": 1425855.0,
+       "vs_best_cap": -0.01978264834304233
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -1.3118613598487718,
+       "tokens": 1710717.0,
+       "vs_best_cap": -0.2235181787948033
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -1.2673326745888367,
+       "tokens": 1725086.0,
+       "vs_best_cap": -0.23379499998211983
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -1.2271617949372526,
+       "tokens": 1722669.0,
+       "vs_best_cap": -0.23206634267752357
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -1.19224855451671,
+       "tokens": 1665980.0,
+       "vs_best_cap": -0.19152192648378796
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -1.163599138862884,
+       "tokens": 2124487.0,
+       "vs_best_cap": -0.5194497191021281
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -1.1372892777550714,
+       "tokens": 2154470.0,
+       "vs_best_cap": -0.5408937952145445
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -1.1109415438465864,
+       "tokens": 2175975.0,
+       "vs_best_cap": -0.5562743394161758
+      },
+      {
+       "quantile": 0.55,
+       "threshold": -1.081029749547727,
+       "tokens": 2208161.0,
+       "vs_best_cap": -0.5792940183593849
+      },
+      {
+       "quantile": 0.6,
+       "threshold": -1.0537296693133986,
+       "tokens": 2273224.0,
+       "vs_best_cap": -0.625827584850468
+      },
+      {
+       "quantile": 0.65,
+       "threshold": -1.0125429090268872,
+       "tokens": 2260975.0,
+       "vs_best_cap": -0.6170670042447584
+      },
+      {
+       "quantile": 0.7,
+       "threshold": -0.9824878107346513,
+       "tokens": 2315622.0,
+       "vs_best_cap": -0.6561509660669649
+      },
+      {
+       "quantile": 0.75,
+       "threshold": -0.9513358536520884,
+       "tokens": 2517541.0,
+       "vs_best_cap": -0.8005650141789951
+      },
+      {
+       "quantile": 0.8,
+       "threshold": -0.9103117252481937,
+       "tokens": 2548842.0,
+       "vs_best_cap": -0.8229517342001653
+      },
+      {
+       "quantile": 0.85,
+       "threshold": -0.8612578298849302,
+       "tokens": 3460238.0,
+       "vs_best_cap": -1.4747892818955868
+      },
+      {
+       "quantile": 0.9,
+       "threshold": -0.8115614034973874,
+       "tokens": 3465366.0,
+       "vs_best_cap": -1.478456867604304
+      },
+      {
+       "quantile": 0.95,
+       "threshold": -0.7289722142475448,
+       "tokens": 3513422.0,
+       "vs_best_cap": -1.5128268946749204
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -1.5756981216365182,
+      "tokens": 1407983.0,
+      "vs_best_cap": -0.007000454156966596
+     }
+    },
+    "relative": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -2.069459710804984,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -1.494941039613693,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -1.1377171924802925,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -0.8663441084217874,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -0.6808955648760604,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -0.5271800815504063,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -0.38501792939921975,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -0.25018749843546484,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -0.08410252989996306,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.5,
+       "threshold": 0.04821843411544552,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 0.1733059155140559,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 0.32127791952900553,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 0.5156448219606332,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 0.6549640934272017,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 0.7944367152974432,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 0.9801349830619555,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 1.1201884232418304,
+       "tokens": 1434181.0,
+       "vs_best_cap": -0.025737468664957408
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 1.3699344859630043,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 1.6981948737188601,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -2.069459710804984,
+      "tokens": 1398195.0,
+      "vs_best_cap": 0.0
+     }
+    },
+    "scored_with_cap": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -1.5756981216365182,
+       "tokens": 1407983.0,
+       "vs_best_cap": -0.007000454156966596
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -1.458209201240572,
+       "tokens": 1425855.0,
+       "vs_best_cap": -0.01978264834304233
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -1.366483543718831,
+       "tokens": 1425855.0,
+       "vs_best_cap": -0.01978264834304233
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -1.3118613598487718,
+       "tokens": 1710717.0,
+       "vs_best_cap": -0.2235181787948033
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -1.2673326745888367,
+       "tokens": 1725086.0,
+       "vs_best_cap": -0.23379499998211983
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -1.2271617949372526,
+       "tokens": 1722669.0,
+       "vs_best_cap": -0.23206634267752357
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -1.19224855451671,
+       "tokens": 1665980.0,
+       "vs_best_cap": -0.19152192648378796
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -1.163599138862884,
+       "tokens": 1927615.0,
+       "vs_best_cap": -0.3786453248652728
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -1.1372892777550714,
+       "tokens": 2150684.0,
+       "vs_best_cap": -0.5381860184022973
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -1.1109415438465864,
+       "tokens": 2179089.0,
+       "vs_best_cap": -0.5585014965723665
+      },
+      {
+       "quantile": 0.55,
+       "threshold": -1.081029749547727,
+       "tokens": 2211275.0,
+       "vs_best_cap": -0.5815211755155754
+      },
+      {
+       "quantile": 0.6,
+       "threshold": -1.0537296693133986,
+       "tokens": 2280124.0,
+       "vs_best_cap": -0.6307625188189059
+      },
+      {
+       "quantile": 0.65,
+       "threshold": -1.0125429090268872,
+       "tokens": 2260975.0,
+       "vs_best_cap": -0.6170670042447584
+      },
+      {
+       "quantile": 0.7,
+       "threshold": -0.9824878107346513,
+       "tokens": 2315622.0,
+       "vs_best_cap": -0.6561509660669649
+      },
+      {
+       "quantile": 0.75,
+       "threshold": -0.9513358536520884,
+       "tokens": 2517541.0,
+       "vs_best_cap": -0.8005650141789951
+      },
+      {
+       "quantile": 0.8,
+       "threshold": -0.9103117252481937,
+       "tokens": 2548842.0,
+       "vs_best_cap": -0.8229517342001653
+      },
+      {
+       "quantile": 0.85,
+       "threshold": -0.8612578298849302,
+       "tokens": 3336279.0,
+       "vs_best_cap": -1.3861328355486897
+      },
+      {
+       "quantile": 0.9,
+       "threshold": -0.8115614034973874,
+       "tokens": 3342050.0,
+       "vs_best_cap": -1.3902602998866396
+      },
+      {
+       "quantile": 0.95,
+       "threshold": -0.7289722142475448,
+       "tokens": 3513422.0,
+       "vs_best_cap": -1.5128268946749204
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -1.5756981216365182,
+      "tokens": 1407983.0,
+      "vs_best_cap": -0.007000454156966596
+     }
+    },
+    "theorem_level": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -1.4895195374232602,
+       "tokens": 1388587.0,
+       "vs_best_cap": 0.00687171674909437
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -1.3444501006812934,
+       "tokens": 1381073.0,
+       "vs_best_cap": 0.012245788319941053
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -1.313495824210418,
+       "tokens": 1375921.0,
+       "vs_best_cap": 0.015930539016374645
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -1.2681883907887688,
+       "tokens": 1603539.0,
+       "vs_best_cap": -0.1468636349007113
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -1.2491945505282631,
+       "tokens": 1866573.0,
+       "vs_best_cap": -0.3349876090244923
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -1.2155381086379624,
+       "tokens": 2138033.0,
+       "vs_best_cap": -0.5291379242523395
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -1.1818941367095426,
+       "tokens": 2098297.0,
+       "vs_best_cap": -0.5007184262567095
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -1.1531309974050932,
+       "tokens": 2029429.0,
+       "vs_best_cap": -0.45146349400477037
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -1.1372892777550714,
+       "tokens": 1990882.0,
+       "vs_best_cap": -0.42389437810891906
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -1.110577378564816,
+       "tokens": 2261184.0,
+       "vs_best_cap": -0.6172164826794546
+      },
+      {
+       "quantile": 0.55,
+       "threshold": -1.0784753881506142,
+       "tokens": 2550327.0,
+       "vs_best_cap": -0.8240138178151115
+      },
+      {
+       "quantile": 0.6,
+       "threshold": -1.0497507373591837,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.65,
+       "threshold": -1.0293975561964812,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.7,
+       "threshold": -0.9848476597884788,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.75,
+       "threshold": -0.9607345492663537,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.8,
+       "threshold": -0.9201743505212178,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.85,
+       "threshold": -0.8899204182231274,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.9,
+       "threshold": -0.8618620686939985,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.95,
+       "threshold": -0.7986254511900175,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.15,
+      "threshold": -1.313495824210418,
+      "tokens": 1375921.0,
+      "vs_best_cap": 0.015930539016374645
+     }
+    }
+   },
+   "probe_pooled_L27": {
+    "relative_within": {
+     "within": 0.45481049562682213,
+     "pairs": 686,
+     "mixed_theorems": 40,
+     "samples": 942,
+     "positives": 200,
+     "low95": 0.36946250736892317,
+     "high95": 0.5480480480480481,
+     "low_bonferroni": 0.35614244523966904,
+     "high_bonferroni": 0.5635947864804577
+    },
+    "scored": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -2.581622978705572,
+       "tokens": 1406356.0,
+       "vs_best_cap": -0.005836811031365352
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -2.3376823237716065,
+       "tokens": 1406356.0,
+       "vs_best_cap": -0.005836811031365352
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -2.1713732764788714,
+       "tokens": 1407734.0,
+       "vs_best_cap": -0.006822367409409891
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -2.035448677658958,
+       "tokens": 1421555.0,
+       "vs_best_cap": -0.016707254710537578
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -1.9123293892756514,
+       "tokens": 1453671.0,
+       "vs_best_cap": -0.039676869106240575
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -1.8166679493883309,
+       "tokens": 1835695.0,
+       "vs_best_cap": -0.3129034219118221
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -1.6952094796879729,
+       "tokens": 2071338.0,
+       "vs_best_cap": -0.4814371385965477
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -1.5634641286550375,
+       "tokens": 2545696.0,
+       "vs_best_cap": -0.8207016903936861
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -1.459806543834016,
+       "tokens": 2512416.0,
+       "vs_best_cap": -0.7968995740937423
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -1.3443747533014698,
+       "tokens": 2529904.0,
+       "vs_best_cap": -0.8094071284763571
+      },
+      {
+       "quantile": 0.55,
+       "threshold": -1.2266004991360502,
+       "tokens": 2500052.0,
+       "vs_best_cap": -0.7880567445885589
+      },
+      {
+       "quantile": 0.6,
+       "threshold": -1.1042493106619367,
+       "tokens": 2447072.0,
+       "vs_best_cap": -0.7501650342048141
+      },
+      {
+       "quantile": 0.65,
+       "threshold": -0.9758371885608152,
+       "tokens": 2450143.0,
+       "vs_best_cap": -0.7523614374246796
+      },
+      {
+       "quantile": 0.7,
+       "threshold": -0.8407339238305745,
+       "tokens": 2461551.0,
+       "vs_best_cap": -0.7605205282524969
+      },
+      {
+       "quantile": 0.75,
+       "threshold": -0.6775860896395531,
+       "tokens": 2393769.0,
+       "vs_best_cap": -0.7120423116947208
+      },
+      {
+       "quantile": 0.8,
+       "threshold": -0.49257281050733775,
+       "tokens": 2451647.0,
+       "vs_best_cap": -0.7534371099882349
+      },
+      {
+       "quantile": 0.85,
+       "threshold": -0.28701823612333366,
+       "tokens": 2478322.0,
+       "vs_best_cap": -0.772515278627087
+      },
+      {
+       "quantile": 0.9,
+       "threshold": -0.013573545260478171,
+       "tokens": 2625016.0,
+       "vs_best_cap": -0.8774319747960764
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 0.2803873206870435,
+       "tokens": 3932467.0,
+       "vs_best_cap": -1.8125311562407247
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -2.581622978705572,
+      "tokens": 1406356.0,
+      "vs_best_cap": -0.005836811031365352
+     }
+    },
+    "relative": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -1.8132662680612381,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -1.3802903038841534,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -1.0421206856810727,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -0.8709303356422481,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -0.6948363939722746,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -0.5585511944944939,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -0.3968266720830682,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -0.23172010427144113,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -0.1388488147834754,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -0.006360897249905087,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 0.09976171896002496,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 0.24508190766606977,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 0.3799047805051804,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 0.5459185575086866,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 0.7569326173341607,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 0.907964148499208,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 1.2238853374853458,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 1.5506689988725193,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 2.08172534000377,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -1.8132662680612381,
+      "tokens": 1398195.0,
+      "vs_best_cap": 0.0
+     }
+    },
+    "scored_with_cap": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -2.581622978705572,
+       "tokens": 1406356.0,
+       "vs_best_cap": -0.005836811031365352
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -2.3376823237716065,
+       "tokens": 1406356.0,
+       "vs_best_cap": -0.005836811031365352
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -2.1713732764788714,
+       "tokens": 1407734.0,
+       "vs_best_cap": -0.006822367409409891
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -2.035448677658958,
+       "tokens": 1421555.0,
+       "vs_best_cap": -0.016707254710537578
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -1.9123293892756514,
+       "tokens": 1453671.0,
+       "vs_best_cap": -0.039676869106240575
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -1.8166679493883309,
+       "tokens": 1835695.0,
+       "vs_best_cap": -0.3129034219118221
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -1.6952094796879729,
+       "tokens": 2071338.0,
+       "vs_best_cap": -0.4814371385965477
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -1.5634641286550375,
+       "tokens": 2545696.0,
+       "vs_best_cap": -0.8207016903936861
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -1.459806543834016,
+       "tokens": 2512416.0,
+       "vs_best_cap": -0.7968995740937423
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -1.3443747533014698,
+       "tokens": 2529904.0,
+       "vs_best_cap": -0.8094071284763571
+      },
+      {
+       "quantile": 0.55,
+       "threshold": -1.2266004991360502,
+       "tokens": 2500052.0,
+       "vs_best_cap": -0.7880567445885589
+      },
+      {
+       "quantile": 0.6,
+       "threshold": -1.1042493106619367,
+       "tokens": 2447072.0,
+       "vs_best_cap": -0.7501650342048141
+      },
+      {
+       "quantile": 0.65,
+       "threshold": -0.9758371885608152,
+       "tokens": 2450143.0,
+       "vs_best_cap": -0.7523614374246796
+      },
+      {
+       "quantile": 0.7,
+       "threshold": -0.8407339238305745,
+       "tokens": 2461551.0,
+       "vs_best_cap": -0.7605205282524969
+      },
+      {
+       "quantile": 0.75,
+       "threshold": -0.6775860896395531,
+       "tokens": 2393769.0,
+       "vs_best_cap": -0.7120423116947208
+      },
+      {
+       "quantile": 0.8,
+       "threshold": -0.49257281050733775,
+       "tokens": 2451647.0,
+       "vs_best_cap": -0.7534371099882349
+      },
+      {
+       "quantile": 0.85,
+       "threshold": -0.28701823612333366,
+       "tokens": 2478322.0,
+       "vs_best_cap": -0.772515278627087
+      },
+      {
+       "quantile": 0.9,
+       "threshold": -0.013573545260478171,
+       "tokens": 2625016.0,
+       "vs_best_cap": -0.8774319747960764
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 0.2803873206870435,
+       "tokens": 3932467.0,
+       "vs_best_cap": -1.8125311562407247
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -2.581622978705572,
+      "tokens": 1406356.0,
+      "vs_best_cap": -0.005836811031365352
+     }
+    },
+    "theorem_level": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -2.3373904826108616,
+       "tokens": 1385607.0,
+       "vs_best_cap": 0.009003036057202318
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -2.163170684353016,
+       "tokens": 1373159.0,
+       "vs_best_cap": 0.017905943019392856
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -2.1070035812659365,
+       "tokens": 1392845.0,
+       "vs_best_cap": 0.003826361845093107
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -2.0060600097924435,
+       "tokens": 1385354.0,
+       "vs_best_cap": 0.009183983636045001
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -1.9290204833262459,
+       "tokens": 1377720.0,
+       "vs_best_cap": 0.014643880145473243
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -1.8068819610360036,
+       "tokens": 1518992.0,
+       "vs_best_cap": -0.08639495921527396
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -1.64329743380834,
+       "tokens": 1498665.0,
+       "vs_best_cap": -0.07185692982738456
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -1.6263524203430821,
+       "tokens": 1679597.0,
+       "vs_best_cap": -0.2012609113893269
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -1.5526110675712026,
+       "tokens": 1628975.0,
+       "vs_best_cap": -0.16505566104870928
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -1.4548906852558439,
+       "tokens": 1586685.0,
+       "vs_best_cap": -0.13480952227693566
+      },
+      {
+       "quantile": 0.55,
+       "threshold": -1.3901755874342567,
+       "tokens": 1698126.0,
+       "vs_best_cap": -0.2145129971141364
+      },
+      {
+       "quantile": 0.6,
+       "threshold": -1.2203328565963194,
+       "tokens": 1674429.0,
+       "vs_best_cap": -0.19756471736774905
+      },
+      {
+       "quantile": 0.65,
+       "threshold": -1.0605968448117291,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.7,
+       "threshold": -0.8394476913328017,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.75,
+       "threshold": -0.7696077280834338,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.8,
+       "threshold": -0.5505897396740217,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.85,
+       "threshold": -0.4482968832872785,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.9,
+       "threshold": -0.33780306924461534,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.95,
+       "threshold": -0.1249452986142496,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.1,
+      "threshold": -2.163170684353016,
+      "tokens": 1373159.0,
+      "vs_best_cap": 0.017905943019392856
+     }
+    }
+   },
+   "text_lean_probe": {
+    "relative_within": {
+     "within": 0.5466472303206997,
+     "pairs": 686,
+     "mixed_theorems": 40,
+     "samples": 942,
+     "positives": 200,
+     "low95": 0.4578307845385131,
+     "high95": 0.6316189129365467,
+     "low_bonferroni": 0.4456848252572391,
+     "high_bonferroni": 0.6495971092225045
+    },
+    "scored": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": 0.062215471441799855,
+       "tokens": 1439767.0,
+       "vs_best_cap": -0.029732619555927542
+      },
+      {
+       "quantile": 0.1,
+       "threshold": 0.09492614477459409,
+       "tokens": 1439767.0,
+       "vs_best_cap": -0.029732619555927542
+      },
+      {
+       "quantile": 0.15,
+       "threshold": 0.11081263315180608,
+       "tokens": 1684522.0,
+       "vs_best_cap": -0.20478330991027716
+      },
+      {
+       "quantile": 0.2,
+       "threshold": 0.12363323355173143,
+       "tokens": 1684522.0,
+       "vs_best_cap": -0.20478330991027716
+      },
+      {
+       "quantile": 0.25,
+       "threshold": 0.13544847100387922,
+       "tokens": 1686574.0,
+       "vs_best_cap": -0.20625091636002124
+      },
+      {
+       "quantile": 0.3,
+       "threshold": 0.14462573115269953,
+       "tokens": 1442053.0,
+       "vs_best_cap": -0.03136758463590561
+      },
+      {
+       "quantile": 0.35,
+       "threshold": 0.1536494188130766,
+       "tokens": 1838385.0,
+       "vs_best_cap": -0.31482733095169135
+      },
+      {
+       "quantile": 0.4,
+       "threshold": 0.1643421231084843,
+       "tokens": 1847433.0,
+       "vs_best_cap": -0.3212985313207386
+      },
+      {
+       "quantile": 0.45,
+       "threshold": 0.1762936998782429,
+       "tokens": 1844458.0,
+       "vs_best_cap": -0.31917078805173804
+      },
+      {
+       "quantile": 0.5,
+       "threshold": 0.18780441957173696,
+       "tokens": 1841353.0,
+       "vs_best_cap": -0.31695006776594115
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 0.20168153122396304,
+       "tokens": 2176544.0,
+       "vs_best_cap": -0.5566812926666167
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 0.21973829360749564,
+       "tokens": 1974067.0,
+       "vs_best_cap": -0.41186815859018244
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 0.2503106426599757,
+       "tokens": 2335821.0,
+       "vs_best_cap": -0.6705974488537008
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 0.29154901742083633,
+       "tokens": 2536896.0,
+       "vs_best_cap": -0.8144078615643742
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 0.34662703959631525,
+       "tokens": 3132271.0,
+       "vs_best_cap": -1.2402247182975192
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 0.40198314407539204,
+       "tokens": 3159912.0,
+       "vs_best_cap": -1.2599937776919528
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 0.4513068205914377,
+       "tokens": 3161358.0,
+       "vs_best_cap": -1.2610279682018604
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 0.5166111043310584,
+       "tokens": 3530004.0,
+       "vs_best_cap": -1.5246864707712442
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 0.5962894011300347,
+       "tokens": 3600855.0,
+       "vs_best_cap": -1.5753596601332434
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": 0.062215471441799855,
+      "tokens": 1439767.0,
+      "vs_best_cap": -0.029732619555927542
+     }
+    },
+    "relative": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": -1.7455084228229472,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.1,
+       "threshold": -1.1845604240872678,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.15,
+       "threshold": -0.968009592993413,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.2,
+       "threshold": -0.7704406715771944,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.25,
+       "threshold": -0.6265485350985983,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.3,
+       "threshold": -0.47495730570246997,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.35,
+       "threshold": -0.36282627463537453,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.4,
+       "threshold": -0.2487792201361288,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.45,
+       "threshold": -0.16254745079486257,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.5,
+       "threshold": -0.08059261753341661,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.55,
+       "threshold": -0.014061893830915587,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 0.06570222326371851,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 0.17130086895329794,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 0.3354399281837974,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 0.47329190660667697,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 0.7661508385908686,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 1.1522721928640738,
+       "tokens": 1398195.0,
+       "vs_best_cap": 0.0
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 1.6740172097216905,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 2.2605792465949595,
+       "tokens": 1622596.0,
+       "vs_best_cap": -0.16049335035527945
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": -1.7455084228229472,
+      "tokens": 1398195.0,
+      "vs_best_cap": 0.0
+     }
+    },
+    "scored_with_cap": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": 0.062215471441799855,
+       "tokens": 1439767.0,
+       "vs_best_cap": -0.029732619555927542
+      },
+      {
+       "quantile": 0.1,
+       "threshold": 0.09492614477459409,
+       "tokens": 1439767.0,
+       "vs_best_cap": -0.029732619555927542
+      },
+      {
+       "quantile": 0.15,
+       "threshold": 0.11081263315180608,
+       "tokens": 1583610.0,
+       "vs_best_cap": -0.13261025822578398
+      },
+      {
+       "quantile": 0.2,
+       "threshold": 0.12363323355173143,
+       "tokens": 1583610.0,
+       "vs_best_cap": -0.13261025822578398
+      },
+      {
+       "quantile": 0.25,
+       "threshold": 0.13544847100387922,
+       "tokens": 1585662.0,
+       "vs_best_cap": -0.13407786467552807
+      },
+      {
+       "quantile": 0.3,
+       "threshold": 0.14462573115269953,
+       "tokens": 1442053.0,
+       "vs_best_cap": -0.03136758463590561
+      },
+      {
+       "quantile": 0.35,
+       "threshold": 0.1536494188130766,
+       "tokens": 1838385.0,
+       "vs_best_cap": -0.31482733095169135
+      },
+      {
+       "quantile": 0.4,
+       "threshold": 0.1643421231084843,
+       "tokens": 1847433.0,
+       "vs_best_cap": -0.3212985313207386
+      },
+      {
+       "quantile": 0.45,
+       "threshold": 0.1762936998782429,
+       "tokens": 1844458.0,
+       "vs_best_cap": -0.31917078805173804
+      },
+      {
+       "quantile": 0.5,
+       "threshold": 0.18780441957173696,
+       "tokens": 1841353.0,
+       "vs_best_cap": -0.31695006776594115
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 0.20168153122396304,
+       "tokens": 2176544.0,
+       "vs_best_cap": -0.5566812926666167
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 0.21973829360749564,
+       "tokens": 2185655.0,
+       "vs_best_cap": -0.5631975511284191
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 0.2503106426599757,
+       "tokens": 2480223.0,
+       "vs_best_cap": -0.7738748886957827
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 0.29154901742083633,
+       "tokens": 2536896.0,
+       "vs_best_cap": -0.8144078615643742
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 0.34662703959631525,
+       "tokens": 3030143.0,
+       "vs_best_cap": -1.1671819739020668
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 0.40198314407539204,
+       "tokens": 3057784.0,
+       "vs_best_cap": -1.1869510332965003
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 0.4513068205914377,
+       "tokens": 3161358.0,
+       "vs_best_cap": -1.2610279682018604
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 0.5166111043310584,
+       "tokens": 3530004.0,
+       "vs_best_cap": -1.5246864707712442
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 0.5962894011300347,
+       "tokens": 3600855.0,
+       "vs_best_cap": -1.5753596601332434
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.05,
+      "threshold": 0.062215471441799855,
+      "tokens": 1439767.0,
+      "vs_best_cap": -0.029732619555927542
+     }
+    },
+    "theorem_level": {
+     "sweep": [
+      {
+       "quantile": 0.05,
+       "threshold": 0.07946459438555205,
+       "tokens": 1385366.0,
+       "vs_best_cap": 0.009175401142186845
+      },
+      {
+       "quantile": 0.1,
+       "threshold": 0.11121714228517948,
+       "tokens": 1376558.0,
+       "vs_best_cap": 0.015474951634071088
+      },
+      {
+       "quantile": 0.15,
+       "threshold": 0.12035225330375858,
+       "tokens": 1398717.0,
+       "vs_best_cap": -0.0003733384828297215
+      },
+      {
+       "quantile": 0.2,
+       "threshold": 0.1251655595221263,
+       "tokens": 1392696.0,
+       "vs_best_cap": 0.003932927810498588
+      },
+      {
+       "quantile": 0.25,
+       "threshold": 0.13874785409521623,
+       "tokens": 1381309.0,
+       "vs_best_cap": 0.012076999274064026
+      },
+      {
+       "quantile": 0.3,
+       "threshold": 0.14599177867258442,
+       "tokens": 1378872.0,
+       "vs_best_cap": 0.01381996073509062
+      },
+      {
+       "quantile": 0.35,
+       "threshold": 0.16528695150697603,
+       "tokens": 1352609.0,
+       "vs_best_cap": 0.0326034637514796
+      },
+      {
+       "quantile": 0.4,
+       "threshold": 0.17040613805698793,
+       "tokens": 1349041.0,
+       "vs_best_cap": 0.03515532525863707
+      },
+      {
+       "quantile": 0.45,
+       "threshold": 0.19036690245964877,
+       "tokens": 1469348.0,
+       "vs_best_cap": -0.050889182124095766
+      },
+      {
+       "quantile": 0.5,
+       "threshold": 0.21031531571667894,
+       "tokens": 1469348.0,
+       "vs_best_cap": -0.050889182124095766
+      },
+      {
+       "quantile": 0.55,
+       "threshold": 0.2226410440100354,
+       "tokens": 1589468.0,
+       "vs_best_cap": -0.1367999456442055
+      },
+      {
+       "quantile": 0.6,
+       "threshold": 0.2316421441339949,
+       "tokens": 1543012.0,
+       "vs_best_cap": -0.10357425108801
+      },
+      {
+       "quantile": 0.65,
+       "threshold": 0.2466119769537799,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.7,
+       "threshold": 0.27154859548381954,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.75,
+       "threshold": 0.30481750018498166,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.8,
+       "threshold": 0.3338141377682284,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.85,
+       "threshold": 0.37607898150421726,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.9,
+       "threshold": 0.4230364977995847,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      },
+      {
+       "quantile": 0.95,
+       "threshold": 0.5159631006845911,
+       "tokens": Infinity,
+       "vs_best_cap": null
+      }
+     ],
+     "best_in_sample": {
+      "quantile": 0.4,
+      "threshold": 0.17040613805698793,
+      "tokens": 1349041.0,
+      "vs_best_cap": 0.03515532525863707
+     }
+    }
+   }
+  }
+ },
+ "compute": {
+  "host": "login-2",
+  "wall_seconds": 544.2984171690186,
+  "cpu_seconds": 885.614011599,
+  "peak_rss_mb": 2382.4609375,
+  "gpu_seconds": 0,
+  "api_calls": 0,
+  "lean_processes": 0
+ }
+}

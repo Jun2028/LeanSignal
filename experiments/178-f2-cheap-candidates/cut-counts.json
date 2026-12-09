@@ -1,0 +1,26 @@
+{
+ "goedel-minif2f": {
+  "goedel-minif2f-c50|attempts": 556,
+  "goedel-minif2f-c50|rows": 556,
+  "goedel-minif2f-c50|exact": 363,
+  "goedel-minif2f-c25|attempts": 556,
+  "goedel-minif2f-c25|rows": 556,
+  "goedel-minif2f-c25|exact": 368
+ },
+ "goedel-proofnet": {
+  "goedel-proofnet-c50|attempts": 610,
+  "goedel-proofnet-c50|rows": 610,
+  "goedel-proofnet-c50|exact": 473,
+  "goedel-proofnet-c25|attempts": 610,
+  "goedel-proofnet-c25|rows": 610,
+  "goedel-proofnet-c25|exact": 470
+ },
+ "deepseek-minif2f": {
+  "deepseek-minif2f-c50|attempts": 576,
+  "deepseek-minif2f-c50|rows": 576,
+  "deepseek-minif2f-c50|exact": 576,
+  "deepseek-minif2f-c25|attempts": 576,
+  "deepseek-minif2f-c25|rows": 576,
+  "deepseek-minif2f-c25|exact": 576
+ }
+}

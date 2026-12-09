@@ -1,0 +1,142 @@
+{
+ "created": "2026-11-24T06:24:57+0800",
+ "analysis": "213b-g4prime",
+ "arm": "G4P",
+ "m": 2,
+ "blocks": 1576,
+ "module": "c563c3f99fd6246a2412ff6b8127dcf4c748d3aa79f6680d969e6fd8afeb9179",
+ "plan": "2ae06aee090865aa51285a2262bc50f7260310bdd899eb26b45983af5db285cb",
+ "base_module": "ec8d8aab9bd346717b7d3e91b41e778b4866a8846afd0d8876ff8a1266d6ce2f",
+ "e_freeze": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+ "e_freeze_module": "ec8d8aab9bd346717b7d3e91b41e778b4866a8846afd0d8876ff8a1266d6ce2f",
+ "e_freeze_inputs": {
+  "plan": "67eb5a32a4b2c9df74045a86e49db065dbc9c61ee5675943350e8091198c8bf1",
+  "goedel-minif2f/protocol.json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+  "goedel-minif2f/gen/valid": "88d870089c6a7db5349e4dc789a642c85576cf716b3a96d224cc8f762a140f65",
+  "goedel-minif2f/verify/valid": "80840183aed6480b5a78abce6a58dbd78dd7d3d8a8c40851a813e840220eb278",
+  "goedel-minif2f/r1-blocks": "621bb8ae46c2fc1a0977705292650cc7217fd68cd2a5938cbd81bdbc3263395c",
+  "goedel-proofnet/protocol.json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+  "goedel-proofnet/gen/valid": "2079e99431d36eb3dca6fdceca60bfbd356fb36d694aeb58700dc47f96473854",
+  "goedel-proofnet/verify/valid": "63453683a4a46e0d97509a14553ae137f10d3c053d1f510faeddd5575b2fefef",
+  "goedel-proofnet/r1-blocks": "bddd43131fc98794347b9112d34bdee9e73029ed87c2d93bc3b6d5d6c3661cdb"
+ },
+ "e_work_inputs": {
+  "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+  "freeze.json": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+  "boundary-goedel-minif2f.jsonl": "39a9bf35a72b3bed23b90b2c935090782476c971b0aaf09257444d154b8cea3d",
+  "diag-goedel-minif2f.jsonl": "278079b62f32cd8cc018fc6a20ff3bed4cd9c074c6e9f1a8be87e10075c24d3d",
+  "gen-goedel-minif2f.jsonl": "78592070c7896297047d09e6e6d8390f28194873e481d71bb8e47df0131ef3a9",
+  "verify-goedel-minif2f.jsonl": "25ebb512882cb6203b68c8bc5d4c1ecacfc34d39bb4fbba5f8276bfee3d881e6",
+  "boundary-goedel-proofnet.jsonl": "baef07622a3e96f6681e4cbcc329613d726ca610267b12b60b5fac110f558298",
+  "diag-goedel-proofnet.jsonl": "e32a05fba3fcce18187eb6d80964f1247b2e2da005ef3994cb76136e663ba33b",
+  "gen-goedel-proofnet.jsonl": "09a92528a6abb4c5333dcbbbd22556849932de004f45113ca8c120536e9bb94e",
+  "verify-goedel-proofnet.jsonl": "14b6262e1dc6c00dbad15851c2fe50505d2b5171ff7846debf96b204d2e32c13"
+ },
+ "population_sha256": "91401293afaa67b0dbf10bcaecc7470ea24ecad8bb94803353d385010572261b",
+ "population_digest": "7436f99bafcac2190b47f735bbfb3501c0d487ca876c0f4cfb96d46c1ca55211",
+ "population": {
+  "attempts": 788,
+  "counts": {
+   "pooled_attempts": 833,
+   "pooled_theorems": 248,
+   "population_attempts": 788,
+   "population_theorems": 210,
+   "blocks": 1576,
+   "excluded_attempts": 45,
+   "excluded_theorems": 38
+  }
+ },
+ "sibling_sha256": {
+  "goedel-minif2f": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+  "goedel-proofnet": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a"
+ },
+ "seeds": {
+  "sibling": "e-g4p-sibling/<bank>/<theorem>/<sample>[/<source-theorem>/<source-sample>]",
+  "generation": "e-g4p/<bank>/<theorem>/<sample>/G4P/<k>",
+  "order": "e-g4p-order/<bank>/<theorem>",
+  "bootstrap": "e-g4p-boot/<label>",
+  "mde": "e-g4p-mde/<arm-a>/<arm-b>"
+ },
+ "matching": "same theorem, different sample; same pre-declared diagnostic class preferred (522), else any sibling (266, class_match=false); closest truncated diagnostic character length; ties by seed_of(e-g4p-sibling, ...); text outside Git",
+ "reading": "E4-G4P per-candidate pass rate, fixed 788 attempts x 2 blocks, paired by (theorem,sample,k), theorem-clustered stratified bootstrap 2,000 reps, 95% percentile; HELPS if the interval is entirely >0, HURTS if entirely <0, else NO DETECTABLE EFFECT; prospective MDE80 = 2.802 x theorem-level sign-flip null SD",
+ "commands": [
+  "python3 -m leansignal.studies.g4prime populate --work <work>",
+  "python3 -m leansignal.studies.g4prime freeze --work <work>",
+  "python3 -m leansignal.harness.submit ... -- generate --work <work> --model <model>",
+  "python3 -m leansignal.studies.g4prime verify --work <work> --project <cache> --workers 2 --follow --poll 60",
+  "python3 -m leansignal.studies.g4prime analyse --work <work> --out <record>/analysis.json"
+ ],
+ "compute": {
+  "gpu_hours_cap": 5,
+  "lean_cpu_hours_cap": 20,
+  "lean_wall_hours_cap": 6,
+  "lean_workers": 2,
+  "generation_blocks": 1576,
+  "walltime_hours": 4,
+  "max_seconds": 12000
+ },
+ "pre_reduction_e_work_inputs": {
+  "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+  "freeze.json": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+  "boundary-goedel-minif2f.jsonl": "39a9bf35a72b3bed23b90b2c935090782476c971b0aaf09257444d154b8cea3d",
+  "diag-goedel-minif2f.jsonl": "11e8ee6292dd80185338e006eb7d0251553c27aa9ec513553f46c28b90739aa1",
+  "gen-goedel-minif2f.jsonl": "7312850eafc7787d89915c1aaead39ea32fbf3265e6e44e3a8b73cbd820c30eb",
+  "verify-goedel-minif2f.jsonl": "59677999bbbaf5cf47cb194cb09f8dded18ce635e61a7a05f2b8b406c5ab8bcc",
+  "boundary-goedel-proofnet.jsonl": "baef07622a3e96f6681e4cbcc329613d726ca610267b12b60b5fac110f558298",
+  "diag-goedel-proofnet.jsonl": "a52c890111c93fa13497ef01dff716044d4000dbdc621e262c2884d90e6afab3",
+  "gen-goedel-proofnet.jsonl": "0cf3d06337569c1d035d4ce5eb3b992a6be6d8d39d64a2b80029cdc6ee8394f8",
+  "verify-goedel-proofnet.jsonl": "d05c213c6ff3e8d83d787131e56a1d6cc118b3e4f3c0424da6de1ad0c89e1196"
+ },
+ "amendment": {
+  "date": "2026-11-24T07:59:07+0800",
+  "file": "AMENDMENT.md",
+  "reason": "E work rows were reduced to text-free form after this experiment froze; the reduction removed model text and compiler messages only",
+  "changed": [
+   "diag-goedel-minif2f.jsonl",
+   "diag-goedel-proofnet.jsonl",
+   "gen-goedel-minif2f.jsonl",
+   "gen-goedel-proofnet.jsonl",
+   "verify-goedel-minif2f.jsonl",
+   "verify-goedel-proofnet.jsonl"
+  ],
+  "pre_reduction": {
+   "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+   "freeze.json": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+   "boundary-goedel-minif2f.jsonl": "39a9bf35a72b3bed23b90b2c935090782476c971b0aaf09257444d154b8cea3d",
+   "diag-goedel-minif2f.jsonl": "11e8ee6292dd80185338e006eb7d0251553c27aa9ec513553f46c28b90739aa1",
+   "gen-goedel-minif2f.jsonl": "7312850eafc7787d89915c1aaead39ea32fbf3265e6e44e3a8b73cbd820c30eb",
+   "verify-goedel-minif2f.jsonl": "59677999bbbaf5cf47cb194cb09f8dded18ce635e61a7a05f2b8b406c5ab8bcc",
+   "boundary-goedel-proofnet.jsonl": "baef07622a3e96f6681e4cbcc329613d726ca610267b12b60b5fac110f558298",
+   "diag-goedel-proofnet.jsonl": "a52c890111c93fa13497ef01dff716044d4000dbdc621e262c2884d90e6afab3",
+   "gen-goedel-proofnet.jsonl": "0cf3d06337569c1d035d4ce5eb3b992a6be6d8d39d64a2b80029cdc6ee8394f8",
+   "verify-goedel-proofnet.jsonl": "d05c213c6ff3e8d83d787131e56a1d6cc118b3e4f3c0424da6de1ad0c89e1196"
+  },
+  "current": {
+   "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+   "freeze.json": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+   "boundary-goedel-minif2f.jsonl": "39a9bf35a72b3bed23b90b2c935090782476c971b0aaf09257444d154b8cea3d",
+   "diag-goedel-minif2f.jsonl": "278079b62f32cd8cc018fc6a20ff3bed4cd9c074c6e9f1a8be87e10075c24d3d",
+   "gen-goedel-minif2f.jsonl": "78592070c7896297047d09e6e6d8390f28194873e481d71bb8e47df0131ef3a9",
+   "verify-goedel-minif2f.jsonl": "25ebb512882cb6203b68c8bc5d4c1ecacfc34d39bb4fbba5f8276bfee3d881e6",
+   "boundary-goedel-proofnet.jsonl": "baef07622a3e96f6681e4cbcc329613d726ca610267b12b60b5fac110f558298",
+   "diag-goedel-proofnet.jsonl": "e32a05fba3fcce18187eb6d80964f1247b2e2da005ef3994cb76136e663ba33b",
+   "gen-goedel-proofnet.jsonl": "09a92528a6abb4c5333dcbbbd22556849932de004f45113ca8c120536e9bb94e",
+   "verify-goedel-proofnet.jsonl": "14b6262e1dc6c00dbad15851c2fe50505d2b5171ff7846debf96b204d2e32c13"
+  },
+  "integrity_check": {
+   "goedel-minif2f": {
+    "gen": 1692,
+    "verify": 1692,
+    "diag": 282,
+    "boundary": 282
+   },
+   "goedel-proofnet": {
+    "gen": 3306,
+    "verify": 3306,
+    "diag": 551,
+    "boundary": 551
+   }
+  },
+  "design_changes": "none: population, matching, prompts, gates and reading are unchanged; the analysis reads only the retained verdict, class, token and boundary fields"
+ }
+}

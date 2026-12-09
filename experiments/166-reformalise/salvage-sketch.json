@@ -1,0 +1,119 @@
+{
+ "goedel-minif2f": {
+  "failed_in_scope": 533,
+  "joined": 533,
+  "s1": {
+   "auroc_within": 0.5077319587628866,
+   "pairs": 194,
+   "attempts": 533
+  },
+  "s2": {
+   "auroc_within": 0.5,
+   "pairs": 166,
+   "attempts": 463
+  },
+  "s3_proved": {
+   "auroc_within": 0.5662650602409639,
+   "pairs": 166,
+   "attempts": 463
+  },
+  "s3_refuted": {
+   "auroc_within": 0.5,
+   "pairs": 166,
+   "attempts": 463
+  },
+  "s3_labelled": {
+   "auroc_within": 0.5662650602409639,
+   "pairs": 166,
+   "attempts": 463
+  },
+  "neg_length": {
+   "auroc_within": 0.5360824742268041,
+   "pairs": 194,
+   "attempts": 533
+  },
+  "confidence": {
+   "auroc_within": 0.4948453608247423,
+   "pairs": 194,
+   "attempts": 533
+  }
+ },
+ "goedel-proofnet": {
+  "failed_in_scope": 952,
+  "joined": 952,
+  "s1": {
+   "auroc_within": 0.4523809523809524,
+   "pairs": 84,
+   "attempts": 952
+  },
+  "s2": {
+   "auroc_within": 0.5,
+   "pairs": 56,
+   "attempts": 790
+  },
+  "s3_proved": {
+   "auroc_within": 0.5892857142857143,
+   "pairs": 56,
+   "attempts": 790
+  },
+  "s3_refuted": {
+   "auroc_within": 0.5,
+   "pairs": 56,
+   "attempts": 790
+  },
+  "s3_labelled": {
+   "auroc_within": 0.5892857142857143,
+   "pairs": 56,
+   "attempts": 790
+  },
+  "neg_length": {
+   "auroc_within": 0.44047619047619047,
+   "pairs": 84,
+   "attempts": 952
+  },
+  "confidence": {
+   "auroc_within": 0.32142857142857145,
+   "pairs": 84,
+   "attempts": 952
+  }
+ },
+ "deepseek-minif2f": {
+  "failed_in_scope": 622,
+  "joined": 622,
+  "s1": {
+   "auroc_within": 0.5084745762711864,
+   "pairs": 177,
+   "attempts": 622
+  },
+  "s2": {
+   "auroc_within": 0.5,
+   "pairs": 155,
+   "attempts": 567
+  },
+  "s3_proved": {
+   "auroc_within": 0.4873417721518987,
+   "pairs": 158,
+   "attempts": 574
+  },
+  "s3_refuted": {
+   "auroc_within": 0.5,
+   "pairs": 158,
+   "attempts": 574
+  },
+  "s3_labelled": {
+   "auroc_within": 0.4873417721518987,
+   "pairs": 158,
+   "attempts": 574
+  },
+  "neg_length": {
+   "auroc_within": 0.576271186440678,
+   "pairs": 177,
+   "attempts": 622
+  },
+  "confidence": {
+   "auroc_within": 0.5649717514124294,
+   "pairs": 177,
+   "attempts": 622
+  }
+ }
+}

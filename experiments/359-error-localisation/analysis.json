@@ -1,0 +1,149 @@
+{
+ "banks": {
+  "deepseek-minif2f-test": {
+   "argmin_close_share": 0.018083182640144666,
+   "argmin_dist_mean": 0.5221889278662379,
+   "failures": 553,
+   "gaps": {
+    "entropy": {
+     "fail_mean": 0.6259039612215298,
+     "hi": 0.15649752145498305,
+     "lo": 0.1022115333186456,
+     "n_failed": 553,
+     "n_sib": 1023,
+     "point": 0.12937139799227554,
+     "sib_mean": 0.49653256322925426
+    },
+    "logprob": {
+     "fail_mean": 0.6246985399939441,
+     "hi": 0.15679575541065002,
+     "lo": 0.10346083983654203,
+     "n_failed": 553,
+     "n_sib": 1023,
+     "point": 0.13024445754587582,
+     "sib_mean": 0.49445408244806827
+    },
+    "mass_above": {
+     "fail_mean": 0.32867274282416276,
+     "hi": 0.1411189281854172,
+     "lo": 0.06427694276039425,
+     "n_failed": 553,
+     "n_sib": 1023,
+     "point": 0.10323291167906459,
+     "sib_mean": 0.22543983114509816
+    },
+    "top20_mean_logprob": {
+     "fail_mean": 0.4885620294000122,
+     "hi": 0.015628345267595142,
+     "lo": -0.047975364282974615,
+     "n_failed": 553,
+     "n_sib": 1023,
+     "point": -0.016075602912900833,
+     "sib_mean": 0.504637632312913
+    }
+   },
+   "global_pct_mean": 0.40424793241307344,
+   "theorems": 94,
+   "yield_stats": {
+    "failed": 1606,
+    "no_alignment": 12,
+    "no_error_line": 170,
+    "no_sibling": 871,
+    "ok": 553
+   }
+  },
+  "goedel-minif2f-test": {
+   "argmin_close_share": 0.01440922190201729,
+   "argmin_dist_mean": 0.5962425944256527,
+   "failures": 694,
+   "gaps": {
+    "entropy": {
+     "fail_mean": 0.6533629456858142,
+     "hi": 0.1669295580824,
+     "lo": 0.10826750911302421,
+     "n_failed": 694,
+     "n_sib": 1271,
+     "point": 0.13870460537837193,
+     "sib_mean": 0.5146583403074423
+    },
+    "logprob": {
+     "fail_mean": 0.6463256636503282,
+     "hi": 0.16188142469314332,
+     "lo": 0.1032579464529072,
+     "n_failed": 694,
+     "n_sib": 1271,
+     "point": 0.13368551862393063,
+     "sib_mean": 0.5126401450263975
+    },
+    "mass_above": {
+     "fail_mean": 0.3873688586676687,
+     "hi": 0.17322280149126473,
+     "lo": 0.09646725192637706,
+     "n_failed": 694,
+     "n_sib": 1271,
+     "point": 0.13469244344868608,
+     "sib_mean": 0.2526764152189826
+    },
+    "top20_mean_logprob": {
+     "fail_mean": 0.34317308683456466,
+     "hi": -0.10003586679337126,
+     "lo": -0.16994327560390268,
+     "n_failed": 694,
+     "n_sib": 1271,
+     "point": -0.13535177668968496,
+     "sib_mean": 0.4785248635242496
+    }
+   },
+   "global_pct_mean": 0.4486558970690782,
+   "theorems": 120,
+   "yield_stats": {
+    "failed": 1398,
+    "no_alignment": 13,
+    "no_error_line": 245,
+    "no_sibling": 446,
+    "ok": 694
+   }
+  }
+ },
+ "definition": "near-band percentile of a window-mean per-token family at the first-error line: share of band windows (16-token mean, stride 4, windows whose centre lies within +-10% of the proof length around the error centre) that are more confident than the error window, so a higher percentile means the error window is more uncertain; logprob (lower = more uncertain), entropy and mass_above (higher = more uncertain) read this way; top20_mean_logprob reads the opposite under the flatter-head convention and is not a named result; the sibling plant is the same quantity at the same relative position of the theorem's passing attempts; gap = failed mean minus plant mean.",
+ "pooled": {
+  "entropy": {
+   "fail_mean": 0.6411858659674909,
+   "hi": 0.15474108949228782,
+   "lo": 0.11330502830198641,
+   "n_failed": 1247,
+   "n_sib": 2294,
+   "point": 0.13461064246518661,
+   "sib_mean": 0.5065752235023043
+  },
+  "logprob": {
+   "fail_mean": 0.6367348060865909,
+   "hi": 0.15163716310588748,
+   "lo": 0.11130963525196126,
+   "n_failed": 1247,
+   "n_sib": 2294,
+   "point": 0.13220466193971858,
+   "sib_mean": 0.5045301441468724
+  },
+  "mass_above": {
+   "fail_mean": 0.36133922589985895,
+   "hi": 0.14882611032472157,
+   "lo": 0.0930850556831388,
+   "n_failed": 1247,
+   "n_sib": 2294,
+   "point": 0.12080885493004104,
+   "sib_mean": 0.2405303709698179
+  },
+  "top20_mean_logprob": {
+   "fail_mean": 0.40764789456406947,
+   "hi": -0.054468727416668646,
+   "lo": -0.10973504786786381,
+   "n_failed": 1247,
+   "n_sib": 2294,
+   "point": -0.08252185233890846,
+   "sib_mean": 0.49016974690297793
+  }
+ },
+ "split": "test",
+ "verdict": "CONFIRMED-LOCALISES"
+}

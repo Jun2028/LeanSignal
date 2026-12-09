@@ -1,0 +1,45 @@
+{
+ "theorems": 154,
+ "screen": {
+  "garbage_share": 0.07386363636363637,
+  "all_degenerate_theorems": 0,
+  "triggered": false,
+  "inspected_clean": false,
+  "ok": true
+ },
+ "proofnet_rule": {
+  "mixed_at_risk": 7,
+  "checks": {
+   "accepted": {
+    "ok": true
+   },
+   "floor": {
+    "value": null,
+    "max": 0.9,
+    "ok": false
+   },
+   "power_at_floor": {
+    "value": null,
+    "simulated_size": null,
+    "min": 0.8,
+    "ok": false
+   },
+   "power_at_modest": {
+    "auroc": 0.7,
+    "value": 0.495,
+    "simulated_size": 6,
+    "min": 0.8,
+    "ok": false
+   }
+  },
+  "minif2f_stays_primary": false,
+  "verdict": "miniF2F-valid is not primary: ProofNet# valid becomes primary if it passes the same rule"
+ },
+ "power_at_modest": {
+  "proofnet": 0.495,
+  "minif2f": 1.0
+ },
+ "minif2f_stays_primary": false,
+ "primary": "miniF2F-valid",
+ "reason": "both banks fail: larger P(0.70, M) is primary, a tie goes to miniF2F; C4 underpowered on both"
+}

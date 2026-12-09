@@ -1,0 +1,56 @@
+{
+  "module": "leansignal/analysis/pool_controls.py",
+  "module_sha": "f96dfba8e80da34eafcdd56816a3d4861d0252a9771123f6ebded8dfb574f865",
+  "plan": "experiments/353-pool-controls/PLAN.md",
+  "plan_sha": "08e02c3f2243a192827b4c5f6855961e4ff529fe1557980045e52d5e090e173d",
+  "split": "test",
+  "banks": {
+    "goedel-minif2f-test": {
+      "run": "data/002-rollouts-v2-20261114",
+      "files": 488,
+      "digest": "7ef3a6e16f4695aa45cf3746ca9c318056cb9ebd88a6d38e05f42220b1baa70d",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+      "protocol": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67"
+    },
+    "deepseek-minif2f-test": {
+      "run": "data/054-second-prover-test-20261114",
+      "files": 488,
+      "digest": "65ff82f982a424a5d126f2812a3bf62b5aef0ca16b8e91a355ea9c23f5cc645b",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+      "protocol": "941a036ef5462598c0714d676b5e43614b1ce47499116924e35e8972843216d6"
+    },
+    "lean-workbook-test": {
+      "run": "data/129-lean-workbook/bank",
+      "files": 896,
+      "digest": "dd8c087335cfe322af4b084964d47f688c6c63f680cb362d6831e083f6c64c97",
+      "bank_json": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1",
+      "protocol": "9f838ed997fecc1f02154555146945a9ed89ce799bd62effa5dc1a7a208a91aa"
+    }
+  },
+  "reference": {
+    "theorems": 16,
+    "seed": 353
+  },
+  "gate": {
+    "goedel-minif2f-test": {
+      "text5": 0.6230243485689876,
+      "body": 0.5774241777018368,
+      "solved": 80.0,
+      "expected": 73.549
+    },
+    "deepseek-minif2f-test": {
+      "text5": 0.6694033935413246,
+      "body": 0.5617131910235359,
+      "solved": 67.0,
+      "expected": 56.969
+    },
+    "lean-workbook-test": {
+      "text5": 0.6207253886010363,
+      "body": 0.5694300518134715,
+      "solved": 52.0,
+      "expected": 44.339
+    }
+  },
+  "boot": 4000,
+  "seed": 353
+}

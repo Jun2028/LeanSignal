@@ -1,0 +1,206 @@
+{
+ "bank": "proofnet-test",
+ "bootstrap": {
+  "cluster": "theorem",
+  "replicates": 4000,
+  "seed": 359
+ },
+ "class_split": {
+  "classes": {
+   "other": {
+    "failures": 17,
+    "logprob": {
+     "fail_mean": 0.7221202867898516,
+     "hi": 0.25867545023259314,
+     "lo": 0.042624632194533135,
+     "n_failed": 17,
+     "n_plants": 30,
+     "plant_mean": 0.5597299426676415,
+     "point": 0.1623903441222101
+    },
+    "plants": 30,
+    "theorems": 11
+   },
+   "parse": {
+    "failures": 1,
+    "logprob": {
+     "fail_mean": 0.9894459102902374,
+     "hi": 0.5834308726962525,
+     "lo": 0.5834308726962525,
+     "n_failed": 1,
+     "n_plants": 1,
+     "plant_mean": 0.40601503759398494,
+     "point": 0.5834308726962525
+    },
+    "plants": 1,
+    "theorems": 1
+   },
+   "tactic-failed": {
+    "failures": 46,
+    "logprob": {
+     "fail_mean": 0.5950881332262942,
+     "hi": 0.3228844496087348,
+     "lo": 0.029299191909080903,
+     "n_failed": 46,
+     "n_plants": 78,
+     "plant_mean": 0.41676365115393493,
+     "point": 0.17832448207235924
+    },
+    "plants": 78,
+    "theorems": 17
+   },
+   "type-mismatch": {
+    "failures": 34,
+    "logprob": {
+     "fail_mean": 0.7114041696335844,
+     "hi": 0.24243303574424255,
+     "lo": 0.05661419885942449,
+     "n_failed": 34,
+     "n_plants": 57,
+     "plant_mean": 0.5465307343303415,
+     "point": 0.16487343530324294
+    },
+    "plants": 57,
+    "theorems": 15
+   },
+   "unknown-name": {
+    "failures": 36,
+    "logprob": {
+     "fail_mean": 0.7301830576595527,
+     "hi": 0.25992150789125296,
+     "lo": 0.16185457177327842,
+     "n_failed": 36,
+     "n_plants": 55,
+     "plant_mean": 0.516917740278335,
+     "point": 0.21326531738121768
+    },
+    "plants": 55,
+    "theorems": 11
+   },
+   "unsolved-goals": {
+    "failures": 19,
+    "logprob": {
+     "fail_mean": 0.39015397108443733,
+     "hi": -0.011221126729403785,
+     "lo": -0.22670129329361008,
+     "n_failed": 19,
+     "n_plants": 33,
+     "plant_mean": 0.4937223595325701,
+     "point": -0.10356838844813276
+    },
+    "plants": 33,
+    "theorems": 8
+   }
+  },
+  "classifier": "failure_class_gap.class_of_printed",
+  "convention": "printed"
+ },
+ "compute": {
+  "api_calls": 0,
+  "device": "CPU",
+  "generation": false,
+  "gpu": false,
+  "lean_calls": 0
+ },
+ "definition": "Near-band percentile of a window-mean per-token family at the line the failure map aligns on: for each failed attempt of the ProofNet#-test bank, rel = target / n with target the token whose next-token prediction is the first printed error line's first token; p = share of +-10%-of-n band windows (16-token mean, stride 4) that are more confident than the window nearest rel, so a higher percentile means the error window is more uncertain; logprob (lower = more uncertain), entropy and mass_above (higher = more uncertain) read this way; top20_mean_logprob reads the opposite under the flatter-head convention and is not a named result; each plant is the same quantity at the failure's rel; gap = mean(p_failed) - mean(p_plants), theorem-clustered bootstrap (4,000 replicates, seed 359). Descriptive; no bar, no verdict.",
+ "exclusions": {
+  "failure_length_mismatch": 0,
+  "failure_no_arrays": 0,
+  "failure_no_percentile": 0,
+  "no_plant_left": 0,
+  "plant_length_mismatch": 0,
+  "plant_no_arrays": 0,
+  "plant_no_percentile": 0,
+  "plants_used": 254,
+  "rows_used": 153
+ },
+ "families": {
+  "entropy": {
+   "fail_mean": 0.6308458170928464,
+   "hi": 0.17848738453354507,
+   "lo": 0.06748666516188849,
+   "n_failed": 153,
+   "n_plants": 254,
+   "n_theorems": 25,
+   "plant_mean": 0.5070004500584345,
+   "point": 0.12384536703441185
+  },
+  "logprob": {
+   "fail_mean": 0.6439660275033813,
+   "hi": 0.20595101134426527,
+   "lo": 0.09002421102579145,
+   "n_failed": 153,
+   "n_plants": 254,
+   "n_theorems": 25,
+   "plant_mean": 0.49441355726119235,
+   "point": 0.14955247024218893
+  },
+  "mass_above": {
+   "fail_mean": 0.5043156276972993,
+   "hi": 0.34249364746847255,
+   "lo": 0.18856193010039535,
+   "n_failed": 153,
+   "n_plants": 254,
+   "n_theorems": 25,
+   "plant_mean": 0.23741872323469734,
+   "point": 0.26689690446260195
+  },
+  "top20_mean_logprob": {
+   "fail_mean": 0.38435845598352575,
+   "hi": -0.04651549192359436,
+   "lo": -0.17368858609567472,
+   "n_failed": 153,
+   "n_plants": 254,
+   "n_theorems": 25,
+   "plant_mean": 0.4947662102659508,
+   "point": -0.11040775428242505
+  }
+ },
+ "population": {
+  "failures": 153,
+  "generated_tokens": {
+   "max": 15133,
+   "median": 2131,
+   "min": 873
+  },
+  "mixed_theorems_note": "the bank has 26 mixed theorems (364); one (proofnet_Rudin_exercise_1_17) contributes no frozen row because bank_pairs tries only the first two eligible passing attempts and neither boundary falls within the 2% band. A third eligible pass exists; the third_pass block reads the excluded failures against it.",
+  "plants": 254,
+  "rel": {
+   "max": 0.9994713539945814,
+   "median": 0.9194943446440452,
+   "min": 0.6718181818181819
+  },
+  "sha256": "cceb3ab3c2655279b611c7cb6bae2e41483ff01500001f692a38da134a19bb71",
+  "theorems": 25,
+  "unique_attempts": 198,
+  "unique_failures": 153,
+  "unique_plant_attempts": 45,
+  "yield_": {
+   "failed": 1943,
+   "no_error_line": 267,
+   "no_error_line_in_grid": 17,
+   "no_sibling": 1506,
+   "ok": 153
+  }
+ },
+ "prover": "Goedel-ProVer-V2-8B",
+ "question": "Does the token-probability mark that 359/386 read on miniF2F appear on the hard ProofNet#-test bank, which the map excludes?",
+ "split": "test",
+ "third_pass": {
+  "logprob": {
+   "fail_mean": 0.6314805704861483,
+   "hi": 0.20076557662673203,
+   "lo": 0.08189803031124851,
+   "n_failed": 176,
+   "n_plants": 283,
+   "n_theorems": 26,
+   "plant_mean": 0.4907135723464594,
+   "point": 0.14076699813968885
+  },
+  "plant_instances_added": 29,
+  "plants_used": 283,
+  "rows_added": 23,
+  "rows_used": 176,
+  "theorems_added": 6
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "module": "af4acc747d466329f2a6f2a03e4d9c8e3b4f5cb302615aadb5fc4e6cf9e31601",
+  "plan": "c622ce4f96bcbe0f0d21626b4bd46ce3416e38bf9a4aea68671f006ce1354124",
+  "banks": [
+    "goedel-minif2f-test",
+    "deepseek-minif2f-test"
+  ],
+  "inputs": {
+    "goedel-minif2f-test": {
+      "run_files": 489,
+      "run_digest": "9284b2ae5ae2ff4039f1e7ff4c7c78dd17e88cae1f3140f58b89908927483aba",
+      "feature_files": 3904,
+      "feature_digest": "bd89365ae9aa5c69e8502e99185540b692e60826610775af6643fea41965c2be"
+    },
+    "deepseek-minif2f-test": {
+      "run_files": 489,
+      "run_digest": "35921642e8130a30a1808402983ce258786676a9697f95e8f83ab590187e972e",
+      "feature_files": 3904,
+      "feature_digest": "d910a3336e89f3a066d2201df9b718ff8b87c4736eb9a2fe959c2830c0369f2f"
+    }
+  }
+}

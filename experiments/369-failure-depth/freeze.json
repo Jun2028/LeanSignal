@@ -1,0 +1,39 @@
+{
+  "created": "2026-11-26T06:47:55+08:00",
+  "module": {
+    "path": "leansignal/analysis/depth_curve.py",
+    "sha": "6cafdca152f9272dacd14a8a1c822773380bf506c1f62382ec08114f58da2b81"
+  },
+  "plan": {
+    "path": "experiments/369-failure-depth/PLAN.md",
+    "sha": "625fb396a123f4c6658a585e2b81d9117cdc95ddf0016568c2c66ef4f3ea66b2"
+  },
+  "labels": {
+    "path": "experiments/197-misformalisation/labels.json",
+    "sha": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e"
+  },
+  "sources": {
+    "false": {
+      "files": 61,
+      "digest": "815734837bc075a04836afaabe9a88c26fa7d9e84a0707677b49c12c2a175c22"
+    },
+    "true": {
+      "files": 310,
+      "digest": "24cf734dd3428c242bace005b2e1179ed7cae06b9bec678929b32e734a9b911b"
+    },
+    "negation": {
+      "files": 60,
+      "digest": "8ea7649954fe228851ea076f6890ed81f4b27ad50d340efe11564ea49ba8a2d4"
+    }
+  },
+  "design": {
+    "samples": 16,
+    "negation_samples": 8,
+    "fresh": 8,
+    "direct_through": 8,
+    "bootstrap": 2000,
+    "seed": 369,
+    "label_error": "proofnet_Ireland_Rosen_exercise_2_21"
+  },
+  "amendment": "reporting amendment 2026-11-26 (after the first frozen read at commit 9e418ef): the first run wrote the primary curve; this version adds the pre-declared split and label-error secondaries, the per-depth bootstrap sign share, and the extrapolated bootstrap over every replicate. A post-verification reporting fix records wall and CPU seconds separately instead of a wall timer stored under cpu_seconds. The primary estimands, data, seed and shared statements are unchanged; the direct block is checked identical against the first read."
+}

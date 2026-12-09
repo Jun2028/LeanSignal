@@ -1,0 +1,1230 @@
+{
+ "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+ "table": {
+  "path": "work/leansignal-386-printed/table.csv",
+  "sha256": "4ca042a91da95df85c32f4f28f6dfa26c89dda252b587222ada1f9367ba702c7"
+ },
+ "tolerances": {
+  "abs_tokens": 2,
+  "percent": 0.1
+ },
+ "convention": "ratio of means (primary) and mean of pair ratios (alternative), 2000 theorem-clustered replays, seed 386",
+ "banks": {
+  "deepseek-minif2f": {
+   "pairs": 646,
+   "split": "valid",
+   "median_line": {
+    "failure": 13.0,
+    "sibling": 18.0,
+    "n_failures": 385,
+    "n_siblings": 659
+   },
+   "layers": {
+    "l1": {
+     "all": {
+      "n_pairs": 646,
+      "n_theorems": 88,
+      "failure_mean": 24.827470936532507,
+      "sibling_mean": 22.848362670278636,
+      "ratio": 1.086619259979986,
+      "diff": 1.9791082662538706,
+      "mean_pair_ratio": 1.2691246426109757,
+      "median_failure_line": 13.0,
+      "median_sibling_line": 18.0,
+      "ratio_ci": [
+       1.0358397144246771,
+       1.1423451531293745
+      ],
+      "diff_ci": [
+       0.8322271672886687,
+       3.176233406687479
+      ],
+      "mean_pair_ratio_ci": [
+       1.1812930828110664,
+       1.3650185664146273
+      ]
+     },
+     "abs2": {
+      "n_pairs": 114,
+      "n_theorems": 48,
+      "failure_mean": 23.73249892982456,
+      "sibling_mean": 23.887118903508767,
+      "ratio": 0.9935270563893122,
+      "diff": -0.1546199736842091,
+      "mean_pair_ratio": 1.0609731050135578,
+      "median_failure_line": 7.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       0.9234443583669478,
+       1.0669843629312545
+      ],
+      "diff_ci": [
+       -1.860839893843655,
+       1.572534497240509
+      ],
+      "mean_pair_ratio_ci": [
+       0.9765535533288502,
+       1.161391771991819
+      ]
+     },
+     "pct10": {
+      "n_pairs": 80,
+      "n_theorems": 45,
+      "failure_mean": 24.180409062499997,
+      "sibling_mean": 23.28612025,
+      "ratio": 1.03840437148391,
+      "diff": 0.8942888124999975,
+      "mean_pair_ratio": 1.1124256136539654,
+      "median_failure_line": 15.0,
+      "median_sibling_line": 15.0,
+      "ratio_ci": [
+       0.9697874106052142,
+       1.1242882033898758
+      ],
+      "diff_ci": [
+       -0.7273588430301751,
+       2.786053304889646
+      ],
+      "mean_pair_ratio_ci": [
+       1.015806188202741,
+       1.2370728469895598
+      ]
+     },
+     "spearman_failure": 0.012041463828720048,
+     "spearman_sibling": -0.018986280402127312
+    },
+    "l2": {
+     "all": {
+      "n_pairs": 646,
+      "n_theorems": 88,
+      "failure_mean": 52.584966580495355,
+      "sibling_mean": 48.96193965789474,
+      "ratio": 1.0739968013505043,
+      "diff": 3.6230269226006158,
+      "mean_pair_ratio": 1.1447737918493885,
+      "median_failure_line": 13.0,
+      "median_sibling_line": 18.0,
+      "ratio_ci": [
+       1.045018684694719,
+       1.106517673097246
+      ],
+      "diff_ci": [
+       2.241329471200616,
+       5.104346206973242
+      ],
+      "mean_pair_ratio_ci": [
+       1.1006205992987121,
+       1.1959161758451164
+      ]
+     },
+     "abs2": {
+      "n_pairs": 114,
+      "n_theorems": 48,
+      "failure_mean": 50.960973350877204,
+      "sibling_mean": 49.74891471929825,
+      "ratio": 1.02436351905198,
+      "diff": 1.2120586315789552,
+      "mean_pair_ratio": 1.0600653335782442,
+      "median_failure_line": 7.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       0.9759587944958611,
+       1.074334896132474
+      ],
+      "diff_ci": [
+       -1.2105718237423309,
+       3.6198635396929895
+      ],
+      "mean_pair_ratio_ci": [
+       0.9993919948843345,
+       1.1224384800908194
+      ]
+     },
+     "pct10": {
+      "n_pairs": 80,
+      "n_theorems": 45,
+      "failure_mean": 52.219094687500004,
+      "sibling_mean": 49.922816987500006,
+      "ratio": 1.0459965570567653,
+      "diff": 2.2962776999999974,
+      "mean_pair_ratio": 1.0796435764495784,
+      "median_failure_line": 15.0,
+      "median_sibling_line": 15.0,
+      "ratio_ci": [
+       0.998497978274431,
+       1.1045185433023053
+      ],
+      "diff_ci": [
+       -0.07742699194200141,
+       5.052009768676485
+      ],
+      "mean_pair_ratio_ci": [
+       1.0219707445717299,
+       1.1470566461957925
+      ]
+     },
+     "spearman_failure": 0.06283794514015409,
+     "spearman_sibling": 0.14656614714579885
+    },
+    "l3": {
+     "all": {
+      "n_pairs": 646,
+      "n_theorems": 88,
+      "failure_mean": 106.9829614860681,
+      "sibling_mean": 100.10403366408669,
+      "ratio": 1.0687177885864683,
+      "diff": 6.878927821981421,
+      "mean_pair_ratio": 1.1700067817844502,
+      "median_failure_line": 13.0,
+      "median_sibling_line": 18.0,
+      "ratio_ci": [
+       1.0358870727703402,
+       1.1054043028334766
+      ],
+      "diff_ci": [
+       3.6380560921351113,
+       10.278267946356543
+      ],
+      "mean_pair_ratio_ci": [
+       1.102588586809809,
+       1.245466257464924
+      ]
+     },
+     "abs2": {
+      "n_pairs": 114,
+      "n_theorems": 48,
+      "failure_mean": 106.78660083333332,
+      "sibling_mean": 104.62569847368421,
+      "ratio": 1.0206536481110577,
+      "diff": 2.160902359649114,
+      "mean_pair_ratio": 1.056625650893846,
+      "median_failure_line": 7.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       0.9727088745806882,
+       1.0756306869095476
+      ],
+      "diff_ci": [
+       -2.9849546957589457,
+       7.589055957672934
+      ],
+      "mean_pair_ratio_ci": [
+       0.9926846979164871,
+       1.1297238405164194
+      ]
+     },
+     "pct10": {
+      "n_pairs": 80,
+      "n_theorems": 45,
+      "failure_mean": 106.6780967375,
+      "sibling_mean": 101.9024002375,
+      "ratio": 1.0468653975654103,
+      "diff": 4.775696499999995,
+      "mean_pair_ratio": 1.0770298394197941,
+      "median_failure_line": 15.0,
+      "median_sibling_line": 15.0,
+      "ratio_ci": [
+       0.9994385567961058,
+       1.1060412600606873
+      ],
+      "diff_ci": [
+       -0.059385793602960736,
+       10.317141410668027
+      ],
+      "mean_pair_ratio_ci": [
+       1.0221973906826158,
+       1.1467446139614539
+      ]
+     },
+     "spearman_failure": -0.1627538357706924,
+     "spearman_sibling": -0.027322698675008767
+    },
+    "l4": {
+     "all": {
+      "n_pairs": 646,
+      "n_theorems": 88,
+      "failure_mean": 247.55553123839007,
+      "sibling_mean": 228.48304569504646,
+      "ratio": 1.083474401723441,
+      "diff": 19.072485543343618,
+      "mean_pair_ratio": 1.2388813112977202,
+      "median_failure_line": 13.0,
+      "median_sibling_line": 18.0,
+      "ratio_ci": [
+       1.0319792859755161,
+       1.1375150069134408
+      ],
+      "diff_ci": [
+       7.439878298183017,
+       30.33134441061896
+      ],
+      "mean_pair_ratio_ci": [
+       1.1586375834906297,
+       1.3269059439777464
+      ]
+     },
+     "abs2": {
+      "n_pairs": 114,
+      "n_theorems": 48,
+      "failure_mean": 250.12553259649124,
+      "sibling_mean": 244.2762839473684,
+      "ratio": 1.0239452170902645,
+      "diff": 5.849248649122842,
+      "mean_pair_ratio": 1.0974173753115528,
+      "median_failure_line": 7.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       0.9467698408010319,
+       1.1071048561472463
+      ],
+      "diff_ci": [
+       -13.73151421855572,
+       25.10133410331541
+      ],
+      "mean_pair_ratio_ci": [
+       1.008724536522178,
+       1.2009466855362072
+      ]
+     },
+     "pct10": {
+      "n_pairs": 80,
+      "n_theorems": 45,
+      "failure_mean": 246.9136871875,
+      "sibling_mean": 239.287713275,
+      "ratio": 1.0318694754867581,
+      "diff": 7.625973912500001,
+      "mean_pair_ratio": 1.117119681535955,
+      "median_failure_line": 15.0,
+      "median_sibling_line": 15.0,
+      "ratio_ci": [
+       0.9473942947283152,
+       1.1328584447230372
+      ],
+      "diff_ci": [
+       -13.5499993428847,
+       30.076520587602385
+      ],
+      "mean_pair_ratio_ci": [
+       1.0104640994726841,
+       1.2448462413486299
+      ]
+     },
+     "spearman_failure": -0.23122252588672837,
+     "spearman_sibling": -0.09057505216056948
+    }
+   }
+  },
+  "deepseek-minif2f-test": {
+   "pairs": 956,
+   "split": "test",
+   "median_line": {
+    "failure": 21.0,
+    "sibling": 20.0,
+    "n_failures": 533,
+    "n_siblings": 975
+   },
+   "layers": {
+    "l1": {
+     "all": {
+      "n_pairs": 956,
+      "n_theorems": 92,
+      "failure_mean": 26.15832555125523,
+      "sibling_mean": 23.514404430962344,
+      "ratio": 1.1124383621135447,
+      "diff": 2.6439211202928874,
+      "mean_pair_ratio": 1.2660543623884273,
+      "median_failure_line": 21.0,
+      "median_sibling_line": 21.0,
+      "ratio_ci": [
+       1.0689173118497075,
+       1.160447461520968
+      ],
+      "diff_ci": [
+       1.648525742435854,
+       3.712330139584436
+      ],
+      "mean_pair_ratio_ci": [
+       1.2004457232427408,
+       1.335868263994198
+      ]
+     },
+     "abs2": {
+      "n_pairs": 130,
+      "n_theorems": 59,
+      "failure_mean": 27.604600115384617,
+      "sibling_mean": 25.277880738461537,
+      "ratio": 1.0920456663672309,
+      "diff": 2.32671937692308,
+      "mean_pair_ratio": 1.1661288306069966,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 9.0,
+      "ratio_ci": [
+       1.0196548602289865,
+       1.1614009925091107
+      ],
+      "diff_ci": [
+       0.49515132864795897,
+       4.002435065814452
+      ],
+      "mean_pair_ratio_ci": [
+       1.0726553115918795,
+       1.2538504090392277
+      ]
+     },
+     "pct10": {
+      "n_pairs": 97,
+      "n_theorems": 49,
+      "failure_mean": 27.875309123711343,
+      "sibling_mean": 24.818523072164947,
+      "ratio": 1.123165509996633,
+      "diff": 3.0567860515463963,
+      "mean_pair_ratio": 1.225759356097212,
+      "median_failure_line": 25.0,
+      "median_sibling_line": 26.0,
+      "ratio_ci": [
+       1.0365863448942283,
+       1.2202530521862605
+      ],
+      "diff_ci": [
+       0.9509425614665633,
+       5.25568875509167
+      ],
+      "mean_pair_ratio_ci": [
+       1.0997970566029338,
+       1.3705170170676502
+      ]
+     },
+     "spearman_failure": 0.10036884731215341,
+     "spearman_sibling": -0.0957051033641757
+    },
+    "l2": {
+     "all": {
+      "n_pairs": 956,
+      "n_theorems": 92,
+      "failure_mean": 53.797928986401665,
+      "sibling_mean": 49.366403079497914,
+      "ratio": 1.0897680533817176,
+      "diff": 4.431525906903751,
+      "mean_pair_ratio": 1.1447057498100512,
+      "median_failure_line": 21.0,
+      "median_sibling_line": 21.0,
+      "ratio_ci": [
+       1.0660541481347048,
+       1.1165272875290149
+      ],
+      "diff_ci": [
+       3.282647208664251,
+       5.674120528966633
+      ],
+      "mean_pair_ratio_ci": [
+       1.11341866226816,
+       1.1795649474237018
+      ]
+     },
+     "abs2": {
+      "n_pairs": 130,
+      "n_theorems": 59,
+      "failure_mean": 54.84435620769231,
+      "sibling_mean": 49.67104108461538,
+      "ratio": 1.1041515339745769,
+      "diff": 5.173315123076925,
+      "mean_pair_ratio": 1.1413126279089694,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 9.0,
+      "ratio_ci": [
+       1.048326165710864,
+       1.1568719354258312
+      ],
+      "diff_ci": [
+       2.4343008846818264,
+       7.630385157100472
+      ],
+      "mean_pair_ratio_ci": [
+       1.080242913883081,
+       1.2053215663527215
+      ]
+     },
+     "pct10": {
+      "n_pairs": 97,
+      "n_theorems": 49,
+      "failure_mean": 54.71876864948454,
+      "sibling_mean": 49.76089011340207,
+      "ratio": 1.0996340404036937,
+      "diff": 4.957878536082468,
+      "mean_pair_ratio": 1.1418118015255327,
+      "median_failure_line": 25.0,
+      "median_sibling_line": 26.0,
+      "ratio_ci": [
+       1.0373790470633166,
+       1.162157628033979
+      ],
+      "diff_ci": [
+       1.9269372435000023,
+       7.853239024418594
+      ],
+      "mean_pair_ratio_ci": [
+       1.0690962151270715,
+       1.2165181553831201
+      ]
+     },
+     "spearman_failure": 0.03817351384651301,
+     "spearman_sibling": 0.0435828473175193
+    },
+    "l3": {
+     "all": {
+      "n_pairs": 956,
+      "n_theorems": 92,
+      "failure_mean": 108.04806549372387,
+      "sibling_mean": 101.28308674581591,
+      "ratio": 1.0667927781948987,
+      "diff": 6.764978747907961,
+      "mean_pair_ratio": 1.1462026708376272,
+      "median_failure_line": 21.0,
+      "median_sibling_line": 21.0,
+      "ratio_ci": [
+       1.0391576034570154,
+       1.097776885038791
+      ],
+      "diff_ci": [
+       3.9892689449059424,
+       9.772390002189812
+      ],
+      "mean_pair_ratio_ci": [
+       1.1047713409386448,
+       1.1930864300194994
+      ]
+     },
+     "abs2": {
+      "n_pairs": 130,
+      "n_theorems": 59,
+      "failure_mean": 110.81428160769232,
+      "sibling_mean": 106.03485460769231,
+      "ratio": 1.045074112825287,
+      "diff": 4.7794270000000125,
+      "mean_pair_ratio": 1.1091010295943613,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 9.0,
+      "ratio_ci": [
+       0.9981115202813712,
+       1.092615247084149
+      ],
+      "diff_ci": [
+       -0.20468856199084443,
+       9.653599984297497
+      ],
+      "mean_pair_ratio_ci": [
+       1.0357070095778673,
+       1.1955114650566825
+      ]
+     },
+     "pct10": {
+      "n_pairs": 97,
+      "n_theorems": 49,
+      "failure_mean": 110.07607814432988,
+      "sibling_mean": 104.4724379072165,
+      "ratio": 1.053637498553351,
+      "diff": 5.603640237113382,
+      "mean_pair_ratio": 1.120871984721087,
+      "median_failure_line": 25.0,
+      "median_sibling_line": 26.0,
+      "ratio_ci": [
+       0.9965919276749341,
+       1.1182344583474149
+      ],
+      "diff_ci": [
+       -0.36947562582423926,
+       11.989084570851722
+      ],
+      "mean_pair_ratio_ci": [
+       1.031368952104624,
+       1.2246470853355549
+      ]
+     },
+     "spearman_failure": -0.05613840591771493,
+     "spearman_sibling": -0.05326384833258987
+    },
+    "l4": {
+     "all": {
+      "n_pairs": 956,
+      "n_theorems": 92,
+      "failure_mean": 251.0505448671548,
+      "sibling_mean": 232.14885542050206,
+      "ratio": 1.0814205584275451,
+      "diff": 18.90168944665274,
+      "mean_pair_ratio": 1.2075227157343342,
+      "median_failure_line": 21.0,
+      "median_sibling_line": 21.0,
+      "ratio_ci": [
+       1.0444674330932529,
+       1.1234703691785388
+      ],
+      "diff_ci": [
+       10.457205469720712,
+       28.07389365218739
+      ],
+      "mean_pair_ratio_ci": [
+       1.157822601559608,
+       1.262766247213885
+      ]
+     },
+     "abs2": {
+      "n_pairs": 130,
+      "n_theorems": 59,
+      "failure_mean": 257.19280443846156,
+      "sibling_mean": 251.52961293846153,
+      "ratio": 1.0225150090036739,
+      "diff": 5.663191500000039,
+      "mean_pair_ratio": 1.1400000248321576,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 9.0,
+      "ratio_ci": [
+       0.9639211519437255,
+       1.087809623126635
+      ],
+      "diff_ci": [
+       -9.393190102357178,
+       21.408824933353646
+      ],
+      "mean_pair_ratio_ci": [
+       1.0488412874819237,
+       1.2504244141165668
+      ]
+     },
+     "pct10": {
+      "n_pairs": 97,
+      "n_theorems": 49,
+      "failure_mean": 254.96353579381446,
+      "sibling_mean": 239.25994862886597,
+      "ratio": 1.0656339987320966,
+      "diff": 15.703587164948487,
+      "mean_pair_ratio": 1.1749902315844374,
+      "median_failure_line": 25.0,
+      "median_sibling_line": 26.0,
+      "ratio_ci": [
+       1.0002704358863275,
+       1.1425562632115072
+      ],
+      "diff_ci": [
+       0.06693717439252761,
+       32.5525009323538
+      ],
+      "mean_pair_ratio_ci": [
+       1.071125941019549,
+       1.2871323274434485
+      ]
+     },
+     "spearman_failure": -0.02652001811533725,
+     "spearman_sibling": -0.06650636556503539
+    }
+   }
+  },
+  "goedel-minif2f": {
+   "pairs": 775,
+   "split": "valid",
+   "median_line": {
+    "failure": 12.0,
+    "sibling": 18.0,
+    "n_failures": 416,
+    "n_siblings": 787
+   },
+   "layers": {
+    "l1": {
+     "all": {
+      "n_pairs": 775,
+      "n_theorems": 93,
+      "failure_mean": 30.245262860645155,
+      "sibling_mean": 28.447622989677424,
+      "ratio": 1.0631912153651653,
+      "diff": 1.797639870967732,
+      "mean_pair_ratio": 1.2722612388644772,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 19.0,
+      "ratio_ci": [
+       1.012898060694257,
+       1.1210576727669923
+      ],
+      "diff_ci": [
+       0.37484392016326284,
+       3.3695748993976697
+      ],
+      "mean_pair_ratio_ci": [
+       1.1900153358704557,
+       1.3718786124276534
+      ]
+     },
+     "abs2": {
+      "n_pairs": 118,
+      "n_theorems": 55,
+      "failure_mean": 31.33429575423729,
+      "sibling_mean": 28.997024728813553,
+      "ratio": 1.0806038221949459,
+      "diff": 2.3372710254237354,
+      "mean_pair_ratio": 1.271848573688495,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       0.9886096646514747,
+       1.1741062656917494
+      ],
+      "diff_ci": [
+       -0.33950301535087385,
+       4.831486876836009
+      ],
+      "mean_pair_ratio_ci": [
+       1.1175233394678095,
+       1.42885603059333
+      ]
+     },
+     "pct10": {
+      "n_pairs": 66,
+      "n_theorems": 39,
+      "failure_mean": 30.56432942424243,
+      "sibling_mean": 27.825404181818186,
+      "ratio": 1.0984325411601361,
+      "diff": 2.7389252424242443,
+      "mean_pair_ratio": 1.2617268770400925,
+      "median_failure_line": 20.5,
+      "median_sibling_line": 19.5,
+      "ratio_ci": [
+       1.0019190620273701,
+       1.2188464622271244
+      ],
+      "diff_ci": [
+       0.055607448578631494,
+       5.674777885231798
+      ],
+      "mean_pair_ratio_ci": [
+       1.0916724565414153,
+       1.4668736424510025
+      ]
+     },
+     "spearman_failure": -0.0328173455001224,
+     "spearman_sibling": -0.12964913217119375
+    },
+    "l2": {
+     "all": {
+      "n_pairs": 775,
+      "n_theorems": 93,
+      "failure_mean": 74.00473417419354,
+      "sibling_mean": 70.59264458709679,
+      "ratio": 1.0483349165774196,
+      "diff": 3.4120895870967587,
+      "mean_pair_ratio": 1.130199372363971,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 19.0,
+      "ratio_ci": [
+       1.0156831539356224,
+       1.0845983815399949
+      ],
+      "diff_ci": [
+       1.1136645163056962,
+       5.876416321797695
+      ],
+      "mean_pair_ratio_ci": [
+       1.0820081048430719,
+       1.1882026375375638
+      ]
+     },
+     "abs2": {
+      "n_pairs": 118,
+      "n_theorems": 55,
+      "failure_mean": 75.44451133898305,
+      "sibling_mean": 69.39698200847457,
+      "ratio": 1.0871439817047084,
+      "diff": 6.047529330508482,
+      "mean_pair_ratio": 1.1915763838228723,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       1.0135829079748078,
+       1.1619985321788604
+      ],
+      "diff_ci": [
+       0.9810694273584982,
+       10.659950988172811
+      ],
+      "mean_pair_ratio_ci": [
+       1.079540741843142,
+       1.308862902564934
+      ]
+     },
+     "pct10": {
+      "n_pairs": 66,
+      "n_theorems": 39,
+      "failure_mean": 75.8965016969697,
+      "sibling_mean": 70.6124750151515,
+      "ratio": 1.0748313478699676,
+      "diff": 5.28402668181819,
+      "mean_pair_ratio": 1.1543516154863245,
+      "median_failure_line": 20.5,
+      "median_sibling_line": 19.5,
+      "ratio_ci": [
+       1.0036400310774272,
+       1.151588360528161
+      ],
+      "diff_ci": [
+       0.2731700377972267,
+       10.260436252428388
+      ],
+      "mean_pair_ratio_ci": [
+       1.0390461701254279,
+       1.2989242904365481
+      ]
+     },
+     "spearman_failure": -0.044742502476803614,
+     "spearman_sibling": 0.06202393570155829
+    },
+    "l3": {
+     "all": {
+      "n_pairs": 775,
+      "n_theorems": 93,
+      "failure_mean": 287.9316300748387,
+      "sibling_mean": 276.4513851832258,
+      "ratio": 1.0415271744216585,
+      "diff": 11.480244891612926,
+      "mean_pair_ratio": 1.1264929132006194,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 19.0,
+      "ratio_ci": [
+       1.0094142505922543,
+       1.0759795898142064
+      ],
+      "diff_ci": [
+       2.654102754956871,
+       20.60469164541724
+      ],
+      "mean_pair_ratio_ci": [
+       1.0746334217886282,
+       1.1881064166258
+      ]
+     },
+     "abs2": {
+      "n_pairs": 118,
+      "n_theorems": 55,
+      "failure_mean": 297.03440208474575,
+      "sibling_mean": 273.7490136271186,
+      "ratio": 1.085061086245026,
+      "diff": 23.285388457627164,
+      "mean_pair_ratio": 1.1534245677049904,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       1.0225817842337261,
+       1.1475834865315377
+      ],
+      "diff_ci": [
+       6.358112466464306,
+       38.78904129749262
+      ],
+      "mean_pair_ratio_ci": [
+       1.0722509420212865,
+       1.2343880583935496
+      ]
+     },
+     "pct10": {
+      "n_pairs": 66,
+      "n_theorems": 39,
+      "failure_mean": 293.58624313636363,
+      "sibling_mean": 272.4319187878787,
+      "ratio": 1.0776499480773254,
+      "diff": 21.15432434848492,
+      "mean_pair_ratio": 1.1433503901768622,
+      "median_failure_line": 20.5,
+      "median_sibling_line": 19.5,
+      "ratio_ci": [
+       1.0042406261234509,
+       1.1630351644175636
+      ],
+      "diff_ci": [
+       1.181317169601425,
+       41.997713915852465
+      ],
+      "mean_pair_ratio_ci": [
+       1.0449699325620014,
+       1.2525252145845236
+      ]
+     },
+     "spearman_failure": -0.1210079973662128,
+     "spearman_sibling": 0.061072483354905005
+    },
+    "l4": {
+     "all": {
+      "n_pairs": 775,
+      "n_theorems": 93,
+      "failure_mean": 936.4693478270968,
+      "sibling_mean": 846.4410807135484,
+      "ratio": 1.1063609377721302,
+      "diff": 90.0282671135484,
+      "mean_pair_ratio": 1.365440714428531,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 19.0,
+      "ratio_ci": [
+       1.028919840351391,
+       1.186984862422559
+      ],
+      "diff_ci": [
+       25.147770694206027,
+       155.00099855091426
+      ],
+      "mean_pair_ratio_ci": [
+       1.2646319458408586,
+       1.4772003807317637
+      ]
+     },
+     "abs2": {
+      "n_pairs": 118,
+      "n_theorems": 55,
+      "failure_mean": 938.2973133559323,
+      "sibling_mean": 816.0218113220338,
+      "ratio": 1.1498434237141288,
+      "diff": 122.27550203389842,
+      "mean_pair_ratio": 1.3349097187564234,
+      "median_failure_line": 8.5,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       1.0424603094834133,
+       1.2861558759568477
+      ],
+      "diff_ci": [
+       36.585563798058864,
+       219.5015737454671
+      ],
+      "mean_pair_ratio_ci": [
+       1.183448450930934,
+       1.5041816090583704
+      ]
+     },
+     "pct10": {
+      "n_pairs": 66,
+      "n_theorems": 39,
+      "failure_mean": 866.6595333939393,
+      "sibling_mean": 791.2356341515152,
+      "ratio": 1.0953241941931815,
+      "diff": 75.42389924242411,
+      "mean_pair_ratio": 1.248993646881366,
+      "median_failure_line": 20.5,
+      "median_sibling_line": 19.5,
+      "ratio_ci": [
+       0.9564367490786015,
+       1.2585407305889056
+      ],
+      "diff_ci": [
+       -36.33908350426406,
+       190.79932764077068
+      ],
+      "mean_pair_ratio_ci": [
+       1.0936010980452606,
+       1.4362659750026807
+      ]
+     },
+     "spearman_failure": -0.25093901869518115,
+     "spearman_sibling": -0.032046446314516544
+    }
+   }
+  },
+  "goedel-minif2f-test": {
+   "pairs": 1150,
+   "split": "test",
+   "median_line": {
+    "failure": 13.0,
+    "sibling": 17.0,
+    "n_failures": 635,
+    "n_siblings": 1158
+   },
+   "layers": {
+    "l1": {
+     "all": {
+      "n_pairs": 1150,
+      "n_theorems": 120,
+      "failure_mean": 31.746950405217397,
+      "sibling_mean": 29.168236930434784,
+      "ratio": 1.0884082737305225,
+      "diff": 2.5787134747826137,
+      "mean_pair_ratio": 1.3656856884264246,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 17.0,
+      "ratio_ci": [
+       1.037587575464908,
+       1.1386974976241044
+      ],
+      "diff_ci": [
+       1.115939372267205,
+       3.97512102162853
+      ],
+      "mean_pair_ratio_ci": [
+       1.229242036823013,
+       1.5409501661908234
+      ]
+     },
+     "abs2": {
+      "n_pairs": 190,
+      "n_theorems": 75,
+      "failure_mean": 31.997788357894738,
+      "sibling_mean": 29.07754658421052,
+      "ratio": 1.1004294418453429,
+      "diff": 2.920241773684218,
+      "mean_pair_ratio": 1.2776541243904849,
+      "median_failure_line": 9.0,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       1.024030919813543,
+       1.1838653826469554
+      ],
+      "diff_ci": [
+       0.7188493773683194,
+       5.104863410632574
+      ],
+      "mean_pair_ratio_ci": [
+       1.1558289004978126,
+       1.4182992719606555
+      ]
+     },
+     "pct10": {
+      "n_pairs": 109,
+      "n_theorems": 58,
+      "failure_mean": 31.631652724770642,
+      "sibling_mean": 27.46385089908257,
+      "ratio": 1.1517559151119372,
+      "diff": 4.167801825688073,
+      "mean_pair_ratio": 1.3595565501820728,
+      "median_failure_line": 20.0,
+      "median_sibling_line": 20.0,
+      "ratio_ci": [
+       1.0491666067624552,
+       1.2689971975848517
+      ],
+      "diff_ci": [
+       1.4065571163978465,
+       6.9953191474479945
+      ],
+      "mean_pair_ratio_ci": [
+       1.1939342294385349,
+       1.5615874519270354
+      ]
+     },
+     "spearman_failure": 0.10813752176863331,
+     "spearman_sibling": -0.12400943570998695
+    },
+    "l2": {
+     "all": {
+      "n_pairs": 1150,
+      "n_theorems": 120,
+      "failure_mean": 75.94883250434782,
+      "sibling_mean": 70.35599992695653,
+      "ratio": 1.0794933279776815,
+      "diff": 5.592832577391292,
+      "mean_pair_ratio": 1.1776421688286511,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 17.0,
+      "ratio_ci": [
+       1.046984156724863,
+       1.1115568266632436
+      ],
+      "diff_ci": [
+       3.3476039934173367,
+       7.755682951144185
+      ],
+      "mean_pair_ratio_ci": [
+       1.1174386002313683,
+       1.2498468579905073
+      ]
+     },
+     "abs2": {
+      "n_pairs": 190,
+      "n_theorems": 75,
+      "failure_mean": 76.33727600526316,
+      "sibling_mean": 69.3588525368421,
+      "ratio": 1.1006133062065042,
+      "diff": 6.97842346842107,
+      "mean_pair_ratio": 1.1718513804479052,
+      "median_failure_line": 9.0,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       1.05161595223231,
+       1.152991576842373
+      ],
+      "diff_ci": [
+       3.6243893722115055,
+       10.271508950135685
+      ],
+      "mean_pair_ratio_ci": [
+       1.1071130037842734,
+       1.2494389926358582
+      ]
+     },
+     "pct10": {
+      "n_pairs": 109,
+      "n_theorems": 58,
+      "failure_mean": 76.16926133944955,
+      "sibling_mean": 68.58022411926603,
+      "ratio": 1.110659265373435,
+      "diff": 7.5890372201835135,
+      "mean_pair_ratio": 1.17637680947779,
+      "median_failure_line": 20.0,
+      "median_sibling_line": 20.0,
+      "ratio_ci": [
+       1.0433718594481807,
+       1.1835248337097388
+      ],
+      "diff_ci": [
+       3.0461203006378166,
+       12.09216694066885
+      ],
+      "mean_pair_ratio_ci": [
+       1.0862502640391911,
+       1.2734440777251492
+      ]
+     },
+     "spearman_failure": 0.17250997179296743,
+     "spearman_sibling": 0.041859336912066517
+    },
+    "l3": {
+     "all": {
+      "n_pairs": 1150,
+      "n_theorems": 120,
+      "failure_mean": 301.67120210260873,
+      "sibling_mean": 274.43591762260866,
+      "ratio": 1.0992409620283476,
+      "diff": 27.235284480000075,
+      "mean_pair_ratio": 1.2103726816619198,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 17.0,
+      "ratio_ci": [
+       1.0703424467143332,
+       1.1282839893740315
+      ],
+      "diff_ci": [
+       19.607909702541388,
+       34.55141586701477
+      ],
+      "mean_pair_ratio_ci": [
+       1.1439649178723956,
+       1.2982607718113222
+      ]
+     },
+     "abs2": {
+      "n_pairs": 190,
+      "n_theorems": 75,
+      "failure_mean": 304.4739612736842,
+      "sibling_mean": 270.31558435789475,
+      "ratio": 1.126364807996287,
+      "diff": 34.15837691578946,
+      "mean_pair_ratio": 1.225357983152687,
+      "median_failure_line": 9.0,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       1.0733901148701137,
+       1.1815554784377027
+      ],
+      "diff_ci": [
+       20.27674489445556,
+       47.575884448597414
+      ],
+      "mean_pair_ratio_ci": [
+       1.1398518634500396,
+       1.3241518415469926
+      ]
+     },
+     "pct10": {
+      "n_pairs": 109,
+      "n_theorems": 58,
+      "failure_mean": 302.1218079724771,
+      "sibling_mean": 264.7149137706422,
+      "ratio": 1.1413101123355878,
+      "diff": 37.40689420183486,
+      "mean_pair_ratio": 1.268667628894044,
+      "median_failure_line": 20.0,
+      "median_sibling_line": 20.0,
+      "ratio_ci": [
+       1.0622622140069629,
+       1.225124591352628
+      ],
+      "diff_ci": [
+       17.112933780714297,
+       57.27083851255701
+      ],
+      "mean_pair_ratio_ci": [
+       1.1325502839509258,
+       1.4151872595871249
+      ]
+     },
+     "spearman_failure": 0.1019506408511629,
+     "spearman_sibling": -0.01089133569093445
+    },
+    "l4": {
+     "all": {
+      "n_pairs": 1150,
+      "n_theorems": 120,
+      "failure_mean": 970.2555011695652,
+      "sibling_mean": 838.2998573130434,
+      "ratio": 1.1574086440614126,
+      "diff": 131.95564385652176,
+      "mean_pair_ratio": 1.4564831909601248,
+      "median_failure_line": 12.0,
+      "median_sibling_line": 17.0,
+      "ratio_ci": [
+       1.096099199262165,
+       1.2248395141046284
+      ],
+      "diff_ci": [
+       81.81658271239266,
+       186.04124592219964
+      ],
+      "mean_pair_ratio_ci": [
+       1.367790655729227,
+       1.551411697108471
+      ]
+     },
+     "abs2": {
+      "n_pairs": 190,
+      "n_theorems": 75,
+      "failure_mean": 1029.8149759631578,
+      "sibling_mean": 825.1951596210525,
+      "ratio": 1.2479653618376423,
+      "diff": 204.6198163421053,
+      "mean_pair_ratio": 1.535051631910105,
+      "median_failure_line": 9.0,
+      "median_sibling_line": 8.0,
+      "ratio_ci": [
+       1.1419636004577103,
+       1.3707051928568457
+      ],
+      "diff_ci": [
+       123.93096942677423,
+       292.6893282646575
+      ],
+      "mean_pair_ratio_ci": [
+       1.3926557342329056,
+       1.6926430931902219
+      ]
+     },
+     "pct10": {
+      "n_pairs": 109,
+      "n_theorems": 58,
+      "failure_mean": 961.7015436788988,
+      "sibling_mean": 778.7174166880733,
+      "ratio": 1.2349814233885597,
+      "diff": 182.98412699082553,
+      "mean_pair_ratio": 1.5584970622049439,
+      "median_failure_line": 20.0,
+      "median_sibling_line": 20.0,
+      "ratio_ci": [
+       1.117310719292061,
+       1.3677741917306685
+      ],
+      "diff_ci": [
+       97.97442477320529,
+       266.16299172569063
+      ],
+      "mean_pair_ratio_ci": [
+       1.3587821854481659,
+       1.7700702736174505
+      ]
+     },
+     "spearman_failure": -0.1731195461857365,
+     "spearman_sibling": -0.132067668599157
+    }
+   }
+  }
+ }
+}

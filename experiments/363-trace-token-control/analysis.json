@@ -1,0 +1,122 @@
+{
+ "all_reproduce_359": true,
+ "banks": {
+  "deepseek-minif2f-test": {
+   "delta": {
+    "hi": 0.019251975964242864,
+    "lo": -0.04889432583547938,
+    "point": -0.01516140638889368,
+    "theorems": 94
+   },
+   "mu": {
+    "tokens": 16643810,
+    "types": 8647
+   },
+   "raw": {
+    "fail_mean": 0.6246985399939441,
+    "hi": 0.1617163425279867,
+    "lo": 0.09657714372665734,
+    "n_failed": 553,
+    "n_sib": 1023,
+    "point": 0.13024445754587582,
+    "sib_mean": 0.49445408244806827
+   },
+   "reproduces_359": {
+    "frozen": 0.13024445754587582,
+    "ok": true,
+    "recomputed": 0.13024445754587582
+   },
+   "res": {
+    "fail_mean": 0.6194730399971325,
+    "hi": 0.15532861018436028,
+    "lo": 0.08378955405993992,
+    "n_failed": 553,
+    "n_sib": 1023,
+    "point": 0.11921097821298432,
+    "sib_mean": 0.5002620617841482
+   },
+   "theorems": 94,
+   "yield_stats": {
+    "failed": 1606,
+    "no_alignment": 12,
+    "no_error_line": 170,
+    "no_sibling": 871,
+    "ok": 553
+   }
+  },
+  "goedel-minif2f-test": {
+   "delta": {
+    "hi": 0.029910798976892923,
+    "lo": -0.024369581500771873,
+    "point": 0.0027697918486934204,
+    "theorems": 120
+   },
+   "mu": {
+    "tokens": 18404555,
+    "types": 8187
+   },
+   "raw": {
+    "fail_mean": 0.6463256636503282,
+    "hi": 0.16846722656900742,
+    "lo": 0.09839197496507891,
+    "n_failed": 694,
+    "n_sib": 1271,
+    "point": 0.13368551862393063,
+    "sib_mean": 0.5126401450263975
+   },
+   "reproduces_359": {
+    "frozen": 0.13368551862393063,
+    "ok": true,
+    "recomputed": 0.13368551862393063
+   },
+   "res": {
+    "fail_mean": 0.6438018105255743,
+    "hi": 0.17092059385705743,
+    "lo": 0.10431372037200529,
+    "n_failed": 694,
+    "n_sib": 1271,
+    "point": 0.13769381780117385,
+    "sib_mean": 0.5061079927244004
+   },
+   "theorems": 120,
+   "yield_stats": {
+    "failed": 1398,
+    "no_alignment": 13,
+    "no_error_line": 245,
+    "no_sibling": 446,
+    "ok": 694
+   }
+  }
+ },
+ "control": "token-normalized residual, labels never used in mu",
+ "definition": "359 near-band percentile of the 16-token window mean of the chosen-token log-probability at the first-error line, failed minus sibling plant at the same relative position, theorem-clustered bootstrap; the residual read replaces each log-probability with itself minus its token's bank-level mean before the window mean.",
+ "plan": "experiments/363-trace-token-control/PLAN.md",
+ "plan_sha": "fec533f53dda1f7bfe049d1171119d022d2841a934ac32b64f38a482ea4991a0",
+ "pooled": {
+  "delta": {
+   "hi": 0.01653017310133522,
+   "lo": -0.026857679915134876,
+   "point": -0.005106528872489698,
+   "theorems": 214
+  },
+  "raw": {
+   "fail_mean": 0.6367348060865909,
+   "hi": 0.155765991288787,
+   "lo": 0.10788668045669958,
+   "n_failed": 1247,
+   "n_sib": 2294,
+   "point": 0.13220466193971858,
+   "sib_mean": 0.5045301441468724
+  },
+  "res": {
+   "fail_mean": 0.633012868984092,
+   "hi": 0.15441685326499188,
+   "lo": 0.10461293925433764,
+   "n_failed": 1247,
+   "n_sib": 2294,
+   "point": 0.12951184546277694,
+   "sib_mean": 0.5035010235213151
+  }
+ },
+ "source_359": "experiments/359-error-localisation/analysis.json"
+}

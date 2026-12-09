@@ -1,0 +1,13 @@
+bank,cls,n_failures,n_same_word,n_diff_word,n_same_line
+goedel-minif2f,tactic-failed,231,31,200,5
+goedel-minif2f,unsolved-goals,56,29,27,0
+goedel-minif2f,all,416,96,320,7
+goedel-minif2f-test,tactic-failed,393,58,335,8
+goedel-minif2f-test,unsolved-goals,103,47,56,0
+goedel-minif2f-test,all,635,141,494,10
+deepseek-minif2f,tactic-failed,257,48,209,10
+deepseek-minif2f,unsolved-goals,42,19,23,2
+deepseek-minif2f,all,385,85,300,15
+deepseek-minif2f-test,tactic-failed,353,71,282,10
+deepseek-minif2f-test,unsolved-goals,67,35,32,2
+deepseek-minif2f-test,all,533,129,404,14

@@ -1,0 +1,126 @@
+{
+  "goedel-minif2f-test": {
+    "mixed": 121,
+    "body_auroc": {
+      "point": 0.577,
+      "ci95": [
+        0.528,
+        0.625
+      ],
+      "pairs": 4682
+    },
+    "keep_longest": {
+      "solved": 55.0,
+      "expected": 73.549,
+      "mixed": 121,
+      "gain_pp": -15.3,
+      "ci95_pp": [
+        -23.6,
+        -7.2
+      ]
+    },
+    "keep_shortest": {
+      "solved": 69.0,
+      "expected": 73.549,
+      "mixed": 121,
+      "gain_pp": -3.8,
+      "ci95_pp": [
+        -11.0,
+        3.3
+      ]
+    }
+  },
+  "deepseek-minif2f-test": {
+    "mixed": 94,
+    "body_auroc": {
+      "point": 0.562,
+      "ci95": [
+        0.512,
+        0.612
+      ],
+      "pairs": 3654
+    },
+    "keep_longest": {
+      "solved": 40.0,
+      "expected": 56.969,
+      "mixed": 94,
+      "gain_pp": -18.1,
+      "ci95_pp": [
+        -27.0,
+        -8.8
+      ]
+    },
+    "keep_shortest": {
+      "solved": 52.0,
+      "expected": 56.969,
+      "mixed": 94,
+      "gain_pp": -5.3,
+      "ci95_pp": [
+        -12.2,
+        1.5
+      ]
+    }
+  },
+  "lean-workbook-test": {
+    "mixed": 85,
+    "body_auroc": {
+      "point": 0.569,
+      "ci95": [
+        0.5,
+        0.639
+      ],
+      "pairs": 965
+    },
+    "keep_longest": {
+      "solved": 31.0,
+      "expected": 44.339,
+      "mixed": 85,
+      "gain_pp": -15.7,
+      "ci95_pp": [
+        -25.5,
+        -5.6
+      ]
+    },
+    "keep_shortest": {
+      "solved": 42.0,
+      "expected": 44.339,
+      "mixed": 85,
+      "gain_pp": -2.8,
+      "ci95_pp": [
+        -12.2,
+        6.4
+      ]
+    }
+  },
+  "proofnet-test": {
+    "mixed": 26,
+    "body_auroc": {
+      "point": 0.636,
+      "ci95": [
+        0.53,
+        0.742
+      ],
+      "pairs": 1091
+    },
+    "keep_longest": {
+      "solved": 8.0,
+      "expected": 11.53,
+      "mixed": 26,
+      "gain_pp": -13.6,
+      "ci95_pp": [
+        -26.4,
+        -0.8
+      ]
+    },
+    "keep_shortest": {
+      "solved": 13.0,
+      "expected": 11.53,
+      "mixed": 26,
+      "gain_pp": 5.7,
+      "ci95_pp": [
+        -10.8,
+        22.3
+      ]
+    }
+  }
+}

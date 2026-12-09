@@ -1,0 +1,100 @@
+{
+ "pairs_sha256": "e928073c8ae3a8f2002ea1cff8dad54a0ca4e34bc915e0d67fdccc3f7929fbe6",
+ "families": {
+  "goedel": {
+   "n": 1694,
+   "length_only": 0.6337192244873269,
+   "hidden_state": 0.5922766317827113,
+   "hidden_state_length_adjusted": 0.5699715685681447,
+   "length_matched": {
+    "tol_05": {
+     "failures": 90,
+     "plants": 102,
+     "auroc": {
+      "point": 0.6261437908496732,
+      "ci95": [
+       0.5295845692356287,
+       0.7184353947608121
+      ],
+      "n": 53,
+      "pairs": 192
+     }
+    },
+    "tol_10": {
+     "failures": 153,
+     "plants": 190,
+     "auroc": {
+      "point": 0.62390780873753,
+      "ci95": [
+       0.5485013736433085,
+       0.6974642199178861
+      ],
+      "n": 70,
+      "pairs": 343
+     }
+    },
+    "tol_20": {
+     "failures": 266,
+     "plants": 350,
+     "auroc": {
+      "point": 0.6116433941997852,
+      "ci95": [
+       0.5532417963748175,
+       0.6684434154256432
+      ],
+      "n": 85,
+      "pairs": 616
+     }
+    }
+   }
+  },
+  "deepseek": {
+   "n": 1449,
+   "length_only": 0.5872539715287807,
+   "hidden_state": 0.6325954198473283,
+   "hidden_state_length_adjusted": 0.6333113265937693,
+   "length_matched": {
+    "tol_05": {
+     "failures": 84,
+     "plants": 89,
+     "auroc": {
+      "point": 0.6012573568753344,
+      "ci95": [
+       0.5113704384198646,
+       0.6914330885352917
+      ],
+      "n": 48,
+      "pairs": 173
+     }
+    },
+    "tol_10": {
+     "failures": 160,
+     "plants": 183,
+     "auroc": {
+      "point": 0.6271857923497268,
+      "ci95": [
+       0.5649399813858128,
+       0.6915382361756655
+      ],
+      "n": 65,
+      "pairs": 343
+     }
+    },
+    "tol_20": {
+     "failures": 272,
+     "plants": 340,
+     "auroc": {
+      "point": 0.6409926470588235,
+      "ci95": [
+       0.5883110840718372,
+       0.6939290010619712
+      ],
+      "n": 76,
+      "pairs": 612
+     }
+    }
+   }
+  }
+ },
+ "note": "length_only separates failed from matched sibling attempts; the adjusted number is the primary score with a linear log-length component removed over the same rows, no labels used in the fit. Descriptive: it changes no frozen verdict."
+}

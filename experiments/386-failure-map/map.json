@@ -1,0 +1,840 @@
+{
+ "definition": "A descriptive alignment of the saved per-token signals to the line Lean rejects. For a failed attempt the target line is its first Lean error line; for a passing sibling it is the line whose boundary is nearest the failure's relative position target/n within +/-2%. The record reads the 20 tokens before the line, the line tokens, the 20 tokens after it, and the hidden state at line boundaries -2..+2; it reports means and 95% theorem-clustered intervals per role, and declares no threshold, decision rule or verdict.",
+ "population": {
+  "deepseek-minif2f": {
+   "failures": 385,
+   "plants": 659,
+   "prover": "DeepSeek-ProVer-V2-7B",
+   "split": "valid",
+   "theorems": 90,
+   "unique_attempts": 573,
+   "yield_": {
+    "failed": 1234,
+    "no_error_line": 146,
+    "no_error_line_in_grid": 15,
+    "no_sibling": 688,
+    "ok": 385,
+    "unique_samples": 573
+   }
+  },
+  "deepseek-minif2f-test": {
+   "failures": 533,
+   "plants": 975,
+   "prover": "DeepSeek-ProVer-V2-7B",
+   "split": "test",
+   "theorems": 93,
+   "unique_attempts": 753,
+   "yield_": {
+    "failed": 1606,
+    "no_error_line": 170,
+    "no_error_line_in_grid": 12,
+    "no_sibling": 891,
+    "ok": 533,
+    "unique_samples": 753
+   }
+  },
+  "goedel-minif2f": {
+   "failures": 416,
+   "plants": 787,
+   "prover": "Goedel-ProVer-V2-8B",
+   "split": "valid",
+   "theorems": 95,
+   "unique_attempts": 646,
+   "yield_": {
+    "failed": 1051,
+    "no_error_line": 173,
+    "no_error_line_in_grid": 6,
+    "no_sibling": 456,
+    "ok": 416,
+    "unique_samples": 646
+   }
+  },
+  "goedel-minif2f-test": {
+   "failures": 635,
+   "plants": 1158,
+   "prover": "Goedel-ProVer-V2-8B",
+   "split": "test",
+   "theorems": 120,
+   "unique_attempts": 925,
+   "yield_": {
+    "failed": 1398,
+    "no_error_line": 245,
+    "no_error_line_in_grid": 13,
+    "no_sibling": 505,
+    "ok": 635,
+    "unique_samples": 925
+   }
+  }
+ },
+ "provenance": {
+  "analysis_module_sha": "359f3b8996e89ac4d1c3af3981823cca20751c9c04f828e87eec4b430d6951c2",
+  "bytes": 62941774,
+  "inputs_sha256": "da606f31fa7b82043f5064b3bd673b6a52adbb757a7bdd5ac0103e1583539598",
+  "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+  "plan_sha": "7d034aa5c8a4ba9334cd4bdfb2b33f996847413d97e0658a77b498b08c1948db",
+  "rows": 365327,
+  "sha256": "825ce2ed43c8d74476734484dbd9382a96c486e1262bcdc302c5ca24f282ec3e",
+  "state_index_sha256": "c84dbfd62a7ddf557ed7bad2ac1047a7f60a2800b53369e9f1f23540cec2e9ac",
+  "table": "work/leansignal-386-printed/table.csv",
+  "table_bytes": 67904597,
+  "table_rows": 365327,
+  "table_sha256": "4ca042a91da95df85c32f4f28f6dfa26c89dda252b587222ada1f9367ba702c7",
+  "token_table": "work/leansignal-386-printed/token-table.csv"
+ },
+ "rule": {
+  "after": 20,
+  "band": 0.02,
+  "before": 20,
+  "boot": 2000,
+  "layers": {
+   "deepseek": [
+    8,
+    15,
+    23,
+    30
+   ],
+   "goedel": [
+    9,
+    18,
+    27,
+    36
+   ]
+  },
+  "line_max": 2,
+  "line_min": -2,
+  "seed": 386,
+  "sibs": 2
+ },
+ "state": {
+  "coverage": {
+   "gaps": 0,
+   "positions": 25267,
+   "samples": 2897
+  },
+  "status": "joined",
+  "summary": {
+   "deepseek-minif2f": {
+    "failure": {
+     "hs_from_first_l1": {
+      "after_mean": 36.533978219299684,
+      "at_mean": 36.73191264759411,
+      "before_mean": 36.60237576651576,
+      "n_attempts": 385,
+      "n_theorems": 90
+     },
+     "hs_from_first_l2": {
+      "after_mean": 68.02668525004248,
+      "at_mean": 68.28042198280235,
+      "before_mean": 68.54860065556241,
+      "n_attempts": 385,
+      "n_theorems": 90
+     },
+     "hs_from_first_l3": {
+      "after_mean": 166.1215266947559,
+      "at_mean": 165.0396849396941,
+      "before_mean": 165.39221097026808,
+      "n_attempts": 385,
+      "n_theorems": 90
+     },
+     "hs_from_first_l4": {
+      "after_mean": 533.1648699295531,
+      "at_mean": 547.2551740373884,
+      "before_mean": 555.7567646253531,
+      "n_attempts": 385,
+      "n_theorems": 90
+     },
+     "hs_shift_l1": {
+      "after_mean": 24.36276107625345,
+      "at_mean": 22.933863122113713,
+      "before_mean": 23.21259612795553,
+      "n_attempts": 382,
+      "n_theorems": 90
+     },
+     "hs_shift_l2": {
+      "after_mean": 51.38933847032294,
+      "at_mean": 50.24411817620562,
+      "before_mean": 50.201227342409496,
+      "n_attempts": 382,
+      "n_theorems": 90
+     },
+     "hs_shift_l3": {
+      "after_mean": 105.69586674124668,
+      "at_mean": 99.67499336522287,
+      "before_mean": 101.2435404706811,
+      "n_attempts": 382,
+      "n_theorems": 90
+     },
+     "hs_shift_l4": {
+      "after_mean": 244.46984035993816,
+      "at_mean": 224.46956457767186,
+      "before_mean": 228.0946427229909,
+      "n_attempts": 382,
+      "n_theorems": 90
+     }
+    },
+    "sibling": {
+     "hs_from_first_l1": {
+      "after_mean": 36.632114830214306,
+      "at_mean": 36.682419153193244,
+      "before_mean": 36.64616269864433,
+      "n_attempts": 659,
+      "n_theorems": 90
+     },
+     "hs_from_first_l2": {
+      "after_mean": 67.81488567670144,
+      "at_mean": 67.82192909808006,
+      "before_mean": 68.12377210913445,
+      "n_attempts": 659,
+      "n_theorems": 90
+     },
+     "hs_from_first_l3": {
+      "after_mean": 164.91286053830618,
+      "at_mean": 163.33496533684738,
+      "before_mean": 164.3573123049158,
+      "n_attempts": 659,
+      "n_theorems": 90
+     },
+     "hs_from_first_l4": {
+      "after_mean": 546.6047759936508,
+      "at_mean": 553.8026701908373,
+      "before_mean": 554.0618463229839,
+      "n_attempts": 659,
+      "n_theorems": 90
+     },
+     "hs_shift_l1": {
+      "after_mean": 22.77942467015851,
+      "at_mean": 23.208506701478534,
+      "before_mean": 23.26187470007549,
+      "n_attempts": 628,
+      "n_theorems": 88
+     },
+     "hs_shift_l2": {
+      "after_mean": 48.7582631039554,
+      "at_mean": 49.84109119093342,
+      "before_mean": 50.033611026612036,
+      "n_attempts": 628,
+      "n_theorems": 88
+     },
+     "hs_shift_l3": {
+      "after_mean": 100.05440552725803,
+      "at_mean": 100.74214006533289,
+      "before_mean": 101.15439569633962,
+      "n_attempts": 628,
+      "n_theorems": 88
+     },
+     "hs_shift_l4": {
+      "after_mean": 228.6926002191639,
+      "at_mean": 226.23667100432573,
+      "before_mean": 226.08146562194608,
+      "n_attempts": 628,
+      "n_theorems": 88
+     }
+    }
+   },
+   "deepseek-minif2f-test": {
+    "failure": {
+     "hs_from_first_l1": {
+      "after_mean": 37.095201584540014,
+      "at_mean": 37.02696235900077,
+      "before_mean": 36.81964211282863,
+      "n_attempts": 533,
+      "n_theorems": 93
+     },
+     "hs_from_first_l2": {
+      "after_mean": 68.20384837462845,
+      "at_mean": 68.34159530439251,
+      "before_mean": 68.94406121062944,
+      "n_attempts": 533,
+      "n_theorems": 93
+     },
+     "hs_from_first_l3": {
+      "after_mean": 165.44959643469366,
+      "at_mean": 164.9012606908859,
+      "before_mean": 165.38703633335302,
+      "n_attempts": 533,
+      "n_theorems": 93
+     },
+     "hs_from_first_l4": {
+      "after_mean": 538.5176927939792,
+      "at_mean": 548.2821064388997,
+      "before_mean": 559.3704516970777,
+      "n_attempts": 533,
+      "n_theorems": 93
+     },
+     "hs_shift_l1": {
+      "after_mean": 25.559663898416844,
+      "at_mean": 23.167216224777967,
+      "before_mean": 22.399509622295778,
+      "n_attempts": 532,
+      "n_theorems": 93
+     },
+     "hs_shift_l2": {
+      "after_mean": 52.3965768079182,
+      "at_mean": 50.40190984611225,
+      "before_mean": 50.07227192256008,
+      "n_attempts": 532,
+      "n_theorems": 93
+     },
+     "hs_shift_l3": {
+      "after_mean": 106.33964199527301,
+      "at_mean": 100.93880319953861,
+      "before_mean": 100.59861141445961,
+      "n_attempts": 532,
+      "n_theorems": 93
+     },
+     "hs_shift_l4": {
+      "after_mean": 246.1685455407757,
+      "at_mean": 220.71750025641649,
+      "before_mean": 226.62739722218993,
+      "n_attempts": 532,
+      "n_theorems": 93
+     }
+    },
+    "sibling": {
+     "hs_from_first_l1": {
+      "after_mean": 36.99701611660727,
+      "at_mean": 37.21559010432317,
+      "before_mean": 37.33481004237785,
+      "n_attempts": 975,
+      "n_theorems": 93
+     },
+     "hs_from_first_l2": {
+      "after_mean": 67.77843752222091,
+      "at_mean": 67.78016907520784,
+      "before_mean": 68.53513851582277,
+      "n_attempts": 975,
+      "n_theorems": 93
+     },
+     "hs_from_first_l3": {
+      "after_mean": 165.1970210294512,
+      "at_mean": 163.93735440767728,
+      "before_mean": 164.75077997121414,
+      "n_attempts": 975,
+      "n_theorems": 93
+     },
+     "hs_from_first_l4": {
+      "after_mean": 548.3252569598582,
+      "at_mean": 559.778194924379,
+      "before_mean": 554.9414176443412,
+      "n_attempts": 975,
+      "n_theorems": 93
+     },
+     "hs_shift_l1": {
+      "after_mean": 23.342351335226198,
+      "at_mean": 23.80559157297995,
+      "before_mean": 24.172391620213823,
+      "n_attempts": 882,
+      "n_theorems": 91
+     },
+     "hs_shift_l2": {
+      "after_mean": 49.1830512894628,
+      "at_mean": 50.127287834409685,
+      "before_mean": 50.705773546362806,
+      "n_attempts": 882,
+      "n_theorems": 91
+     },
+     "hs_shift_l3": {
+      "after_mean": 100.91678696941283,
+      "at_mean": 101.48615606788064,
+      "before_mean": 102.8884014082174,
+      "n_attempts": 882,
+      "n_theorems": 91
+     },
+     "hs_shift_l4": {
+      "after_mean": 231.83905708352555,
+      "at_mean": 229.799175651706,
+      "before_mean": 228.6415726955228,
+      "n_attempts": 882,
+      "n_theorems": 91
+     }
+    }
+   },
+   "goedel-minif2f": {
+    "failure": {
+     "hs_from_first_l1": {
+      "after_mean": 50.533645187533594,
+      "at_mean": 51.27979402358715,
+      "before_mean": 50.86644123986835,
+      "n_attempts": 416,
+      "n_theorems": 95
+     },
+     "hs_from_first_l2": {
+      "after_mean": 100.64034611096302,
+      "at_mean": 102.21459946265587,
+      "before_mean": 102.20846894657629,
+      "n_attempts": 416,
+      "n_theorems": 95
+     },
+     "hs_from_first_l3": {
+      "after_mean": 393.01443481982085,
+      "at_mean": 389.90348412440375,
+      "before_mean": 392.9466383755656,
+      "n_attempts": 416,
+      "n_theorems": 95
+     },
+     "hs_from_first_l4": {
+      "after_mean": 1481.8721611906842,
+      "at_mean": 1548.6262014829194,
+      "before_mean": 1534.2497655557831,
+      "n_attempts": 416,
+      "n_theorems": 95
+     },
+     "hs_shift_l1": {
+      "after_mean": 29.929214494900453,
+      "at_mean": 29.578106295603973,
+      "before_mean": 28.865213971863483,
+      "n_attempts": 416,
+      "n_theorems": 95
+     },
+     "hs_shift_l2": {
+      "after_mean": 72.01484239346314,
+      "at_mean": 72.07087078461281,
+      "before_mean": 70.9223899114067,
+      "n_attempts": 416,
+      "n_theorems": 95
+     },
+     "hs_shift_l3": {
+      "after_mean": 281.7237178881665,
+      "at_mean": 274.2035252681145,
+      "before_mean": 276.34913844076664,
+      "n_attempts": 416,
+      "n_theorems": 95
+     },
+     "hs_shift_l4": {
+      "after_mean": 933.5361285156873,
+      "at_mean": 855.028571679042,
+      "before_mean": 829.587455303114,
+      "n_attempts": 416,
+      "n_theorems": 95
+     }
+    },
+    "sibling": {
+     "hs_from_first_l1": {
+      "after_mean": 50.806528193014145,
+      "at_mean": 50.7237372198432,
+      "before_mean": 51.0071223151773,
+      "n_attempts": 787,
+      "n_theorems": 95
+     },
+     "hs_from_first_l2": {
+      "after_mean": 101.58424151896659,
+      "at_mean": 101.4973212391176,
+      "before_mean": 101.69913796351022,
+      "n_attempts": 787,
+      "n_theorems": 95
+     },
+     "hs_from_first_l3": {
+      "after_mean": 393.5344469853537,
+      "at_mean": 392.0548320222537,
+      "before_mean": 391.1911798616337,
+      "n_attempts": 787,
+      "n_theorems": 95
+     },
+     "hs_from_first_l4": {
+      "after_mean": 1513.509320070749,
+      "at_mean": 1500.9951687610437,
+      "before_mean": 1495.094671010605,
+      "n_attempts": 787,
+      "n_theorems": 95
+     },
+     "hs_shift_l1": {
+      "after_mean": 28.806808540431454,
+      "at_mean": 29.529784681045847,
+      "before_mean": 29.663875776153027,
+      "n_attempts": 730,
+      "n_theorems": 94
+     },
+     "hs_shift_l2": {
+      "after_mean": 70.87566131141787,
+      "at_mean": 71.08518734500832,
+      "before_mean": 70.55174452192455,
+      "n_attempts": 730,
+      "n_theorems": 94
+     },
+     "hs_shift_l3": {
+      "after_mean": 277.8599879745541,
+      "at_mean": 275.7169817415002,
+      "before_mean": 276.7121426497275,
+      "n_attempts": 730,
+      "n_theorems": 94
+     },
+     "hs_shift_l4": {
+      "after_mean": 854.650488092843,
+      "at_mean": 831.6506728289878,
+      "before_mean": 834.1447582094836,
+      "n_attempts": 730,
+      "n_theorems": 94
+     }
+    }
+   },
+   "goedel-minif2f-test": {
+    "failure": {
+     "hs_from_first_l1": {
+      "after_mean": 51.03438521834284,
+      "at_mean": 51.421610992912235,
+      "before_mean": 50.935764313738645,
+      "n_attempts": 635,
+      "n_theorems": 120
+     },
+     "hs_from_first_l2": {
+      "after_mean": 100.73679799770386,
+      "at_mean": 101.9479195181779,
+      "before_mean": 101.67672754669385,
+      "n_attempts": 635,
+      "n_theorems": 120
+     },
+     "hs_from_first_l3": {
+      "after_mean": 393.9835430887168,
+      "at_mean": 388.98401633435344,
+      "before_mean": 388.72693130340815,
+      "n_attempts": 635,
+      "n_theorems": 120
+     },
+     "hs_from_first_l4": {
+      "after_mean": 1488.7411632812973,
+      "at_mean": 1551.7019327479084,
+      "before_mean": 1523.7288482138545,
+      "n_attempts": 635,
+      "n_theorems": 120
+     },
+     "hs_shift_l1": {
+      "after_mean": 31.291342421495784,
+      "at_mean": 29.06711097238188,
+      "before_mean": 28.71501757781338,
+      "n_attempts": 633,
+      "n_theorems": 119
+     },
+     "hs_shift_l2": {
+      "after_mean": 74.12157933467475,
+      "at_mean": 71.33548082408934,
+      "before_mean": 70.36308275945976,
+      "n_attempts": 633,
+      "n_theorems": 119
+     },
+     "hs_shift_l3": {
+      "after_mean": 293.94599140458297,
+      "at_mean": 269.47355243267043,
+      "before_mean": 271.6489834547333,
+      "n_attempts": 633,
+      "n_theorems": 119
+     },
+     "hs_shift_l4": {
+      "after_mean": 947.6191900948224,
+      "at_mean": 843.9164856583775,
+      "before_mean": 834.7882959179346,
+      "n_attempts": 633,
+      "n_theorems": 119
+     }
+    },
+    "sibling": {
+     "hs_from_first_l1": {
+      "after_mean": 51.061763524339355,
+      "at_mean": 51.04091108318849,
+      "before_mean": 51.26557010811832,
+      "n_attempts": 1158,
+      "n_theorems": 120
+     },
+     "hs_from_first_l2": {
+      "after_mean": 101.15718343572331,
+      "at_mean": 101.06849651303727,
+      "before_mean": 101.34606759376885,
+      "n_attempts": 1158,
+      "n_theorems": 120
+     },
+     "hs_from_first_l3": {
+      "after_mean": 390.458656544988,
+      "at_mean": 387.7064765837938,
+      "before_mean": 388.90215222077256,
+      "n_attempts": 1158,
+      "n_theorems": 120
+     },
+     "hs_from_first_l4": {
+      "after_mean": 1499.1749102773347,
+      "at_mean": 1498.3123025581215,
+      "before_mean": 1494.8177217862558,
+      "n_attempts": 1158,
+      "n_theorems": 120
+     },
+     "hs_shift_l1": {
+      "after_mean": 29.161236582807028,
+      "at_mean": 29.95962686245668,
+      "before_mean": 30.107345066762846,
+      "n_attempts": 1074,
+      "n_theorems": 118
+     },
+     "hs_shift_l2": {
+      "after_mean": 70.2117928452441,
+      "at_mean": 71.20250315817152,
+      "before_mean": 70.87033770347435,
+      "n_attempts": 1074,
+      "n_theorems": 118
+     },
+     "hs_shift_l3": {
+      "after_mean": 274.8296952806919,
+      "at_mean": 273.54431894504825,
+      "before_mean": 275.64193957330184,
+      "n_attempts": 1074,
+      "n_theorems": 118
+     },
+     "hs_shift_l4": {
+      "after_mean": 846.759775620309,
+      "at_mean": 816.4886244910612,
+      "before_mean": 859.9536435321047,
+      "n_attempts": 1074,
+      "n_theorems": 118
+     }
+    }
+   }
+  }
+ },
+ "summary": {
+  "deepseek-minif2f": {
+   "failure": {
+    "entropy": {
+     "after_mean": 0.09379270494033508,
+     "at_mean": 0.1329681332909482,
+     "before_mean": 0.07300444255373659,
+     "n_attempts": 385,
+     "n_theorems": 90
+    },
+    "logprob": {
+     "after_mean": -0.07700298920317439,
+     "at_mean": -0.1408378601570841,
+     "before_mean": -0.0663839292101613,
+     "n_attempts": 385,
+     "n_theorems": 90
+    },
+    "mass_above": {
+     "after_mean": 0.018759987535463298,
+     "at_mean": 0.04030412676414103,
+     "before_mean": 0.01643862329133145,
+     "n_attempts": 385,
+     "n_theorems": 90
+    },
+    "top20_mean_logprob": {
+     "after_mean": -20.484437977799768,
+     "at_mean": -20.325246713152957,
+     "before_mean": -20.93805534616693,
+     "n_attempts": 385,
+     "n_theorems": 90
+    }
+   },
+   "sibling": {
+    "entropy": {
+     "after_mean": 0.07837991002053839,
+     "at_mean": 0.06801820334396844,
+     "before_mean": 0.06376868630813207,
+     "n_attempts": 659,
+     "n_theorems": 90
+    },
+    "logprob": {
+     "after_mean": -0.06987292128950488,
+     "at_mean": -0.06134529002508183,
+     "before_mean": -0.05688009708938424,
+     "n_attempts": 659,
+     "n_theorems": 90
+    },
+    "mass_above": {
+     "after_mean": 0.018612971905234307,
+     "at_mean": 0.016464141940312066,
+     "before_mean": 0.01458738432216355,
+     "n_attempts": 659,
+     "n_theorems": 90
+    },
+    "top20_mean_logprob": {
+     "after_mean": -20.994976022780413,
+     "at_mean": -21.65630946668483,
+     "before_mean": -21.337891835146134,
+     "n_attempts": 659,
+     "n_theorems": 90
+    }
+   }
+  },
+  "deepseek-minif2f-test": {
+   "failure": {
+    "entropy": {
+     "after_mean": 0.0844379582820295,
+     "at_mean": 0.13026069637667584,
+     "before_mean": 0.08505558226677781,
+     "n_attempts": 533,
+     "n_theorems": 93
+    },
+    "logprob": {
+     "after_mean": -0.07278715869676187,
+     "at_mean": -0.13009412829249434,
+     "before_mean": -0.07517611945198428,
+     "n_attempts": 533,
+     "n_theorems": 93
+    },
+    "mass_above": {
+     "after_mean": 0.01900655429218587,
+     "at_mean": 0.03539860088978347,
+     "before_mean": 0.01880482339612986,
+     "n_attempts": 533,
+     "n_theorems": 93
+    },
+    "top20_mean_logprob": {
+     "after_mean": -20.528442846329636,
+     "at_mean": -20.545591709408328,
+     "before_mean": -20.713416432037132,
+     "n_attempts": 533,
+     "n_theorems": 93
+    }
+   },
+   "sibling": {
+    "entropy": {
+     "after_mean": 0.07871698536698266,
+     "at_mean": 0.06247104804511578,
+     "before_mean": 0.05668255093316231,
+     "n_attempts": 975,
+     "n_theorems": 93
+    },
+    "logprob": {
+     "after_mean": -0.06759496880219243,
+     "at_mean": -0.05182340875093272,
+     "before_mean": -0.04905830579275335,
+     "n_attempts": 975,
+     "n_theorems": 93
+    },
+    "mass_above": {
+     "after_mean": 0.016939919827280638,
+     "at_mean": 0.01304070151160322,
+     "before_mean": 0.012238668582378289,
+     "n_attempts": 975,
+     "n_theorems": 93
+    },
+    "top20_mean_logprob": {
+     "after_mean": -20.59509702499873,
+     "at_mean": -21.328760639165782,
+     "before_mean": -21.293512109976547,
+     "n_attempts": 975,
+     "n_theorems": 93
+    }
+   }
+  },
+  "goedel-minif2f": {
+   "failure": {
+    "entropy": {
+     "after_mean": 0.09047462425295653,
+     "at_mean": 0.15030068042429448,
+     "before_mean": 0.0749750904371622,
+     "n_attempts": 416,
+     "n_theorems": 95
+    },
+    "logprob": {
+     "after_mean": -0.08247968152061616,
+     "at_mean": -0.15493119024050428,
+     "before_mean": -0.06752675874215865,
+     "n_attempts": 416,
+     "n_theorems": 95
+    },
+    "mass_above": {
+     "after_mean": 0.024112547732510155,
+     "at_mean": 0.04506264393970086,
+     "before_mean": 0.019417519283552582,
+     "n_attempts": 416,
+     "n_theorems": 95
+    },
+    "top20_mean_logprob": {
+     "after_mean": -22.044537827589,
+     "at_mean": -20.457568212466747,
+     "before_mean": -21.916284264165622,
+     "n_attempts": 416,
+     "n_theorems": 95
+    }
+   },
+   "sibling": {
+    "entropy": {
+     "after_mean": 0.06667462750630468,
+     "at_mean": 0.058615413678692746,
+     "before_mean": 0.04474283781776353,
+     "n_attempts": 787,
+     "n_theorems": 95
+    },
+    "logprob": {
+     "after_mean": -0.060335801269378854,
+     "at_mean": -0.05194348163229252,
+     "before_mean": -0.03940325294441267,
+     "n_attempts": 787,
+     "n_theorems": 95
+    },
+    "mass_above": {
+     "after_mean": 0.01729195135571938,
+     "at_mean": 0.015042579544010387,
+     "before_mean": 0.011195653249075331,
+     "n_attempts": 787,
+     "n_theorems": 95
+    },
+    "top20_mean_logprob": {
+     "after_mean": -23.004396499610316,
+     "at_mean": -22.896832723513377,
+     "before_mean": -23.051110412689752,
+     "n_attempts": 787,
+     "n_theorems": 95
+    }
+   }
+  },
+  "goedel-minif2f-test": {
+   "failure": {
+    "entropy": {
+     "after_mean": 0.07924420419860811,
+     "at_mean": 0.13182073221112098,
+     "before_mean": 0.07314228870661478,
+     "n_attempts": 635,
+     "n_theorems": 120
+    },
+    "logprob": {
+     "after_mean": -0.07101303307487761,
+     "at_mean": -0.13410552762820135,
+     "before_mean": -0.06749674938337792,
+     "n_attempts": 635,
+     "n_theorems": 120
+    },
+    "mass_above": {
+     "after_mean": 0.020228629921803222,
+     "at_mean": 0.041123550336490164,
+     "before_mean": 0.019965671055664224,
+     "n_attempts": 635,
+     "n_theorems": 120
+    },
+    "top20_mean_logprob": {
+     "after_mean": -22.200640600208327,
+     "at_mean": -21.14251744629181,
+     "before_mean": -22.048054257978606,
+     "n_attempts": 635,
+     "n_theorems": 120
+    }
+   },
+   "sibling": {
+    "entropy": {
+     "after_mean": 0.06673059556226428,
+     "at_mean": 0.06048198820573212,
+     "before_mean": 0.04789538054760586,
+     "n_attempts": 1158,
+     "n_theorems": 120
+    },
+    "logprob": {
+     "after_mean": -0.06161844843441213,
+     "at_mean": -0.05470678117011176,
+     "before_mean": -0.04440106507115079,
+     "n_attempts": 1158,
+     "n_theorems": 120
+    },
+    "mass_above": {
+     "after_mean": 0.01808779573632605,
+     "at_mean": 0.016538048776126035,
+     "before_mean": 0.012575821871893392,
+     "n_attempts": 1158,
+     "n_theorems": 120
+    },
+    "top20_mean_logprob": {
+     "after_mean": -22.997932362340425,
+     "at_mean": -22.797722022382107,
+     "before_mean": -23.04441122444594,
+     "n_attempts": 1158,
+     "n_theorems": 120
+    }
+   }
+  }
+ }
+}

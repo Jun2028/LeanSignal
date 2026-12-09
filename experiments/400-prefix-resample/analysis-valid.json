@@ -1,0 +1,76 @@
+{
+ "analysis": "400-prefix-resample",
+ "split": "valid",
+ "date": "2026-11-30T17:37:26+0800",
+ "coverage": {
+  "scheduled": 2400,
+  "generated": 2400,
+  "verified": 2400,
+  "missing": 0
+ },
+ "status": "COMPLETE",
+ "population": {
+  "attempts": 200,
+  "theorems": 83
+ },
+ "primary": {
+  "interval": {
+   "point_pp": -24.5,
+   "lo_pp": -33.86286755139214,
+   "hi_pp": -15.813341493268057,
+   "level": 95.0,
+   "attempts": 200,
+   "theorems": 83
+  },
+  "verdict": "HURTS"
+ },
+ "secondary_sol4": {
+  "interval": {
+   "point_pp": -28.5,
+   "lo_pp": -37.706172632987624,
+   "hi_pp": -19.679697367142726,
+   "level": 95.0,
+   "attempts": 200,
+   "theorems": 83
+  },
+  "verdict": "HURTS"
+ },
+ "per_draw": {
+  "prefix": {
+   "passed": 99,
+   "draws": 1600,
+   "rate": 0.061875,
+   "tokens": 2175455,
+   "tokens_per_draw": 1359.659375
+  },
+  "fresh": {
+   "passed": 206,
+   "draws": 800,
+   "rate": 0.2575,
+   "tokens": 7041068,
+   "tokens_per_draw": 8801.335
+  }
+ },
+ "solves": {
+  "prefix_solB": 34,
+  "fresh_solB": 83,
+  "prefix_sol4": 30,
+  "fresh_sol4": 87
+ },
+ "cost_per_certified": {
+  "prefix": 63983.970588235294,
+  "fresh": 84832.14457831325
+ },
+ "truncation": {
+  "prefix": {
+   "count": 5,
+   "draws": 1600,
+   "rate": 0.003125
+  },
+  "fresh": {
+   "count": 35,
+   "draws": 800,
+   "rate": 0.04375
+  }
+ }
+}

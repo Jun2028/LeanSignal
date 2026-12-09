@@ -1,0 +1,64 @@
+{
+  "module": "experiments/395-worst-step/worst_step.py",
+  "module_sha": "09a861660bd1d65ca8fc34c6664eeb7d405924ba316d4cbdd88421d4ce2dc802",
+  "plan": "experiments/395-worst-step/PLAN.md",
+  "plan_sha": "3536a082788fb4c58da3d4c9cfe1e8439c5f7cb3f8133a013cd841539401989e",
+  "feature_order": [
+    "text5",
+    "length",
+    "confidence_body",
+    "worst_p10",
+    "end_norm"
+  ],
+  "weights": [
+    0.75,
+    0.0,
+    0.0,
+    0.0,
+    0.25
+  ],
+  "end_sign": -1.0,
+  "end_valid_auroc": {
+    "point": 0.44940554821664463,
+    "ci95": [
+      0.40995200469087,
+      0.4872515241467066
+    ],
+    "pairs": 3785,
+    "theorems": 123
+  },
+  "counts": {
+    "goedel-minif2f": {
+      "mixed": 97,
+      "attempts": 1543,
+      "skip": {
+        "not_stop": 88
+      },
+      "run_digest": {
+        "files": 489,
+        "digest": "f9a4f77729b197ffdc1bca7f3d33562c8d3a533a90864c4b39e3c841f8f11abc"
+      }
+    },
+    "deepseek-minif2f": {
+      "mixed": 92,
+      "attempts": 1470,
+      "skip": {
+        "no_code": 16
+      },
+      "run_digest": {
+        "files": 489,
+        "digest": "ecebcaecd173a18b1bfe162fe5fc091eb26226a46b428683b05d3a60019927f4"
+      }
+    }
+  },
+  "solved_valid": {
+    "goedel-minif2f": [
+      83.0,
+      68.19940476190474
+    ],
+    "deepseek-minif2f": [
+      73.0,
+      65.00833333333333
+    ]
+  }
+}

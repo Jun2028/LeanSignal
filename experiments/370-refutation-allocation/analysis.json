@@ -1,0 +1,174 @@
+{
+ "analysis": "370-refutation-allocation",
+ "created": "2026-11-26T06:59:01+0800",
+ "decision": "pending: run `decide` when the fresh rows are complete",
+ "inputs": {
+  "bank": "16d52f510dace72e0ace9c304fd9de61892ae949e169b0512151e42ecadc5674",
+  "freeze": "25a9c56230d0dfc40fde268bfc64c990c0db4faf2f2452c6d953d2ebbed0a72f",
+  "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "module": "48fa4f5612d79f43e9a7d082b85c7db5e42d6c0f4b07bbba467f501b76915932",
+  "plan": "060114d45dcba6543f91d65c4693ea93bc3aff178a9ad268716ca0d453edeffa",
+  "verify": {
+   "digest": "1e8b06e675c190cc0bd15c69d35371f3b2025b9754505026fc72f02df3053e7e",
+   "files": 60
+  }
+ },
+ "issue": 370,
+ "population": {
+  "by_split": {
+   "test": {
+    "hits": 22,
+    "statements": 29
+   },
+   "valid": {
+    "hits": 21,
+    "statements": 31
+   }
+  },
+  "draws": 960,
+  "hits": 43,
+  "statements": 60
+ },
+ "primary": {
+  "breadth_depth": {
+   "breadth_ci": [
+    0.11666666666666667,
+    0.6583333333333333
+   ],
+   "breadth_per_budget": 0.35833333333333334,
+   "budget": 8,
+   "concentration": {
+    "hit_statements": 10,
+    "hits": 43,
+    "largest": 13,
+    "top3": 27
+   },
+   "depth_ci": [
+    0.06555555555555555,
+    0.22154882154882158
+   ],
+   "depth_per_budget": 0.13639342139342142,
+   "ratio": 2.6272039345632003,
+   "ratio_ci": [
+    1.5371621621621623,
+    3.8442090440682306
+   ],
+   "reps": 2000,
+   "seed": 370
+  },
+  "curve": {
+   "1": {
+    "marginal": 0.04479166666666667,
+    "statements": 0.04479166666666667
+   },
+   "10": {
+    "marginal": 0.00509948384948386,
+    "statements": 0.14729645354645354
+   },
+   "11": {
+    "marginal": 0.004485445110445102,
+    "statements": 0.15178189865689865
+   },
+   "12": {
+    "marginal": 0.003932387057387049,
+    "statements": 0.1557142857142857
+   },
+   "13": {
+    "marginal": 0.003422619047619063,
+    "statements": 0.15913690476190476
+   },
+   "14": {
+    "marginal": 0.0029464285714286,
+    "statements": 0.16208333333333336
+   },
+   "15": {
+    "marginal": 0.0024999999999999745,
+    "statements": 0.16458333333333333
+   },
+   "16": {
+    "marginal": 0.002083333333333326,
+    "statements": 0.16666666666666666
+   },
+   "2": {
+    "marginal": 0.0257638888888889,
+    "statements": 0.07055555555555557
+   },
+   "3": {
+    "marginal": 0.01783730158730157,
+    "statements": 0.08839285714285713
+   },
+   "4": {
+    "marginal": 0.0136401098901099,
+    "statements": 0.10203296703296703
+   },
+   "5": {
+    "marginal": 0.01095161782661784,
+    "statements": 0.11298458485958487
+   },
+   "6": {
+    "marginal": 0.00907044344544343,
+    "statements": 0.1220550283050283
+   },
+   "7": {
+    "marginal": 0.0076943889443889385,
+    "statements": 0.12974941724941724
+   },
+   "8": {
+    "marginal": 0.006644004144004179,
+    "statements": 0.13639342139342142
+   },
+   "9": {
+    "marginal": 0.005803548303548262,
+    "statements": 0.14219696969696968
+   }
+  },
+  "order_check": {
+   "expected_half": 21.5,
+   "first_half": 25,
+   "hits": 43,
+   "last_half": 18,
+   "p_two_sided": 0.3603776529357674,
+   "per_sample": [
+    1,
+    5,
+    2,
+    2,
+    2,
+    3,
+    4,
+    6,
+    3,
+    1,
+    4,
+    1,
+    1,
+    1,
+    5,
+    2
+   ]
+  },
+  "per_check": 0.04479166666666667,
+  "per_check_ci": [
+   0.014583333333333334,
+   0.08229166666666667
+  ],
+  "per_split": {
+   "test": {
+    "ci": [
+     0.0,
+     0.12284482758620689
+    ],
+    "rate": 0.04741379310344827,
+    "statements": 29
+   },
+   "valid": {
+    "ci": [
+     0.014112903225806451,
+     0.07862903225806452
+    ],
+    "rate": 0.04233870967741935,
+    "statements": 31
+   }
+  }
+ }
+}

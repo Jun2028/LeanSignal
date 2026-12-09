@@ -1,0 +1,1667 @@
+{
+ "record": "215-evidence",
+ "issue": 215,
+ "purpose": "One reproducible number base for the TRUST-Search 2026 abstract: the signal ceilings as each record states them, and a cost ledger that re-prices Fresh / U / N / cut in Lean CPU-seconds and GPU-seconds from the reduced rows.",
+ "tables": {
+  "ceilings": {
+   "note": "line 1 of each record is its verdict; rule, number and verdict are quotes checked against the record by the build",
+   "rows": [
+    {
+     "record": "006-early-abort",
+     "family": "early abort",
+     "bank": "miniF2F-valid (244x16), Goedel-8B",
+     "rule": [
+      "gate needs H >= 0.30 and lower bound >= 0.15"
+     ],
+     "number": [
+      "H(4096) = 0.080, theorem-clustered 95% interval 0.007 to 0.254"
+     ],
+     "verdict": "NO-GO",
+     "verdict_quote": "NO-GO",
+     "line1": "NO-GO on miniF2F-valid: on the clean study 002 bank (244 theorems x 16 samples, Goedel-Prover-V2-8B, labels under the frozen 016 verifier policy), a perfect aborter at 4,096 tokens saves only 8.0% of generated tokens over the best length cap at 95% of solvable theorems (H(4096) = 0.080, theorem-clustered 95% interval 0.007 to 0.254; gate needs H >= 0.30 and lower bound >= 0.15). Text and Lean-structure prefix features carry no within-theorem signal (AUROC 0.47-0.55 at p <= 4096) and none beats the best cap.",
+     "source": "experiments/006-early-abort/README.md"
+    },
+    {
+     "record": "045-allocation-kill-test",
+     "family": "allocation policies",
+     "bank": "miniF2F-valid (244x16), Goedel-8B",
+     "rule": [
+      "no M beats U and S on any of the four statistics with a Bonferroni-20 lower bound > 0"
+     ],
+     "number": [
+      "best: prompt-only +0.7 theorems at 20%, 95% −4.5 to 5.0"
+     ],
+     "verdict": "KILL",
+     "verdict_quote": "KILL",
+     "line1": "KILL on miniF2F-valid: with Goedel-Prover-V2-8B, 16 saved samples per theorem and stop-after-first-proof, no model-signal allocation policy (prompt-only hidden state; DeepConf confidence or a pooled layer-27 probe on failed draws at 512 or 4,096 tokens) solves more theorems than verifier-only round-robin at 20% or 30% of the all-16 budget, or reaches 95% or 100% of solvable theorems with fewer tokens (best: prompt-only +0.7 theorems at 20%, 95% −4.5 to 5.0). This holds although the prompt-only hidden state separates never-solved from solvable theorems with AUROC 0.94 before any attempt.",
+     "source": "experiments/045-allocation-kill-test/README.md"
+    },
+    {
+     "record": "051-test-confirmation",
+     "family": "within-theorem null + prompt dissociation",
+     "bank": "miniF2F-test sealed (244x16), Goedel-8B",
+     "rule": [
+      "C4 null (both upper 90% bounds < 0.60)",
+      "B1 prompt AUROC lower bound > 0.75"
+     ],
+     "number": [
+      "DeepConf 0.472, 90% 0.419-0.526; probe 0.465, 0.425-0.503; 77 mixed theorems",
+      "0.920, 95% 0.881-0.952"
+     ],
+     "verdict": "Confirmed",
+     "verdict_quote": "Confirmed",
+     "line1": "Confirmed on miniF2F-test (sealed, every model fitted on valid, rules frozen before any test outcome): with Goedel-Prover-V2-8B and 16 samples per theorem, neither frozen primary says which attempt fails (within-theorem AUROC: DeepConf 0.472, 90% 0.419-0.526; probe 0.465, 0.425-0.503; 77 mixed theorems), yet the prompt-only state separates never-solved theorems from the rest (0.920, 95% 0.881-0.952) beyond length and source (+0.091) and beyond the strong statement reader `STE:cv` (+0.061, 0.011 to 0.113). The base model Qwen3-8B reads the same prompt about as well (prover minus base +0.007, −0.024 to 0.039: not resolved). The declared allocation secondary holds at 10% of the budget.",
+     "source": "experiments/051-test-confirmation/README.md"
+    },
+    {
+     "record": "107-deepseek-test",
+     "family": "same, second prover",
+     "bank": "miniF2F-test sealed (244x16), DeepSeek-7B",
+     "rule": [
+      "C4 null (both upper 90% bounds < 0.60)",
+      "B1 prompt (layer 23) lower bound > 0.75",
+      "Power rule (detection at AUROC 0.70 on test's own labels >= 0.80)"
+     ],
+     "number": [
+      "DeepConf 0.542, 90% 0.489-0.594; probe 0.532, 0.481-0.580; 58 mixed theorems, power 1.00",
+      "0.933 (0.896-0.966)"
+     ],
+     "verdict": "Replicated",
+     "verdict_quote": "Replicated",
+     "line1": "Replicated on sealed miniF2F-test with a second prover family (DeepSeek-Prover-V2-7B, every head fitted on its contaminated valid bank, analysis frozen at `f4033e3` and run once): neither primary says which attempt fails (DeepConf 0.542, 90% 0.489-0.594; probe 0.532, 0.481-0.580; 58 mixed theorems, power 1.00), and the prompt state separates never-solved theorems at 0.933 (0.896-0.966), beyond length and source (+0.124) and `STE:cv` (+0.083, 0.047 to 0.123). But Goedel-Prover-V2-8B's prompt state (0.969) and Goedel's own pass rate (0.979) read DeepSeek's failures better than DeepSeek's own state does, so difficulty is shared across provers and no self-knowledge is claimed.",
+     "source": "experiments/107-deepseek-test/README.md"
+    },
+    {
+     "record": "130-within-reader-sealed",
+     "family": "stronger within-theorem reader",
+     "bank": "Lean Workbook sealed (448x8), Goedel-8B",
+     "rule": [
+      "inside the ±0.10 margin"
+     ],
+     "number": [
+      "0.487 (90% 0.430-0.547) on 65 mixed theorems"
+     ],
+     "verdict": "No useful signal",
+     "verdict_quote": "No useful signal",
+     "line1": "**No useful signal on the sealed Lean Workbook part, and an independent reproduction agrees.** The frozen stronger reader (MLP on four layers) ran once on 448 sealed theorems x 8. Within theorems at 4,096 tokens it reads 0.487 (90% 0.430-0.547) on 65 mixed theorems, inside the ±0.10 margin. The end-state positive control passes (0.585, 95% lower bound 0.529). The reader trained on only 25 mixed theorems, so this weakens W1's capacity explanation but does not settle the \"few training theorems\" half.",
+     "source": "experiments/130-within-reader-sealed/README.md"
+    },
+    {
+     "record": "144-lemma-consensus",
+     "family": "lemma agreement",
+     "bank": "3 dev banks (26,346 lemmas), Goedel-8B (+DeepSeek-7B)",
+     "rule": [
+      "at or below the frozen kill line of 0.55"
+     ],
+     "number": [
+      "On lemmas the automation portfolio does not close, it reaches 0.546 (0.532-0.559)",
+      "0.535 (95% 0.527-0.544) for proved vs not proved"
+     ],
+     "verdict": "KILL",
+     "verdict_quote": "KILL",
+     "line1": "**KILL (development banks, frozen rule).** Within a theorem, how many other attempts state the same `have` lemma barely predicts whether the lemma is true as labelled by the Lean kernel. On Goedel-Prover-V2-8B's three development banks (26,346 labelled unique non-trivial lemmas, 428 theorems with both kinds), agreement reaches AUROC 0.535 (95% 0.527-0.544) for proved vs not proved. That is below every Lean-free baseline: a text-only model 0.609, length 0.593, the proof rate of other attempts 0.584, token confidence 0.575. On lemmas the automation portfolio does not close, it reaches 0.546 (0.532-0.559), at or below the frozen kill line of 0.55. DeepSeek-Prover-V2-7B gives the same picture: 0.526 (0.499-0.549).",
+     "source": "experiments/144-lemma-consensus/README.md"
+    },
+    {
+     "record": "154-false-lemma-census",
+     "family": "false-lemma census",
+     "bank": "dev banks (4,605 failed attempts), Goedel-8B",
+     "rule": [
+      "the significance claim is flagged if fewer than 3% of failed Goedel attempts contain a refuted `have` **and** the tokens after the first refuted `have` are under 3% of failed-attempt tokens"
+     ],
+     "number": [
+      "only 1.5% of failed attempts (1.1% instance-level) contain a \"live\" refuted `have`, and the tokens generated after it are 0.28% of failed-attempt tokens"
+     ],
+     "verdict": "Few genuine false conjectures",
+     "verdict_quote": "Few genuine false conjectures",
+     "line1": "**Few genuine false conjectures to act on (development banks; flagged on the vacuity-aware count, not on the raw count).** Of 4,605 failed Goedel-Prover-V2-8B attempts, 10.5% contain a kernel-refuted `have`, but 86% of refuted lemmas sit where the prover is deliberately deriving a contradiction (`by_contra`, `have _ : False`, `intro` under a `¬`/`≠` goal). Excluding those, only 1.5% of failed attempts (1.1% instance-level) contain a \"live\" refuted `have`, and the tokens generated after it are 0.28% of failed-attempt tokens. E1 is left with 61 live refuted Goedel lemmas, about 70% of them genuine false conjectures by hand check, in 35 theorems that also have prover-only-true lemmas.",
+     "source": "experiments/154-false-lemma-census/README.md"
+    },
+    {
+     "record": "160-splicing",
+     "family": "cross-attempt splicing",
+     "bank": "dev banks + valid, Goedel-8B (+DeepSeek-7B)",
+     "rule": [
+      "frozen bar 24, kill line 10",
+      "bar 10, kill line 5"
+     ],
+     "number": [
+      "solves 7 of 305 never-solved Goedel-Prover-V2-8B theorems",
+      "splice@8 solves 229.35 theorems against pass@16's 230"
+     ],
+     "verdict": "KILL",
+     "verdict_quote": "KILL",
+     "line1": "**KILL (development banks, frozen rule): splicing kernel-checked `have` proofs between a theorem's existing attempts solves 7 of 305 never-solved Goedel-Prover-V2-8B theorems (frozen bar 24, kill line 10), cross-attempt proofs add 3 over automation fill (bar 10, kill line 5), and splice@8 solves 229.35 theorems against pass@16's 230 on miniF2F-valid + ProofNet# valid (−0.65, 95% −4.09 to 2.81).** It recovers most of the gap between 8 and 16 samples, but not all of it. DeepSeek-Prover-V2-7B gives the same sign (−3.56, −6.56 to −0.67).",
+     "source": "experiments/160-splicing/README.md"
+    },
+    {
+     "record": "165-sketch-signal",
+     "family": "own sketch (s1, s2)",
+     "bank": "3 dev banks (161 mixed, 7,511 attempts), Goedel-8B (+DeepSeek-7B)",
+     "rule": [
+      "s1 is below 0.60 and its lower bound below 0.55"
+     ],
+     "number": [
+      "whether the sketch type-checks (s1) has a within-theorem AUROC of 0.507 (95% 0.495-0.520)"
+     ],
+     "verdict": "seventh ceiling",
+     "verdict_quote": "seventh ceiling",
+     "line1": "The prover's own `sorry`'d sketch is not a signal within a theorem. On Goedel-Prover-V2-8B's three development banks (161 mixed theorems, 7,511 attempts), whether the sketch type-checks (s1) has a within-theorem AUROC of 0.507 (95% 0.495-0.520) for attempt success, and the share of sketch lemmas kept in the final block (s2) is constant (0.500): the final block keeps every sketch lemma in 10,403 of 10,416 attempts. Both lose to length (0.562); under the frozen rule this is the ledger's **seventh ceiling** (DeepSeek-Prover-V2-7B: s1 0.503).",
+     "source": "experiments/165-sketch-signal/README.md"
+    },
+    {
+     "record": "166-reformalise",
+     "family": "re-formalise final block (dev)",
+     "bank": "dev banks pooled (398), Goedel-8B (+DeepSeek-7B)",
+     "rule": [
+      "(a) Goedel ≥ +1.5 pp, lower bound > 0",
+      "(b) DeepSeek > 0, lower bound > 0",
+      "(c) charge 0.3 keeps at least half",
+      "(d) R ≥ U",
+      "(e) near-copies < 50%"
+     ],
+     "number": [
+      "+2.46 pp of theorems at 16 fresh-sample equivalents (95% +1.17 to +4.02; 9.8 of 398 theorems), and +1.82 pp when the prefix is charged at 0.3"
+     ],
+     "verdict": "Descriptive",
+     "verdict_quote": "Descriptive",
+     "line1": "**Descriptive (neither GO nor KILL) on development banks.** Resampling only the final Lean block of a theorem's own attempts beats fresh sampling at equal generated tokens for Goedel-Prover-V2-8B: +2.46 pp of theorems at 16 fresh-sample equivalents (95% +1.17 to +4.02; 9.8 of 398 theorems), and +1.82 pp when the prefix is charged at 0.3. GO fails on two of five conditions. DeepSeek-Prover-V2-7B's interval includes 0 (+1.10 pp, −0.45 to +2.79). And re-formalising the attempt that just failed is no better than re-formalising a random own attempt (R − U −0.01 pp; at 4 equivalents −0.70 pp). The whole gain comes from 11 never-solved Goedel theorems. It is compression, cheaper Lean draws, not plan reuse.",
+     "source": "experiments/166-reformalise/README.md"
+    },
+    {
+     "record": "176-f1-replication",
+     "family": "re-formalise final block (held-out)",
+     "bank": "sealed ProofNet# test (156) + miniF2F-test (244), Goedel-8B (+DeepSeek-7B)",
+     "rule": [
+      "CONFIRMED: charge 0.3 ≥ +1.0 pp",
+      "with 95% lower bound > 0",
+      "and positive in each bank at 0.3",
+      "PARTIAL: pooled charge-0 lower bound > 0"
+     ],
+     "number": [
+      "the gain is +2.21 pp (95% +0.36 to +4.02) when the prefix is free",
+      "At the primary prefix charge of 0.3 it is +1.36 pp (−0.25 to +3.00)",
+      "The sealed ProofNet# test bank, never read before, carries the result: +2.93 pp at charge 0.3 (+0.73 to +5.65)",
+      "At full re-prefill (charge 1.0) the gain is gone (−0.31)"
+     ],
+     "verdict": "PARTIAL",
+     "verdict_quote": "PARTIAL",
+     "line1": "**PARTIAL (partially confirmed) on held-out banks.** Resampling only the final Lean block from a theorem's own attempts (the outcome-blind U recipe frozen by 166) beats fresh sampling for Goedel-Prover-V2-8B at 16 fresh-sample equivalents. Pooled over the sealed ProofNet# test bank and miniF2F-test, the gain is +2.21 pp (95% +0.36 to +4.02) when the prefix is free. At the primary prefix charge of 0.3 it is +1.36 pp (−0.25 to +3.00): the point estimate clears +1.0 pp, but the lower bound does not clear 0. The sealed ProofNet# test bank, never read before, carries the result: +2.93 pp at charge 0.3 (+0.73 to +5.65). miniF2F-test, read before, gives +0.35 (−1.78 to +2.35). DeepSeek-Prover-V2-7B: +1.02 (−0.78 to +3.09). At full re-prefill (charge 1.0) the gain is gone (−0.31). Again, re-formalising the attempt that just failed is no better than re-formalising a random own attempt (R − U −0.05 pp). Cutting the reasoning at half does not beat the full prefix on the same attempts.",
+     "source": "experiments/176-f1-replication/README.md"
+    },
+    {
+     "record": "178-f2-cheap-candidates",
+     "family": "cheap candidates (N, cut arms)",
+     "bank": "dev banks (398 Goedel, 244 DeepSeek)",
+     "rule": [
+      "The best contrast is −0.71, below −0.5, but no upper bound is below 0",
+      "The best contrast is N − U at +3.00."
+     ],
+     "number": [
+      "beats re-formalising the full reasoning (U) by +3.00 pp (95% +1.15 to +5.28)",
+      "the cut arms trail U4 by −0.71 and −0.73 pp (intervals −2.0 to +0.5)"
+     ],
+     "verdict": "CHEAP CANDIDATES / NOT RESOLVED",
+     "verdict_quote": "CHEAP CANDIDATES",
+     "line1": "**DeepSeek: CHEAP CANDIDATES; Goedel: NOT RESOLVED (development banks, exploratory).** At 16 fresh-sample equivalents with the prefix charged at 0.3, DeepSeek-Prover-V2-7B's native non-CoT mode, drawn 64 times and then followed by fresh attempts, beats re-formalising the full reasoning (U) by +3.00 pp (95% +1.15 to +5.28) on miniF2F-valid. It beats fresh sampling by +3.42 (+1.23 to +6.04). DeepSeek's reasoning cut at a half or a quarter does at least as well as the full reasoning on the same attempts (+1.01 and +0.82 pp against U4; intervals include 0). For Goedel-Prover-V2-8B, which has no native non-CoT mode, the cut arms trail U4 by −0.71 and −0.73 pp (intervals −2.0 to +0.5). They gain only +0.4 pp over fresh sampling, against U4's +1.13. The DeepSeek result is on a bank DeepSeek trained on, and is not confirmed on a sealed bank.",
+     "source": "experiments/178-f2-cheap-candidates/README.md"
+    },
+    {
+     "record": "167-ledger-32b",
+     "family": "ledger at 32B",
+     "bank": "dev banks, Goedel-32B (ProofNet# 154; miniF2F shard 0, 61)",
+     "rule": [
+      "Inconclusive at 32B: DeepConf 90% interval 0.513-0.630 is not inside [0.40, 0.60]. Neither the null nor a boundary is claimed."
+     ],
+     "number": [
+      "DeepConf's within-theorem AUROC at 4,096 tokens is 0.571 (90% 0.513-0.630, 33 mixed theorems)"
+     ],
+     "verdict": "Inconclusive",
+     "verdict_quote": "Inconclusive",
+     "line1": "**Inconclusive under the frozen reading (development banks, Goedel-Prover-V2-32B, 16 samples): every signal-use ceiling at 32B stays at or below what an 8B world with the same solvable set and pass rate predicts (8 of 8 comparisons, each near its predicted median), but DeepConf's within-theorem AUROC at 4,096 tokens is 0.571 (90% 0.513-0.630, 33 mixed theorems): not inside the null's [0.40, 0.60], and not above the 0.55 boundary bar.** On ProofNet# valid, the ceilings roughly double from 8B: recombination (pass@16 − pass@8) goes from 2.7 to 5.4 theorems, oracle allocation over round-robin from 6.9 to 14.9 at 20% of budget. The prediction model says this follows from the solvable set growing from 28 to 40 theorems, not from new headroom inside attempts. Abort headroom H(4096) falls from 0.210 to 0.061.",
+     "source": "experiments/167-ledger-32b/README.md"
+    }
+   ]
+  },
+  "charges": {
+   "note": "U − Fresh / R − Fresh in pp of theorems, 95% theorem-clustered interval, budget 16; 166 has no charge-1.0 run (its charges are 0 / 0.1 / 0.3).",
+   "rows": [
+    {
+     "record": "166-reformalise",
+     "contrast": "R − Fresh, Goedel pooled (398)",
+     "charge": "0",
+     "point": 2.459798994974874,
+     "lo": 1.1657349246231155,
+     "hi": 4.021733668341706
+    },
+    {
+     "record": "166-reformalise",
+     "contrast": "R − Fresh, Goedel pooled (398)",
+     "charge": "0.3",
+     "point": 1.8216080402010046,
+     "lo": 0.5338567839195979,
+     "hi": 3.326915829145727
+    },
+    {
+     "record": "166-reformalise",
+     "contrast": "R − Fresh, Goedel pooled (398)",
+     "charge": "1.0",
+     "point": null,
+     "lo": null,
+     "hi": null,
+     "mark": "not run: 166 froze charges 0 / 0.1 / 0.3"
+    },
+    {
+     "record": "176-f1-replication",
+     "contrast": "U − Fresh, pooled (400)",
+     "charge": "0",
+     "point": 2.2112499999999997,
+     "lo": 0.36371875000000004,
+     "hi": 4.020062499999999
+    },
+    {
+     "record": "176-f1-replication",
+     "contrast": "U − Fresh, pooled (400)",
+     "charge": "0.3",
+     "point": 1.3575,
+     "lo": -0.24518749999999986,
+     "hi": 3.0000312499999997
+    },
+    {
+     "record": "176-f1-replication",
+     "contrast": "U − Fresh, pooled (400)",
+     "charge": "1.0",
+     "point": -0.31000000000000016,
+     "lo": -1.6875,
+     "hi": 1.0500624999999995
+    },
+    {
+     "record": "176-f1-replication",
+     "contrast": "U − Fresh, sealed ProofNet# test (156)",
+     "charge": "0",
+     "point": 3.926282051282051,
+     "lo": 1.2334134615384615,
+     "hi": 7.141185897435897
+    },
+    {
+     "record": "176-f1-replication",
+     "contrast": "U − Fresh, sealed ProofNet# test (156)",
+     "charge": "0.3",
+     "point": 2.9326923076923075,
+     "lo": 0.7267628205128204,
+     "hi": 5.64767628205128
+    },
+    {
+     "record": "176-f1-replication",
+     "contrast": "U − Fresh, sealed ProofNet# test (156)",
+     "charge": "1.0",
+     "point": 0.9807692307692306,
+     "lo": -0.7692307692307695,
+     "hi": 2.9038461538461533
+    }
+   ],
+   "reading": [
+    {
+     "record": "178-f2-cheap-candidates",
+     "contrast": "N − U, DeepSeek miniF2F-valid (244), charge 0.3",
+     "point": 2.9999999999999996,
+     "lo": 1.147438524590164,
+     "hi": 5.283043032786884,
+     "verdict": "CHEAP CANDIDATES"
+    },
+    {
+     "record": "178-f2-cheap-candidates",
+     "contrast": "c50 − U4, Goedel pooled (398), charge 0.3",
+     "point": -0.7135678391959799,
+     "lo": -1.9899497487437185,
+     "hi": 0.5226130653266332,
+     "verdict": "NOT RESOLVED"
+    },
+    {
+     "record": "178-f2-cheap-candidates",
+     "contrast": "c25 − U4, Goedel pooled (398), charge 0.3",
+     "point": -0.729899497487437,
+     "lo": -2.041739949748744,
+     "hi": 0.5503140703517586,
+     "verdict": "NOT RESOLVED"
+    },
+    {
+     "record": "167-ledger-32b",
+     "contrast": "DeepConf within-theorem AUROC at 32B, 4,096 tokens (33 mixed)",
+     "point": 0.5705445544554455,
+     "lo": 0.5129981483545012,
+     "hi": 0.6297693568194458,
+     "verdict": "Inconclusive",
+     "mark": "90% interval, not 95%; 8 of 8 ceilings at or below the 8B-world prediction"
+    }
+   ]
+  },
+  "ledger": {
+   "note": "the record replay at 16 fresh-sample equivalents, prefix charge 0.3; candidates and tokens are the replay basket, Lean CPU-s price each reached candidate at the measured rate of the arm that produced it",
+   "rows": [
+    {
+     "bank": "goedel-proofnet-test",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "test (sealed before 176; read once by it)",
+     "policy": "Fresh",
+     "definition": "none",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 30.0,
+     "candidates": 2097.785,
+     "generated_tokens": 25242091.865,
+     "lean_cpu_s": 10554.05429298682,
+     "lean_cpu_s_per_candidate": 5.031046695913462,
+     "solved_per_1000_lean_cpu_s": 2.8425095387215347,
+     "gpu_s": 47455.66389474444,
+     "gpu_s_per_solved": 1581.8554631581478,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 5.031046695913462,
+      "fresh_cpu_s_per_candidate_bound": 5.031046695913462,
+      "new_cpu_s_per_candidate": 0.0,
+      "fresh_candidates": 2097.785,
+      "new_candidates": 0.0,
+      "source": "176 totals (exact candidate split) + measured row CPU"
+     },
+     "marks": [
+      "Fresh per-candidate Lean CPU is a bank-level mean (bank verification CPU / all 16 attempts); the reduced rows do not carry the fresh attempts, so the replay subset cannot be priced directly"
+     ],
+     "sensitivity": null
+    },
+    {
+     "bank": "goedel-proofnet-test",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "test (sealed before 176; read once by it)",
+     "policy": "U",
+     "definition": "full prefix, outcome-blind own attempt",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 34.575,
+     "candidates": 3556.8549999999996,
+     "generated_tokens": 19329606.449999996,
+     "lean_cpu_s": 19185.810635550646,
+     "lean_cpu_s_per_candidate": 5.394037888963887,
+     "solved_per_1000_lean_cpu_s": 1.8021130645339383,
+     "gpu_s": 37045.442006295634,
+     "gpu_s_per_solved": 1071.4516849253978,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 5.031046695913462,
+      "fresh_cpu_s_per_candidate_bound": 5.031046695913462,
+      "new_cpu_s_per_candidate": 5.523061939102559,
+      "fresh_candidates": 932.7349999999999,
+      "new_candidates": 2624.1199999999994,
+      "source": "176 totals (exact candidate split) + measured row CPU"
+     },
+     "marks": [],
+     "sensitivity": null
+    },
+    {
+     "bank": "goedel-proofnet-test",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "test (sealed before 176; read once by it)",
+     "policy": "cut",
+     "definition": "reasoning cut at half, header forced",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 31.230000000000004,
+     "candidates": 3193.9549999999995,
+     "generated_tokens": 21721025.019999996,
+     "lean_cpu_s": 16924.79113305877,
+     "lean_cpu_s_per_candidate": 5.299007385219507,
+     "solved_per_1000_lean_cpu_s": 1.8452221805561444,
+     "gpu_s": 41456.26325007616,
+     "gpu_s_per_solved": 1327.4499919973152,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 5.031046695913462,
+      "fresh_cpu_s_per_candidate_bound": 5.031046695913462,
+      "new_cpu_s_per_candidate": 5.4650631383064825,
+      "fresh_candidates": 1222.0149999999996,
+      "new_candidates": 1971.9399999999998,
+      "source": "176 totals (exact candidate split) + measured row CPU"
+     },
+     "marks": [],
+     "sensitivity": null
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "test (read before)",
+     "policy": "Fresh",
+     "definition": "none",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 199.0,
+     "candidates": 1066.25,
+     "generated_tokens": 12027437.039999997,
+     "lean_cpu_s": 12410.169530686477,
+     "lean_cpu_s_per_candidate": 11.639080450819673,
+     "solved_per_1000_lean_cpu_s": 16.035236223641835,
+     "gpu_s": 22611.834737708687,
+     "gpu_s_per_solved": 113.62731023974214,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 11.639080450819673,
+      "fresh_cpu_s_per_candidate_bound": 16.90437875,
+      "new_cpu_s_per_candidate": 0.0,
+      "fresh_candidates": 1066.25,
+      "new_candidates": 0.0,
+      "source": "176 totals (exact candidate split) + measured row CPU"
+     },
+     "marks": [
+      "Fresh per-candidate Lean CPU is a bank-level mean (bank verification CPU / all 16 attempts); the reduced rows do not carry the fresh attempts, so the replay subset cannot be priced directly"
+     ],
+     "sensitivity": null
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "test (read before)",
+     "policy": "U",
+     "definition": "full prefix, outcome-blind own attempt",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 199.85500000000002,
+     "candidates": 1572.1849999999997,
+     "generated_tokens": 9153932.844999999,
+     "lean_cpu_s": 21709.674227199557,
+     "lean_cpu_s_per_candidate": 13.808600277447985,
+     "solved_per_1000_lean_cpu_s": 9.205803731020811,
+     "gpu_s": 17598.087807236352,
+     "gpu_s_per_solved": 88.05427838801306,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 11.639080450819673,
+      "fresh_cpu_s_per_candidate_bound": 16.90437875,
+      "new_cpu_s_per_candidate": 14.843144636276092,
+      "fresh_candidates": 507.6349999999998,
+      "new_candidates": 1064.55,
+      "source": "176 totals (exact candidate split) + measured row CPU"
+     },
+     "marks": [],
+     "sensitivity": null
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "test (read before)",
+     "policy": "Fresh",
+     "definition": "none",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 179.0,
+     "candidates": 1334.7100000000003,
+     "generated_tokens": 8954073.315000003,
+     "lean_cpu_s": 17408.34156397229,
+     "lean_cpu_s_per_candidate": 13.042789492827872,
+     "solved_per_1000_lean_cpu_s": 10.282426924024302,
+     "gpu_s": 14260.295478193011,
+     "gpu_s_per_solved": 79.66645518543582,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 13.04278949282787,
+      "fresh_cpu_s_per_candidate_bound": 20.015349913522016,
+      "new_cpu_s_per_candidate": 0.0,
+      "fresh_candidates": 1334.7100000000003,
+      "new_candidates": 0.0,
+      "source": "176 totals (exact candidate split) + measured row CPU"
+     },
+     "marks": [
+      "Fresh per-candidate Lean CPU is a bank-level mean (bank verification CPU / all 16 attempts); the reduced rows do not carry the fresh attempts, so the replay subset cannot be priced directly"
+     ],
+     "sensitivity": null
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "test (read before)",
+     "policy": "U",
+     "definition": "full prefix, outcome-blind own attempt",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 181.48499999999999,
+     "candidates": 2065.115000000001,
+     "generated_tokens": 6029180.7600000035,
+     "lean_cpu_s": 35505.755313182024,
+     "lean_cpu_s_per_candidate": 17.193112883874267,
+     "solved_per_1000_lean_cpu_s": 5.111424849272845,
+     "gpu_s": 10483.060988951116,
+     "gpu_s_per_solved": 57.7626855605208,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 13.04278949282787,
+      "fresh_cpu_s_per_candidate_bound": 20.015349913522016,
+      "new_cpu_s_per_candidate": 18.76931791515751,
+      "fresh_candidates": 568.415,
+      "new_candidates": 1496.7000000000012,
+      "source": "176 totals (exact candidate split) + measured row CPU"
+     },
+     "marks": [],
+     "sensitivity": null
+    },
+    {
+     "bank": "goedel-minif2f",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "Fresh",
+     "definition": "none",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 202.0,
+     "candidates": 947.9049999999999,
+     "generated_tokens": 10648539.820000002,
+     "lean_cpu_s": 7392.174769671148,
+     "lean_cpu_s_per_candidate": 7.798434199282786,
+     "solved_per_1000_lean_cpu_s": 27.32619375136693,
+     "gpu_s": 17951.550565095604,
+     "gpu_s_per_solved": 88.86906220344358,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 7.798434199282786,
+      "fresh_cpu_s_per_candidate_bound": 13.689337731115106,
+      "new_cpu_s_per_candidate": 0.0,
+      "fresh_candidates": 947.9049999999999,
+      "new_candidates": 0.0,
+      "single_rate_cpu_s": 7392.174769671148,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "Fresh per-candidate Lean CPU is a bank-level mean (bank verification CPU / all 16 attempts); the reduced rows do not carry the fresh attempts, so the replay subset cannot be priced directly"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 7392.174769671148,
+      "single_rate_solved_per_1000_lean_cpu_s": 27.32619375136693
+     }
+    },
+    {
+     "bank": "goedel-minif2f",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "U",
+     "definition": "full prefix, outcome-blind own attempt",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 206.83499999999998,
+     "candidates": 1447.8100000000006,
+     "generated_tokens": 7558027.8999999985,
+     "lean_cpu_s": 15273.013664089985,
+     "lean_cpu_s_per_candidate": 10.549045568196089,
+     "solved_per_1000_lean_cpu_s": 13.542513910421743,
+     "gpu_s": 12632.357423050622,
+     "gpu_s_per_solved": 61.07456389416986,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 7.798434199282786,
+      "fresh_cpu_s_per_candidate_bound": 13.689337731115106,
+      "new_cpu_s_per_candidate": 11.574334089517679,
+      "fresh_candidates": 393.1309137441857,
+      "new_candidates": 1054.679086255815,
+      "single_rate_cpu_s": 16757.436638144598,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 16757.436638144598,
+      "single_rate_solved_per_1000_lean_cpu_s": 12.342878237664694
+     }
+    },
+    {
+     "bank": "goedel-minif2f",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "U4",
+     "definition": "full prefix, first 4 in-scope attempts",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 205.955,
+     "candidates": 1076.37,
+     "generated_tokens": 8666767.885,
+     "lean_cpu_s": 9998.608302623605,
+     "lean_cpu_s_per_candidate": 9.289192659237628,
+     "solved_per_1000_lean_cpu_s": 20.598366669285166,
+     "gpu_s": 14563.77247309943,
+     "gpu_s_per_solved": 70.71337172246088,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 7.798434199282786,
+      "fresh_cpu_s_per_candidate_bound": 13.689337731115106,
+      "new_cpu_s_per_candidate": 11.574334089517679,
+      "fresh_candidates": 651.4096646660635,
+      "new_candidates": 424.9603353339364,
+      "single_rate_cpu_s": 12458.265983934143,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound",
+      "CPU per candidate measured on all 4 U blocks per attempt, not the k<2 subset U4 uses"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 12458.265983934143,
+      "single_rate_solved_per_1000_lean_cpu_s": 16.531594386056153
+     }
+    },
+    {
+     "bank": "goedel-minif2f",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "cut",
+     "definition": "reasoning cut at half, header forced",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 202.995,
+     "candidates": 1125.0599999999997,
+     "generated_tokens": 9472190.295,
+     "lean_cpu_s": 11191.850169771718,
+     "lean_cpu_s_per_candidate": 9.947780713714577,
+     "solved_per_1000_lean_cpu_s": 18.1377517497753,
+     "gpu_s": 15912.791953997998,
+     "gpu_s_per_solved": 78.39006849428802,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 7.798434199282786,
+      "fresh_cpu_s_per_candidate_bound": 13.689337731115106,
+      "new_cpu_s_per_candidate": 13.49552682104315,
+      "fresh_candidates": 700.6077486375425,
+      "new_candidates": 424.4522513624572,
+      "single_rate_cpu_s": 15183.277405282803,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 15183.277405282803,
+      "single_rate_solved_per_1000_lean_cpu_s": 13.369643100202516
+     }
+    },
+    {
+     "bank": "goedel-minif2f",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "cut25",
+     "definition": "reasoning cut at a quarter, header forced",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 202.85,
+     "candidates": 1157.6899999999994,
+     "generated_tokens": 9725804.464999998,
+     "lean_cpu_s": 11674.720260754182,
+     "lean_cpu_s_per_candidate": 10.084496074730012,
+     "solved_per_1000_lean_cpu_s": 17.375148651904055,
+     "gpu_s": 16342.893089644818,
+     "gpu_s_per_solved": 80.56639432903533,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 7.798434199282786,
+      "fresh_cpu_s_per_candidate_bound": 13.689337731115106,
+      "new_cpu_s_per_candidate": 13.982467792266196,
+      "fresh_candidates": 729.7248324774046,
+      "new_candidates": 427.9651675225948,
+      "single_rate_cpu_s": 16187.363138428644,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 16187.363138428644,
+      "single_rate_solved_per_1000_lean_cpu_s": 12.531380081196552
+     }
+    },
+    {
+     "bank": "goedel-proofnet",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "Fresh",
+     "definition": "none",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 28.0,
+     "candidates": 2085.7299999999996,
+     "generated_tokens": 26136330.285000004,
+     "lean_cpu_s": 12561.365865259702,
+     "lean_cpu_s_per_candidate": 6.022527299918832,
+     "solved_per_1000_lean_cpu_s": 2.2290569592784575,
+     "gpu_s": 45628.82016009002,
+     "gpu_s_per_solved": 1629.600720003215,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 6.022527299918832,
+      "fresh_cpu_s_per_candidate_bound": 6.061890223447714,
+      "new_cpu_s_per_candidate": 0.0,
+      "fresh_candidates": 2085.7299999999996,
+      "new_candidates": 0.0,
+      "single_rate_cpu_s": 12561.365865259702,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "Fresh per-candidate Lean CPU is a bank-level mean (bank verification CPU / all 16 attempts); the reduced rows do not carry the fresh attempts, so the replay subset cannot be priced directly"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 12561.365865259702,
+      "single_rate_solved_per_1000_lean_cpu_s": 2.2290569592784575
+     }
+    },
+    {
+     "bank": "goedel-proofnet",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "U",
+     "definition": "full prefix, outcome-blind own attempt",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 30.949999999999992,
+     "candidates": 3725.9949999999985,
+     "generated_tokens": 19811049.365000006,
+     "lean_cpu_s": 21198.641827502648,
+     "lean_cpu_s_per_candidate": 5.689390841239094,
+     "solved_per_1000_lean_cpu_s": 1.4599991948468203,
+     "gpu_s": 33860.35859360152,
+     "gpu_s_per_solved": 1094.034203347384,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 6.022527299918832,
+      "fresh_cpu_s_per_candidate_bound": 6.061890223447714,
+      "new_cpu_s_per_candidate": 5.572227911365771,
+      "fresh_candidates": 969.4627663077741,
+      "new_candidates": 2756.5322336922245,
+      "single_rate_cpu_s": 20762.093336609298,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 20762.093336609298,
+      "single_rate_solved_per_1000_lean_cpu_s": 1.49069746957676
+     }
+    },
+    {
+     "bank": "goedel-proofnet",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "U4",
+     "definition": "full prefix, first 4 in-scope attempts",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 28.54,
+     "candidates": 2607.135000000001,
+     "generated_tokens": 22633001.805000003,
+     "lean_cpu_s": 15236.000637838759,
+     "lean_cpu_s_per_candidate": 5.843963062073407,
+     "solved_per_1000_lean_cpu_s": 1.87319498590205,
+     "gpu_s": 39236.31482555233,
+     "gpu_s_per_solved": 1374.7832805028847,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 6.022527299918832,
+      "fresh_cpu_s_per_candidate_bound": 6.061890223447714,
+      "new_cpu_s_per_candidate": 5.572227911365771,
+      "fresh_candidates": 1573.2871066438772,
+      "new_candidates": 1033.847893356124,
+      "single_rate_cpu_s": 14527.550415698606,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound",
+      "CPU per candidate measured on all 4 U blocks per attempt, not the k<2 subset U4 uses"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 14527.550415698606,
+      "single_rate_solved_per_1000_lean_cpu_s": 1.9645431737176702
+     }
+    },
+    {
+     "bank": "goedel-proofnet",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "cut",
+     "definition": "reasoning cut at half, header forced",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 28.66,
+     "candidates": 2650.9199999999996,
+     "generated_tokens": 23567514.385000005,
+     "lean_cpu_s": 15057.823789219487,
+     "lean_cpu_s_per_candidate": 5.680225653440877,
+     "solved_per_1000_lean_cpu_s": 1.9033294851357518,
+     "gpu_s": 40825.810656014124,
+     "gpu_s_per_solved": 1424.487461828825,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 6.022527299918832,
+      "fresh_cpu_s_per_candidate_bound": 6.061890223447714,
+      "new_cpu_s_per_candidate": 5.148689264754053,
+      "fresh_candidates": 1612.4961226160963,
+      "new_candidates": 1038.4238773839033,
+      "single_rate_cpu_s": 13648.763345721813,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 13648.763345721813,
+      "single_rate_solved_per_1000_lean_cpu_s": 2.0998239381872965
+     }
+    },
+    {
+     "bank": "goedel-proofnet",
+     "model": "Goedel-Prover-V2-8B",
+     "split": "valid (development)",
+     "policy": "cut25",
+     "definition": "reasoning cut at a quarter, header forced",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 28.74,
+     "candidates": 2685.29,
+     "generated_tokens": 24101154.715000007,
+     "lean_cpu_s": 15502.764061807331,
+     "lean_cpu_s_per_candidate": 5.773217813274295,
+     "solved_per_1000_lean_cpu_s": 1.8538629553683252,
+     "gpu_s": 41724.091878705905,
+     "gpu_s_per_solved": 1451.7777271644366,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 6.022527299918832,
+      "fresh_cpu_s_per_candidate_bound": 6.061890223447714,
+      "new_cpu_s_per_candidate": 5.389942230327892,
+      "fresh_candidates": 1626.9844794087185,
+      "new_candidates": 1058.3055205912815,
+      "single_rate_cpu_s": 14473.557971677186,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 14473.557971677186,
+      "single_rate_solved_per_1000_lean_cpu_s": 1.985690046375627
+     }
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "valid (development)",
+     "policy": "Fresh",
+     "definition": "none",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 193.0,
+     "candidates": 1098.5749999999998,
+     "generated_tokens": 6241525.170000003,
+     "lean_cpu_s": 11967.163306696362,
+     "lean_cpu_s_per_candidate": 10.893351211065575,
+     "solved_per_1000_lean_cpu_s": 16.127464383477133,
+     "gpu_s": 9002.390673724278,
+     "gpu_s_per_solved": 46.64451126282009,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 10.893351211065575,
+      "fresh_cpu_s_per_candidate_bound": 18.458178440972222,
+      "new_cpu_s_per_candidate": 0.0,
+      "fresh_candidates": 1098.5749999999998,
+      "new_candidates": 0.0,
+      "single_rate_cpu_s": 11967.163306696362,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "Fresh per-candidate Lean CPU is a bank-level mean (bank verification CPU / all 16 attempts); the reduced rows do not carry the fresh attempts, so the replay subset cannot be priced directly"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 11967.163306696362,
+      "single_rate_solved_per_1000_lean_cpu_s": 16.127464383477133
+     }
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "valid (development)",
+     "policy": "U",
+     "definition": "full prefix, outcome-blind own attempt",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 194.035,
+     "candidates": 1708.6800000000007,
+     "generated_tokens": 4307808.300000001,
+     "lean_cpu_s": 23700.711494433872,
+     "lean_cpu_s_per_candidate": 13.87077246437827,
+     "solved_per_1000_lean_cpu_s": 8.186885024340693,
+     "gpu_s": 6103.807973105021,
+     "gpu_s_per_solved": 31.457252418919378,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 10.893351211065575,
+      "fresh_cpu_s_per_candidate_bound": 18.458178440972222,
+      "new_cpu_s_per_candidate": 14.886983513888797,
+      "fresh_candidates": 434.7870220426026,
+      "new_candidates": 1273.8929779573982,
+      "single_rate_cpu_s": 25437.090990511522,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 25437.090990511522,
+      "single_rate_solved_per_1000_lean_cpu_s": 7.628034199051237
+     }
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "valid (development)",
+     "policy": "U4",
+     "definition": "full prefix, first 4 in-scope attempts",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 193.16500000000002,
+     "candidates": 1318.0550000000003,
+     "generated_tokens": 5361060.330000003,
+     "lean_cpu_s": 16407.61489465652,
+     "lean_cpu_s_per_candidate": 12.448353744461738,
+     "solved_per_1000_lean_cpu_s": 11.772887238041418,
+     "gpu_s": 7685.480642607039,
+     "gpu_s_per_solved": 39.78712832349048,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 10.893351211065575,
+      "fresh_cpu_s_per_candidate_bound": 18.458178440972222,
+      "new_cpu_s_per_candidate": 14.886983513888797,
+      "fresh_candidates": 804.8432897715528,
+      "new_candidates": 513.2117102284475,
+      "single_rate_cpu_s": 19621.863055398702,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound",
+      "CPU per candidate measured on all 4 U blocks per attempt, not the k<2 subset U4 uses"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 19621.863055398702,
+      "single_rate_solved_per_1000_lean_cpu_s": 9.844376115287034
+     }
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "valid (development)",
+     "policy": "cut",
+     "definition": "reasoning cut at half, header forced",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 195.62499999999997,
+     "candidates": 1333.4599999999991,
+     "generated_tokens": 5495618.4600000065,
+     "lean_cpu_s": 15912.52251117749,
+     "lean_cpu_s_per_candidate": 11.93325822385186,
+     "solved_per_1000_lean_cpu_s": 12.293776795136434,
+     "gpu_s": 7875.162864115862,
+     "gpu_s_per_solved": 40.256423586534765,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 10.893351211065575,
+      "fresh_cpu_s_per_candidate_bound": 18.458178440972222,
+      "new_cpu_s_per_candidate": 13.57075815190971,
+      "fresh_candidates": 815.543061743013,
+      "new_candidates": 517.9169382569861,
+      "single_rate_cpu_s": 18096.06316524551,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 18096.06316524551,
+      "single_rate_solved_per_1000_lean_cpu_s": 10.810362354156048
+     }
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "valid (development)",
+     "policy": "cut25",
+     "definition": "reasoning cut at a quarter, header forced",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 195.175,
+     "candidates": 1327.9850000000001,
+     "generated_tokens": 5742982.430000007,
+     "lean_cpu_s": 16345.318556805087,
+     "lean_cpu_s_per_candidate": 12.308360829983084,
+     "solved_per_1000_lean_cpu_s": 11.940727818898477,
+     "gpu_s": 8222.546192475518,
+     "gpu_s_per_solved": 42.129095388628244,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 10.893351211065575,
+      "fresh_cpu_s_per_candidate_bound": 18.458178440972222,
+      "new_cpu_s_per_candidate": 14.676820171875013,
+      "fresh_candidates": 831.3213380953578,
+      "new_candidates": 496.66366190464237,
+      "single_rate_cpu_s": 19490.59703594744,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 19490.59703594744,
+      "single_rate_solved_per_1000_lean_cpu_s": 10.013803047696763
+     }
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "model": "DeepSeek-Prover-V2-7B",
+     "split": "valid (development)",
+     "policy": "N",
+     "definition": "native non-CoT draws, then fresh attempts",
+     "budget": 16,
+     "charge": 0.3,
+     "solved": 201.35500000000002,
+     "candidates": 3602.835000000002,
+     "generated_tokens": 4907134.135,
+     "lean_cpu_s": 40029.83689772855,
+     "lean_cpu_s_per_candidate": 11.110649501775276,
+     "solved_per_1000_lean_cpu_s": 5.030122918423025,
+     "gpu_s": 4531.907398061967,
+     "gpu_s_per_solved": 22.507051714941106,
+     "cpu_basis": {
+      "fresh_cpu_s_per_candidate": 10.893351211065575,
+      "fresh_cpu_s_per_candidate_bound": 18.458178440972222,
+      "new_cpu_s_per_candidate": 11.140403119574701,
+      "fresh_candidates": 433.90628403273735,
+      "new_candidates": 3168.9287159672645,
+      "single_rate_cpu_s": 40137.03427331294,
+      "source": "178 totals (token split only) + measured row CPU; fresh/new counts estimated from tokens per candidate"
+     },
+     "marks": [
+      "fresh/new candidate counts are estimated from the token split (178 stores no count split); the single-rate price is the other bound"
+     ],
+     "sensitivity": {
+      "single_rate_cpu_s": 40137.03427331294,
+      "single_rate_solved_per_1000_lean_cpu_s": 5.0166885432758725
+     }
+    }
+   ],
+   "reading": [
+    {
+     "bank": "goedel-proofnet-test",
+     "policy": "U",
+     "lean_cpu_ratio": 1.5773203106191693,
+     "lean_cpu_ratio_bound": 1.5773203106191693,
+     "gpu_ratio": 0.6773385494944415
+    },
+    {
+     "bank": "goedel-proofnet-test",
+     "policy": "cut",
+     "lean_cpu_ratio": 1.5404700684146397,
+     "lean_cpu_ratio_bound": 1.5404700684146397,
+     "gpu_ratio": 0.839172745496661
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "policy": "U",
+     "lean_cpu_ratio": 1.741861622533606,
+     "lean_cpu_ratio_bound": 1.3469716609516926,
+     "gpu_ratio": 0.7749393891506138
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "policy": "U",
+     "lean_cpu_ratio": 2.0116556982124245,
+     "lean_cpu_ratio_bound": 1.4571994978850682,
+     "gpu_ratio": 0.7250565551846049
+    },
+    {
+     "bank": "goedel-minif2f",
+     "policy": "U",
+     "lean_cpu_ratio": 2.017808062234136,
+     "lean_cpu_ratio_bound": 1.323789743931037,
+     "gpu_ratio": 0.6872421333124329
+    },
+    {
+     "bank": "goedel-minif2f",
+     "policy": "U4",
+     "lean_cpu_ratio": 1.326619444643338,
+     "lean_cpu_ratio_bound": 1.045784797726872,
+     "gpu_ratio": 0.795702913580659
+    },
+    {
+     "bank": "goedel-minif2f",
+     "policy": "cut",
+     "lean_cpu_ratio": 1.5065921139705454,
+     "lean_cpu_ratio_bound": 1.174764931643676,
+     "gpu_ratio": 0.882085019810758
+    },
+    {
+     "bank": "goedel-minif2f",
+     "policy": "cut25",
+     "lean_cpu_ratio": 1.5727171202286312,
+     "lean_cpu_ratio_bound": 1.2258238660670195,
+     "gpu_ratio": 0.9065741477568273
+    },
+    {
+     "bank": "goedel-proofnet",
+     "policy": "U",
+     "lean_cpu_ratio": 1.5267521839368718,
+     "lean_cpu_ratio_bound": 1.5195687560120192,
+     "gpu_ratio": 0.6713510800027295
+    },
+    {
+     "bank": "goedel-proofnet",
+     "policy": "U4",
+     "lean_cpu_ratio": 1.1899759373982306,
+     "lean_cpu_ratio_bound": 1.18705426178869,
+     "gpu_ratio": 0.8436319790655054
+    },
+    {
+     "bank": "goedel-proofnet",
+     "policy": "cut",
+     "lean_cpu_ratio": 1.1711356213868949,
+     "lean_cpu_ratio_bound": 1.1684354234138605,
+     "gpu_ratio": 0.8741328132366158
+    },
+    {
+     "bank": "goedel-proofnet",
+     "policy": "cut25",
+     "lean_cpu_ratio": 1.2023849728609464,
+     "lean_cpu_ratio_bound": 1.1995121499637642,
+     "gpu_ratio": 0.8908794095044168
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "policy": "U",
+     "lean_cpu_ratio": 1.96991460555853,
+     "lean_cpu_ratio_bound": 1.3239096622985418,
+     "gpu_ratio": 0.6744041596163891
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "policy": "U4",
+     "lean_cpu_ratio": 1.3698818358987492,
+     "lean_cpu_ratio_bound": 1.1084544432556125,
+     "gpu_ratio": 0.8529862838375248
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "policy": "cut",
+     "lean_cpu_ratio": 1.3118396935478243,
+     "lean_cpu_ratio_bound": 1.074365656233766,
+     "gpu_ratio": 0.8630473874987901
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "policy": "cut25",
+     "lean_cpu_ratio": 1.3506265805634015,
+     "lean_cpu_ratio_bound": 1.103769018063088,
+     "gpu_ratio": 0.9031951294601506
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "policy": "N",
+     "lean_cpu_ratio": 3.2061769950809063,
+     "lean_cpu_ratio_bound": 2.047327000817758,
+     "gpu_ratio": 0.4825230473125628
+    }
+   ],
+   "arms": [
+    {
+     "name": "goedel-proofnet-test",
+     "path": "work/f1/blocks/blocks-goedel-proofnet-test.jsonl",
+     "rows": 4368,
+     "compiled": 4184,
+     "output_tokens": 11358865,
+     "cpu_s": 24124.734549999976,
+     "passed_rows": 494,
+     "theorems": 156,
+     "theorems_with_pass": 37,
+     "kinds": {
+      "cpu_limit": 1,
+      "lean_error": 3739,
+      "silence": 2,
+      "truncated": 132,
+      "verified": 494
+     },
+     "cpu_s_per_submitted": 5.523061939102559,
+     "cpu_s_per_compiled": 5.76594994024856,
+     "mean_output_tokens": 2600.4727564102564
+    },
+    {
+     "name": "goedel-minif2f-test",
+     "path": "work/f1/blocks/blocks-goedel-minif2f-test.jsonl",
+     "rows": 5188,
+     "compiled": 5043,
+     "output_tokens": 10607809,
+     "cpu_s": 77006.23437300036,
+     "passed_rows": 2460,
+     "theorems": 168,
+     "theorems_with_pass": 125,
+     "kinds": {
+      "cpu_limit": 15,
+      "lean_error": 2633,
+      "silence": 32,
+      "truncated": 48,
+      "verified": 2460
+     },
+     "cpu_s_per_submitted": 14.843144636276092,
+     "cpu_s_per_compiled": 15.269925515169614,
+     "mean_output_tokens": 2044.6817656129529
+    },
+    {
+     "name": "deepseek-minif2f-test",
+     "path": "work/f1/blocks/blocks-deepseek-minif2f-test.jsonl",
+     "rows": 5080,
+     "compiled": 5000,
+     "output_tokens": 6706850,
+     "cpu_s": 95348.13500900015,
+     "passed_rows": 1872,
+     "theorems": 159,
+     "theorems_with_pass": 96,
+     "kinds": {
+      "cpu_limit": 22,
+      "lean_error": 3105,
+      "search_tactic": 44,
+      "silence": 37,
+      "verified": 1872
+     },
+     "cpu_s_per_submitted": 18.76931791515751,
+     "cpu_s_per_compiled": 19.06962700180003,
+     "mean_output_tokens": 1320.2460629921259
+    },
+    {
+     "name": "cut",
+     "path": "work/f1/blocks/blocks-goedel-proofnet-test-cut.jsonl",
+     "rows": 2480,
+     "compiled": 2359,
+     "output_tokens": 7523164,
+     "cpu_s": 13553.356583000077,
+     "passed_rows": 213,
+     "theorems": 156,
+     "theorems_with_pass": 27,
+     "kinds": {
+      "cpu_limit": 3,
+      "lean_error": 2166,
+      "no_theorem": 4,
+      "silence": 1,
+      "truncated": 93,
+      "verified": 213
+     },
+     "cpu_s_per_submitted": 5.4650631383064825,
+     "cpu_s_per_compiled": 5.745382188639287,
+     "mean_output_tokens": 3033.533870967742
+    },
+    {
+     "name": "goedel-minif2f",
+     "path": "work/r1/blocks/blocks-goedel-minif2f.jsonl",
+     "rows": 4312,
+     "compiled": 4211,
+     "output_tokens": 7817451,
+     "cpu_s": 49908.52859400023,
+     "passed_rows": 2185,
+     "theorems": 139,
+     "theorems_with_pass": 103,
+     "kinds": {
+      "cpu_limit": 12,
+      "lean_error": 2072,
+      "no_theorem": 1,
+      "silence": 6,
+      "truncated": 36,
+      "verified": 2185
+     },
+     "cpu_s_per_submitted": 11.574334089517679,
+     "cpu_s_per_compiled": 11.851942197577827,
+     "mean_output_tokens": 1812.9524582560298
+    },
+    {
+     "name": "goedel-proofnet",
+     "path": "work/r1/blocks/blocks-goedel-proofnet.jsonl",
+     "rows": 4276,
+     "compiled": 4054,
+     "output_tokens": 11164558,
+     "cpu_s": 23826.846549000038,
+     "passed_rows": 446,
+     "theorems": 153,
+     "theorems_with_pass": 31,
+     "kinds": {
+      "cpu_limit": 4,
+      "lean_error": 3708,
+      "truncated": 118,
+      "verified": 446
+     },
+     "cpu_s_per_submitted": 5.572227911365771,
+     "cpu_s_per_compiled": 5.877367180315747,
+     "mean_output_tokens": 2610.9817586529466
+    },
+    {
+     "name": "deepseek-minif2f",
+     "path": "work/r1/blocks/blocks-deepseek-minif2f.jsonl",
+     "rows": 4608,
+     "compiled": 4481,
+     "output_tokens": 5148814,
+     "cpu_s": 68599.22003199958,
+     "passed_rows": 2121,
+     "theorems": 144,
+     "theorems_with_pass": 94,
+     "kinds": {
+      "cpu_limit": 22,
+      "lean_error": 2404,
+      "search_tactic": 34,
+      "silence": 27,
+      "verified": 2121
+     },
+     "cpu_s_per_submitted": 14.886983513888797,
+     "cpu_s_per_compiled": 15.308908732872032,
+     "mean_output_tokens": 1117.3641493055557
+    },
+    {
+     "name": "goedel-minif2f-c50",
+     "path": "work/f2/candidates/candidates-goedel-minif2f-c50.jsonl",
+     "rows": 1112,
+     "compiled": 1085,
+     "output_tokens": 2381047,
+     "cpu_s": 15007.025824999982,
+     "passed_rows": 534,
+     "theorems": 139,
+     "theorems_with_pass": 96,
+     "kinds": {
+      "cpu_limit": 6,
+      "lean_error": 554,
+      "no_theorem": 1,
+      "silence": 2,
+      "truncated": 15,
+      "verified": 534
+     },
+     "cpu_s_per_submitted": 13.49552682104315,
+     "cpu_s_per_compiled": 13.831360207373256,
+     "mean_output_tokens": 2141.2293165467627
+    },
+    {
+     "name": "goedel-minif2f-c25",
+     "path": "work/f2/candidates/candidates-goedel-minif2f-c25.jsonl",
+     "rows": 1112,
+     "compiled": 1079,
+     "output_tokens": 2395727,
+     "cpu_s": 15548.504185000009,
+     "passed_rows": 496,
+     "theorems": 139,
+     "theorems_with_pass": 92,
+     "kinds": {
+      "cpu_limit": 5,
+      "lean_error": 593,
+      "silence": 2,
+      "truncated": 16,
+      "verified": 496
+     },
+     "cpu_s_per_submitted": 13.982467792266196,
+     "cpu_s_per_compiled": 14.41010582483782,
+     "mean_output_tokens": 2154.4307553956833
+    },
+    {
+     "name": "goedel-proofnet-c50",
+     "path": "work/f2/candidates/candidates-goedel-proofnet-c50.jsonl",
+     "rows": 1220,
+     "compiled": 1163,
+     "output_tokens": 3492800,
+     "cpu_s": 6281.400902999945,
+     "passed_rows": 110,
+     "theorems": 153,
+     "theorems_with_pass": 22,
+     "kinds": {
+      "cpu_limit": 1,
+      "lean_error": 1070,
+      "no_theorem": 2,
+      "truncated": 37,
+      "verified": 110
+     },
+     "cpu_s_per_submitted": 5.148689264754053,
+     "cpu_s_per_compiled": 5.4010325907136245,
+     "mean_output_tokens": 2862.9508196721313
+    },
+    {
+     "name": "goedel-proofnet-c25",
+     "path": "work/f2/candidates/candidates-goedel-proofnet-c25.jsonl",
+     "rows": 1220,
+     "compiled": 1157,
+     "output_tokens": 3887531,
+     "cpu_s": 6575.729521000028,
+     "passed_rows": 104,
+     "theorems": 153,
+     "theorems_with_pass": 22,
+     "kinds": {
+      "cpu_limit": 1,
+      "lean_error": 1066,
+      "no_theorem": 1,
+      "truncated": 48,
+      "verified": 104
+     },
+     "cpu_s_per_submitted": 5.389942230327892,
+     "cpu_s_per_compiled": 5.683430873811607,
+     "mean_output_tokens": 3186.500819672131
+    },
+    {
+     "name": "deepseek-minif2f-c50",
+     "path": "work/f2/candidates/candidates-deepseek-minif2f-c50.jsonl",
+     "rows": 1152,
+     "compiled": 1109,
+     "output_tokens": 1536003,
+     "cpu_s": 15633.513390999986,
+     "passed_rows": 488,
+     "theorems": 144,
+     "theorems_with_pass": 85,
+     "kinds": {
+      "cpu_limit": 2,
+      "lean_error": 650,
+      "search_tactic": 6,
+      "silence": 6,
+      "verified": 488
+     },
+     "cpu_s_per_submitted": 13.57075815190971,
+     "cpu_s_per_compiled": 14.09694624977456,
+     "mean_output_tokens": 1333.3359375
+    },
+    {
+     "name": "deepseek-minif2f-c25",
+     "path": "work/f2/candidates/candidates-deepseek-minif2f-c25.jsonl",
+     "rows": 1152,
+     "compiled": 1119,
+     "output_tokens": 1779757,
+     "cpu_s": 16907.696838000014,
+     "passed_rows": 486,
+     "theorems": 144,
+     "theorems_with_pass": 85,
+     "kinds": {
+      "cpu_limit": 5,
+      "lean_error": 647,
+      "search_tactic": 8,
+      "silence": 6,
+      "verified": 486
+     },
+     "cpu_s_per_submitted": 14.676820171875013,
+     "cpu_s_per_compiled": 15.109648648793579,
+     "mean_output_tokens": 1544.927951388889
+    },
+    {
+     "name": "deepseek-minif2f-noncot",
+     "path": "work/f2/candidates/candidates-deepseek-minif2f-noncot.jsonl",
+     "rows": 9216,
+     "compiled": 8051,
+     "output_tokens": 4636043,
+     "cpu_s": 102669.95515000045,
+     "passed_rows": 5319,
+     "theorems": 144,
+     "theorems_with_pass": 97,
+     "kinds": {
+      "cpu_limit": 28,
+      "lean_error": 3667,
+      "search_tactic": 142,
+      "silence": 58,
+      "truncated": 2,
+      "verified": 5319
+     },
+     "cpu_s_per_submitted": 11.140403119574701,
+     "cpu_s_per_compiled": 12.752447540678231,
+     "mean_output_tokens": 503.04286024305554
+    }
+   ]
+  }
+ },
+ "not_recomputable": [
+  {
+   "number": "a true equal-Lean-budget replay (re-running the draw order under a CPU budget)",
+   "short": "the fresh attempts and the replay draw order are not in the reduced rows; only per-policy aggregates are.",
+   "why": "the reduced rows carry no fresh attempts and the analysis.json files store only per-policy aggregates; the replay's per-theorem fresh costs and draw order are not in either input. The pack reports the re-priced rate and the single-rate bound instead of re-running a budget it cannot reconstruct."
+  },
+  {
+   "number": "Fresh Lean CPU-s per reached candidate",
+   "short": "fresh attempts are not in the rows; a bank-level mean over all 16 attempts is used.",
+   "why": "the fresh attempts are not in the reduced rows; only the record's bank-level verification total over all 16 attempts is available, used as a mean."
+  },
+  {
+   "number": "the selection in Fresh Lean CPU-s",
+   "short": "the bank total covers all 16 attempts, including always-solved theorems the replay skips; the T/(T-skipped) bound is in every row's `cpu_basis`.",
+   "why": "the Fresh mean is the record's bank-level verification total over all 16 attempts of every theorem, while the replay uses only the in-scope attempts of the sampled theorems. The rows cannot split it. On the sealed ProofNet# test bank no theorem is skipped, so that bank is the clean comparison; on the other banks the Fresh rate is an upper bound (a cheap always-solved theorem can only lower the bank mean), and `cpu_basis.fresh_cpu_s_per_candidate_bound` prices the extreme case."
+  },
+  {
+   "number": "fresh/new candidate counts in a 178 policy basket",
+   "short": "178 stores a token split, not a count split; the single-rate price is kept as the other bound.",
+   "why": "178 stores the token split (tok_fresh / tok_new) but not the candidate split; the counts are estimated from tokens per candidate and the single-rate price is kept beside the estimate."
+  },
+  {
+   "number": "per-policy GPU-seconds",
+   "short": "the rows have no GPU timestamps; these are the records' token-rate model, not a measurement.",
+   "why": "the rows have no GPU timestamps; the figures are the records' token-rate model (job seconds per output token times the basket's tokens), not a measurement."
+  },
+  {
+   "number": "Lean CPU-s of the U arm at charge 1.0",
+   "short": "176 stored the candidate split only at charges 0 and 0.3.",
+   "why": "176 computed lean_fresh / lean_blocks only at charges 0 and 0.3."
+  },
+  {
+   "number": "the 32B ledger and the nine ceiling records",
+   "short": "their rows are not in this pack; their numbers are quoted record values, hash-pinned.",
+   "why": "their raw rows are not part of this pack; their numbers are the record values, quoted and hash-pinned, not recomputed."
+  },
+  {
+   "number": "rows without a recorded CPU (truncated or cached)",
+   "short": "no compile, no CPU; they sit in the denominator at zero and are excluded from `compiled` (counts per arm in `evidence.json`).",
+   "why": "cached verdicts reuse the bank's compile and truncated rows have no code, so neither has a CPU; they are in the row denominator at zero CPU and are counted in `compiled` as rows with a recorded CPU."
+  }
+ ],
+ "inputs": [
+  {
+   "key": "r1",
+   "path": "experiments/166-reformalise/analysis.json",
+   "role": "F2/166 replay totals, dev-bank Lean and generation",
+   "sha256": "a60e5afecfc3435a9c9dbf81892dcf7609b11a4f3fae1079c60e788ac28635f9",
+   "bytes": 28986
+  },
+  {
+   "key": "f1",
+   "path": "experiments/176-f1-replication/analysis.json",
+   "role": "F1 held-out replay totals, Lean and generation",
+   "sha256": "2a0a5bb912415b412f72bd52a42a4d71b918c5c9335a2db74c4c4ba29a77cd39",
+   "bytes": 50853
+  },
+  {
+   "key": "f2",
+   "path": "experiments/178-f2-cheap-candidates/analysis.json",
+   "role": "F2 replay totals, arms, Lean and generation",
+   "sha256": "94e065d9463508a04195f654522ee31351a5756e864d788eb6ae03f0e622f0d6",
+   "bytes": 100425
+  },
+  {
+   "key": "ledger32b",
+   "path": "experiments/167-ledger-32b/ledger.json",
+   "role": "32B reading (quoted number cross-check)",
+   "sha256": "b067f797879af242fd9477e2d756c3f0a9351ab0b4110e2dd1a648b9ff630e30",
+   "bytes": 157354
+  },
+  {
+   "key": "f1/goedel-proofnet-test",
+   "path": "work/f1/blocks/blocks-goedel-proofnet-test.jsonl",
+   "role": "F1 U/cut reduced rows, text-free",
+   "sha256": "a7b2583467b2812d96d5820dc0b788918900ee19700555f10a33274c3f9f5450",
+   "bytes": 1134109
+  },
+  {
+   "key": "f1/goedel-minif2f-test",
+   "path": "work/f1/blocks/blocks-goedel-minif2f-test.jsonl",
+   "role": "F1 U/cut reduced rows, text-free",
+   "sha256": "fe39449b7b448a9c1934da16758f2a6741419b2316e7159be7c06efa71fdba7e",
+   "bytes": 1277987
+  },
+  {
+   "key": "f1/deepseek-minif2f-test",
+   "path": "work/f1/blocks/blocks-deepseek-minif2f-test.jsonl",
+   "role": "F1 U/cut reduced rows, text-free",
+   "sha256": "bc0e36526d6304e2b7c507f9db770cf8cda53f9270b24828c3e9f39379d77588",
+   "bytes": 1254313
+  },
+  {
+   "key": "f1/cut",
+   "path": "work/f1/blocks/blocks-goedel-proofnet-test-cut.jsonl",
+   "role": "F1 U/cut reduced rows, text-free",
+   "sha256": "72d1a1641d8bd4b24734bef957b8578848202667780c1cd5a854336b54790c96",
+   "bytes": 643079
+  },
+  {
+   "key": "r1/goedel-minif2f",
+   "path": "work/r1/blocks/blocks-goedel-minif2f.jsonl",
+   "role": "166 U reduced rows, text-free",
+   "sha256": "621bb8ae46c2fc1a0977705292650cc7217fd68cd2a5938cbd81bdbc3263395c",
+   "bytes": 1057184
+  },
+  {
+   "key": "r1/goedel-proofnet",
+   "path": "work/r1/blocks/blocks-goedel-proofnet.jsonl",
+   "role": "166 U reduced rows, text-free",
+   "sha256": "bddd43131fc98794347b9112d34bdee9e73029ed87c2d93bc3b6d5d6c3661cdb",
+   "bytes": 1109333
+  },
+  {
+   "key": "r1/deepseek-minif2f",
+   "path": "work/r1/blocks/blocks-deepseek-minif2f.jsonl",
+   "role": "166 U reduced rows, text-free",
+   "sha256": "f308242d31cb2f227475515cd108dd1b69542f8b3670d15bcd4ec052785075fd",
+   "bytes": 1128136
+  },
+  {
+   "key": "f2/goedel-minif2f-c50",
+   "path": "work/f2/candidates/candidates-goedel-minif2f-c50.jsonl",
+   "role": "178 cut/N reduced rows, text-free",
+   "sha256": "d9f82de679c17532eb8a826b8169da6c1fa66c7bece4692b891248bb021add98",
+   "bytes": 383715
+  },
+  {
+   "key": "f2/goedel-minif2f-c25",
+   "path": "work/f2/candidates/candidates-goedel-minif2f-c25.jsonl",
+   "role": "178 cut/N reduced rows, text-free",
+   "sha256": "86943b131e5db142062c3f75d8189b4b5cd3bd83119a404ad4d547c35535f3d5",
+   "bytes": 383338
+  },
+  {
+   "key": "f2/goedel-proofnet-c50",
+   "path": "work/f2/candidates/candidates-goedel-proofnet-c50.jsonl",
+   "role": "178 cut/N reduced rows, text-free",
+   "sha256": "2d951e32fa7061eeb66db366ed62c0a671b02aa3a1181e3b659bad78654e1a84",
+   "bytes": 437112
+  },
+  {
+   "key": "f2/goedel-proofnet-c25",
+   "path": "work/f2/candidates/candidates-goedel-proofnet-c25.jsonl",
+   "role": "178 cut/N reduced rows, text-free",
+   "sha256": "2dcde92061a5af39edf0621fd2131136908f0df11d378fff76499d0e52e778e0",
+   "bytes": 435355
+  },
+  {
+   "key": "f2/deepseek-minif2f-c50",
+   "path": "work/f2/candidates/candidates-deepseek-minif2f-c50.jsonl",
+   "role": "178 cut/N reduced rows, text-free",
+   "sha256": "8f164a8e2541fcad4870f410761b842d9d0c4efd739f53f1843450bd707ed469",
+   "bytes": 398774
+  },
+  {
+   "key": "f2/deepseek-minif2f-c25",
+   "path": "work/f2/candidates/candidates-deepseek-minif2f-c25.jsonl",
+   "role": "178 cut/N reduced rows, text-free",
+   "sha256": "a2623b8b14594b3b04245024e651650ca94a9e7452c968151dfb5c13f80ba17a",
+   "bytes": 398378
+  },
+  {
+   "key": "f2/deepseek-minif2f-noncot",
+   "path": "work/f2/candidates/candidates-deepseek-minif2f-noncot.jsonl",
+   "role": "178 cut/N reduced rows, text-free",
+   "sha256": "84897dd6b0e17b658f6f19dcbdbea35473982da672b375bd2358bbde9d8b4c94",
+   "bytes": 2654175
+  }
+ ],
+ "compute": {
+  "gpu": "none",
+  "lean": "none",
+  "api": "none",
+  "note": "CPU-only analysis; no GPU and no Lean"
+ }
+}

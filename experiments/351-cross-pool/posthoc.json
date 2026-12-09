@@ -1,0 +1,28 @@
+{
+  "goedel": {
+    "theorems": 121,
+    "mean_cross_agree": 0.14234214694271247,
+    "mean_within_agree": 0.1578734575472859,
+    "mean_body_tokens": 604.991345397325,
+    "corr_cross_auroc_vs_ref_solved": 0.43409477499443655,
+    "corr_ci95": [
+      0.27448450732873664,
+      0.5814816475680127
+    ],
+    "ref_solved_share": 0.5417207792207792,
+    "cross_auroc_sd": 0.2761692048225329
+  },
+  "deepseek": {
+    "theorems": 94,
+    "mean_cross_agree": 0.14818520380991712,
+    "mean_within_agree": 0.19430820358986847,
+    "mean_body_tokens": 387.10322580645163,
+    "corr_cross_auroc_vs_ref_solved": 0.19061612953166457,
+    "corr_ci95": [
+      -0.028705949710940613,
+      0.4024795397372257
+    ],
+    "ref_solved_share": 0.6923758865248228,
+    "cross_auroc_sd": 0.2340497702284408
+  }
+}

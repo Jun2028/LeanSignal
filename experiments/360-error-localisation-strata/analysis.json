@@ -1,0 +1,282 @@
+{
+ "banks": {
+  "deepseek-minif2f-test": {
+   "primary_gap": {
+    "fail_mean": 0.6611163884242833,
+    "hi": 0.19897968614235625,
+    "lo": 0.1433645574337179,
+    "n_failed": 367,
+    "n_sib": 685,
+    "point": 0.1718147508103695,
+    "sib_mean": 0.4893016376139138,
+    "theorems": 83
+   },
+   "yield_stats": {
+    "failed": 1606,
+    "no_alignment": 12,
+    "no_error_line": 170,
+    "no_sibling": 871,
+    "ok": 553
+   }
+  },
+  "goedel-minif2f-test": {
+   "primary_gap": {
+    "fail_mean": 0.6874395793878081,
+    "hi": 0.2105357963563801,
+    "lo": 0.13938264113604668,
+    "n_failed": 424,
+    "n_sib": 778,
+    "point": 0.17692959448012902,
+    "sib_mean": 0.5105099849076791,
+    "theorems": 100
+   },
+   "yield_stats": {
+    "failed": 1398,
+    "no_alignment": 13,
+    "no_error_line": 245,
+    "no_sibling": 446,
+    "ok": 694
+   }
+  }
+ },
+ "definition": "359 near-band percentile (16-token window mean log-probability, +-10% band) at the first-error line, failed minus sibling-plant at the same relative position, theorem-clustered bootstrap; primary restricted to the dev-selected stratum.",
+ "descriptive": {
+  "deepseek-minif2f-test": {
+   "cls:other": {
+    "fail_mean": 0.6371540516969207,
+    "hi": 0.20317683029652134,
+    "lo": 0.09668865405139533,
+    "n_failed": 82,
+    "n_sib": 148,
+    "point": 0.14235789513870917,
+    "sib_mean": 0.4947961565582116,
+    "theorems": 40
+   },
+   "cls:parse": {
+    "fail_mean": 0.6019913419913421,
+    "hi": 0.3517221665288237,
+    "lo": 0.1877394825461397,
+    "n_failed": 2,
+    "n_sib": 3,
+    "point": 0.2697308245374818,
+    "sib_mean": 0.33226051745386026,
+    "theorems": 2
+   },
+   "cls:tactic-failed": {
+    "fail_mean": 0.6611163884242833,
+    "hi": 0.19897968614235625,
+    "lo": 0.1433645574337179,
+    "n_failed": 367,
+    "n_sib": 685,
+    "point": 0.1718147508103695,
+    "sib_mean": 0.4893016376139138,
+    "theorems": 83
+   },
+   "cls:type-mismatch": {
+    "fail_mean": 0.677176308368834,
+    "hi": 0.34994996336626544,
+    "lo": 0.010448947844631752,
+    "n_failed": 25,
+    "n_sib": 47,
+    "point": 0.17272478194918572,
+    "sib_mean": 0.5044515264196483,
+    "theorems": 15
+   },
+   "cls:unknown-name": {
+    "fail_mean": 0.8766200480279288,
+    "hi": 0.41015735522948105,
+    "lo": 0.12138730175354517,
+    "n_failed": 6,
+    "n_sib": 12,
+    "point": 0.3161891679632922,
+    "sib_mean": 0.5604308800646366,
+    "theorems": 3
+   },
+   "cls:unsolved-goals": {
+    "fail_mean": 0.3829413400622607,
+    "hi": -0.04862644979544723,
+    "lo": -0.21227940335330198,
+    "n_failed": 71,
+    "n_sib": 128,
+    "point": -0.13263600019841842,
+    "sib_mean": 0.5155773402606791,
+    "theorems": 39
+   },
+   "lenbin:long": {
+    "fail_mean": 0.5881233709781045,
+    "hi": 0.11431015311686833,
+    "lo": 0.026459790598598848,
+    "n_failed": 208,
+    "n_sib": 385,
+    "point": 0.07045178921541018,
+    "sib_mean": 0.5176715817626943,
+    "theorems": 55
+   },
+   "lenbin:mid": {
+    "fail_mean": 0.6445906884145717,
+    "hi": 0.19396559711404238,
+    "lo": 0.11893026131404255,
+    "n_failed": 188,
+    "n_sib": 350,
+    "point": 0.15654089446551206,
+    "sib_mean": 0.4880497939490596,
+    "theorems": 58
+   },
+   "lenbin:short": {
+    "fail_mean": 0.6493349173965981,
+    "hi": 0.2337661900559251,
+    "lo": 0.12317234640311227,
+    "n_failed": 157,
+    "n_sib": 288,
+    "point": 0.17813512752310628,
+    "sib_mean": 0.4711997898734918,
+    "theorems": 52
+   },
+   "relbin:late": {
+    "fail_mean": 0.62371257495813,
+    "hi": 0.15619986678890094,
+    "lo": 0.1032171421318831,
+    "n_failed": 522,
+    "n_sib": 977,
+    "point": 0.1296867279010152,
+    "sib_mean": 0.49402584705711483,
+    "theorems": 92
+   },
+   "relbin:mid": {
+    "fail_mean": 0.6413009189841025,
+    "hi": 0.20645019462650704,
+    "lo": 0.050858515123504595,
+    "n_failed": 31,
+    "n_sib": 46,
+    "point": 0.13775148921078229,
+    "sib_mean": 0.5035494297733202,
+    "theorems": 15
+   }
+  },
+  "goedel-minif2f-test": {
+   "cls:other": {
+    "fail_mean": 0.6372349925271961,
+    "hi": 0.20358986383640548,
+    "lo": 0.06074149496596718,
+    "n_failed": 72,
+    "n_sib": 138,
+    "point": 0.13205313351041925,
+    "sib_mean": 0.5051818590167768,
+    "theorems": 49
+   },
+   "cls:parse": {
+    "fail_mean": 0.629264426156557,
+    "hi": 0.3478062606441498,
+    "lo": -0.010277107349416614,
+    "n_failed": 6,
+    "n_sib": 9,
+    "point": 0.2045941704656239,
+    "sib_mean": 0.4246702556909331,
+    "theorems": 4
+   },
+   "cls:tactic-failed": {
+    "fail_mean": 0.6874395793878081,
+    "hi": 0.2105357963563801,
+    "lo": 0.13938264113604668,
+    "n_failed": 424,
+    "n_sib": 778,
+    "point": 0.17692959448012902,
+    "sib_mean": 0.5105099849076791,
+    "theorems": 100
+   },
+   "cls:type-mismatch": {
+    "fail_mean": 0.7003652910262417,
+    "hi": 0.23753658874196223,
+    "lo": 0.08462836615206842,
+    "n_failed": 55,
+    "n_sib": 95,
+    "point": 0.15777849508593023,
+    "sib_mean": 0.5425867959403115,
+    "theorems": 24
+   },
+   "cls:unknown-name": {
+    "fail_mean": 0.6562112005208511,
+    "hi": 0.16503996708422167,
+    "lo": -0.02122294098819084,
+    "n_failed": 22,
+    "n_sib": 44,
+    "point": 0.08338767908650879,
+    "sib_mean": 0.5728235214343423,
+    "theorems": 14
+   },
+   "cls:unsolved-goals": {
+    "fail_mean": 0.47358596066171893,
+    "hi": 0.03830614585882203,
+    "lo": -0.09432049302675838,
+    "n_failed": 115,
+    "n_sib": 207,
+    "point": -0.02932102806969522,
+    "sib_mean": 0.5029069887314142,
+    "theorems": 48
+   },
+   "lenbin:long": {
+    "fail_mean": 0.6465779657552377,
+    "hi": 0.1798484092251697,
+    "lo": 0.11292974940206561,
+    "n_failed": 310,
+    "n_sib": 538,
+    "point": 0.14716050901452793,
+    "sib_mean": 0.4994174567407098,
+    "theorems": 70
+   },
+   "lenbin:mid": {
+    "fail_mean": 0.6305138383759161,
+    "hi": 0.14394815694003688,
+    "lo": 0.04312224261459391,
+    "n_failed": 220,
+    "n_sib": 416,
+    "point": 0.09541112769588833,
+    "sib_mean": 0.5351027106800278,
+    "theorems": 77
+   },
+   "lenbin:short": {
+    "fail_mean": 0.6670597362591616,
+    "hi": 0.21254630601565586,
+    "lo": 0.10278761447646895,
+    "n_failed": 164,
+    "n_sib": 317,
+    "point": 0.1614562505835847,
+    "sib_mean": 0.5056034856755769,
+    "theorems": 67
+   },
+   "relbin:late": {
+    "fail_mean": 0.6478783835815678,
+    "hi": 0.16608602859013183,
+    "lo": 0.1071965353574747,
+    "n_failed": 630,
+    "n_sib": 1157,
+    "point": 0.1377500005760437,
+    "sib_mean": 0.5101283830055241,
+    "theorems": 119
+   },
+   "relbin:mid": {
+    "fail_mean": 0.6310410768271877,
+    "hi": 0.16944192908468553,
+    "lo": 0.002465314959869304,
+    "n_failed": 64,
+    "n_sib": 114,
+    "point": 0.09290875058894166,
+    "sib_mean": 0.538132326238246,
+    "theorems": 35
+   }
+  }
+ },
+ "pooled_primary": {
+  "fail_mean": 0.6752264174616215,
+  "hi": 0.19740695650733797,
+  "lo": 0.15120998374828926,
+  "n_failed": 791,
+  "n_sib": 1463,
+  "point": 0.17464651997446823,
+  "sib_mean": 0.5005798974871533,
+  "theorems": 183
+ },
+ "primary": "cls:tactic-failed",
+ "split": "test",
+ "verdict": "CONFIRMED-LOCALISES"
+}

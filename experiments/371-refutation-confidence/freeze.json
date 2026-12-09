@@ -1,0 +1,18 @@
+{
+ "created": "2026-11-26T09:05:00+0800",
+ "experiment": 371,
+ "inputs": {
+  "bank": "16d52f510dace72e0ace9c304fd9de61892ae949e169b0512151e42ecadc5674",
+  "gen": {
+   "digest": "7e4276d4920e39a5deb2c00b959a17e397eccebe88902bd3aa522d22db10bca0",
+   "files": 60
+  },
+  "protocol": "bcd2ed37755c015d9a0942bf98c20c26539399932b83602c5b2810bbcdf3aa1d",
+  "verify": {
+   "digest": "0b7f9c2857e2db4641ca19426c37d9891edda503d1e6c6c62cac451adf2a2b17",
+   "files": 60
+  }
+ },
+ "module": "f84d98703c0e32c4f844d263e771991f8dc74671c43c634f19061dc684e07d70",
+ "plan": "94254c1dfb421f290abef84fbda5d02dcbc8fcf266b841e7457e68e019a3e9f6"
+}

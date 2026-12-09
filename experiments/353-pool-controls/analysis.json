@@ -1,0 +1,418 @@
+{
+  "definition": "text5 = mean Jaccard of the attempt proof body's 5-word shingles with each sibling's of the same theorem; body = proof-body token count, oriented shorter-higher; text5_cross = the same mean against 16 fixed proofs of other theorems; auroc = within-theorem pass-vs-fail pair AUROC, ties 1/2; policy = keep the best score and count a mixed theorem solved against its own pass rate. This is a declared post-hoc control read, not a frozen confirmation.",
+  "split": "test",
+  "status": "declared post-hoc control read",
+  "reference": {
+    "theorems": 16,
+    "seed": 353
+  },
+  "rules": {
+    "point_bar": 0.55,
+    "matched_body_ratio": [
+      0.8,
+      1.25
+    ],
+    "boot": 4000,
+    "seed": 353
+  },
+  "banks": {
+    "goedel-minif2f-test": {
+      "text5": {
+        "point": 0.6230243485689876,
+        "ci95": [
+          0.5743593571481631,
+          0.6712346990843282
+        ],
+        "pairs": 4682,
+        "theorems": 121
+      },
+      "body": {
+        "point": 0.5774241777018368,
+        "ci95": [
+          0.5316712681537303,
+          0.625000655548563
+        ],
+        "pairs": 4682,
+        "theorems": 121
+      },
+      "text5_cross": {
+        "point": 0.4949807774455361,
+        "ci95": [
+          0.45201482045111196,
+          0.5388237387481684
+        ],
+        "pairs": 4682,
+        "theorems": 121
+      },
+      "delta_within_minus_cross": {
+        "point": 0.12804357112345152,
+        "ci95": [
+          0.07283506052988518,
+          0.183499178735389
+        ],
+        "pairs": 4682,
+        "theorems": 121
+      },
+      "auroc_resid_text5": {
+        "point": 0.5903460059803503,
+        "ci95": [
+          0.5514537323959648,
+          0.6285413127413128
+        ],
+        "pairs": 4682,
+        "theorems": 121
+      },
+      "auroc_matched_text5": {
+        "point": 0.5849495733126454,
+        "ci95": [
+          0.5339366515837104,
+          0.6344095470264755
+        ],
+        "pairs": 1289,
+        "theorems": 110
+      },
+      "corr_text5_logbody": {
+        "point": -0.40960172953096236,
+        "theorems": 121
+      },
+      "policy_text5": {
+        "key": "text5",
+        "solved": 80.0,
+        "expected": 73.549,
+        "point": 0.053311082856537406,
+        "ci95": [
+          -0.014939208518753976,
+          0.12077578671328675
+        ],
+        "theorems": 121
+      },
+      "policy_shortest": {
+        "key": "body",
+        "solved": 69.0,
+        "expected": 73.549,
+        "point": -0.03759800805255351,
+        "ci95": [
+          -0.10840717048103411,
+          0.03230153369357918
+        ],
+        "theorems": 121
+      },
+      "policy_ranksum": {
+        "key": "rank(text5) + rank(-body)",
+        "solved": 81.0,
+        "expected": 73.549,
+        "point": 0.061575545666454755,
+        "ci95": [
+          -0.0061177553507098924,
+          0.12765389913117187
+        ],
+        "theorems": 121
+      },
+      "policy_cross": {
+        "key": "text5_cross",
+        "solved": 70.0,
+        "expected": 73.549,
+        "point": -0.02933354524263615,
+        "ci95": [
+          -0.09583313466836194,
+          0.03737709260436534
+        ],
+        "theorems": 121
+      },
+      "count": {
+        "theorems": 488,
+        "loaded_attempts": 3813,
+        "mixed_theorems": 121,
+        "attempts": 1914
+      },
+      "reference": {
+        "theorems": 16,
+        "names": [
+          "algebra_apbon2pownleqapownpbpowon2",
+          "algebra_amgm_sumasqdivbgeqsuma",
+          "induction_11div10tonmn1ton",
+          "mathd_numbertheory_430",
+          "mathd_numbertheory_237",
+          "mathd_algebra_441",
+          "mathd_algebra_275",
+          "induction_nfactltnexpnm1ngt3",
+          "mathd_algebra_332",
+          "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+          "mathd_numbertheory_296",
+          "mathd_algebra_392",
+          "mathd_algebra_188",
+          "induction_12dvd4expnp1p20",
+          "mathd_algebra_304",
+          "mathd_numbertheory_212"
+        ]
+      }
+    },
+    "deepseek-minif2f-test": {
+      "text5": {
+        "point": 0.6694033935413246,
+        "ci95": [
+          0.6193823504310658,
+          0.7180633842040771
+        ],
+        "pairs": 3654,
+        "theorems": 94
+      },
+      "body": {
+        "point": 0.5617131910235359,
+        "ci95": [
+          0.5148221538244038,
+          0.6086480872645718
+        ],
+        "pairs": 3654,
+        "theorems": 94
+      },
+      "text5_cross": {
+        "point": 0.4703065134099617,
+        "ci95": [
+          0.42850785133647723,
+          0.513611252346788
+        ],
+        "pairs": 3654,
+        "theorems": 94
+      },
+      "delta_within_minus_cross": {
+        "point": 0.1990968801313629,
+        "ci95": [
+          0.13818082617880856,
+          0.26213190042403944
+        ],
+        "pairs": 3654,
+        "theorems": 94
+      },
+      "auroc_resid_text5": {
+        "point": 0.6294471811713191,
+        "ci95": [
+          0.5865225118095918,
+          0.6732205010518263
+        ],
+        "pairs": 3654,
+        "theorems": 94
+      },
+      "auroc_matched_text5": {
+        "point": 0.6237698713096139,
+        "ci95": [
+          0.5660795468713516,
+          0.6801251058601396
+        ],
+        "pairs": 1321,
+        "theorems": 86
+      },
+      "corr_text5_logbody": {
+        "point": -0.2372025244482568,
+        "theorems": 94
+      },
+      "policy_text5": {
+        "key": "text5",
+        "solved": 67.0,
+        "expected": 56.969,
+        "point": 0.10671225937183385,
+        "ci95": [
+          0.03803539766970619,
+          0.17420323581560285
+        ],
+        "theorems": 94
+      },
+      "policy_shortest": {
+        "key": "body",
+        "solved": 52.0,
+        "expected": 56.969,
+        "point": -0.05286220871327253,
+        "ci95": [
+          -0.12400630065856129,
+          0.015869744174265482
+        ],
+        "theorems": 94
+      },
+      "policy_ranksum": {
+        "key": "rank(text5) + rank(-body)",
+        "solved": 62.0,
+        "expected": 56.969,
+        "point": 0.05352077001013172,
+        "ci95": [
+          -0.013777070668693003,
+          0.11985973910840933
+        ],
+        "theorems": 94
+      },
+      "policy_cross": {
+        "key": "text5_cross",
+        "solved": 52.0,
+        "expected": 56.969,
+        "point": -0.05286220871327253,
+        "ci95": [
+          -0.14211610309017222,
+          0.030917078267477218
+        ],
+        "theorems": 94
+      },
+      "count": {
+        "theorems": 488,
+        "loaded_attempts": 3875,
+        "mixed_theorems": 94,
+        "attempts": 1496
+      },
+      "reference": {
+        "theorems": 16,
+        "names": [
+          "algebra_apbpceq2_abpbcpcaeq1_aleq1on3anbleq1ancleq4on3",
+          "algebra_amgm_sumasqdivbgeqsuma",
+          "mathd_algebra_158",
+          "numbertheory_notequiv2i2jasqbsqdiv8",
+          "mathd_numbertheory_321",
+          "mathd_algebra_398",
+          "mathd_algebra_188",
+          "mathd_numbertheory_135",
+          "algebra_bleqa_apbon2msqrtableqambsqon8b",
+          "mathd_numbertheory_296",
+          "mathd_algebra_362",
+          "mathd_algebra_17",
+          "mathd_algebra_598",
+          "mathd_numbertheory_618",
+          "mathd_algebra_125",
+          "mathd_numbertheory_314"
+        ]
+      }
+    },
+    "lean-workbook-test": {
+      "text5": {
+        "point": 0.6207253886010363,
+        "ci95": [
+          0.558669168365753,
+          0.6798430012549629
+        ],
+        "pairs": 965,
+        "theorems": 85
+      },
+      "body": {
+        "point": 0.5694300518134715,
+        "ci95": [
+          0.5005369226726233,
+          0.634945115917154
+        ],
+        "pairs": 965,
+        "theorems": 85
+      },
+      "text5_cross": {
+        "point": 0.5176165803108809,
+        "ci95": [
+          0.4534017551889129,
+          0.5830795476085171
+        ],
+        "pairs": 965,
+        "theorems": 85
+      },
+      "delta_within_minus_cross": {
+        "point": 0.10310880829015544,
+        "ci95": [
+          0.02780802767723075,
+          0.1774564534551685
+        ],
+        "pairs": 965,
+        "theorems": 85
+      },
+      "auroc_resid_text5": {
+        "point": 0.5243523316062176,
+        "ci95": [
+          0.46928284955675353,
+          0.5769259818731117
+        ],
+        "pairs": 965,
+        "theorems": 85
+      },
+      "auroc_matched_text5": {
+        "point": 0.5508771929824562,
+        "ci95": [
+          0.47190313969240577,
+          0.6292152332948301
+        ],
+        "pairs": 285,
+        "theorems": 69
+      },
+      "corr_text5_logbody": {
+        "point": -0.4424700304042415,
+        "theorems": 85
+      },
+      "policy_text5": {
+        "key": "text5",
+        "solved": 52.0,
+        "expected": 44.339,
+        "point": 0.09012605042016807,
+        "ci95": [
+          0.009863445378151266,
+          0.16491596638655462
+        ],
+        "theorems": 85
+      },
+      "policy_shortest": {
+        "key": "body",
+        "solved": 42.0,
+        "expected": 44.339,
+        "point": -0.02752100840336134,
+        "ci95": [
+          -0.1168172268907563,
+          0.06471113445378154
+        ],
+        "theorems": 85
+      },
+      "policy_ranksum": {
+        "key": "rank(text5) + rank(-body)",
+        "solved": 45.0,
+        "expected": 44.339,
+        "point": 0.007773109243697482,
+        "ci95": [
+          -0.07920693277310925,
+          0.09412289915966388
+        ],
+        "theorems": 85
+      },
+      "policy_cross": {
+        "key": "text5_cross",
+        "solved": 48.0,
+        "expected": 44.339,
+        "point": 0.04306722689075631,
+        "ci95": [
+          -0.04643382352941177,
+          0.13172794117647063
+        ],
+        "theorems": 85
+      },
+      "count": {
+        "theorems": 650,
+        "loaded_attempts": 3453,
+        "mixed_theorems": 85,
+        "attempts": 673
+      },
+      "reference": {
+        "theorems": 16,
+        "names": [
+          "lean_workbook_33717",
+          "lean_workbook_32142",
+          "lean_workbook_plus_26825",
+          "lean_workbook_plus_9161",
+          "lean_workbook_plus_72405",
+          "lean_workbook_plus_54340",
+          "lean_workbook_plus_29885",
+          "lean_workbook_plus_60505",
+          "lean_workbook_35486",
+          "lean_workbook_plus_65800",
+          "lean_workbook_plus_49463",
+          "lean_workbook_plus_27463",
+          "lean_workbook_plus_59770",
+          "lean_workbook_plus_21950",
+          "lean_workbook_5398",
+          "lean_workbook_plus_77953"
+        ]
+      }
+    }
+  },
+  "reading": {
+    "length": "SURVIVES LENGTH",
+    "cross": "THEOREM-SPECIFIC",
+    "note": "descriptive; the sealed miniF2F pair decides both words; the workbook bank is reported beside them, not pooled"
+  }
+}

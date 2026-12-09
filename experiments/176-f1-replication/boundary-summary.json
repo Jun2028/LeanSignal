@@ -1,0 +1,34 @@
+{
+ "deepseek-minif2f-test": {
+  "rows": 1270,
+  "exact": 1270,
+  "theorems": 159,
+  "prefix_tokens_mean": 4250.44094488189,
+  "decode_matches_text": 1270
+ },
+ "goedel-minif2f-test": {
+  "rows": 1297,
+  "exact": 1297,
+  "theorems": 168,
+  "prefix_tokens_mean": 4474.561295296839,
+  "decode_matches_text": 1297
+ },
+ "goedel-proofnet-test-cut": {
+  "rows": 620,
+  "exact": 460,
+  "theorems": 156,
+  "prefix_tokens_mean": 2470.3483870967743,
+  "cut_fraction_median": 0.5,
+  "cut_fraction_min": 0.4424934152765584,
+  "cut_fraction_max": 0.5963455149501661,
+  "forced_tokens": 12,
+  "chars_lost_at_token_edge_max": 2
+ },
+ "goedel-proofnet-test": {
+  "rows": 1092,
+  "exact": 1092,
+  "theorems": 156,
+  "prefix_tokens_mean": 4659.452380952381,
+  "decode_matches_text": 1092
+ }
+}

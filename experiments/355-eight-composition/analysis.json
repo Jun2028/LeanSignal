@@ -1,0 +1,517 @@
+{
+  "script": "leansignal/analysis/eight_pool.py",
+  "mode": "run",
+  "split": "test",
+  "bank_names": [
+    "goedel-minif2f-test",
+    "deepseek-minif2f-test"
+  ],
+  "deploy": 8,
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "primary": 0.5,
+  "orders": 200,
+  "boot": 2000,
+  "variants": [
+    "FIRST",
+    "VOTE8"
+  ],
+  "subsets": 16,
+  "definition": "Pool = first eight generations (sample ids 0-7). FIRST = sample id 0. VOTE8 = descending text5 within the eight (mean 5-word-shingle Jaccard with the other loaded attempts), ties by sample id, unloaded last. At budget B = round(b*n) a policy checks the first B theorems of its order once; C8 = RANK+VOTE8 - RANK+FIRST, T8 = RANK+VOTE8 - RR+FIRST, A8 = RANK+FIRST - RR+FIRST, S8 = RR+VOTE8 - RR+FIRST, I8 = C8 - S8. Intervals are theorem/statement-clustered paired bootstraps over the unique miniF2F-test statements.",
+  "freeze": "freeze.json",
+  "banks": {
+    "goedel-minif2f-test": {
+      "n": 244,
+      "solve8_mean": 4.942622950819672,
+      "never8": 49,
+      "always8": 88,
+      "mixed8": 107,
+      "loaded_attempts": 1905,
+      "budget_checks": {
+        "0.1": 24,
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183,
+        "1": 244
+      },
+      "solved": {
+        "FIRST": {
+          "RR": {
+            "0.1": 15.42,
+            "0.25": 38.845,
+            "0.5": 77.89,
+            "0.75": 116.55,
+            "1": 155.0
+          },
+          "RANK": {
+            "0.1": 23.0,
+            "0.25": 60.0,
+            "0.5": 112.0,
+            "0.75": 141.0,
+            "1": 155.0
+          }
+        },
+        "VOTE8": {
+          "RR": {
+            "0.1": 15.69,
+            "0.25": 39.775,
+            "0.5": 79.735,
+            "0.75": 119.485,
+            "1": 159.0
+          },
+          "RANK": {
+            "0.1": 24.0,
+            "0.25": 61.0,
+            "0.5": 116.0,
+            "0.75": 148.0,
+            "1": 159.0
+          }
+        }
+      },
+      "report": {
+        "incomplete": 0,
+        "verdict_kinds": {
+          "verified": 2415,
+          "lean_error": 1371,
+          "truncated": 91,
+          "cpu_limit": 27
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "n": 244,
+      "solve8_mean": 4.692622950819672,
+      "never8": 69,
+      "always8": 101,
+      "mixed8": 74,
+      "loaded_attempts": 1936,
+      "budget_checks": {
+        "0.1": 24,
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183,
+        "1": 244
+      },
+      "solved": {
+        "FIRST": {
+          "RR": {
+            "0.1": 13.97,
+            "0.25": 35.15,
+            "0.5": 70.705,
+            "0.75": 105.915,
+            "1": 141.0
+          },
+          "RANK": {
+            "0.1": 23.0,
+            "0.25": 59.0,
+            "0.5": 108.0,
+            "0.75": 138.0,
+            "1": 141.0
+          }
+        },
+        "VOTE8": {
+          "RR": {
+            "0.1": 14.82,
+            "0.25": 37.085,
+            "0.5": 74.675,
+            "0.75": 111.705,
+            "1": 149.0
+          },
+          "RANK": {
+            "0.1": 24.0,
+            "0.25": 58.0,
+            "0.5": 107.0,
+            "0.75": 143.0,
+            "1": 149.0
+          }
+        }
+      },
+      "report": {
+        "incomplete": 0,
+        "verdict_kinds": {
+          "verified": 2269,
+          "lean_error": 1575,
+          "cpu_limit": 31,
+          "truncated": 2,
+          "search_tactic": 27
+        }
+      }
+    }
+  },
+  "gate": {
+    "goedel-minif2f-test": {
+      "bank": "goedel-minif2f-test",
+      "vote16_rank_solved": 113.0,
+      "rr_seq_solved": 74.88,
+      "order16_matches_committed": true,
+      "checks": 122,
+      "reference_rank": 113.0,
+      "reference_rr_seq": 74.88
+    },
+    "deepseek-minif2f-test": {
+      "bank": "deepseek-minif2f-test",
+      "vote16_rank_solved": 109.0,
+      "rr_seq_solved": 69.615,
+      "order16_matches_committed": true,
+      "checks": 122,
+      "reference_rank": 109.0,
+      "reference_rr_seq": 69.615
+    }
+  },
+  "unique_statements": 244,
+  "bootstrap": {
+    "replicates": 2000,
+    "seed_rule": "sha256('eightboot-pooled', n_unique)[:63]"
+  },
+  "contrasts": {
+    "C8_pool_on_allocation": {
+      "0.1": {
+        "point": 2.0,
+        "low95": 0.0,
+        "high95": 5.0,
+        "se": 1.3735844958296493,
+        "mde": 3.8482137197489084,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 0.0,
+        "low95": -4.0,
+        "high95": 5.0,
+        "se": 2.409542840114941,
+        "mde": 6.750539077723417,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 3.0,
+        "low95": -7.0,
+        "high95": 13.0,
+        "se": 4.994643829492924,
+        "mde": 13.992919233049935,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 12.0,
+        "low95": -2.0,
+        "high95": 25.0,
+        "se": 6.794198136215713,
+        "mde": 19.0345235854499,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 12.0,
+        "low95": -1.0249999999999986,
+        "high95": 26.0,
+        "se": 7.033909701783669,
+        "mde": 19.7060959118716,
+        "draws_n": 2000
+      }
+    },
+    "T8_deployed_loop": {
+      "0.1": {
+        "point": 18.61,
+        "low95": 16.124625,
+        "high95": 21.220125,
+        "se": 1.2952089951680894,
+        "mde": 3.628638092727992,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 45.005,
+        "low95": 38.234000000000016,
+        "high95": 52.23637499999999,
+        "se": 3.5312992943041484,
+        "mde": 9.893235133433087,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 74.405,
+        "low95": 61.78425,
+        "high95": 85.121375,
+        "se": 6.03259662856854,
+        "mde": 16.900832225648195,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 68.535,
+        "low95": 53.969125,
+        "high95": 81.13162499999999,
+        "se": 6.9457445581959645,
+        "mde": 19.459093768073444,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 12.0,
+        "low95": -1.0249999999999986,
+        "high95": 26.0,
+        "se": 7.033909701783669,
+        "mde": 19.7060959118716,
+        "draws_n": 2000
+      }
+    },
+    "A8_allocation": {
+      "0.1": {
+        "point": 16.61,
+        "low95": 12.844624999999999,
+        "high95": 20.340125,
+        "se": 1.8950731632685902,
+        "mde": 5.3092085481158335,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 45.005,
+        "low95": 37.9535,
+        "high95": 51.950499999999984,
+        "se": 3.624321436011956,
+        "mde": 10.153844570309557,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 71.405,
+        "low95": 60.75874999999999,
+        "high95": 79.802125,
+        "se": 4.994072744590744,
+        "mde": 13.99131929015426,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 56.535,
+        "low95": 48.174000000000014,
+        "high95": 64.32524999999998,
+        "se": 4.136140295885601,
+        "mde": 11.587748610848662,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    },
+    "S8_pool_alone": {
+      "0.1": {
+        "point": 1.1199999999999992,
+        "low95": -0.14512499999999953,
+        "high95": 2.479999999999997,
+        "se": 0.6637729708857081,
+        "mde": 1.8596163986388365,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 2.865000000000002,
+        "low95": -0.4658750000000029,
+        "high95": 6.415249999999991,
+        "se": 1.762515807130589,
+        "mde": 4.937837847519952,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 5.814999999999998,
+        "low95": -0.9361250000000019,
+        "high95": 12.875624999999996,
+        "se": 3.5181051170695756,
+        "mde": 9.856270524405367,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 8.724999999999994,
+        "low95": -1.301000000000012,
+        "high95": 19.44512500000002,
+        "se": 5.294979527883026,
+        "mde": 14.834335220624167,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 12.0,
+        "low95": -1.0249999999999986,
+        "high95": 26.0,
+        "se": 7.033909701783669,
+        "mde": 19.7060959118716,
+        "draws_n": 2000
+      }
+    }
+  },
+  "interaction": {
+    "point": -2.8149999999999977,
+    "low95": -10.790124999999993,
+    "high95": 5.5352500000000235
+  },
+  "decision": {
+    "rule": "ADDS-AT-EIGHT iff the primary C8 at b=0.5 has a theorem-clustered 95% lower bound above zero; otherwise NOT DETECTED at the stated MDE. Descriptive read; a null closes nothing.",
+    "verdict": "NOT DETECTED",
+    "C8": {
+      "point": 3.0,
+      "low95": -7.0,
+      "high95": 13.0,
+      "se": 4.994643829492924,
+      "mde": 13.992919233049935,
+      "draws_n": 2000
+    },
+    "T8": {
+      "point": 74.405,
+      "low95": 61.78425,
+      "high95": 85.121375,
+      "se": 6.03259662856854,
+      "mde": 16.900832225648195,
+      "draws_n": 2000
+    }
+  },
+  "sensitivity": {
+    "C8": {
+      "points": [
+        3.0,
+        6.0,
+        7.0,
+        6.0,
+        1.0,
+        -1.0,
+        10.0,
+        8.0,
+        4.0,
+        5.0,
+        4.0,
+        11.0,
+        10.0,
+        10.0,
+        7.0,
+        10.0
+      ],
+      "mean": 6.3125,
+      "sd": 3.516034698349833,
+      "min": -1.0,
+      "max": 11.0,
+      "first_eight": 3.0,
+      "run_level_interval": {
+        "point": 6.5265,
+        "low95": -2.0,
+        "high95": 16.0,
+        "se": 4.780033693506305,
+        "mde": 13.391670695221864,
+        "draws_n": 2000
+      },
+      "run_level_note": "hierarchical bootstrap: statements resampled and one of the 16 pools drawn per theorem; the interval is a run-to-run interval, not the primary theorem-clustered one"
+    },
+    "T8": {
+      "points": [
+        74.405,
+        77.63,
+        77.6,
+        76.615,
+        69.425,
+        67.715,
+        79.515,
+        80.18,
+        76.49,
+        77.18,
+        73.42999999999999,
+        79.53,
+        83.60499999999999,
+        82.86999999999999,
+        77.355,
+        82.105
+      ],
+      "mean": 77.22812499999999,
+      "sd": 4.4010926200206235,
+      "min": 67.715,
+      "max": 83.60499999999999,
+      "first_eight": 74.405,
+      "run_level_interval": {
+        "point": 76.38295000000001,
+        "low95": 64.20975000000001,
+        "high95": 87.810375,
+        "se": 5.880005744578668,
+        "mde": 16.473335893925427,
+        "draws_n": 2000
+      },
+      "run_level_note": "hierarchical bootstrap: statements resampled and one of the 16 pools drawn per theorem; the interval is a run-to-run interval, not the primary theorem-clustered one"
+    }
+  },
+  "per_bank": {
+    "goedel-minif2f-test": {
+      "C8_pool_on_allocation": {
+        "point": 4.0,
+        "low95": -2.0,
+        "high95": 10.0,
+        "se": 3.2153688821851003,
+        "mde": 9.008129229796545,
+        "draws_n": 2000
+      },
+      "T8_deployed_loop": {
+        "point": 38.11,
+        "low95": 30.154875,
+        "high95": 44.890125,
+        "se": 3.676315605359373,
+        "mde": 10.29951065524074,
+        "draws_n": 2000
+      },
+      "A8_allocation": {
+        "point": 34.11,
+        "low95": 27.664750000000005,
+        "high95": 39.850249999999996,
+        "se": 3.106680003607735,
+        "mde": 8.703628097907377,
+        "draws_n": 2000
+      },
+      "S8_pool_alone": {
+        "point": 1.8449999999999989,
+        "low95": -2.886000000000005,
+        "high95": 6.811374999999995,
+        "se": 2.4982650666305553,
+        "mde": 6.999101936696165,
+        "draws_n": 2000
+      }
+    },
+    "deepseek-minif2f-test": {
+      "C8_pool_on_allocation": {
+        "point": -1.0,
+        "low95": -8.0,
+        "high95": 7.0,
+        "se": 3.620408496128499,
+        "mde": 10.142882136626161,
+        "draws_n": 2000
+      },
+      "T8_deployed_loop": {
+        "point": 36.295,
+        "low95": 27.348499999999994,
+        "high95": 43.715250000000005,
+        "se": 4.138862302858692,
+        "mde": 11.595374544754371,
+        "draws_n": 2000
+      },
+      "A8_allocation": {
+        "point": 37.295,
+        "low95": 30.577749999999998,
+        "high95": 42.355250000000005,
+        "se": 3.070607154227246,
+        "mde": 8.60256694417574,
+        "draws_n": 2000
+      },
+      "S8_pool_alone": {
+        "point": 3.969999999999999,
+        "low95": -1.552249999999997,
+        "high95": 9.550124999999996,
+        "se": 2.791530171822229,
+        "mde": 7.8207090564245805,
+        "draws_n": 2000
+      }
+    }
+  },
+  "compute": {
+    "host": "gpu-login",
+    "wall_seconds": 54.03744308790192,
+    "cpu_seconds": 50.007761332,
+    "peak_rss_mb": 170.0703125,
+    "gpu_seconds": 0,
+    "lean_processes": 0,
+    "api_calls": 0,
+    "gpu": false,
+    "lean": false
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "script": "leansignal/analysis/eight_length.py",
+  "mode": "run",
+  "split": "test",
+  "bank_names": [
+    "goedel-minif2f-test",
+    "deepseek-minif2f-test"
+  ],
+  "deploy": 8,
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "primary": 0.5,
+  "orders": 200,
+  "boot": 2000,
+  "policies": [
+    "RR",
+    "RANK",
+    "LEN"
+  ],
+  "definition": "RR = 200 seeded theorem orders, one check per theorem. RANK = descending 268 transfer prompt score, one check per theorem. LEN = ascending prompt_chars (the statement-only prompt length), one check per theorem. FIRST = sample id 0. At budget B = round(b*n) each policy checks the first B theorems of its order once. LEN-RR is the free order's gain, RANK-LEN the learned score's addition over it, RANK-RR the deployed allocation gain, and share = (LEN-RR)/(RANK-RR). Intervals are theorem/statement-clustered paired bootstraps over the unique miniF2F-test statements, on the same draws as 355.",
+  "freeze": "freeze.json",
+  "reference_355": "analysis.json",
+  "banks": {
+    "goedel-minif2f-test": {
+      "n": 244,
+      "never8": 49,
+      "always8": 88,
+      "mixed8": 107,
+      "loaded8": 1952,
+      "first_attempt_loaded": 244,
+      "prompt_chars": {
+        "min": 544.0,
+        "median": 722.0,
+        "max": 1383.0
+      },
+      "budget_checks": {
+        "0.1": 24,
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183,
+        "1": 244
+      },
+      "solved": {
+        "RR": {
+          "0.1": 15.42,
+          "0.25": 38.845,
+          "0.5": 77.89,
+          "0.75": 116.55,
+          "1": 155.0
+        },
+        "RANK": {
+          "0.1": 23.0,
+          "0.25": 60.0,
+          "0.5": 112.0,
+          "0.75": 141.0,
+          "1": 155.0
+        },
+        "LEN": {
+          "0.1": 20.0,
+          "0.25": 52.0,
+          "0.5": 99.0,
+          "0.75": 128.0,
+          "1": 155.0
+        }
+      },
+      "report": {
+        "incomplete": 0,
+        "verdict_kinds": {
+          "verified": 2415,
+          "lean_error": 1371,
+          "truncated": 91,
+          "cpu_limit": 27
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "n": 244,
+      "never8": 69,
+      "always8": 101,
+      "mixed8": 74,
+      "loaded8": 1952,
+      "first_attempt_loaded": 244,
+      "prompt_chars": {
+        "min": 544.0,
+        "median": 722.0,
+        "max": 1383.0
+      },
+      "budget_checks": {
+        "0.1": 24,
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183,
+        "1": 244
+      },
+      "solved": {
+        "RR": {
+          "0.1": 13.97,
+          "0.25": 35.15,
+          "0.5": 70.705,
+          "0.75": 105.915,
+          "1": 141.0
+        },
+        "RANK": {
+          "0.1": 23.0,
+          "0.25": 59.0,
+          "0.5": 108.0,
+          "0.75": 138.0,
+          "1": 141.0
+        },
+        "LEN": {
+          "0.1": 20.0,
+          "0.25": 50.0,
+          "0.5": 96.0,
+          "0.75": 122.0,
+          "1": 141.0
+        }
+      },
+      "report": {
+        "incomplete": 0,
+        "verdict_kinds": {
+          "verified": 2269,
+          "lean_error": 1575,
+          "cpu_limit": 31,
+          "truncated": 2,
+          "search_tactic": 27
+        }
+      }
+    }
+  },
+  "gate": {
+    "goedel-minif2f-test": {
+      "bank": "goedel-minif2f-test",
+      "checks_primary": 122,
+      "solved_primary": {
+        "RR": 77.89,
+        "RANK": 112.0
+      },
+      "reference_primary": {
+        "RR": 77.89,
+        "RANK": 112.0
+      },
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    "deepseek-minif2f-test": {
+      "bank": "deepseek-minif2f-test",
+      "checks_primary": 122,
+      "solved_primary": {
+        "RR": 70.705,
+        "RANK": 108.0
+      },
+      "reference_primary": {
+        "RR": 70.705,
+        "RANK": 108.0
+      },
+      "tolerance": 1e-09,
+      "passed": true
+    }
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "unique_statements": 244,
+    "seed_rule": "sha256('eightboot-pooled', n_unique)[:63] (same as 355)"
+  },
+  "instrument_gate": {
+    "got": {
+      "point": 71.405,
+      "low95": 60.75874999999999,
+      "high95": 79.802125
+    },
+    "want": {
+      "point": 71.405,
+      "low95": 60.75874999999999,
+      "high95": 79.802125
+    },
+    "point_equal": true,
+    "interval_equal": true
+  },
+  "contrasts": {
+    "LEN_minus_RR": {
+      "0.1": {
+        "point": 10.61,
+        "low95": 5.379624999999999,
+        "high95": 16.605375,
+        "se": 2.8854316576414023,
+        "mde": 8.083782050573289,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 28.005000000000003,
+        "low95": 18.849124999999994,
+        "high95": 38.30575,
+        "se": 5.0494712989380774,
+        "mde": 14.146523049035435,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 46.405,
+        "low95": 32.879875,
+        "high95": 56.685125,
+        "se": 6.3033097015434505,
+        "mde": 17.65925791019861,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 27.534999999999997,
+        "low95": 16.149000000000004,
+        "high95": 38.06624999999999,
+        "se": 5.697693791021339,
+        "mde": 15.96257345951852,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    },
+    "RANK_minus_LEN": {
+      "0.1": {
+        "point": 6.0,
+        "low95": 1.0,
+        "high95": 11.0,
+        "se": 2.745153535590857,
+        "mde": 7.690780968008312,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 17.0,
+        "low95": 7.0,
+        "high95": 26.0,
+        "se": 4.75830019128209,
+        "mde": 13.330782441393035,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 25.0,
+        "low95": 14.0,
+        "high95": 38.0,
+        "se": 6.417609902325726,
+        "mde": 17.97947963820722,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 29.0,
+        "low95": 17.0,
+        "high95": 42.0,
+        "se": 6.288067580501062,
+        "mde": 17.61655581251807,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    },
+    "RANK_minus_RR": {
+      "0.1": {
+        "point": 16.61,
+        "low95": 12.844624999999999,
+        "high95": 20.340125,
+        "se": 1.8950731632685902,
+        "mde": 5.3092085481158335,
+        "draws_n": 2000
+      },
+      "0.25": {
+        "point": 45.005,
+        "low95": 37.9535,
+        "high95": 51.950499999999984,
+        "se": 3.624321436011956,
+        "mde": 10.153844570309557,
+        "draws_n": 2000
+      },
+      "0.5": {
+        "point": 71.405,
+        "low95": 60.75874999999999,
+        "high95": 79.802125,
+        "se": 4.994072744590744,
+        "mde": 13.99131929015426,
+        "draws_n": 2000
+      },
+      "0.75": {
+        "point": 56.535,
+        "low95": 48.174000000000014,
+        "high95": 64.32524999999998,
+        "se": 4.136140295885601,
+        "mde": 11.587748610848662,
+        "draws_n": 2000
+      },
+      "1": {
+        "point": 0.0,
+        "low95": 0.0,
+        "high95": 0.0,
+        "se": 0.0,
+        "mde": 0.0,
+        "draws_n": 2000
+      }
+    }
+  },
+  "share_length": {
+    "0.1": {
+      "point": 0.6387718242022877,
+      "low95": 0.33420703484077713,
+      "high95": 0.9464151513175729,
+      "numerator": 10.61,
+      "denominator": 16.61,
+      "draws_n": 2000
+    },
+    "0.25": {
+      "point": 0.6222641928674592,
+      "low95": 0.4365562316880776,
+      "high95": 0.8396347311980124,
+      "numerator": 28.005000000000003,
+      "denominator": 45.005,
+      "draws_n": 2000
+    },
+    "0.5": {
+      "point": 0.6498844618724179,
+      "low95": 0.47876070308814206,
+      "high95": 0.8003956977141835,
+      "numerator": 46.405,
+      "denominator": 71.405,
+      "draws_n": 2000
+    },
+    "0.75": {
+      "point": 0.4870434244273459,
+      "low95": 0.29713486514785786,
+      "high95": 0.683721123789062,
+      "numerator": 27.534999999999997,
+      "denominator": 56.535,
+      "draws_n": 2000
+    },
+    "1": {
+      "point": null,
+      "low95": null,
+      "high95": null,
+      "numerator": 0.0,
+      "denominator": 0.0,
+      "draws_n": 2000
+    }
+  },
+  "per_bank": {
+    "goedel-minif2f-test": {
+      "LEN_minus_RR": {
+        "point": 21.11,
+        "low95": 13.223749999999994,
+        "high95": 27.075375,
+        "se": 3.531957155766309,
+        "mde": 9.895078188237555,
+        "draws_n": 2000
+      },
+      "RANK_minus_LEN": {
+        "point": 13.0,
+        "low95": 6.0,
+        "high95": 21.0,
+        "se": 3.7523079441130265,
+        "mde": 10.512409651607895,
+        "draws_n": 2000
+      },
+      "RANK_minus_RR": {
+        "point": 34.11,
+        "low95": 27.664750000000005,
+        "high95": 39.850249999999996,
+        "se": 3.106680003607735,
+        "mde": 8.703628097907377,
+        "draws_n": 2000
+      }
+    },
+    "deepseek-minif2f-test": {
+      "LEN_minus_RR": {
+        "point": 25.295,
+        "low95": 17.699250000000003,
+        "high95": 31.630124999999996,
+        "se": 3.6149816822115586,
+        "mde": 10.12767845615867,
+        "draws_n": 2000
+      },
+      "RANK_minus_LEN": {
+        "point": 12.0,
+        "low95": 4.0,
+        "high95": 20.0,
+        "se": 3.847659189769841,
+        "mde": 10.779544271171341,
+        "draws_n": 2000
+      },
+      "RANK_minus_RR": {
+        "point": 37.295,
+        "low95": 30.577749999999998,
+        "high95": 42.355250000000005,
+        "se": 3.070607154227246,
+        "mde": 8.60256694417574,
+        "draws_n": 2000
+      }
+    }
+  },
+  "reading": {
+    "rule": "descriptive control on two already-read sealed banks: LEN is free and parameter-free, so the share of the deployed allocation gain it captures is an upper bound on what the learned score contributes; no new frozen claim, no new confirmation",
+    "at_primary": {
+      "allocation_gain": 71.405,
+      "free_length_gain": 46.405,
+      "learned_score_over_length": 25.0,
+      "learned_score_low95": 14.0,
+      "learned_score_high95": 38.0,
+      "length_share": 0.6498844618724179,
+      "length_share_interval": [
+        0.47876070308814206,
+        0.8003956977141835
+      ]
+    }
+  },
+  "compute": {
+    "host": "gpu-login",
+    "wall_seconds": 37.447378827957436,
+    "cpu_seconds": 34.953263049,
+    "peak_rss_mb": 116.0,
+    "gpu_seconds": 0,
+    "lean_processes": 0,
+    "api_calls": 0,
+    "gpu": false,
+    "lean": false
+  }
+}

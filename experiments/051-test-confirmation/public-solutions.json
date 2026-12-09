@@ -1,0 +1,455 @@
+{
+ "counts": {
+  "test": {
+   "imo_full_solution": 12,
+   "listed": 84,
+   "openai_full_proof": 72,
+   "theorems": 244
+  },
+  "valid": {
+   "imo_full_solution": 9,
+   "listed": 91,
+   "openai_full_proof": 82,
+   "theorems": 244
+  }
+ },
+ "imo_test": {
+  "imo_1959_p1": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_1960_p2": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_1962_p2": [
+   "compfiles"
+  ],
+  "imo_1963_p5": [
+   "compfiles"
+  ],
+  "imo_1964_p2": [
+   "compfiles"
+  ],
+  "imo_1965_p2": [
+   "compfiles"
+  ],
+  "imo_1968_p5_1": [
+   "compfiles"
+  ],
+  "imo_1977_p6": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_1981_p6": [
+   "compfiles"
+  ],
+  "imo_1982_p1": [
+   "compfiles"
+  ],
+  "imo_2001_p6": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_2019_p1": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ]
+ },
+ "imo_valid": {
+  "imo_1962_p4": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_1964_p1_1": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_1964_p1_2": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_1974_p5": [
+   "compfiles"
+  ],
+  "imo_1979_p1": [
+   "compfiles"
+  ],
+  "imo_1984_p2": [
+   "compfiles"
+  ],
+  "imo_1987_p4": [
+   "compfiles"
+  ],
+  "imo_1988_p6": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ],
+  "imo_2006_p3": [
+   "mathlib4_archive_imo",
+   "compfiles"
+  ]
+ },
+ "renames": {
+  "test": {
+   "imosl_2007_algebra_p6": "imo_2007_p6"
+  },
+  "valid": {
+   "aime_1997_p11": "aime_1997_p12",
+   "amc12a_2020_p21": "amc12a_2020_p22",
+   "imo_2006_p3": "imo_2006_p6"
+  }
+ },
+ "rule": "Rule, reconstructing miniCTX's count (arXiv 2408.03350v3, appendix: \"at least 84 of the 244 problems\nin miniF2F-test ... have full solutions on GitHub\"):",
+ "sources": {
+  "bank": {
+   "file": "data/002-rollouts-v2-20261114/bank.json",
+   "sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+  },
+  "compfiles": {
+   "commit": "2e30db8b3603c73aba5bf6b79cf76fd366e6202e",
+   "dir": "Compfiles",
+   "files": {
+    "Imo1959P1.lean": {
+     "complete": true,
+     "sha256": "a29a9f3e190772486ffa8c04e01707330f9f8935138a88cff52ceb9f9d6ffd9b"
+    },
+    "Imo1960P2.lean": {
+     "complete": true,
+     "sha256": "2ce71bb3e1bb1cfac4090fcc1912bba25427c48397eb70cedecddae103a04578"
+    },
+    "Imo1961P1.lean": {
+     "complete": false,
+     "sha256": "36500525217e51754b17f009c4d5611bc9a363efd2f646b3ee3eaf1732e8f1ae"
+    },
+    "Imo1962P2.lean": {
+     "complete": true,
+     "sha256": "8359326e29a76236879e3792b46ce401fccd3211f0dd9349a24285265da35091"
+    },
+    "Imo1962P4.lean": {
+     "complete": true,
+     "sha256": "bdfc8b87ec08a1cb0a55c5b7d13b625e815bbb8d9b91f97006dd34b94026dcc2"
+    },
+    "Imo1963P5.lean": {
+     "complete": true,
+     "sha256": "2a24a262c2db0f38c9b61be69bb054f5e8042c39b596afdb1fb5d32098801fdd"
+    },
+    "Imo1964P1.lean": {
+     "complete": true,
+     "sha256": "077ed75708d3aba312d54548b7bee331c979eb1cdc26318f9955bf1593f15df1"
+    },
+    "Imo1964P2.lean": {
+     "complete": true,
+     "sha256": "3198b09419bc8f591d96f2ec40ad0962f1715c4dc01c92d8483d8731ebb0de2a"
+    },
+    "Imo1965P2.lean": {
+     "complete": true,
+     "sha256": "d8f23348eeb92bf505f0e822250d4a46829dd966224a0d938af6df1821252c2e"
+    },
+    "Imo1966P4.lean": {
+     "complete": false,
+     "sha256": "50f3b85ff059d029ccaf78b2e8bee57291bd24f01c8c0c4c45e397bdbcecea38"
+    },
+    "Imo1968P5.lean": {
+     "complete": true,
+     "sha256": "24e5856b9a169ab165aeacb19e6d6d32a7129b2f16159e24f4fecbfa5b00583b"
+    },
+    "Imo1974P5.lean": {
+     "complete": true,
+     "sha256": "0ff2dead1437decb8f0b8f8513e02ad2957dc9653cce713bb38bc3f249ecf0c7"
+    },
+    "Imo1977P6.lean": {
+     "complete": true,
+     "sha256": "b132d73382123cc9d5de69470d40ea1be5cafaf70a836908c891bfdf5e019da2"
+    },
+    "Imo1979P1.lean": {
+     "complete": true,
+     "sha256": "6a54251cd68908845049493faae786667863259a91f4ca46a6e9331af6297863"
+    },
+    "Imo1981P6.lean": {
+     "complete": true,
+     "sha256": "f7709e9e7f55f40265047b6e94a8c4c3a65d7500848bd5052054d518ebaf9c42"
+    },
+    "Imo1982P1.lean": {
+     "complete": true,
+     "sha256": "0f4d5123b94612b5bd4d6674172bf6e4589ea8cfa53ea297a2d9b710ff81fdfe"
+    },
+    "Imo1983P6.lean": {
+     "complete": false,
+     "sha256": "d3a241ba5e2ebd5b52e8407a326a81ce4c5e3015c1d85223eafbf4c025d2953c"
+    },
+    "Imo1984P2.lean": {
+     "complete": true,
+     "sha256": "fe878fc7916c047994cdb93e35f943ada6202d5c071ac794a62f41e58862caa6"
+    },
+    "Imo1987P4.lean": {
+     "complete": true,
+     "sha256": "53af916fa6cea330bb9c8d30539ac752acb369f193a1155d2ac8707245bf85b8"
+    },
+    "Imo1988P6.lean": {
+     "complete": true,
+     "sha256": "25733eff3c84b943ead568196c018f77784f310457a21ed9dc07229acf644682"
+    },
+    "Imo1990P3.lean": {
+     "complete": false,
+     "sha256": "2624d02091cd10d20772f284c3aaecee321179cf110ebb3ce4162e6c712d6173"
+    },
+    "Imo1992P1.lean": {
+     "complete": false,
+     "sha256": "5ece0beea1b768ebcf9709e05feba3a39c6928521cfa491aa364c60306006ea2"
+    },
+    "Imo1993P5.lean": {
+     "complete": false,
+     "sha256": "22a9edab34efc9649742dd7886e9fae3d341202fdacefe93b8b973c5bfe1cd66"
+    },
+    "Imo1997P5.lean": {
+     "complete": false,
+     "sha256": "53b437ba8a048f54492726ca805af65dda743af6dfb87af1577a8eb42e208038"
+    },
+    "Imo2001P6.lean": {
+     "complete": true,
+     "sha256": "bb995207b23e0fa32d7b343b74963078d384e8097a8c9bbbfd332a4638745244"
+    },
+    "Imo2006P3.lean": {
+     "complete": true,
+     "sha256": "c5389f10c38c86a1fca37a3d925d0e3c044f0e4fbd28a2f1479595e7fc2c45b8"
+    },
+    "Imo2019P1.lean": {
+     "complete": true,
+     "sha256": "ef0e118725701a00f151bebeed574a8af20df7cc37ea7f7c4258c6863d7b9046"
+    }
+   },
+   "repo": "dwrensha/compfiles"
+  },
+  "mathlib4_archive_imo": {
+   "commit": "604cb3610ee4c147dd3ef1966d0505c57cabbf0c",
+   "dir": "Archive/Imo",
+   "files": {
+    "Imo1959Q1.lean": {
+     "complete": true,
+     "sha256": "f3d10d7f30c8775d7470555c4b4cd7cad9a30cc6d4859a4adc05a66cff2e2ef3"
+    },
+    "Imo1960Q2.lean": {
+     "complete": true,
+     "sha256": "2cc785e1ca84d1fa00bf32c8dcdfb92ee3ac1195211d0339490d449b1e5d96c6"
+    },
+    "Imo1962Q4.lean": {
+     "complete": true,
+     "sha256": "d04a8315acefd44f051a8a27245d70765c16708d8279084678d487d598a1daa8"
+    },
+    "Imo1964Q1.lean": {
+     "complete": true,
+     "sha256": "1993d4802f45ed17caedf947950bb341fad65fdee295f852a40802caf86680fe"
+    },
+    "Imo1977Q6.lean": {
+     "complete": true,
+     "sha256": "94c6dbff095c5b0ea17a400531c9b99fff0ce8cd73a2b3d9f57ad54dc495f576"
+    },
+    "Imo1988Q6.lean": {
+     "complete": true,
+     "sha256": "ac735f95614c95734f400146f3df85a374aa7bd105e21ad6c3bdb6258ba075bc"
+    },
+    "Imo2001Q6.lean": {
+     "complete": true,
+     "sha256": "02bff4fe604948daf253793867b9a3755ff47a9e4c8f911f614d9c6d6b2cfa44"
+    },
+    "Imo2006Q3.lean": {
+     "complete": true,
+     "sha256": "fe77a29860f45e6ae709b2c3c3739a9ce2e8f139cc34c19b9cea8bef60e4c915"
+    },
+    "Imo2019Q1.lean": {
+     "complete": true,
+     "sha256": "3607a2c94fd26bed1e1f58515c59ade31fdaf4c917ca8c79ca0dd58e1e1f4a40"
+    }
+   },
+   "repo": "leanprover-community/mathlib4"
+  },
+  "openai_miniF2F": {
+   "commit": "4e433ff5cadff23f9911a2bb5bbab2d351ce5554",
+   "files": {
+    "lean/src/test.lean": "fe8830147623fffbb7f55f878de363fdb2f9738c269b68ab11b31f6e3d59c5fb",
+    "lean/src/valid.lean": "46a8162d75ca3350eaf7843c2af16eb90c15553c70df34e8d2f636547ca26028"
+   },
+   "repo": "openai/miniF2F"
+  }
+ },
+ "test": [
+  "aime_1984_p1",
+  "algebra_others_exirrpowirrrat",
+  "algebra_sqineq_at2malt1",
+  "algebra_sqineq_unitcircatbpamblt1",
+  "amc12_2000_p6",
+  "amc12a_2002_p6",
+  "amc12a_2021_p9",
+  "amc12b_2002_p19",
+  "amc12b_2002_p2",
+  "amc12b_2020_p2",
+  "imo_1959_p1",
+  "imo_1960_p2",
+  "imo_1962_p2",
+  "imo_1963_p5",
+  "imo_1964_p2",
+  "imo_1965_p2",
+  "imo_1968_p5_1",
+  "imo_1977_p6",
+  "imo_1981_p6",
+  "imo_1982_p1",
+  "imo_2001_p6",
+  "imo_2019_p1",
+  "induction_12dvd4expnp1p20",
+  "induction_nfactltnexpnm1ngt3",
+  "induction_sumkexp3eqsumksq",
+  "mathd_algebra_107",
+  "mathd_algebra_114",
+  "mathd_algebra_129",
+  "mathd_algebra_137",
+  "mathd_algebra_139",
+  "mathd_algebra_141",
+  "mathd_algebra_142",
+  "mathd_algebra_143",
+  "mathd_algebra_148",
+  "mathd_algebra_160",
+  "mathd_algebra_171",
+  "mathd_algebra_176",
+  "mathd_algebra_184",
+  "mathd_algebra_188",
+  "mathd_algebra_209",
+  "mathd_algebra_24",
+  "mathd_algebra_246",
+  "mathd_algebra_263",
+  "mathd_algebra_270",
+  "mathd_algebra_275",
+  "mathd_algebra_296",
+  "mathd_algebra_302",
+  "mathd_algebra_304",
+  "mathd_algebra_314",
+  "mathd_algebra_329",
+  "mathd_algebra_33",
+  "mathd_algebra_338",
+  "mathd_algebra_342",
+  "mathd_algebra_346",
+  "mathd_algebra_354",
+  "mathd_algebra_359",
+  "mathd_algebra_388",
+  "mathd_algebra_398",
+  "mathd_algebra_400",
+  "mathd_algebra_412",
+  "mathd_algebra_419",
+  "mathd_algebra_427",
+  "mathd_algebra_432",
+  "mathd_algebra_44",
+  "mathd_algebra_440",
+  "mathd_algebra_441",
+  "mathd_algebra_478",
+  "mathd_algebra_484",
+  "mathd_algebra_513",
+  "mathd_algebra_76",
+  "mathd_algebra_80",
+  "mathd_numbertheory_207",
+  "mathd_numbertheory_227",
+  "mathd_numbertheory_229",
+  "mathd_numbertheory_235",
+  "mathd_numbertheory_254",
+  "mathd_numbertheory_299",
+  "mathd_numbertheory_3",
+  "mathd_numbertheory_342",
+  "mathd_numbertheory_345",
+  "mathd_numbertheory_551",
+  "mathd_numbertheory_66",
+  "mathd_numbertheory_85",
+  "numbertheory_4x3m7y3neq2003"
+ ],
+ "valid": [
+  "aime_1983_p9",
+  "aime_1984_p15",
+  "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+  "algebra_2rootsintpoly_am10tap11eqasqpam110",
+  "algebra_2rootspoly_apatapbeq2asqp2ab",
+  "algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+  "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+  "algebra_manipexpr_2erprsqpesqeqnrpnesq",
+  "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+  "algebra_sqineq_2at2pclta2c2p41pc",
+  "algebra_sqineq_2unitcircatblt1",
+  "algebra_sqineq_36azm9asqle36zsq",
+  "algebra_sqineq_4bap1lt4bsqpap1sq",
+  "amc12_2000_p11",
+  "amc12_2000_p5",
+  "amc12_2001_p2",
+  "amc12_2001_p9",
+  "amc12a_2008_p2",
+  "amc12a_2009_p2",
+  "amc12a_2021_p7",
+  "amc12b_2002_p6",
+  "amc12b_2003_p9",
+  "imo_1962_p4",
+  "imo_1964_p1_1",
+  "imo_1964_p1_2",
+  "imo_1974_p5",
+  "imo_1979_p1",
+  "imo_1984_p2",
+  "imo_1987_p4",
+  "imo_1988_p6",
+  "imo_2006_p3",
+  "induction_ineq_nsqlefactn",
+  "mathd_algebra_10",
+  "mathd_algebra_101",
+  "mathd_algebra_104",
+  "mathd_algebra_109",
+  "mathd_algebra_11",
+  "mathd_algebra_110",
+  "mathd_algebra_116",
+  "mathd_algebra_119",
+  "mathd_algebra_123",
+  "mathd_algebra_126",
+  "mathd_algebra_132",
+  "mathd_algebra_140",
+  "mathd_algebra_15",
+  "mathd_algebra_159",
+  "mathd_algebra_181",
+  "mathd_algebra_182",
+  "mathd_algebra_190",
+  "mathd_algebra_192",
+  "mathd_algebra_214",
+  "mathd_algebra_234",
+  "mathd_algebra_245",
+  "mathd_algebra_251",
+  "mathd_algebra_267",
+  "mathd_algebra_323",
+  "mathd_algebra_327",
+  "mathd_algebra_35",
+  "mathd_algebra_37",
+  "mathd_algebra_422",
+  "mathd_algebra_43",
+  "mathd_algebra_455",
+  "mathd_algebra_462",
+  "mathd_algebra_48",
+  "mathd_algebra_51",
+  "mathd_algebra_55",
+  "mathd_algebra_568",
+  "mathd_algebra_59",
+  "mathd_algebra_67",
+  "mathd_algebra_89",
+  "mathd_algebra_96",
+  "mathd_numbertheory_101",
+  "mathd_numbertheory_102",
+  "mathd_numbertheory_109",
+  "mathd_numbertheory_132",
+  "mathd_numbertheory_136",
+  "mathd_numbertheory_188",
+  "mathd_numbertheory_200",
+  "mathd_numbertheory_24",
+  "mathd_numbertheory_30",
+  "mathd_numbertheory_301",
+  "mathd_numbertheory_37",
+  "mathd_numbertheory_45",
+  "mathd_numbertheory_48",
+  "mathd_numbertheory_640",
+  "mathd_numbertheory_739",
+  "mathd_numbertheory_81",
+  "mathd_numbertheory_84",
+  "mathd_numbertheory_961",
+  "numbertheory_2dvd4expn",
+  "numbertheory_prmdvsneqnsqmodpeq0"
+ ]
+}

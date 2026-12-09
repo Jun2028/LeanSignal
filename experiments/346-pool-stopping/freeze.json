@@ -1,0 +1,45 @@
+{
+  "module": "leansignal/analysis/pool_stopping.py",
+  "module_sha": "84a7caace51d528d67d317939c24523c88f96103495fe4b97f93b5941f04c1ee",
+  "plan": "experiments/346-pool-stopping/PLAN.md",
+  "plan_sha": "b9688a9259255e873070da0936d4b1cd3692bae915674d1d4fa912580f36171c",
+  "split": "test",
+  "ks16": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    12,
+    16
+  ],
+  "ks8": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "subsets": 2000,
+  "boot": 2000,
+  "seed": 345,
+  "banks": {
+    "goedel-minif2f-test": {
+      "files": 488,
+      "digest": "7ef3a6e16f4695aa45cf3746ca9c318056cb9ebd88a6d38e05f42220b1baa70d",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    },
+    "deepseek-minif2f-test": {
+      "files": 488,
+      "digest": "65ff82f982a424a5d126f2812a3bf62b5aef0ca16b8e91a355ea9c23f5cc645b",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    },
+    "leanworkbook-test": {
+      "files": 896,
+      "digest": "dd8c087335cfe322af4b084964d47f688c6c63f680cb362d6831e083f6c64c97",
+      "bank_json": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1"
+    }
+  }
+}

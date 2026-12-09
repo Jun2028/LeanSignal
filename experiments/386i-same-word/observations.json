@@ -1,0 +1,44 @@
+{
+ "banks": [
+  "goedel-minif2f",
+  "goedel-minif2f-test",
+  "deepseek-minif2f",
+  "deepseek-minif2f-test"
+ ],
+ "boot": 2000,
+ "cells": 480,
+ "classes": [
+  "tactic-failed",
+  "unsolved-goals",
+  "all"
+ ],
+ "definition": "For every failed attempt of the corrected 386 pair map (first-printed alignment), the mean per-token signal over the tokens of the line's first whitespace-delimited word, minus the same mean on those matched plants that wrote the same first word (identical token ids); `same_word` is that control, `diff_word` the failures whose plants all wrote a different word, and `all` every failure against the mean of all its plants. The `rest` window is the line's remaining tokens. Averaged over failures with a 95% theorem-clustered bootstrap (2,000 replicates, seed 386), per bank and first-printed error class. Descriptive; no threshold, bar or verdict.",
+ "min_word": 10,
+ "pairs": "work/leansignal-380/data/pairs.json",
+ "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+ "population": {
+  "failures": 1969,
+  "instances": 5548,
+  "plants": 3579
+ },
+ "same_word": 451,
+ "seed": 386,
+ "signals": [
+  "logprob",
+  "logprob_norm",
+  "entropy",
+  "mass_above"
+ ],
+ "subsets": [
+  "same_word",
+  "diff_word",
+  "all"
+ ],
+ "table": "work/leansignal-386-printed/token-table.csv",
+ "table_sha256": "825ce2ed43c8d74476734484dbd9382a96c486e1262bcdc302c5ca24f282ec3e",
+ "windows": [
+  "word",
+  "rest"
+ ],
+ "word_cells": 210
+}

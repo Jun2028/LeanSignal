@@ -1,0 +1,337 @@
+{
+ "analysis": "379-error-order",
+ "bounds": {
+  "earliest_check": 0.016689124048896775,
+  "earliest_statement": 0.059306014189697054,
+  "printed_check": 0.03865076672572554,
+  "printed_statement": 0.0893681989862648,
+  "specific_check": 0.047169511375356854,
+  "specific_statement": 0.10501923017634429
+ },
+ "census": {
+  "cued_false": {
+   "classes": {
+    "earliest": {
+     "goals": 223,
+     "other": 0,
+     "syntax": 94,
+     "timeout": 23,
+     "type": 285,
+     "unknown": 68
+    },
+    "printed": {
+     "goals": 112,
+     "other": 0,
+     "syntax": 94,
+     "timeout": 5,
+     "type": 383,
+     "unknown": 99
+    },
+    "specific": {
+     "goals": 96,
+     "other": 0,
+     "syntax": 94,
+     "timeout": 5,
+     "type": 393,
+     "unknown": 105
+    }
+   },
+   "draws": 960,
+   "known_failures": 693,
+   "statements": {
+    "never_refuted": {
+     "earliest": {
+      "goal_checks": 178,
+      "statements": 50,
+      "with_goal_check": 49,
+      "with_reach_gt": 28
+     },
+     "printed": {
+      "goal_checks": 76,
+      "statements": 50,
+      "with_goal_check": 32,
+      "with_reach_gt": 18
+     },
+     "specific": {
+      "goal_checks": 62,
+      "statements": 50,
+      "with_goal_check": 27,
+      "with_reach_gt": 16
+     }
+    },
+    "refuted": {
+     "earliest": {
+      "goal_checks": 45,
+      "statements": 10,
+      "with_goal_check": 9,
+      "with_reach_gt": 9
+     },
+     "printed": {
+      "goal_checks": 36,
+      "statements": 10,
+      "with_goal_check": 9,
+      "with_reach_gt": 9
+     },
+     "specific": {
+      "goal_checks": 34,
+      "statements": 10,
+      "with_goal_check": 9,
+      "with_reach_gt": 8
+     }
+    }
+   },
+   "summaries": {
+    "first_printed": 33,
+    "other_printed_after": 236,
+    "other_printed_before": 59,
+    "rows": 307,
+    "summary_only": 12,
+    "with_other_header": 295
+   }
+  },
+  "cued_true": {
+   "classes": {
+    "earliest": {
+     "goals": 134,
+     "other": 0,
+     "syntax": 36,
+     "timeout": 14,
+     "type": 121,
+     "unknown": 30
+    },
+    "printed": {
+     "goals": 94,
+     "other": 0,
+     "syntax": 36,
+     "timeout": 2,
+     "type": 157,
+     "unknown": 46
+    },
+    "specific": {
+     "goals": 86,
+     "other": 1,
+     "syntax": 36,
+     "timeout": 2,
+     "type": 162,
+     "unknown": 48
+    }
+   },
+   "draws": 480,
+   "known_failures": 335,
+   "statements": {
+    "never_refuted": {
+     "earliest": {
+      "goal_checks": 134,
+      "statements": 60,
+      "with_goal_check": 51,
+      "with_reach_gt": 36
+     },
+     "printed": {
+      "goal_checks": 94,
+      "statements": 60,
+      "with_goal_check": 35,
+      "with_reach_gt": 28
+     },
+     "specific": {
+      "goal_checks": 86,
+      "statements": 60,
+      "with_goal_check": 31,
+      "with_reach_gt": 27
+     }
+    },
+    "refuted": {
+     "earliest": {
+      "goal_checks": 0,
+      "statements": 0,
+      "with_goal_check": 0,
+      "with_reach_gt": 0
+     },
+     "printed": {
+      "goal_checks": 0,
+      "statements": 0,
+      "with_goal_check": 0,
+      "with_reach_gt": 0
+     },
+     "specific": {
+      "goal_checks": 0,
+      "statements": 0,
+      "with_goal_check": 0,
+      "with_reach_gt": 0
+     }
+    }
+   },
+   "summaries": {
+    "first_printed": 24,
+    "other_printed_after": 118,
+    "other_printed_before": 32,
+    "rows": 164,
+    "summary_only": 14,
+    "with_other_header": 150
+   }
+  },
+  "plain_false": {
+   "classes": {
+    "earliest": {
+     "goals": 125,
+     "other": 0,
+     "syntax": 38,
+     "timeout": 12,
+     "type": 143,
+     "unknown": 28
+    },
+    "printed": {
+     "goals": 70,
+     "other": 1,
+     "syntax": 38,
+     "timeout": 4,
+     "type": 191,
+     "unknown": 42
+    },
+    "specific": {
+     "goals": 64,
+     "other": 1,
+     "syntax": 39,
+     "timeout": 4,
+     "type": 196,
+     "unknown": 42
+    }
+   },
+   "draws": 480,
+   "known_failures": 346,
+   "statements": {
+    "never_refuted": {
+     "earliest": {
+      "goal_checks": 100,
+      "statements": 51,
+      "with_goal_check": 43,
+      "with_reach_gt": 21
+     },
+     "printed": {
+      "goal_checks": 50,
+      "statements": 51,
+      "with_goal_check": 29,
+      "with_reach_gt": 14
+     },
+     "specific": {
+      "goal_checks": 45,
+      "statements": 51,
+      "with_goal_check": 27,
+      "with_reach_gt": 13
+     }
+    },
+    "refuted": {
+     "earliest": {
+      "goal_checks": 25,
+      "statements": 9,
+      "with_goal_check": 9,
+      "with_reach_gt": 4
+     },
+     "printed": {
+      "goal_checks": 20,
+      "statements": 9,
+      "with_goal_check": 7,
+      "with_reach_gt": 3
+     },
+     "specific": {
+      "goal_checks": 19,
+      "statements": 9,
+      "with_goal_check": 7,
+      "with_reach_gt": 3
+     }
+    }
+   },
+   "summaries": {
+    "first_printed": 24,
+    "other_printed_after": 110,
+    "other_printed_before": 31,
+    "rows": 156,
+    "summary_only": 15,
+    "with_other_header": 141
+   }
+  }
+ },
+ "created": "2026-11-26T21:42:50+0800",
+ "definition": "A Lean message can carry two kinds of header: a specific error at the position that failed, and a declaration-pinned `unsolved goals` summary at the `by` of a nested declaration whose body failed. In the nested-summary pattern the specific error is printed before the summary that closes its block, so the first printed header is the error raised first; that is not a general law (a later parse-phase error can print before an earlier deferred summary) and no frozen row here has that pattern. `printed` takes that header, `earliest` the smallest (line, column), and `specific` the first header left after dropping declaration-pinned summaries when another header exists. The read counts the three classes on the frozen 323 arms and the 386 map population and re-reads 378's statement quantities under each rule; no draw is re-verified and no signal value is read.",
+ "map": {
+  "classes": {
+   "earliest": {
+    "other": 158,
+    "parse": 0,
+    "tactic-failed": 813,
+    "type-mismatch": 133,
+    "unknown-name": 44,
+    "unsolved-goals": 671
+   },
+   "printed": {
+    "other": 187,
+    "parse": 0,
+    "tactic-failed": 1170,
+    "type-mismatch": 144,
+    "unknown-name": 60,
+    "unsolved-goals": 258
+   },
+   "specific": {
+    "other": 190,
+    "parse": 0,
+    "tactic-failed": 1199,
+    "type-mismatch": 151,
+    "unknown-name": 61,
+    "unsolved-goals": 218
+   }
+  },
+  "included": 1819,
+  "moved_earliest_to_printed": [
+   {
+    "from": "unsolved-goals",
+    "n": 364,
+    "to": "tactic-failed"
+   },
+   {
+    "from": "unsolved-goals",
+    "n": 33,
+    "to": "other"
+   },
+   {
+    "from": "unsolved-goals",
+    "n": 11,
+    "to": "type-mismatch"
+   },
+   {
+    "from": "tactic-failed",
+    "n": 11,
+    "to": "unknown-name"
+   },
+   {
+    "from": "unsolved-goals",
+    "n": 5,
+    "to": "unknown-name"
+   },
+   {
+    "from": "other",
+    "n": 4,
+    "to": "tactic-failed"
+   },
+   {
+    "from": "tactic-failed",
+    "n": 1,
+    "to": "type-mismatch"
+   },
+   {
+    "from": "type-mismatch",
+    "n": 1,
+    "to": "tactic-failed"
+   }
+  ],
+  "n_column_only": 6,
+  "n_header_moved": 429,
+  "n_line_moved": 423,
+  "n_moved": 430,
+  "summary_bound": 0.0016455562254261702
+ },
+ "rules": [
+  "printed",
+  "earliest",
+  "specific"
+ ],
+ "substantive_reach": 0.2
+}

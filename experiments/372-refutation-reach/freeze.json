@@ -1,0 +1,25 @@
+{
+ "created": "2026-11-26T09:08:27+0800",
+ "experiment": 372,
+ "inputs": {
+  "bank": "16d52f510dace72e0ace9c304fd9de61892ae949e169b0512151e42ecadc5674",
+  "gen": "9e215905c8e37683749d916fd1c85989df4ae15a6b90a8214feac78ab01660b4",
+  "gen_files": 60,
+  "guard_bank": "aeb3cdc754c5177981030c27e9b215d3cb3224e5b1dd9094bd0f232e7892d46b",
+  "guard_files": 60,
+  "guard_gen": "15bb21ffe4ba794613bb05bd680bb5a4a7085479d4ac1bfcc717c3c913a11860",
+  "guard_verify": "a5462406c19be47785317e7eaa3402e4af5c7e0a192d0044a3ba5c16478aa273",
+  "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "refutations": "bc86f60b619fc3780f435cd0bff8d80fc3bd3c52ed33168104e78fa2669420cb",
+  "verify": "57e15b196b5f978134844d592ac97a24da582f9cbe68cf963d5cd745b0def765",
+  "verify_files": 60
+ },
+ "module": "d8e1153b7815f59a8a70d8bac762e00cccdc2cae1bd2976192e248b1249f554c",
+ "plan": "e7663b0f0af4dc0788003caaa93e337c01e6c77ecfaee76f1572550067901e27",
+ "population": {
+  "draws": 960,
+  "refuted_statements": 10,
+  "statements": 60,
+  "verified_draws": 43
+ }
+}

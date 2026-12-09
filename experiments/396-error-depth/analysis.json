@@ -1,0 +1,2389 @@
+{
+ "analysis": "396-error-depth",
+ "date": "2026-11-28",
+ "definition": "Descriptive inside-failure and repairability read. 4A: per-bank differences of first-error marks (token, state, attention) by printed-header class, Spearman of marks vs survival distance, and multi-error vs single-error differences. 4B: by diagnostic class and by mark rank on 319 Own-arm rescue. Theorem-clustered 95% intervals; coverage proven, never imputed; no threshold or verdict.",
+ "provenance": {
+  "table_sha256": "4ca042a91da95df85c32f4f28f6dfa26c89dda252b587222ada1f9367ba702c7",
+  "token_table_sha256": "825ce2ed43c8d74476734484dbd9382a96c486e1262bcdc302c5ca24f282ec3e",
+  "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+  "digest319": "cdfdd12be554123b9c43e8b976646cefe0068a9afc54730d63638a4b4b583aa8",
+  "seed": 396,
+  "boot": 2000,
+  "plan_sha256": "1ec6692aa09302730a80a554054b491001bc2eb9995afc8c4e15d8adb95afcb9"
+ },
+ "checks": {
+  "table_sha256_match": true,
+  "token_table_sha256_match": true,
+  "table_rows": 365327,
+  "map_pairs_sha256_match": true,
+  "population_319_digest_match": true,
+  "plan_sha256_pinned": false
+ },
+ "later": {
+  "n_sites": 9269,
+  "n_later": 6483
+ },
+ "coverage_4B": {
+  "joined": 102,
+  "total": 826,
+  "coverage": 0.1234866828087167,
+  "mini_joined": 102,
+  "proofnet_joined": 0,
+  "with_361": 97,
+  "with_attention": 97
+ },
+ "q4A": {
+  "population": {
+   "failures": 1969,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-minif2f-test",
+    "deepseek-minif2f",
+    "deepseek-minif2f-test"
+   ]
+  },
+  "by_bank": {
+   "goedel-minif2f": {
+    "n": 416,
+    "n_tactic": 231,
+    "n_unsolved": 56,
+    "n_multi": 210,
+    "n_single": 206,
+    "class_counts": {
+     "tactic-failed": 231,
+     "other": 51,
+     "unsolved-goals": 56,
+     "parse": 2,
+     "unknown-name": 22,
+     "type-mismatch": 54
+    },
+    "mode": {
+     "line_logprob": {
+      "n_a": 231,
+      "n_b": 56,
+      "diff": -0.1427359198310805,
+      "lo": -0.1868484554078546,
+      "hi": -0.09743020418331128
+     },
+     "line_entropy": {
+      "n_a": 231,
+      "n_b": 56,
+      "diff": 0.11944302465223067,
+      "lo": 0.08745890348989249,
+      "hi": 0.15084186041125727
+     },
+     "hs0": {
+      "n_a": 231,
+      "n_b": 56,
+      "diff": -65.52619322943713,
+      "lo": -227.24862317534837,
+      "hi": 107.92530100000192
+     },
+     "hs361": {
+      "n_a": 220,
+      "n_b": 52,
+      "diff": -18.76401213532563,
+      "lo": -117.49913522857676,
+      "hi": 78.67966284458163
+     },
+     "att_pre_dec": {
+      "n_a": 219,
+      "n_b": 52,
+      "diff": 0.011891354334681026,
+      "lo": -0.010487999767116491,
+      "hi": 0.03455120222326599
+     },
+     "att_ent_dec": {
+      "n_a": 219,
+      "n_b": 52,
+      "diff": -0.05006983056585934,
+      "lo": -0.18798610047537248,
+      "hi": 0.08673933690215914
+     }
+    },
+    "depth": {
+     "line_logprob": {
+      "n": 416,
+      "rho": -0.08590918251244997,
+      "lo": -0.19519655286096518,
+      "hi": 0.029424565258918622
+     },
+     "line_entropy": {
+      "n": 416,
+      "rho": 0.09564082102101307,
+      "lo": -0.010750525416183345,
+      "hi": 0.20053528286963107
+     },
+     "hs0": {
+      "n": 416,
+      "rho": 0.07037224715130584,
+      "lo": -0.04204352611939868,
+      "hi": 0.18081201922735854
+     },
+     "hs361": {
+      "n": 395,
+      "rho": -0.006269726760634684,
+      "lo": -0.1375308192266129,
+      "hi": 0.13007257003622757
+     },
+     "att_pre_dec": {
+      "n": 394,
+      "rho": 0.01396687092551182,
+      "lo": -0.0873331822376585,
+      "hi": 0.10793770111919222
+     },
+     "att_ent_dec": {
+      "n": 394,
+      "rho": 0.09863450844707523,
+      "lo": -0.009265775964013798,
+      "hi": 0.20926998800113467
+     }
+    },
+    "depth_median_split": {
+     "median_rel": 0.8740435,
+     "lower_max": 0.87393,
+     "upper_min": 0.874157,
+     "marks": {
+      "line_logprob": {
+       "n_lower": 208,
+       "n_upper": 208,
+       "lower": {
+        "n": 208,
+        "n_theorems": 64,
+        "mean": -0.1519230045782574,
+        "lo": -0.19291536478986304,
+        "hi": -0.11540652332451581
+       },
+       "upper": {
+        "n": 208,
+        "n_theorems": 73,
+        "mean": -0.15793933811883293,
+        "lo": -0.18979304139287873,
+        "hi": -0.13042425058295656
+       },
+       "higher_minus_lower": {
+        "n_a": 208,
+        "n_b": 208,
+        "diff": -0.006016333540575541,
+        "lo": -0.051154479904510136,
+        "hi": 0.044557907310673946
+       }
+      },
+      "line_entropy": {
+       "n_lower": 208,
+       "n_upper": 208,
+       "lower": {
+        "n": 208,
+        "n_theorems": 64,
+        "mean": 0.13780859531228937,
+        "lo": 0.11418761566371834,
+        "hi": 0.16477882832952154
+       },
+       "upper": {
+        "n": 208,
+        "n_theorems": 73,
+        "mean": 0.16279272637588763,
+        "lo": 0.13828011273422708,
+        "hi": 0.19036013325642145
+       },
+       "higher_minus_lower": {
+        "n_a": 208,
+        "n_b": 208,
+        "diff": 0.02498413106359826,
+        "lo": -0.011271089949894139,
+        "hi": 0.06123584860736163
+       }
+      },
+      "hs0": {
+       "n_lower": 208,
+       "n_upper": 208,
+       "lower": {
+        "n": 208,
+        "n_theorems": 64,
+        "mean": 850.0129877019231,
+        "lo": 779.0710518925658,
+        "hi": 927.2092102961209
+       },
+       "upper": {
+        "n": 208,
+        "n_theorems": 73,
+        "mean": 860.0441556490385,
+        "lo": 796.8100714135808,
+        "hi": 922.7684633069232
+       },
+       "higher_minus_lower": {
+        "n_a": 208,
+        "n_b": 208,
+        "diff": 10.031167947115478,
+        "lo": -86.83839473124961,
+        "hi": 106.98506807348218
+       }
+      },
+      "hs361": {
+       "n_lower": 187,
+       "n_upper": 208,
+       "lower": {
+        "n": 187,
+        "n_theorems": 62,
+        "mean": 1554.6856695980948,
+        "lo": 1505.0675456784488,
+        "hi": 1600.0632182532422
+       },
+       "upper": {
+        "n": 208,
+        "n_theorems": 73,
+        "mean": 1542.6406517028809,
+        "lo": 1489.4770836555945,
+        "hi": 1596.2936761158073
+       },
+       "higher_minus_lower": {
+        "n_a": 208,
+        "n_b": 187,
+        "diff": -12.04501789521396,
+        "lo": -80.83872741708242,
+        "hi": 57.25408271798425
+       }
+      },
+      "att_pre_dec": {
+       "n_lower": 186,
+       "n_upper": 208,
+       "lower": {
+        "n": 186,
+        "n_theorems": 62,
+        "mean": 0.43338101413301244,
+        "lo": 0.42058754519649494,
+        "hi": 0.44631951303359824
+       },
+       "upper": {
+        "n": 208,
+        "n_theorems": 73,
+        "mean": 0.43448319314764094,
+        "lo": 0.42095301145339675,
+        "hi": 0.44752026634690273
+       },
+       "higher_minus_lower": {
+        "n_a": 208,
+        "n_b": 186,
+        "diff": 0.0011021790146285015,
+        "lo": -0.01789926343207997,
+        "hi": 0.01943567940807829
+       }
+      },
+      "att_ent_dec": {
+       "n_lower": 186,
+       "n_upper": 208,
+       "lower": {
+        "n": 186,
+        "n_theorems": 62,
+        "mean": 3.2060861177341913,
+        "lo": 3.129536422916552,
+        "hi": 3.2886811040532757
+       },
+       "upper": {
+        "n": 208,
+        "n_theorems": 73,
+        "mean": 3.2623988894315867,
+        "lo": 3.1890976105180995,
+        "hi": 3.333504897058686
+       },
+       "higher_minus_lower": {
+        "n_a": 208,
+        "n_b": 186,
+        "diff": 0.05631277169739546,
+        "lo": -0.05506603241017994,
+        "hi": 0.16391807055334187
+       }
+      }
+     }
+    },
+    "cascade": {
+     "line_logprob": {
+      "n_a": 210,
+      "n_b": 206,
+      "diff": -0.018959202966041422,
+      "lo": -0.07074651806763729,
+      "hi": 0.030914064073628667
+     },
+     "hs0": {
+      "n_a": 210,
+      "n_b": 206,
+      "diff": 15.722103521359145,
+      "lo": -81.85436412987673,
+      "hi": 115.64756825644675
+     }
+    },
+    "cascade_split": {
+     "line_logprob": {
+      "n_a": 94,
+      "n_b": 116,
+      "diff": 0.005572628852614725,
+      "lo": -0.06714246959961243,
+      "hi": 0.0766590608761424
+     },
+     "hs0": {
+      "n_a": 94,
+      "n_b": 116,
+      "diff": 144.24990978301526,
+      "lo": 10.313262949540126,
+      "hi": 270.7034702932879
+     }
+    },
+    "n_cascade": 94,
+    "n_independent": 116,
+    "lengths": {
+     "med_n_tactic": 4276,
+     "med_n_unsolved": 4776,
+     "med_rel_tactic": 0.886184,
+     "med_rel_unsolved": 0.845856,
+     "med_n_multi": 4736,
+     "med_n_single": 3680
+    }
+   },
+   "goedel-minif2f-test": {
+    "n": 635,
+    "n_tactic": 393,
+    "n_unsolved": 103,
+    "n_multi": 315,
+    "n_single": 320,
+    "class_counts": {
+     "tactic-failed": 393,
+     "unsolved-goals": 103,
+     "type-mismatch": 47,
+     "other": 69,
+     "unknown-name": 18,
+     "parse": 5
+    },
+    "mode": {
+     "line_logprob": {
+      "n_a": 393,
+      "n_b": 103,
+      "diff": -0.1088453213205596,
+      "lo": -0.13814037310943905,
+      "hi": -0.08027138666870914
+     },
+     "line_entropy": {
+      "n_a": 393,
+      "n_b": 103,
+      "diff": 0.10921425095296974,
+      "lo": 0.08671191213879142,
+      "hi": 0.13103066921170628
+     },
+     "hs0": {
+      "n_a": 393,
+      "n_b": 101,
+      "diff": -124.82078342123293,
+      "lo": -255.86542452304593,
+      "hi": -0.30951284923620925
+     },
+     "hs361": {
+      "n_a": 375,
+      "n_b": 100,
+      "diff": 29.14516609700513,
+      "lo": -44.76118776538765,
+      "hi": 103.33109662783187
+     },
+     "att_pre_dec": {
+      "n_a": 375,
+      "n_b": 99,
+      "diff": -0.029989309009879506,
+      "lo": -0.048066610912498774,
+      "hi": -0.011128938355330563
+     },
+     "att_ent_dec": {
+      "n_a": 375,
+      "n_b": 99,
+      "diff": 0.11999876792984754,
+      "lo": 0.018987804900218966,
+      "hi": 0.22004085015085736
+     }
+    },
+    "depth": {
+     "line_logprob": {
+      "n": 635,
+      "rho": -0.1752710380250903,
+      "lo": -0.2787439631846283,
+      "hi": -0.06467585342208138
+     },
+     "line_entropy": {
+      "n": 635,
+      "rho": 0.1611091663459031,
+      "lo": 0.052287663691521574,
+      "hi": 0.26144995761831874
+     },
+     "hs0": {
+      "n": 633,
+      "rho": -0.04856525979775993,
+      "lo": -0.13836250000294953,
+      "hi": 0.04712054134285989
+     },
+     "hs361": {
+      "n": 610,
+      "rho": -0.006092323738966927,
+      "lo": -0.10105556405609778,
+      "hi": 0.08361550393416446
+     },
+     "att_pre_dec": {
+      "n": 609,
+      "rho": -0.12047607873480089,
+      "lo": -0.2064685211122101,
+      "hi": -0.023722516765917363
+     },
+     "att_ent_dec": {
+      "n": 609,
+      "rho": 0.17440262598989542,
+      "lo": 0.08071712728037611,
+      "hi": 0.2654872736566209
+     }
+    },
+    "depth_median_split": {
+     "median_rel": 0.912645,
+     "lower_max": 0.912099,
+     "upper_min": 0.912645,
+     "marks": {
+      "line_logprob": {
+       "n_lower": 317,
+       "n_upper": 318,
+       "lower": {
+        "n": 317,
+        "n_theorems": 92,
+        "mean": -0.12491444174939312,
+        "lo": -0.15152702309819285,
+        "hi": -0.09990755578765642
+       },
+       "upper": {
+        "n": 318,
+        "n_theorems": 100,
+        "mean": -0.14326767955568853,
+        "lo": -0.16549375223849896,
+        "hi": -0.12041023530780977
+       },
+       "higher_minus_lower": {
+        "n_a": 318,
+        "n_b": 317,
+        "diff": -0.018353237806295414,
+        "lo": -0.05313155365003429,
+        "hi": 0.015321117603020018
+       }
+      },
+      "line_entropy": {
+       "n_lower": 317,
+       "n_upper": 318,
+       "lower": {
+        "n": 317,
+        "n_theorems": 92,
+        "mean": 0.12192648792876526,
+        "lo": 0.10267957191630657,
+        "hi": 0.1415940864293409
+       },
+       "upper": {
+        "n": 318,
+        "n_theorems": 100,
+        "mean": 0.14168381748866896,
+        "lo": 0.12211165166412649,
+        "hi": 0.16078293695319457
+       },
+       "higher_minus_lower": {
+        "n_a": 318,
+        "n_b": 317,
+        "diff": 0.019757329559903697,
+        "lo": -0.006963049150751946,
+        "hi": 0.04799370528858503
+       }
+      },
+      "hs0": {
+       "n_lower": 316,
+       "n_upper": 317,
+       "lower": {
+        "n": 316,
+        "n_theorems": 92,
+        "mean": 847.5874630917721,
+        "lo": 802.2903709238025,
+        "hi": 896.467399156675
+       },
+       "upper": {
+        "n": 317,
+        "n_theorems": 99,
+        "mean": 840.2570886340694,
+        "lo": 786.6193759238548,
+        "hi": 899.9874451538722
+       },
+       "higher_minus_lower": {
+        "n_a": 317,
+        "n_b": 316,
+        "diff": -7.330374457702646,
+        "lo": -80.66560712877265,
+        "hi": 66.66924155924633
+       }
+      },
+      "hs361": {
+       "n_lower": 292,
+       "n_upper": 318,
+       "lower": {
+        "n": 292,
+        "n_theorems": 86,
+        "mean": 1547.7311288493954,
+        "lo": 1509.2709777423581,
+        "hi": 1584.9440307523375
+       },
+       "upper": {
+        "n": 318,
+        "n_theorems": 100,
+        "mean": 1553.7738630186836,
+        "lo": 1513.5477071035225,
+        "hi": 1594.1421833092313
+       },
+       "higher_minus_lower": {
+        "n_a": 318,
+        "n_b": 292,
+        "diff": 6.042734169288224,
+        "lo": -46.19897384084466,
+        "hi": 60.582843972049766
+       }
+      },
+      "att_pre_dec": {
+       "n_lower": 291,
+       "n_upper": 318,
+       "lower": {
+        "n": 291,
+        "n_theorems": 86,
+        "mean": 0.43828437019049915,
+        "lo": 0.4292969854829246,
+        "hi": 0.44710313954261066
+       },
+       "upper": {
+        "n": 318,
+        "n_theorems": 100,
+        "mean": 0.42291797706915896,
+        "lo": 0.4114950617975909,
+        "hi": 0.43357090403992254
+       },
+       "higher_minus_lower": {
+        "n_a": 318,
+        "n_b": 291,
+        "diff": -0.015366393121340194,
+        "lo": -0.02897439575304099,
+        "hi": -0.0006555755581506041
+       }
+      },
+      "att_ent_dec": {
+       "n_lower": 291,
+       "n_upper": 318,
+       "lower": {
+        "n": 291,
+        "n_theorems": 86,
+        "mean": 3.193078499889046,
+        "lo": 3.135208235886624,
+        "hi": 3.2519124626798144
+       },
+       "upper": {
+        "n": 318,
+        "n_theorems": 100,
+        "mean": 3.296821310835065,
+        "lo": 3.241219083463568,
+        "hi": 3.3538717882129245
+       },
+       "higher_minus_lower": {
+        "n_a": 318,
+        "n_b": 291,
+        "diff": 0.10374281094601878,
+        "lo": 0.021944284829256856,
+        "hi": 0.18506525323736608
+       }
+      }
+     }
+    },
+    "cascade": {
+     "line_logprob": {
+      "n_a": 315,
+      "n_b": 320,
+      "diff": -0.005305719744506471,
+      "lo": -0.03770491966396454,
+      "hi": 0.030856898851015956
+     },
+     "hs0": {
+      "n_a": 315,
+      "n_b": 318,
+      "diff": 41.93859526289282,
+      "lo": -33.436519821683824,
+      "hi": 114.11949687773793
+     }
+    },
+    "cascade_split": {
+     "line_logprob": {
+      "n_a": 159,
+      "n_b": 156,
+      "diff": -0.036603885242260964,
+      "lo": -0.09090162085174493,
+      "hi": 0.015215270328583263
+     },
+     "hs0": {
+      "n_a": 159,
+      "n_b": 156,
+      "diff": 105.72950430406377,
+      "lo": 4.39359592523407,
+      "hi": 212.08066136020443
+     }
+    },
+    "n_cascade": 159,
+    "n_independent": 156,
+    "lengths": {
+     "med_n_tactic": 4924,
+     "med_n_unsolved": 4395,
+     "med_rel_tactic": 0.921486,
+     "med_rel_unsolved": 0.852355,
+     "med_n_multi": 5105,
+     "med_n_single": 4322
+    }
+   },
+   "deepseek-minif2f": {
+    "n": 385,
+    "n_tactic": 257,
+    "n_unsolved": 42,
+    "n_multi": 175,
+    "n_single": 210,
+    "class_counts": {
+     "tactic-failed": 257,
+     "other": 49,
+     "unsolved-goals": 42,
+     "type-mismatch": 21,
+     "unknown-name": 15,
+     "parse": 1
+    },
+    "mode": {
+     "line_logprob": {
+      "n_a": 257,
+      "n_b": 42,
+      "diff": -0.13266605250745295,
+      "lo": -0.1731761979858905,
+      "hi": -0.09619865015939358
+     },
+     "line_entropy": {
+      "n_a": 257,
+      "n_b": 42,
+      "diff": 0.11925093924368081,
+      "lo": 0.09008599411237411,
+      "hi": 0.15046228579965562
+     },
+     "hs0": {
+      "n_a": 257,
+      "n_b": 39,
+      "diff": -26.913869193953843,
+      "lo": -50.30675160650569,
+      "hi": -2.3161967130087913
+     },
+     "hs361": {
+      "n_a": 255,
+      "n_b": 38,
+      "diff": -13.761842949299421,
+      "lo": -29.915354064511273,
+      "hi": 4.305513679060964
+     },
+     "att_pre_dec": {
+      "n_a": 255,
+      "n_b": 38,
+      "diff": -0.0159370804103659,
+      "lo": -0.031167177728996243,
+      "hi": 0.0023523797629547293
+     },
+     "att_ent_dec": {
+      "n_a": 255,
+      "n_b": 38,
+      "diff": 0.013369130743792645,
+      "lo": -0.09732804760857545,
+      "hi": 0.1079432953939789
+     }
+    },
+    "depth": {
+     "line_logprob": {
+      "n": 385,
+      "rho": -0.04645265359546969,
+      "lo": -0.16836989295850513,
+      "hi": 0.07802727769371824
+     },
+     "line_entropy": {
+      "n": 385,
+      "rho": -0.0007120146692685551,
+      "lo": -0.12576914066790254,
+      "hi": 0.12752480944114436
+     },
+     "hs0": {
+      "n": 382,
+      "rho": 0.026808121173280335,
+      "lo": -0.11088135007680078,
+      "hi": 0.15181547501424467
+     },
+     "hs361": {
+      "n": 378,
+      "rho": -0.2602472285849594,
+      "lo": -0.3997033391874602,
+      "hi": -0.12582438633603363
+     },
+     "att_pre_dec": {
+      "n": 378,
+      "rho": -0.12456445383385607,
+      "lo": -0.22867699817089154,
+      "hi": -0.02146866074506031
+     },
+     "att_ent_dec": {
+      "n": 378,
+      "rho": 0.0561782792969073,
+      "lo": -0.07293479904692064,
+      "hi": 0.1905678116937608
+     }
+    },
+    "depth_median_split": {
+     "median_rel": 0.899844,
+     "lower_max": 0.899796,
+     "upper_min": 0.899844,
+     "marks": {
+      "line_logprob": {
+       "n_lower": 192,
+       "n_upper": 193,
+       "lower": {
+        "n": 192,
+        "n_theorems": 55,
+        "mean": -0.13206802946241003,
+        "lo": -0.1768099801631262,
+        "hi": -0.09692235005560253
+       },
+       "upper": {
+        "n": 193,
+        "n_theorems": 72,
+        "mean": -0.14956221678851359,
+        "lo": -0.18618516444892502,
+        "hi": -0.11881032598029308
+       },
+       "higher_minus_lower": {
+        "n_a": 193,
+        "n_b": 192,
+        "diff": -0.017494187326103555,
+        "lo": -0.0731059310064649,
+        "hi": 0.034370005356868585
+       }
+      },
+      "line_entropy": {
+       "n_lower": 192,
+       "n_upper": 193,
+       "lower": {
+        "n": 192,
+        "n_theorems": 55,
+        "mean": 0.1372742695957062,
+        "lo": 0.11070454782431197,
+        "hi": 0.1679581859115995
+       },
+       "upper": {
+        "n": 193,
+        "n_theorems": 72,
+        "mean": 0.12868428170162227,
+        "lo": 0.10893794344331278,
+        "hi": 0.1512159616683018
+       },
+       "higher_minus_lower": {
+        "n_a": 193,
+        "n_b": 192,
+        "diff": -0.00858998789408394,
+        "lo": -0.04314880910189063,
+        "hi": 0.02834610108224134
+       }
+      },
+      "hs0": {
+       "n_lower": 189,
+       "n_upper": 193,
+       "lower": {
+        "n": 189,
+        "n_theorems": 54,
+        "mean": 222.9511141164021,
+        "lo": 209.69290863731212,
+        "hi": 234.60478070344362
+       },
+       "upper": {
+        "n": 193,
+        "n_theorems": 72,
+        "mean": 225.95654453367877,
+        "lo": 215.209086275818,
+        "hi": 235.4091683850907
+       },
+       "higher_minus_lower": {
+        "n_a": 193,
+        "n_b": 189,
+        "diff": 3.0054304172766706,
+        "lo": -12.592767623762317,
+        "hi": 20.09972120877409
+       }
+      },
+      "hs361": {
+       "n_lower": 185,
+       "n_upper": 193,
+       "lower": {
+        "n": 185,
+        "n_theorems": 52,
+        "mean": 560.7581493480785,
+        "lo": 549.8040204561421,
+        "hi": 572.6266205107759
+       },
+       "upper": {
+        "n": 193,
+        "n_theorems": 72,
+        "mean": 534.2199860409752,
+        "lo": 523.3907572641423,
+        "hi": 544.2447711664873
+       },
+       "higher_minus_lower": {
+        "n_a": 193,
+        "n_b": 185,
+        "diff": -26.538163307103332,
+        "lo": -42.39444021129463,
+        "hi": -11.91918426619373
+       }
+      },
+      "att_pre_dec": {
+       "n_lower": 185,
+       "n_upper": 193,
+       "lower": {
+        "n": 185,
+        "n_theorems": 52,
+        "mean": 0.6534282233263995,
+        "lo": 0.6463137287881922,
+        "hi": 0.6599681056092812
+       },
+       "upper": {
+        "n": 193,
+        "n_theorems": 72,
+        "mean": 0.6479939667054408,
+        "lo": 0.6411778267114893,
+        "hi": 0.6544362665249603
+       },
+       "higher_minus_lower": {
+        "n_a": 193,
+        "n_b": 185,
+        "diff": -0.005434256620958644,
+        "lo": -0.014303126766373145,
+        "hi": 0.003362444369694987
+       }
+      },
+      "att_ent_dec": {
+       "n_lower": 185,
+       "n_upper": 193,
+       "lower": {
+        "n": 185,
+        "n_theorems": 52,
+        "mean": 2.148257069974332,
+        "lo": 2.090748544424967,
+        "hi": 2.2071729771315756
+       },
+       "upper": {
+        "n": 193,
+        "n_theorems": 72,
+        "mean": 2.1688964329852958,
+        "lo": 2.123286752930808,
+        "hi": 2.2166458025754956
+       },
+       "higher_minus_lower": {
+        "n_a": 193,
+        "n_b": 185,
+        "diff": 0.020639363010963585,
+        "lo": -0.04790723811398373,
+        "hi": 0.0880284725215755
+       }
+      }
+     }
+    },
+    "cascade": {
+     "line_logprob": {
+      "n_a": 175,
+      "n_b": 210,
+      "diff": 0.009935249680641467,
+      "lo": -0.03259805798520686,
+      "hi": 0.06232199572670635
+     },
+     "hs0": {
+      "n_a": 175,
+      "n_b": 207,
+      "diff": -6.389521808336752,
+      "lo": -22.53250435955834,
+      "hi": 8.616122633769987
+     }
+    },
+    "cascade_split": {
+     "line_logprob": {
+      "n_a": 88,
+      "n_b": 87,
+      "diff": -0.041622430393145574,
+      "lo": -0.0882468532705847,
+      "hi": 0.002403473896375427
+     },
+     "hs0": {
+      "n_a": 88,
+      "n_b": 87,
+      "diff": 16.03888405342221,
+      "lo": -7.3632787711329915,
+      "hi": 37.82662004856779
+     }
+    },
+    "n_cascade": 88,
+    "n_independent": 87,
+    "lengths": {
+     "med_n_tactic": 3867,
+     "med_n_unsolved": 4980,
+     "med_rel_tactic": 0.911805,
+     "med_rel_unsolved": 0.859024,
+     "med_n_multi": 4491,
+     "med_n_single": 3417
+    }
+   },
+   "deepseek-minif2f-test": {
+    "n": 533,
+    "n_tactic": 353,
+    "n_unsolved": 67,
+    "n_multi": 267,
+    "n_single": 266,
+    "class_counts": {
+     "tactic-failed": 353,
+     "other": 80,
+     "unsolved-goals": 67,
+     "type-mismatch": 25,
+     "parse": 2,
+     "unknown-name": 6
+    },
+    "mode": {
+     "line_logprob": {
+      "n_a": 353,
+      "n_b": 67,
+      "diff": -0.11579686160048291,
+      "lo": -0.1531854325390234,
+      "hi": -0.08335931200591228
+     },
+     "line_entropy": {
+      "n_a": 353,
+      "n_b": 67,
+      "diff": 0.11031862948404447,
+      "lo": 0.08464185234784226,
+      "hi": 0.13604673660878994
+     },
+     "hs0": {
+      "n_a": 353,
+      "n_b": 66,
+      "diff": -34.25017428010992,
+      "lo": -61.50050480095792,
+      "hi": -7.728119468850536
+     },
+     "hs361": {
+      "n_a": 349,
+      "n_b": 65,
+      "diff": -10.849098408366672,
+      "lo": -26.69533437820212,
+      "hi": 4.4579393654917805
+     },
+     "att_pre_dec": {
+      "n_a": 349,
+      "n_b": 65,
+      "diff": -0.009304789067996366,
+      "lo": -0.018413424755385977,
+      "hi": 8.764907979284816e-05
+     },
+     "att_ent_dec": {
+      "n_a": 349,
+      "n_b": 65,
+      "diff": 0.014761567446847756,
+      "lo": -0.05166409348257617,
+      "hi": 0.08175755847417114
+     }
+    },
+    "depth": {
+     "line_logprob": {
+      "n": 533,
+      "rho": -0.22039476962419072,
+      "lo": -0.3421966794694471,
+      "hi": -0.10290571278670159
+     },
+     "line_entropy": {
+      "n": 533,
+      "rho": 0.24784586172633763,
+      "lo": 0.11906219958593957,
+      "hi": 0.37394425206491255
+     },
+     "hs0": {
+      "n": 532,
+      "rho": 0.0549935523252106,
+      "lo": -0.06876092103094765,
+      "hi": 0.18664429791467388
+     },
+     "hs361": {
+      "n": 524,
+      "rho": -0.32725635650494606,
+      "lo": -0.46180103927101,
+      "hi": -0.1811646380938175
+     },
+     "att_pre_dec": {
+      "n": 524,
+      "rho": -0.08396821633367216,
+      "lo": -0.2229941178761446,
+      "hi": 0.06276154289565027
+     },
+     "att_ent_dec": {
+      "n": 524,
+      "rho": 0.09138616791275639,
+      "lo": -0.06838624851206483,
+      "hi": 0.24247470836550156
+     }
+    },
+    "depth_median_split": {
+     "median_rel": 0.906482,
+     "lower_max": 0.905707,
+     "upper_min": 0.906482,
+     "marks": {
+      "line_logprob": {
+       "n_lower": 266,
+       "n_upper": 267,
+       "lower": {
+        "n": 266,
+        "n_theorems": 70,
+        "mean": -0.10344903966485902,
+        "lo": -0.12615201797051667,
+        "hi": -0.0821338356871396
+       },
+       "upper": {
+        "n": 267,
+        "n_theorems": 78,
+        "mean": -0.156639375712953,
+        "lo": -0.20051515662665798,
+        "hi": -0.12133957436294732
+       },
+       "higher_minus_lower": {
+        "n_a": 267,
+        "n_b": 266,
+        "diff": -0.05319033604809398,
+        "lo": -0.10426147805306477,
+        "hi": -0.010341338353890877
+       }
+      },
+      "line_entropy": {
+       "n_lower": 266,
+       "n_upper": 267,
+       "lower": {
+        "n": 266,
+        "n_theorems": 70,
+        "mean": 0.10651159823404814,
+        "lo": 0.08979714626989638,
+        "hi": 0.12265327006845603
+       },
+       "upper": {
+        "n": 267,
+        "n_theorems": 78,
+        "mean": 0.15392080546922574,
+        "lo": 0.12993122020980613,
+        "hi": 0.17767945811485272
+       },
+       "higher_minus_lower": {
+        "n_a": 267,
+        "n_b": 266,
+        "diff": 0.047409207235177594,
+        "lo": 0.01946173996400473,
+        "hi": 0.076634963553416
+       }
+      },
+      "hs0": {
+       "n_lower": 265,
+       "n_upper": 267,
+       "lower": {
+        "n": 265,
+        "n_theorems": 69,
+        "mean": 218.7596776716981,
+        "lo": 207.74103982824542,
+        "hi": 229.4382144134098
+       },
+       "upper": {
+        "n": 267,
+        "n_theorems": 78,
+        "mean": 222.66065751685392,
+        "lo": 211.79693292123474,
+        "hi": 233.8332003816192
+       },
+       "higher_minus_lower": {
+        "n_a": 267,
+        "n_b": 265,
+        "diff": 3.9009798451558026,
+        "lo": -11.848855498194087,
+        "hi": 18.435561823784038
+       }
+      },
+      "hs361": {
+       "n_lower": 257,
+       "n_upper": 267,
+       "lower": {
+        "n": 257,
+        "n_theorems": 70,
+        "mean": 563.6529044659685,
+        "lo": 551.5676941275625,
+        "hi": 576.5389895482964
+       },
+       "upper": {
+        "n": 267,
+        "n_theorems": 78,
+        "mean": 533.0623445546582,
+        "lo": 520.4564696856853,
+        "hi": 544.2544373235761
+       },
+       "higher_minus_lower": {
+        "n_a": 267,
+        "n_b": 257,
+        "diff": -30.590559911310265,
+        "lo": -47.37093276139681,
+        "hi": -13.628351650782923
+       }
+      },
+      "att_pre_dec": {
+       "n_lower": 257,
+       "n_upper": 267,
+       "lower": {
+        "n": 257,
+        "n_theorems": 70,
+        "mean": 0.6497420190837133,
+        "lo": 0.6425970131030639,
+        "hi": 0.6571731365798806
+       },
+       "upper": {
+        "n": 267,
+        "n_theorems": 78,
+        "mean": 0.6422125877959005,
+        "lo": 0.6357265730047711,
+        "hi": 0.6487657526240949
+       },
+       "higher_minus_lower": {
+        "n_a": 267,
+        "n_b": 257,
+        "diff": -0.0075294312878128045,
+        "lo": -0.01713214434296623,
+        "hi": 0.0019497316510179023
+       }
+      },
+      "att_ent_dec": {
+       "n_lower": 257,
+       "n_upper": 267,
+       "lower": {
+        "n": 257,
+        "n_theorems": 70,
+        "mean": 2.1560176077519873,
+        "lo": 2.1097683039434028,
+        "hi": 2.2007897574777338
+       },
+       "upper": {
+        "n": 267,
+        "n_theorems": 78,
+        "mean": 2.194645570905021,
+        "lo": 2.1551604326910283,
+        "hi": 2.233292218445274
+       },
+       "higher_minus_lower": {
+        "n_a": 267,
+        "n_b": 257,
+        "diff": 0.03862796315303374,
+        "lo": -0.02148726806758311,
+        "hi": 0.09793461959919483
+       }
+      }
+     }
+    },
+    "cascade": {
+     "line_logprob": {
+      "n_a": 267,
+      "n_b": 266,
+      "diff": -0.06923694122915357,
+      "lo": -0.11385016088123595,
+      "hi": -0.028003008804145767
+     },
+     "hs0": {
+      "n_a": 267,
+      "n_b": 265,
+      "diff": -2.8431712223305396,
+      "lo": -18.87052705402669,
+      "hi": 13.411193424382194
+     }
+    },
+    "cascade_split": {
+     "line_logprob": {
+      "n_a": 143,
+      "n_b": 124,
+      "diff": -0.13914010573486377,
+      "lo": -0.21303943578962428,
+      "hi": -0.07455531230719839
+     },
+     "hs0": {
+      "n_a": 143,
+      "n_b": 124,
+      "diff": 11.379421405312456,
+      "lo": -8.21779318274633,
+      "hi": 30.58241663479322
+     }
+    },
+    "n_cascade": 143,
+    "n_independent": 124,
+    "lengths": {
+     "med_n_tactic": 4677,
+     "med_n_unsolved": 4295,
+     "med_rel_tactic": 0.905358,
+     "med_rel_unsolved": 0.836912,
+     "med_n_multi": 4567,
+     "med_n_single": 4179
+    }
+   }
+  },
+  "later_state_coverage": {
+   "later_sites": 6483,
+   "attempts_with_failure_npz": 967,
+   "later_sites_in_npz_attempts": 1687,
+   "table_boundary_rows_for_later": 8,
+   "table_boundary_row_coverage": 0.0012339966065093321,
+   "table_boundary_row_line_indexes": {
+    "2": 8
+   },
+   "table_boundary_rows": [
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_algebra_140",
+     "sample": "15",
+     "k": 2,
+     "grid": 60,
+     "offset": 2,
+     "token": 4362,
+     "line_index": 2
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_algebra_206",
+     "sample": "14",
+     "k": 3,
+     "grid": 33,
+     "offset": 2,
+     "token": 10149,
+     "line_index": 2
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_numbertheory_405",
+     "sample": "13",
+     "k": 2,
+     "grid": 74,
+     "offset": 2,
+     "token": 3236,
+     "line_index": 2
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12b_2002_p19",
+     "sample": "3",
+     "k": 2,
+     "grid": 17,
+     "offset": 2,
+     "token": 4536,
+     "line_index": 2
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_numbertheory_341",
+     "sample": "8",
+     "k": 2,
+     "grid": 51,
+     "offset": 2,
+     "token": 6755,
+     "line_index": 2
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "amc12a_2002_p12",
+     "sample": "5",
+     "k": 2,
+     "grid": 103,
+     "offset": 2,
+     "token": 3248,
+     "line_index": 2
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12b_2021_p18",
+     "sample": "14",
+     "k": 2,
+     "grid": 24,
+     "offset": 2,
+     "token": 4817,
+     "line_index": 2
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_135",
+     "sample": "2",
+     "k": 2,
+     "grid": 37,
+     "offset": 2,
+     "token": 5060,
+     "line_index": 2
+    }
+   ],
+   "saved_boundary_states_for_later": 79,
+   "saved_boundary_state_coverage": 0.012185716489279654,
+   "saved_boundary_state_grid_offsets": {
+    "-3": 71,
+    "2": 8
+   },
+   "saved_boundary_states": [
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+     "sample": "0",
+     "k": 2,
+     "grid": 4,
+     "offset": -3,
+     "token": 5342
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "amc12a_2010_p10",
+     "sample": "0",
+     "k": 2,
+     "grid": 25,
+     "offset": -3,
+     "token": 4148
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "amc12a_2017_p7",
+     "sample": "7",
+     "k": 2,
+     "grid": 12,
+     "offset": -3,
+     "token": 7308
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "amc12b_2003_p6",
+     "sample": "5",
+     "k": 2,
+     "grid": 60,
+     "offset": -3,
+     "token": 3503
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "imo_1964_p1_1",
+     "sample": "0",
+     "k": 2,
+     "grid": 2,
+     "offset": -3,
+     "token": 1864
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "imo_1964_p1_1",
+     "sample": "14",
+     "k": 2,
+     "grid": 2,
+     "offset": -3,
+     "token": 1030
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "imo_1964_p1_1",
+     "sample": "2",
+     "k": 2,
+     "grid": 5,
+     "offset": -3,
+     "token": 1596
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "imo_1964_p1_1",
+     "sample": "4",
+     "k": 2,
+     "grid": 2,
+     "offset": -3,
+     "token": 1322
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "imo_1964_p1_1",
+     "sample": "8",
+     "k": 2,
+     "grid": 2,
+     "offset": -3,
+     "token": 2228
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "imo_1974_p5",
+     "sample": "0",
+     "k": 2,
+     "grid": 46,
+     "offset": -3,
+     "token": 5126
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "induction_ineq_nsqlefactn",
+     "sample": "3",
+     "k": 2,
+     "grid": 18,
+     "offset": -3,
+     "token": 3085
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "induction_seq_mul2pnp1",
+     "sample": "15",
+     "k": 2,
+     "grid": 13,
+     "offset": -3,
+     "token": 3146
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "induction_seq_mul2pnp1",
+     "sample": "3",
+     "k": 2,
+     "grid": 19,
+     "offset": -3,
+     "token": 2741
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_algebra_116",
+     "sample": "5",
+     "k": 2,
+     "grid": 5,
+     "offset": -3,
+     "token": 7126
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_algebra_140",
+     "sample": "15",
+     "k": 2,
+     "grid": 60,
+     "offset": 2,
+     "token": 4362
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_algebra_206",
+     "sample": "14",
+     "k": 3,
+     "grid": 33,
+     "offset": 2,
+     "token": 10149
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_algebra_451",
+     "sample": "0",
+     "k": 3,
+     "grid": 2,
+     "offset": -3,
+     "token": 1777
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_numbertheory_169",
+     "sample": "0",
+     "k": 3,
+     "grid": 0,
+     "offset": -3,
+     "token": 1459
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_numbertheory_232",
+     "sample": "12",
+     "k": 2,
+     "grid": 1,
+     "offset": -3,
+     "token": 2352
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_numbertheory_405",
+     "sample": "13",
+     "k": 2,
+     "grid": 74,
+     "offset": 2,
+     "token": 3236
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "mathd_numbertheory_412",
+     "sample": "11",
+     "k": 2,
+     "grid": 16,
+     "offset": -3,
+     "token": 3688
+    },
+    {
+     "bank": "deepseek-minif2f",
+     "theorem": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+     "sample": "10",
+     "k": 2,
+     "grid": 41,
+     "offset": -3,
+     "token": 4148
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12_2001_p5",
+     "sample": "1",
+     "k": 2,
+     "grid": 6,
+     "offset": -3,
+     "token": 6152
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12a_2003_p5",
+     "sample": "6",
+     "k": 2,
+     "grid": 6,
+     "offset": -3,
+     "token": 6953
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12a_2009_p6",
+     "sample": "13",
+     "k": 2,
+     "grid": 25,
+     "offset": -3,
+     "token": 1769
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12a_2009_p6",
+     "sample": "8",
+     "k": 2,
+     "grid": 27,
+     "offset": -3,
+     "token": 1497
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12a_2020_p7",
+     "sample": "14",
+     "k": 2,
+     "grid": 143,
+     "offset": -3,
+     "token": 9046
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12a_2021_p18",
+     "sample": "15",
+     "k": 2,
+     "grid": 4,
+     "offset": -3,
+     "token": 4292
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12b_2002_p19",
+     "sample": "3",
+     "k": 2,
+     "grid": 17,
+     "offset": 2,
+     "token": 4536
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "amc12b_2020_p6",
+     "sample": "11",
+     "k": 3,
+     "grid": 67,
+     "offset": -3,
+     "token": 3846
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "induction_1pxpownlt1pnx",
+     "sample": "0",
+     "k": 2,
+     "grid": 14,
+     "offset": -3,
+     "token": 3560
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_algebra_293",
+     "sample": "12",
+     "k": 2,
+     "grid": 30,
+     "offset": -3,
+     "token": 5718
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_algebra_398",
+     "sample": "14",
+     "k": 2,
+     "grid": 22,
+     "offset": -3,
+     "token": 4176
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_numbertheory_314",
+     "sample": "13",
+     "k": 2,
+     "grid": 1,
+     "offset": -3,
+     "token": 4793
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_numbertheory_341",
+     "sample": "8",
+     "k": 2,
+     "grid": 51,
+     "offset": 2,
+     "token": 6755
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_numbertheory_427",
+     "sample": "9",
+     "k": 3,
+     "grid": 17,
+     "offset": -3,
+     "token": 2823
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_numbertheory_483",
+     "sample": "12",
+     "k": 2,
+     "grid": 5,
+     "offset": -3,
+     "token": 8943
+    },
+    {
+     "bank": "deepseek-minif2f-test",
+     "theorem": "mathd_numbertheory_495",
+     "sample": "0",
+     "k": 2,
+     "grid": 73,
+     "offset": -3,
+     "token": 13634
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "amc12_2000_p11",
+     "sample": "7",
+     "k": 2,
+     "grid": 6,
+     "offset": -3,
+     "token": 1880
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "amc12a_2002_p12",
+     "sample": "5",
+     "k": 2,
+     "grid": 103,
+     "offset": 2,
+     "token": 3248
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "amc12a_2009_p2",
+     "sample": "5",
+     "k": 3,
+     "grid": 0,
+     "offset": -3,
+     "token": 5285
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "amc12a_2009_p2",
+     "sample": "6",
+     "k": 3,
+     "grid": 0,
+     "offset": -3,
+     "token": 4466
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "imo_1964_p1_1",
+     "sample": "7",
+     "k": 2,
+     "grid": 15,
+     "offset": -3,
+     "token": 5643
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "imo_1965_p1",
+     "sample": "1",
+     "k": 2,
+     "grid": 69,
+     "offset": -3,
+     "token": 9356
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_algebra_131",
+     "sample": "5",
+     "k": 2,
+     "grid": 69,
+     "offset": -3,
+     "token": 3346
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_algebra_482",
+     "sample": "14",
+     "k": 2,
+     "grid": 23,
+     "offset": -3,
+     "token": 2306
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_algebra_69",
+     "sample": "5",
+     "k": 2,
+     "grid": 31,
+     "offset": -3,
+     "token": 4169
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_algebra_69",
+     "sample": "9",
+     "k": 2,
+     "grid": 73,
+     "offset": -3,
+     "token": 2100
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_algebra_89",
+     "sample": "15",
+     "k": 2,
+     "grid": 24,
+     "offset": -3,
+     "token": 1650
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_numbertheory_303",
+     "sample": "10",
+     "k": 2,
+     "grid": 16,
+     "offset": -3,
+     "token": 1634
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_numbertheory_303",
+     "sample": "3",
+     "k": 2,
+     "grid": 21,
+     "offset": -3,
+     "token": 3287
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_numbertheory_412",
+     "sample": "6",
+     "k": 2,
+     "grid": 7,
+     "offset": -3,
+     "token": 1567
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "mathd_numbertheory_780",
+     "sample": "9",
+     "k": 2,
+     "grid": 45,
+     "offset": -3,
+     "token": 3029
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+     "sample": "2",
+     "k": 2,
+     "grid": 32,
+     "offset": -3,
+     "token": 6468
+    },
+    {
+     "bank": "goedel-minif2f",
+     "theorem": "numbertheory_sumkmulnckeqnmul2pownm1",
+     "sample": "0",
+     "k": 2,
+     "grid": 31,
+     "offset": -3,
+     "token": 2478
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "algebra_apbon2pownleqapownpbpowon2",
+     "sample": "14",
+     "k": 2,
+     "grid": 23,
+     "offset": -3,
+     "token": 2412
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12_2000_p12",
+     "sample": "8",
+     "k": 2,
+     "grid": 20,
+     "offset": -3,
+     "token": 7315
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12a_2003_p5",
+     "sample": "14",
+     "k": 2,
+     "grid": 6,
+     "offset": -3,
+     "token": 4596
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12a_2021_p18",
+     "sample": "12",
+     "k": 2,
+     "grid": 17,
+     "offset": -3,
+     "token": 3345
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12b_2020_p13",
+     "sample": "9",
+     "k": 2,
+     "grid": 51,
+     "offset": -3,
+     "token": 3970
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12b_2020_p6",
+     "sample": "1",
+     "k": 3,
+     "grid": 26,
+     "offset": -3,
+     "token": 2165
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12b_2020_p6",
+     "sample": "10",
+     "k": 2,
+     "grid": 36,
+     "offset": -3,
+     "token": 1564
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12b_2020_p6",
+     "sample": "13",
+     "k": 2,
+     "grid": 17,
+     "offset": -3,
+     "token": 1506
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "amc12b_2021_p18",
+     "sample": "14",
+     "k": 2,
+     "grid": 24,
+     "offset": 2,
+     "token": 4817
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "induction_sumkexp3eqsumksq",
+     "sample": "12",
+     "k": 2,
+     "grid": 24,
+     "offset": -3,
+     "token": 3205
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "induction_sumkexp3eqsumksq",
+     "sample": "15",
+     "k": 2,
+     "grid": 9,
+     "offset": -3,
+     "token": 1988
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "induction_sumkexp3eqsumksq",
+     "sample": "3",
+     "k": 2,
+     "grid": 12,
+     "offset": -3,
+     "token": 2425
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_algebra_184",
+     "sample": "0",
+     "k": 2,
+     "grid": 10,
+     "offset": -3,
+     "token": 1654
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_algebra_209",
+     "sample": "0",
+     "k": 2,
+     "grid": 1,
+     "offset": -3,
+     "token": 1825
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_algebra_275",
+     "sample": "15",
+     "k": 2,
+     "grid": 58,
+     "offset": -3,
+     "token": 9567
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_algebra_275",
+     "sample": "8",
+     "k": 2,
+     "grid": 3,
+     "offset": -3,
+     "token": 7554
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_135",
+     "sample": "0",
+     "k": 2,
+     "grid": 8,
+     "offset": -3,
+     "token": 5956
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_135",
+     "sample": "11",
+     "k": 2,
+     "grid": 6,
+     "offset": -3,
+     "token": 4366
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_135",
+     "sample": "2",
+     "k": 2,
+     "grid": 37,
+     "offset": 2,
+     "token": 5060
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_135",
+     "sample": "6",
+     "k": 2,
+     "grid": 3,
+     "offset": -3,
+     "token": 6866
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_341",
+     "sample": "10",
+     "k": 2,
+     "grid": 6,
+     "offset": -3,
+     "token": 7417
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_457",
+     "sample": "13",
+     "k": 2,
+     "grid": 0,
+     "offset": -3,
+     "token": 7601
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_618",
+     "sample": "5",
+     "k": 2,
+     "grid": 22,
+     "offset": -3,
+     "token": 10355
+    },
+    {
+     "bank": "goedel-minif2f-test",
+     "theorem": "mathd_numbertheory_765",
+     "sample": "13",
+     "k": 2,
+     "grid": 56,
+     "offset": -3,
+     "token": 8204
+    }
+   ],
+   "note": "Enumerated from the saved artifacts, never assumed. The joined table saves the line_boundary shifts at line indexes -2..+2 and a failure npz the boundaries b_{T-3}..b_{T+2}, so a later site is covered only when its boundary token is one of those positions. The 8 table rows (all at grid T+2) are a subset of the 79 npz states: 71 more sit at grid T-3 and are mostly the enclosing unsolved-goals summaries Lean prints after its tactic errors (later in print order, earlier in the source). Only the 967 attempts that are also 386 map failures have either artifact. Both counts are too few for a later-line state comparison, so none is made; the later token dip is 386p (record), not re-measured here."
+  },
+  "later_token_dip_ref": {
+   "word": -0.079,
+   "line": -0.031,
+   "note": "386p word/line later refused-step delta, cited."
+  }
+ },
+ "q4B": {
+  "population": {
+   "attempts": 826,
+   "mini": 278,
+   "proofnet": 548,
+   "digest": "cdfdd12be554123b9c43e8b976646cefe0068a9afc54730d63638a4b4b583aa8"
+  },
+  "by_bank": {
+   "goedel-minif2f": {
+    "n": 278,
+    "own_pass": 33,
+    "own_rate": [
+     0.11870503597122302,
+     0.08578530729686744,
+     0.1620187564236757
+    ],
+    "by_class": {
+     "other": {
+      "n": 116,
+      "pass_rate": 0.12931034482758622,
+      "lo": 0.07995391352718764,
+      "hi": 0.20243132405013073,
+      "n_own_only": 8
+     },
+     "parse": {
+      "n": 3,
+      "pass_rate": 0.0,
+      "lo": 5.551115123125783e-17,
+      "hi": 0.5614970317550454,
+      "n_own_only": 0
+     },
+     "tactic-failed": {
+      "n": 92,
+      "pass_rate": 0.11956521739130435,
+      "lo": 0.06809134808816239,
+      "hi": 0.20153579593350626,
+      "n_own_only": 6
+     },
+     "unknown-name": {
+      "n": 10,
+      "pass_rate": 0.2,
+      "lo": 0.05668215145437519,
+      "hi": 0.5098375284633583,
+      "n_own_only": 2
+     },
+     "unsolved-goals": {
+      "n": 57,
+      "pass_rate": 0.08771929824561403,
+      "lo": 0.03805167177792225,
+      "hi": 0.18944877099558666,
+      "n_own_only": 4
+     }
+    }
+   },
+   "goedel-proofnet": {
+    "n": 548,
+    "own_pass": 17,
+    "own_rate": [
+     0.03102189781021898,
+     0.019457262446150758,
+     0.04911580000834974
+    ],
+    "by_class": {
+     "other": {
+      "n": 327,
+      "pass_rate": 0.03058103975535168,
+      "lo": 0.01669424772749426,
+      "hi": 0.055368845288957046,
+      "n_own_only": 10
+     },
+     "parse": {
+      "n": 19,
+      "pass_rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.16817922405261626,
+      "n_own_only": 0
+     },
+     "tactic-failed": {
+      "n": 32,
+      "pass_rate": 0.03125,
+      "lo": 0.005537860164003122,
+      "hi": 0.15744263820012558,
+      "n_own_only": 1
+     },
+     "unknown-name": {
+      "n": 133,
+      "pass_rate": 0.03007518796992481,
+      "lo": 0.01175652591367874,
+      "hi": 0.07477762040969688,
+      "n_own_only": 3
+     },
+     "unsolved-goals": {
+      "n": 37,
+      "pass_rate": 0.05405405405405406,
+      "lo": 0.014950976833157673,
+      "hi": 0.17704654350813104,
+      "n_own_only": 2
+     }
+    }
+   }
+  },
+  "coverage": {
+   "joined": 102,
+   "total": 826,
+   "coverage": 0.1234866828087167,
+   "mini_joined": 102,
+   "proofnet_joined": 0,
+   "with_361": 97,
+   "with_attention": 97
+  },
+  "pooled": {
+   "n": 826,
+   "own_pass": 50,
+   "own_rate": [
+    0.06053268765133172,
+    0.04621494522730561,
+    0.07891914842025145
+   ],
+   "by_class": {
+    "other": {
+     "n": 443,
+     "pass_rate": 0.056433408577878104,
+     "lo": 0.03851388695605353,
+     "hi": 0.0819795403163234,
+     "n_own_only": 18
+    },
+    "parse": {
+     "n": 22,
+     "pass_rate": 0.0,
+     "lo": 0.0,
+     "hi": 0.14865487460862087,
+     "n_own_only": 0
+    },
+    "tactic-failed": {
+     "n": 124,
+     "pass_rate": 0.0967741935483871,
+     "lo": 0.056228207656693285,
+     "hi": 0.16155293374707905,
+     "n_own_only": 7
+    },
+    "unknown-name": {
+     "n": 143,
+     "pass_rate": 0.04195804195804196,
+     "lo": 0.0193693750101162,
+     "hi": 0.08851200227882705,
+     "n_own_only": 5
+    },
+    "unsolved-goals": {
+     "n": 94,
+     "pass_rate": 0.07446808510638298,
+     "lo": 0.03653858086656638,
+     "hi": 0.14581212236028018,
+     "n_own_only": 6
+    }
+   }
+  },
+  "signal": {
+   "line_logprob": {
+    "n": 102,
+    "n_pos": 28,
+    "auroc": 0.556949806949807,
+    "lo": 0.4396915705148637,
+    "hi": 0.6706674192665569,
+    "spearman": {
+     "n": 102,
+     "rho": 0.08804398343395527,
+     "lo": -0.09364996180854074,
+     "hi": 0.26279228472333677
+    },
+    "median_split": {
+     "median": -0.08762067513368985,
+     "lower": {
+      "n": 51,
+      "n_own": 12,
+      "pass_rate": 0.23529411764705882,
+      "lo": 0.14004948834462844,
+      "hi": 0.3676222516016529
+     },
+     "upper": {
+      "n": 51,
+      "n_own": 16,
+      "pass_rate": 0.3137254901960784,
+      "lo": 0.2032767846552545,
+      "hi": 0.4502699953069435
+     }
+    }
+   },
+   "line_entropy": {
+    "n": 102,
+    "n_pos": 28,
+    "auroc": 0.4194015444015444,
+    "lo": 0.2997221425820221,
+    "hi": 0.5405871299329197,
+    "spearman": {
+     "n": 102,
+     "rho": -0.12460426833512189,
+     "lo": -0.3093878362366669,
+     "hi": 0.06261336267816342
+    },
+    "median_split": {
+     "median": 0.10130499806201551,
+     "lower": {
+      "n": 51,
+      "n_own": 17,
+      "pass_rate": 0.3333333333333333,
+      "lo": 0.21969931853588517,
+      "hi": 0.47031622143029195
+     },
+     "upper": {
+      "n": 51,
+      "n_own": 11,
+      "pass_rate": 0.21568627450980393,
+      "lo": 0.12493938408232766,
+      "hi": 0.34626359585997457
+     }
+    }
+   },
+   "hs0": {
+    "n": 102,
+    "n_pos": 28,
+    "auroc": 0.4609073359073359,
+    "lo": 0.32023372088699054,
+    "hi": 0.605473400297619,
+    "spearman": {
+     "n": 102,
+     "rho": -0.06043680080925074,
+     "lo": -0.27844744187005965,
+     "hi": 0.1566731065554319
+    },
+    "median_split": {
+     "median": 753.847595,
+     "lower": {
+      "n": 51,
+      "n_own": 16,
+      "pass_rate": 0.3137254901960784,
+      "lo": 0.2032767846552545,
+      "hi": 0.4502699953069435
+     },
+     "upper": {
+      "n": 51,
+      "n_own": 12,
+      "pass_rate": 0.23529411764705882,
+      "lo": 0.14004948834462844,
+      "hi": 0.3676222516016529
+     }
+    }
+   },
+   "hs361": {
+    "n": 97,
+    "n_pos": 27,
+    "auroc": 0.4613756613756614,
+    "lo": 0.33420229255970607,
+    "hi": 0.6016805352150179,
+    "spearman": {
+     "n": 97,
+     "rho": -0.059969983133323634,
+     "lo": -0.2586582906388754,
+     "hi": 0.14891459435223312
+    },
+    "median_split": {
+     "median": 1519.5872802734375,
+     "lower": {
+      "n": 48,
+      "n_own": 12,
+      "pass_rate": 0.25,
+      "lo": 0.1492063367379791,
+      "hi": 0.3878437280950796
+     },
+     "upper": {
+      "n": 49,
+      "n_own": 15,
+      "pass_rate": 0.30612244897959184,
+      "lo": 0.19515491268006566,
+      "hi": 0.44527893558910636
+     }
+    }
+   },
+   "att_pre_dec": {
+    "n": 97,
+    "n_pos": 27,
+    "auroc": 0.3724867724867725,
+    "lo": 0.23862357954545454,
+    "hi": 0.5046699681763064,
+    "spearman": {
+     "n": 97,
+     "rho": -0.19798309500179448,
+     "lo": -0.4110302322376762,
+     "hi": 0.006922425540017639
+    },
+    "median_split": {
+     "median": 0.42121005058288574,
+     "lower": {
+      "n": 48,
+      "n_own": 15,
+      "pass_rate": 0.3125,
+      "lo": 0.19945683446587817,
+      "hi": 0.4533307141589159
+     },
+     "upper": {
+      "n": 49,
+      "n_own": 12,
+      "pass_rate": 0.24489795918367346,
+      "lo": 0.14602345258339752,
+      "hi": 0.3808631898760393
+     }
+    }
+   },
+   "att_ent_dec": {
+    "n": 97,
+    "n_pos": 27,
+    "auroc": 0.5465608465608466,
+    "lo": 0.4031837083503024,
+    "hi": 0.6912502779958137,
+    "spearman": {
+     "n": 97,
+     "rho": 0.07229258240729425,
+     "lo": -0.14632611017478742,
+     "hi": 0.29451190599407767
+    },
+    "median_split": {
+     "median": 3.2864990234375,
+     "lower": {
+      "n": 48,
+      "n_own": 13,
+      "pass_rate": 0.2708333333333333,
+      "lo": 0.1656595762745644,
+      "hi": 0.40996964982240613
+     },
+     "upper": {
+      "n": 49,
+      "n_own": 14,
+      "pass_rate": 0.2857142857142857,
+      "lo": 0.178495944588126,
+      "hi": 0.42408883507780093
+     }
+    }
+   }
+  }
+ },
+ "cpu_wall_seconds": 96.6
+}

@@ -1,0 +1,322 @@
+{
+ "analysis": "measured-currency",
+ "banks": [
+  "goedel-proofnet-test",
+  "goedel-minif2f-test",
+  "deepseek-minif2f-test"
+ ],
+ "budget": 16,
+ "charge": 0.3,
+ "compute": {
+  "gpu_seconds": null,
+  "note": "see the record Compute section",
+  "wall_seconds": null
+ },
+ "contrasts": {
+  "R-fresh|deepseek": {
+   "hi_pp": 4.098360655737705,
+   "lo_pp": 0.0,
+   "point_pp": 2.0491803278688523,
+   "point_theorems": 4.999999999999999,
+   "theorems": 244
+  },
+  "R-fresh|goedel": {
+   "hi_pp": 3.9851562499999997,
+   "lo_pp": 0.28478125000000015,
+   "point_pp": 2.1425,
+   "point_theorems": 8.57,
+   "theorems": 400
+  },
+  "R-fresh|minif2f": {
+   "hi_pp": 3.3934938524590166,
+   "lo_pp": -1.2623463114754099,
+   "point_pp": 1.0799180327868851,
+   "point_theorems": 2.635,
+   "theorems": 244
+  },
+  "R-fresh|sealed": {
+   "hi_pp": 7.173157051282051,
+   "lo_pp": 0.955048076923077,
+   "point_pp": 3.8044871794871793,
+   "point_theorems": 5.935,
+   "theorems": 156
+  },
+  "U-R|deepseek": {
+   "hi_pp": 0.0,
+   "lo_pp": 0.0,
+   "point_pp": 0.0,
+   "point_theorems": 0.0,
+   "theorems": 244
+  },
+  "U-R|goedel": {
+   "hi_pp": 0.18125,
+   "lo_pp": -0.07499999999999993,
+   "point_pp": 0.047500000000000014,
+   "point_theorems": 0.19000000000000006,
+   "theorems": 400
+  },
+  "U-R|minif2f": {
+   "hi_pp": 0.06967213114754095,
+   "lo_pp": -0.02459016393442607,
+   "point_pp": 0.0225409836065574,
+   "point_theorems": 0.055000000000000056,
+   "theorems": 244
+  },
+  "U-R|sealed": {
+   "hi_pp": 0.4198717948717947,
+   "lo_pp": -0.18597756410256414,
+   "point_pp": 0.08653846153846154,
+   "point_theorems": 0.135,
+   "theorems": 156
+  },
+  "U-fresh|deepseek": {
+   "hi_pp": 4.098360655737705,
+   "lo_pp": 0.0,
+   "point_pp": 2.0491803278688523,
+   "point_theorems": 4.999999999999999,
+   "theorems": 244
+  },
+  "U-fresh|goedel": {
+   "hi_pp": 3.9725625,
+   "lo_pp": 0.3774374999999999,
+   "point_pp": 2.19,
+   "point_theorems": 8.76,
+   "theorems": 400
+  },
+  "U-fresh|minif2f": {
+   "hi_pp": 3.58406762295082,
+   "lo_pp": -1.1210553278688524,
+   "point_pp": 1.1024590163934427,
+   "point_theorems": 2.69,
+   "theorems": 244
+  },
+  "U-fresh|sealed": {
+   "hi_pp": 7.113060897435893,
+   "lo_pp": 1.1025641025641026,
+   "point_pp": 3.891025641025641,
+   "point_theorems": 6.07,
+   "theorems": 156
+  }
+ },
+ "coverage": {
+  "deepseek-minif2f-test|fresh|inside": 3497,
+  "deepseek-minif2f-test|fresh|total": 3904,
+  "deepseek-minif2f-test|u|inside": 4788,
+  "deepseek-minif2f-test|u|total": 5080,
+  "goedel-minif2f-test|fresh|inside": 3704,
+  "goedel-minif2f-test|fresh|total": 3904,
+  "goedel-minif2f-test|u|inside": 4577,
+  "goedel-minif2f-test|u|total": 5188,
+  "goedel-proofnet-test|fresh|inside": 2174,
+  "goedel-proofnet-test|fresh|total": 2496,
+  "goedel-proofnet-test|u|inside": 3821,
+  "goedel-proofnet-test|u|total": 4368
+ },
+ "definitions": {
+  "budget": "16 * the theorem mean fresh-candidate measured seconds",
+  "price": "service_s = a*generated + b*prefilled + d*generated*(prefilled+generated/2)/1e6, fitted per model without intercept; secondary (if a,b,d not all > 0): per-arm mean service seconds",
+  "replay": "F1 sequences, seed_of(\"f1-replay\", bank, theorem), 200 orderings, as in 176/224",
+  "service": "finished_time - first_scheduled_time per request (the GPU work the request waited through; queueing is reported, not charged)"
+ },
+ "joins": {
+  "rows": {
+   "deepseek-minif2f-test|R|16|0": {
+    "delta": 0.0,
+    "published": 182.78,
+    "recomputed": 182.78
+   },
+   "deepseek-minif2f-test|R|16|0.3": {
+    "delta": 0.0,
+    "published": 181.35,
+    "recomputed": 181.35
+   },
+   "deepseek-minif2f-test|U|16|0": {
+    "delta": 0.0,
+    "published": 182.83,
+    "recomputed": 182.83
+   },
+   "deepseek-minif2f-test|U|16|0.3": {
+    "delta": 0.0,
+    "published": 181.48499999999999,
+    "recomputed": 181.48499999999999
+   },
+   "deepseek-minif2f-test|fresh|16|0": {
+    "delta": 0.0,
+    "published": 179.0,
+    "recomputed": 179.0
+   },
+   "deepseek-minif2f-test|fresh|16|0.3": {
+    "delta": 0.0,
+    "published": 179.0,
+    "recomputed": 179.0
+   },
+   "goedel-minif2f-test|R|16|0": {
+    "delta": 0.0,
+    "published": 201.67,
+    "recomputed": 201.67
+   },
+   "goedel-minif2f-test|R|16|0.3": {
+    "delta": 0.0,
+    "published": 199.185,
+    "recomputed": 199.185
+   },
+   "goedel-minif2f-test|U|16|0": {
+    "delta": 0.0,
+    "published": 201.72,
+    "recomputed": 201.72
+   },
+   "goedel-minif2f-test|U|16|0.3": {
+    "delta": 0.0,
+    "published": 199.85500000000002,
+    "recomputed": 199.85500000000002
+   },
+   "goedel-minif2f-test|fresh|16|0": {
+    "delta": 0.0,
+    "published": 199.0,
+    "recomputed": 199.0
+   },
+   "goedel-minif2f-test|fresh|16|0.3": {
+    "delta": 0.0,
+    "published": 199.0,
+    "recomputed": 199.0
+   },
+   "goedel-proofnet-test|R|16|0": {
+    "delta": 0.0,
+    "published": 35.974999999999994,
+    "recomputed": 35.974999999999994
+   },
+   "goedel-proofnet-test|R|16|0.3": {
+    "delta": 0.0,
+    "published": 34.21,
+    "recomputed": 34.21
+   },
+   "goedel-proofnet-test|U|16|0": {
+    "delta": 0.0,
+    "published": 36.125,
+    "recomputed": 36.125
+   },
+   "goedel-proofnet-test|U|16|0.3": {
+    "delta": 0.0,
+    "published": 34.575,
+    "recomputed": 34.575
+   },
+   "goedel-proofnet-test|fresh|16|0": {
+    "delta": 0.0,
+    "published": 30.0,
+    "recomputed": 30.0
+   },
+   "goedel-proofnet-test|fresh|16|0.3": {
+    "delta": 0.0,
+    "published": 30.0,
+    "recomputed": 30.0
+   }
+  },
+  "worst_abs_delta_pp": 0.0
+ },
+ "models": {
+  "deepseek": {
+   "a": 0.008390198794184603,
+   "arm_means": {
+    "fresh": {
+     "mean_s": 36.00479777654012,
+     "median_s": 30.733672976493835,
+     "n": 6
+    },
+    "u": {
+     "mean_s": 8.705821048129689,
+     "median_s": 7.4479148387908936,
+     "n": 22
+    }
+   },
+   "b": 0.0006162369174646684,
+   "d": -0.01781568280129024,
+   "fallback": true,
+   "fallback_reason": "a, b or d is non-positive: the declared secondary price is used",
+   "generated_range": [
+    267.0,
+    10122.0
+   ],
+   "max_abs_residual_s": 9.984585583429856,
+   "median_abs_residual_s": 1.7139028936929368,
+   "n": 28,
+   "prefilled_range": [
+    169.0,
+    12957.0
+   ],
+   "price": "arm_mean",
+   "r2": 0.9638932114579046,
+   "tokens_per_service_s": 99.24505017638101
+  },
+  "goedel": {
+   "a": 0.022107017670460114,
+   "arm_means": {
+    "fresh": {
+     "mean_s": 197.5741226239638,
+     "median_s": 104.24653100967407,
+     "n": 11
+    },
+    "u": {
+     "mean_s": 110.55768156606098,
+     "median_s": 22.14741826057434,
+     "n": 43
+    }
+   },
+   "b": 0.00010513362418464265,
+   "d": 0.04482028581738817,
+   "fallback": false,
+   "generated_range": [
+    126.0,
+    40632.0
+   ],
+   "max_abs_residual_s": 28.620860252029615,
+   "median_abs_residual_s": 1.005571509630446,
+   "n": 54,
+   "prefilled_range": [
+    155.0,
+    10038.0
+   ],
+   "price": "form",
+   "r2": 0.9995108051443288,
+   "tokens_per_service_s": 43.47454114078042
+  }
+ },
+ "post_hoc": true,
+ "question": "What is F1's U - Fresh in measured per-request generator seconds?",
+ "reading": "descriptive; F1's frozen verdict stands, no paper number changes",
+ "replicates": 200,
+ "spend": {
+  "deepseek-minif2f-test": {
+   "R|measured": {
+    "seconds": 182.35631910787978
+   },
+   "U|measured": {
+    "seconds": 180.95595089433206
+   },
+   "fresh|measured": {
+    "seconds": 196.95067065702554
+   }
+  },
+  "goedel-minif2f-test": {
+   "R|measured": {
+    "seconds": 1054.1060848794782
+   },
+   "U|measured": {
+    "seconds": 1038.243091780978
+   },
+   "fresh|measured": {
+    "seconds": 1112.5516766525766
+   }
+  },
+  "goedel-proofnet-test": {
+   "R|measured": {
+    "seconds": 3426.505293222373
+   },
+   "U|measured": {
+    "seconds": 3414.797595562993
+   },
+   "fresh|measured": {
+    "seconds": 3670.974927888457
+   }
+  }
+ }
+}

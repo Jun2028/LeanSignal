@@ -1,0 +1,545 @@
+{
+ "goedel-minif2f": {
+  "frozen_class_counts": {
+   "tactic_failure": 92,
+   "unsolved_goals": 57,
+   "other": 71,
+   "heartbeat_timeout": 18,
+   "parse_error": 3,
+   "type_mismatch": 25,
+   "cpu_limit": 3,
+   "silence": 1,
+   "unknown_identifier": 10,
+   "no_goals": 2
+  },
+  "other_first_messages": [
+   [
+    "tactic 'simp' failed, nested error:",
+    15
+   ],
+   [
+    "tactic 'rewrite' failed, did not find instance of the pattern in the target expression",
+    9
+   ],
+   [
+    "tactic 'apply' failed, failed to unify",
+    9
+   ],
+   [
+    "simp made no progress",
+    8
+   ],
+   [
+    "tactic 'aesop' failed, made no progress",
+    7
+   ],
+   [
+    "The rfl tactic failed. Possible reasons:",
+    5
+   ],
+   [
+    "simp_all made no progress",
+    3
+   ],
+   [
+    "maximum recursion depth has been reached",
+    2
+   ],
+   [
+    "failed to rewrite using equation theorems for 'Nat.Prime'",
+    2
+   ],
+   [
+    "interval_cases failed: could not find upper bound on k",
+    1
+   ],
+   [
+    "tactic 'rewrite' failed, motive is not type correct",
+    1
+   ],
+   [
+    "",
+    1
+   ],
+   [
+    "unexpected identifier; expected ')', ',' or ':'",
+    1
+   ],
+   [
+    "fail to show termination for",
+    1
+   ],
+   [
+    "tactic 'contradiction' failed",
+    1
+   ],
+   [
+    "invalid field 'add_left', the environment does not contain 'Filter.Tendsto.add_left'",
+    1
+   ],
+   [
+    "tactic 'rewrite' failed, pattern is a metavariable",
+    1
+   ],
+   [
+    "numerals are data in Lean, but the expected type is a proposition",
+    1
+   ],
+   [
+    "mod_cast has type",
+    1
+   ],
+   [
+    "invalid projection, structure expected",
+    1
+   ]
+  ],
+  "other_total": 71,
+  "tactical_other": 55,
+  "split": {
+   "frozen": {
+    "shallow": {
+     "blocks": 428,
+     "passed": 49,
+     "pass_rate": 0.11448598130841121,
+     "E4": {
+      "blocks": 214,
+      "passed": 29,
+      "pass_rate": 0.13551401869158877
+     },
+     "G4": {
+      "blocks": 214,
+      "passed": 20,
+      "pass_rate": 0.09345794392523364
+     },
+     "E4_minus_G4_pp": 4.205607476635513
+    },
+    "semantic": {
+     "blocks": 700,
+     "passed": 89,
+     "pass_rate": 0.12714285714285714,
+     "E4": {
+      "blocks": 350,
+      "passed": 60,
+      "pass_rate": 0.17142857142857143
+     },
+     "G4": {
+      "blocks": 350,
+      "passed": 29,
+      "pass_rate": 0.08285714285714285
+     },
+     "E4_minus_G4_pp": 8.857142857142858
+    }
+   },
+   "posthoc": {
+    "shallow": {
+     "blocks": 648,
+     "passed": 82,
+     "pass_rate": 0.12654320987654322,
+     "E4": {
+      "blocks": 324,
+      "passed": 50,
+      "pass_rate": 0.15432098765432098
+     },
+     "G4": {
+      "blocks": 324,
+      "passed": 32,
+      "pass_rate": 0.09876543209876543
+     },
+     "E4_minus_G4_pp": 5.555555555555555
+    },
+    "semantic": {
+     "blocks": 480,
+     "passed": 56,
+     "pass_rate": 0.11666666666666667,
+     "E4": {
+      "blocks": 240,
+      "passed": 39,
+      "pass_rate": 0.1625
+     },
+     "G4": {
+      "blocks": 240,
+      "passed": 17,
+      "pass_rate": 0.07083333333333333
+     },
+     "E4_minus_G4_pp": 9.166666666666668
+    }
+   }
+  }
+ },
+ "goedel-proofnet": {
+  "frozen_class_counts": {
+   "type_mismatch": 146,
+   "unknown_identifier": 133,
+   "parse_error": 19,
+   "other": 174,
+   "heartbeat_timeout": 7,
+   "tactic_failure": 32,
+   "unsolved_goals": 37,
+   "silence": 1,
+   "cpu_limit": 2
+  },
+  "other_first_messages": [
+   [
+    "simp made no progress",
+    16
+   ],
+   [
+    "tactic 'rewrite' failed, did not find instance of the pattern in the target expression",
+    13
+   ],
+   [
+    "tactic 'apply' failed, failed to unify",
+    13
+   ],
+   [
+    "invalid field notation, type is not of the form (C ...) where C is a constant",
+    12
+   ],
+   [
+    "tactic 'introN' failed, insufficient number of binders",
+    7
+   ],
+   [
+    "simp_all made no progress",
+    7
+   ],
+   [
+    "typeclass instance problem is stuck, it is often due to metavariables",
+    7
+   ],
+   [
+    "function expected at",
+    7
+   ],
+   [
+    "invalid field 'card', the environment does not contain 'Subgroup.card'",
+    6
+   ],
+   [
+    "ambiguous, possible interpretations ",
+    5
+   ],
+   [
+    "tactic 'simp' failed, nested error:",
+    5
+   ],
+   [
+    "tactic 'aesop' failed, made no progress",
+    4
+   ],
+   [
+    "invalid constructor ⟨...⟩, expected type must be an inductive type ",
+    4
+   ],
+   [
+    "expected '{' or indented tactic sequence",
+    3
+   ],
+   [
+    "invalid field 'isPGroup', the environment does not contain 'Sylow.isPGroup'",
+    3
+   ],
+   [
+    "",
+    2
+   ],
+   [
+    "abel_nf made no progress",
+    2
+   ],
+   [
+    "invalid projection, structure has only 1 field(s)",
+    2
+   ],
+   [
+    "expected token",
+    2
+   ],
+   [
+    "invalid field 'map_closure', the environment does not contain 'ContinuousAt.map_closure'",
+    2
+   ],
+   [
+    "invalid field 'ideal', the environment does not contain 'Ideal.ideal'",
+    1
+   ],
+   [
+    "tactic 'decide' failed for proposition",
+    1
+   ],
+   [
+    "ambiguous term, use fully qualified name, possible interpretations [@_root_.le_antisymm, @Zsqrtd.le_antisymm]",
+    1
+   ],
+   [
+    "ambiguous term, use fully qualified name, possible interpretations [@Submodule.closure_induction,",
+    1
+   ],
+   [
+    "invalid argument, variable is not a proposition or let-declaration",
+    1
+   ],
+   [
+    "invalid field 'IsDiagonalizable', the environment does not contain 'Module.End.IsDiagonalizable'",
+    1
+   ],
+   [
+    "invalid field 'eigenvalues', the environment does not contain 'Module.End.eigenvalues'",
+    1
+   ],
+   [
+    "don't know how to synthesize placeholder",
+    1
+   ],
+   [
+    "invalid field 'finite_index', the environment does not contain 'AddSubgroup.finite_index'",
+    1
+   ],
+   [
+    "invalid field notation, function 'Function.nontrivial' does not have argument with type (Function ...) that can be used, it must be explicit or implicit with a unique name",
+    1
+   ],
+   [
+    "invalid field 'nontrivial', the environment does not contain 'IsSimpleGroup.nontrivial'",
+    1
+   ],
+   [
+    "invalid field 'normalIn', the environment does not contain 'Subgroup.normalIn'",
+    1
+   ],
+   [
+    "invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Sylow.mk' has #3 explicit fields, but only #2 provided",
+    1
+   ],
+   [
+    "invalid field 'le', the environment does not contain 'Nat.Prime.le'",
+    1
+   ],
+   [
+    "invalid field 'IsSylow', the environment does not contain 'Subgroup.IsSylow'",
+    1
+   ],
+   [
+    "tactic 'rewrite' failed, equality or iff proof expected",
+    1
+   ],
+   [
+    "invalid field 'card', the environment does not contain 'Sylow.card'",
+    1
+   ],
+   [
+    "invalid field 'pow_card', the environment does not contain 'Subgroup.pow_card'",
+    1
+   ],
+   [
+    "invalid field 'IsSylow', the environment does not contain 'Sylow.IsSylow'",
+    1
+   ],
+   [
+    "invalid field 'val', the environment does not contain 'MonoidAlgebra.val'",
+    1
+   ],
+   [
+    "mod_cast has type",
+    1
+   ],
+   [
+    "invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Eq.refl' does not have explicit fields, but 005 provided",
+    1
+   ],
+   [
+    "invalid field 'ne_zero', the environment does not contain 'Iff.ne_zero'",
+    1
+   ],
+   [
+    "invalid field 'trans_le', the environment does not contain 'Membership.mem.trans_le'",
+    1
+   ],
+   [
+    "invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'Subgroup.mk' has #2 explicit fields, but only #1 provided",
+    1
+   ],
+   [
+    "invalid field 'mp', the environment does not contain 'LT.lt.mp'",
+    1
+   ],
+   [
+    "invalid field 'not_zero', the environment does not contain 'Irreducible.not_zero'",
+    1
+   ],
+   [
+    "invalid constructor ⟨...⟩, insufficient number of arguments, constructs 'TopologicalSpace.IsTopologicalBasis.mk' has #3 explicit fields, but only #2 provided",
+    1
+   ],
+   [
+    "unexpected identifier; expected ')'",
+    1
+   ],
+   [
+    "tactic 'cases' failed, nested error:",
+    1
+   ],
+   [
+    "'continuousToQuotient' is not a field of structure 'And'",
+    1
+   ],
+   [
+    "'continuous_iff_isOpen' is not a field of structure 'And'",
+    1
+   ],
+   [
+    "tauto failed to solve some goals.",
+    1
+   ],
+   [
+    "invalid field 'isCompact_univ', the environment does not contain 'LocallyCompactSpace.isCompact_univ'",
+    1
+   ],
+   [
+    "invalid field 'exists_isCompact_neighborhood', the environment does not contain 'LocallyCompactSpace.exists_isCompact_neighborhood'",
+    1
+   ],
+   [
+    "invalid field 'coprime', the environment does not contain 'IsClosed.coprime'",
+    1
+   ],
+   [
+    "invalid field 't3', the environment does not contain 'RegularSpace.t3'",
+    1
+   ],
+   [
+    "invalid field 'isRegular', the environment does not contain 'T2Space.isRegular'",
+    1
+   ],
+   [
+    "invalid field 'mono', the environment does not contain 'IsConnected.mono'",
+    1
+   ],
+   [
+    "invalid field 'compl', the environment does not contain 'Membership.mem.compl'",
+    1
+   ],
+   [
+    "invalid constructor ⟨...⟩, expected type must be an inductive type with only one constructor ",
+    1
+   ],
+   [
+    "rcases tactic failed: h : Irrational (∑' (i : ℕ), c i * (1 / 2) ^ i) → False is not an inductive datatype",
+    1
+   ],
+   [
+    "tactic 'induction' failed, major premise type is not an inductive type ",
+    1
+   ],
+   [
+    "invalid projection, structure expected",
+    1
+   ],
+   [
+    "tactic 'assumption' failed",
+    1
+   ],
+   [
+    "missing end of character literal",
+    1
+   ],
+   [
+    "invalid field 'filter', the environment does not contain 'Set.filter'",
+    1
+   ],
+   [
+    "type class instance expected",
+    1
+   ],
+   [
+    "tactic 'subst' failed, invalid equality proof, it is not of the form (x = t) or (t = x)",
+    1
+   ],
+   [
+    "invalid field 'contain0', the environment does not contain 'IsClosed.contain0'",
+    1
+   ],
+   [
+    "invalid field 'closure_subset', the environment does not contain 'IsOpen.closure_subset'",
+    1
+   ],
+   [
+    "invalid field 'y', the environment does not contain 'Float.y'",
+    1
+   ]
+  ],
+  "other_total": 174,
+  "tactical_other": 73,
+  "split": {
+   "frozen": {
+    "shallow": {
+     "blocks": 736,
+     "passed": 6,
+     "pass_rate": 0.008152173913043478,
+     "E4": {
+      "blocks": 368,
+      "passed": 5,
+      "pass_rate": 0.01358695652173913
+     },
+     "G4": {
+      "blocks": 368,
+      "passed": 1,
+      "pass_rate": 0.002717391304347826
+     },
+     "E4_minus_G4_pp": 1.0869565217391304
+    },
+    "semantic": {
+     "blocks": 1468,
+     "passed": 28,
+     "pass_rate": 0.01907356948228883,
+     "E4": {
+      "blocks": 734,
+      "passed": 16,
+      "pass_rate": 0.021798365122615803
+     },
+     "G4": {
+      "blocks": 734,
+      "passed": 12,
+      "pass_rate": 0.01634877384196185
+     },
+     "E4_minus_G4_pp": 0.5449591280653951
+    }
+   },
+   "posthoc": {
+    "shallow": {
+     "blocks": 1028,
+     "passed": 12,
+     "pass_rate": 0.011673151750972763,
+     "E4": {
+      "blocks": 514,
+      "passed": 7,
+      "pass_rate": 0.013618677042801557
+     },
+     "G4": {
+      "blocks": 514,
+      "passed": 5,
+      "pass_rate": 0.009727626459143969
+     },
+     "E4_minus_G4_pp": 0.38910505836575876
+    },
+    "semantic": {
+     "blocks": 1176,
+     "passed": 22,
+     "pass_rate": 0.01870748299319728,
+     "E4": {
+      "blocks": 588,
+      "passed": 14,
+      "pass_rate": 0.023809523809523808
+     },
+     "G4": {
+      "blocks": 588,
+      "passed": 8,
+      "pass_rate": 0.013605442176870748
+     },
+     "E4_minus_G4_pp": 1.0204081632653061
+    }
+   }
+  }
+ }
+}

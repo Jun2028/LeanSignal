@@ -1,0 +1,21 @@
+{
+ "created": "2026-11-26T06:59:00+0800",
+ "experiment": 370,
+ "fresh_sources": [
+  "work/leansignal-368",
+  "work/leansignal-362"
+ ],
+ "inputs": {
+  "bank": "16d52f510dace72e0ace9c304fd9de61892ae949e169b0512151e42ecadc5674",
+  "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "verify": "1e8b06e675c190cc0bd15c69d35371f3b2025b9754505026fc72f02df3053e7e"
+ },
+ "module": "48fa4f5612d79f43e9a7d082b85c7db5e42d6c0f4b07bbba467f501b76915932",
+ "plan": "060114d45dcba6543f91d65c4693ea93bc3aff178a9ad268716ca0d453edeffa",
+ "population": {
+  "draws": 960,
+  "false_summaries": 60,
+  "hits": 43,
+  "statements_with_hit": 10
+ }
+}

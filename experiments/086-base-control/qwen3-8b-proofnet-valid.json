@@ -1,0 +1,39 @@
+{
+ "script": "scripts/prompt_states.py",
+ "run": "data/038-proofnet-valid-20261114",
+ "split": "valid",
+ "bank_sha256": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+ "model": "models/Qwen__Qwen3-8B",
+ "render_model": "models/Goedel-LM__Goedel-Prover-V2-8B",
+ "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+ "theorems": 325,
+ "layers": [
+  9,
+  18,
+  27,
+  36
+ ],
+ "prompt_tokens": 93454,
+ "own_template_ids_differ": 0,
+ "device": "cpu",
+ "dtype": "bfloat16",
+ "attn": "sdpa",
+ "out": "data/086-prompt-states/qwen3-8b-proofnet-valid.npz",
+ "out_sha256": "b0af570918d1782130bfad3ff1138b8377de801143cebd246af28f6b9f5d16d0",
+ "compute": {
+  "host": "login-2",
+  "wall_seconds": 196.72854216198903,
+  "cpu_seconds": 6122.615560722,
+  "forward_seconds": 193.58364567067474,
+  "threads": 32,
+  "peak_rss_mb": 15963.69140625,
+  "gpu_seconds": 0,
+  "api_calls": 0,
+  "lean_processes": 0,
+  "tokens_generated": 0
+ },
+ "versions": {
+  "torch": "2.6.0+cu124",
+  "transformers": "4.51.3"
+ }
+}

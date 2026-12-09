@@ -1,0 +1,38 @@
+{
+ "module": "b6eb3fb39818a6c61a8ac2f889b8513fb09704e5b72429ae5297595ae513aa34",
+ "plan": "2a60904c204cbb5906f7db1dfc3c21a256c8e00fe194c291a13f0dd133d4d322",
+ "classifier": "6de5135eec8732a115a9c6f21cb00864af12fad4a19fe1858ff7b7dcdddbb416",
+ "min_class": 20,
+ "tokenizers": {
+  "goedel": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "deepseek": "091b9dadb9845f0e8386c38bdb87e98db8adc7b0aacf36cb9257c00d0a668714"
+ },
+ "pairs": "21d3da7705e4c1ed0869ff6ab9daf528366838b7df07109bda02cf3d0b6ac212",
+ "definition": "398: 386p primary later-error sites (first site tactic-failed; first sites and later tactic-failed sites), read by the frozen 386/386b methods. State: hidden-state shift at line boundaries around each site and its reference/pseudo lines. Attention: per query token, per quarter-depth layer and head, attention mass to six contiguous key groups, entropy and top-1. No value is read or reported here; this file only pins the population and its query frames/boundaries.",
+ "max_query": 16,
+ "recent": 20,
+ "groups": [
+  "prompt_pre",
+  "statement",
+  "prompt_post",
+  "own_far",
+  "own_recent",
+  "own_line"
+ ],
+ "subs": [
+  "binders",
+  "type"
+ ],
+ "query_labels": [
+  "dec",
+  "-2",
+  "-1",
+  "0",
+  "+1"
+ ],
+ "record": "398",
+ "record_plan": "7a76a5ba62a9975ff34be7a26fc46fa9e818a81046df1f153aeeed2360118a35",
+ "state_pairs": "43c6f0eee8c01890b414817e87ec0d186381515adfa9f7ce430037073b6a9c66",
+ "population": "7836e6234c8c30254b7ef8549a1fe6e76a5fb1a27720f355bf738d475385955c",
+ "freeze_sha256": "0b6524a1dbcbe4bcd2aaf636688fae391a37bd7ef957144e9bab1dd384a61bf9"
+}

@@ -1,0 +1,863 @@
+{
+ "script": "scripts/internal_signals.py",
+ "command": "simulate",
+ "split": "valid",
+ "pilot": true,
+ "bank": {
+  "theorems": 46,
+  "names": [
+   "aime_1984_p5",
+   "aime_1991_p6",
+   "algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3",
+   "amc12_2000_p15",
+   "amc12_2001_p9",
+   "amc12a_2008_p4",
+   "amc12a_2008_p8",
+   "amc12a_2009_p5",
+   "amc12a_2009_p9",
+   "amc12a_2015_p10",
+   "amc12a_2019_p21",
+   "amc12a_2019_p9",
+   "amc12b_2002_p11",
+   "imo_1962_p4",
+   "imo_1964_p1_2",
+   "imo_1965_p1",
+   "imo_1984_p2",
+   "imo_1987_p4",
+   "imo_2006_p3",
+   "induction_divisibility_3divnto3m2n",
+   "induction_sum2kp1npqsqm1",
+   "induction_sum_1oktkp1",
+   "mathd_algebra_116",
+   "mathd_algebra_13",
+   "mathd_algebra_182",
+   "mathd_algebra_224",
+   "mathd_algebra_422",
+   "mathd_algebra_462",
+   "mathd_algebra_48",
+   "mathd_algebra_73",
+   "mathd_numbertheory_109",
+   "mathd_numbertheory_13",
+   "mathd_numbertheory_132",
+   "mathd_numbertheory_149",
+   "mathd_numbertheory_169",
+   "mathd_numbertheory_188",
+   "mathd_numbertheory_221",
+   "mathd_numbertheory_236",
+   "mathd_numbertheory_24",
+   "mathd_numbertheory_32",
+   "mathd_numbertheory_33",
+   "mathd_numbertheory_466",
+   "mathd_numbertheory_48",
+   "mathd_numbertheory_64",
+   "mathd_numbertheory_780",
+   "numbertheory_sqmod4in01d"
+  ],
+  "incomplete_excluded": [
+   "aimeII_2001_p3",
+   "aimeII_2020_p6",
+   "aimeI_2000_p7",
+   "aime_1983_p9",
+   "aime_1984_p15",
+   "aime_1987_p8",
+   "aime_1988_p3",
+   "aime_1988_p4",
+   "aime_1990_p2",
+   "aime_1991_p1",
+   "aime_1994_p4",
+   "aime_1996_p5",
+   "aime_1997_p11",
+   "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+   "algebra_2rootsintpoly_am10tap11eqasqpam110",
+   "algebra_2rootspoly_apatapbeq2asqp2ab",
+   "algebra_2varlineareq_xpeeq7_2xpeeq3_eeq11_xeqn4",
+   "algebra_3rootspoly_amdtamctambeqnasqmbpctapcbtdpasqmbpctapcbta",
+   "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+   "algebra_amgm_sqrtxymulxmyeqxpy_xpygeq4",
+   "algebra_amgm_sumasqdivbsqgeqsumbdiva",
+   "algebra_apb4leq8ta4pb4",
+   "algebra_binomnegdiscrineq_10alt28asqp1",
+   "algebra_manipexpr_2erprsqpesqeqnrpnesq",
+   "algebra_manipexpr_apbeq2cceqiacpbceqm2",
+   "algebra_sqineq_2at2pclta2c2p41pc",
+   "algebra_sqineq_2unitcircatblt1",
+   "algebra_sqineq_36azm9asqle36zsq",
+   "algebra_sqineq_4bap1lt4bsqpap1sq",
+   "amc12_2000_p11",
+   "amc12_2000_p5",
+   "amc12_2001_p2",
+   "amc12a_2002_p1",
+   "amc12a_2002_p12",
+   "amc12a_2002_p21",
+   "amc12a_2003_p1",
+   "amc12a_2003_p24",
+   "amc12a_2003_p25",
+   "amc12a_2008_p15",
+   "amc12a_2008_p2",
+   "amc12a_2009_p15",
+   "amc12a_2009_p2",
+   "amc12a_2009_p25",
+   "amc12a_2010_p10",
+   "amc12a_2010_p11",
+   "amc12a_2010_p22",
+   "amc12a_2011_p18",
+   "amc12a_2013_p7",
+   "amc12a_2013_p8",
+   "amc12a_2016_p2",
+   "amc12a_2016_p3",
+   "amc12a_2017_p2",
+   "amc12a_2017_p7",
+   "amc12a_2020_p13",
+   "amc12a_2020_p21",
+   "amc12a_2021_p7",
+   "amc12b_2002_p3",
+   "amc12b_2002_p6",
+   "amc12b_2003_p17",
+   "amc12b_2003_p6",
+   "amc12b_2003_p9",
+   "amc12b_2004_p3",
+   "amc12b_2020_p5",
+   "amc12b_2021_p21",
+   "imo_1961_p1",
+   "imo_1964_p1_1",
+   "imo_1966_p4",
+   "imo_1966_p5",
+   "imo_1967_p3",
+   "imo_1973_p3",
+   "imo_1974_p5",
+   "imo_1977_p5",
+   "imo_1978_p5",
+   "imo_1979_p1",
+   "imo_1987_p6",
+   "imo_1988_p6",
+   "imo_1990_p3",
+   "imo_1993_p5",
+   "induction_divisibility_3div2tooddnp1",
+   "induction_divisibility_9div10tonm1",
+   "induction_ineq_nsqlefactn",
+   "induction_seq_mul2pnp1",
+   "induction_sum_odd",
+   "mathd_algebra_10",
+   "mathd_algebra_101",
+   "mathd_algebra_104",
+   "mathd_algebra_109",
+   "mathd_algebra_11",
+   "mathd_algebra_110",
+   "mathd_algebra_119",
+   "mathd_algebra_123",
+   "mathd_algebra_126",
+   "mathd_algebra_131",
+   "mathd_algebra_132",
+   "mathd_algebra_140",
+   "mathd_algebra_144",
+   "mathd_algebra_149",
+   "mathd_algebra_15",
+   "mathd_algebra_151",
+   "mathd_algebra_159",
+   "mathd_algebra_181",
+   "mathd_algebra_185",
+   "mathd_algebra_190",
+   "mathd_algebra_192",
+   "mathd_algebra_206",
+   "mathd_algebra_214",
+   "mathd_algebra_22",
+   "mathd_algebra_234",
+   "mathd_algebra_245",
+   "mathd_algebra_247",
+   "mathd_algebra_251",
+   "mathd_algebra_267",
+   "mathd_algebra_28",
+   "mathd_algebra_282",
+   "mathd_algebra_31",
+   "mathd_algebra_323",
+   "mathd_algebra_327",
+   "mathd_algebra_35",
+   "mathd_algebra_37",
+   "mathd_algebra_393",
+   "mathd_algebra_405",
+   "mathd_algebra_410",
+   "mathd_algebra_421",
+   "mathd_algebra_43",
+   "mathd_algebra_433",
+   "mathd_algebra_437",
+   "mathd_algebra_451",
+   "mathd_algebra_455",
+   "mathd_algebra_480",
+   "mathd_algebra_482",
+   "mathd_algebra_493",
+   "mathd_algebra_509",
+   "mathd_algebra_51",
+   "mathd_algebra_510",
+   "mathd_algebra_536",
+   "mathd_algebra_547",
+   "mathd_algebra_55",
+   "mathd_algebra_568",
+   "mathd_algebra_59",
+   "mathd_algebra_616",
+   "mathd_algebra_67",
+   "mathd_algebra_69",
+   "mathd_algebra_77",
+   "mathd_algebra_89",
+   "mathd_algebra_96",
+   "mathd_numbertheory_101",
+   "mathd_numbertheory_102",
+   "mathd_numbertheory_110",
+   "mathd_numbertheory_126",
+   "mathd_numbertheory_136",
+   "mathd_numbertheory_155",
+   "mathd_numbertheory_156",
+   "mathd_numbertheory_198",
+   "mathd_numbertheory_200",
+   "mathd_numbertheory_202",
+   "mathd_numbertheory_211",
+   "mathd_numbertheory_22",
+   "mathd_numbertheory_232",
+   "mathd_numbertheory_252",
+   "mathd_numbertheory_257",
+   "mathd_numbertheory_269",
+   "mathd_numbertheory_284",
+   "mathd_numbertheory_30",
+   "mathd_numbertheory_301",
+   "mathd_numbertheory_303",
+   "mathd_numbertheory_326",
+   "mathd_numbertheory_335",
+   "mathd_numbertheory_35",
+   "mathd_numbertheory_37",
+   "mathd_numbertheory_370",
+   "mathd_numbertheory_403",
+   "mathd_numbertheory_405",
+   "mathd_numbertheory_412",
+   "mathd_numbertheory_42",
+   "mathd_numbertheory_43",
+   "mathd_numbertheory_45",
+   "mathd_numbertheory_458",
+   "mathd_numbertheory_461",
+   "mathd_numbertheory_530",
+   "mathd_numbertheory_543",
+   "mathd_numbertheory_629",
+   "mathd_numbertheory_640",
+   "mathd_numbertheory_668",
+   "mathd_numbertheory_690",
+   "mathd_numbertheory_709",
+   "mathd_numbertheory_739",
+   "mathd_numbertheory_81",
+   "mathd_numbertheory_84",
+   "mathd_numbertheory_92",
+   "mathd_numbertheory_961",
+   "numbertheory_2dvd4expn",
+   "numbertheory_aneqprodakp4_anmsqrtanp1eq2",
+   "numbertheory_nckeqnm1ckpnm1ckm1",
+   "numbertheory_prmdvsneqnsqmodpeq0",
+   "numbertheory_sqmod3in01d",
+   "numbertheory_sumkmulnckeqnmul2pownm1",
+   "numbertheory_xsqpysqintdenomeq"
+  ],
+  "verdict_kinds": {
+   "timeout": 89,
+   "lean_error": 83,
+   "truncated": 277,
+   "verified": 265,
+   "no_code_block": 19,
+   "no_theorem": 3
+  },
+  "input_sha256": {
+   "bank.json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "protocol.json": "47eaf9819487a7a2193f682952d384fdd1a5d02d71d6a40b9633e8de3703d994",
+   "gen/valid/aime_1984_p5.jsonl": "e82dd237d3773c7b7340740027c251635d27df06b65a2919d4884ed5c8f2aba6",
+   "verify/valid/aime_1984_p5.jsonl": "c4862e8ea88ae668dfc6cf650e47b6452dec4265ef0cee548da6d9fc52a13e11",
+   "gen/valid/aime_1991_p6.jsonl": "246680eabcbcc70490ad45bf2cff7785cde77a0ac75eab060e2fa9eb00a3c562",
+   "verify/valid/aime_1991_p6.jsonl": "390b0927209674212d9bd94a56241cab47ec99fc2ac5739bd2e9698db9cb1698",
+   "gen/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "9fec3fb21ff5b534dd9b6352cfcf4d131ee5ec9ef50ef9457cac2cfeccbaec42",
+   "verify/valid/algebra_xmysqpymzsqpzmxsqeqxyz_xpypzp6dvdx3y3z3.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/amc12_2000_p15.jsonl": "9fc506e3a8a6c52f8358de6ed907549346b235950c4a68a579b159098332c879",
+   "verify/valid/amc12_2000_p15.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/amc12_2001_p9.jsonl": "4f1ba42b8dba343f60b3a7643faac077aab6ed30755e8acdea3d4bb31b5939db",
+   "verify/valid/amc12_2001_p9.jsonl": "f5c1481f4d81fd43effa431599c08372e02cc2e2793f6628466ccb7bec44755c",
+   "gen/valid/amc12a_2008_p4.jsonl": "6fa2fda9600f4136f726a320c734a7e7d6094f98dc60be6e0d0ca0f33f538662",
+   "verify/valid/amc12a_2008_p4.jsonl": "f27bae4d8f8e87e70bd57e46bf9fb683e21c4617cf582690994ac4e81126a301",
+   "gen/valid/amc12a_2008_p8.jsonl": "a14a628cdf323b852f95f8d017417c545b46e80ae510fa5a6afc94891d1929aa",
+   "verify/valid/amc12a_2008_p8.jsonl": "ef34fcb732004a307266fba1e32b6bd90002fc5ee39e81e517ac54a7cd145108",
+   "gen/valid/amc12a_2009_p5.jsonl": "5bc57320787ac548f72d16e33be33e28b71468fc4496d1276d4b54569723576e",
+   "verify/valid/amc12a_2009_p5.jsonl": "e1c633485131224fad5ba6e120a9b71b85844c95581b9fb83aad634c87735df3",
+   "gen/valid/amc12a_2009_p9.jsonl": "215f66b239347030ad9130648791c02d8c501a046119682c5e5344e182e12e66",
+   "verify/valid/amc12a_2009_p9.jsonl": "de4b0939084e6f408b1d6e8ebdc2190181dd0e3af433bdd66fdc0b165dac79ce",
+   "gen/valid/amc12a_2015_p10.jsonl": "badb42de968ef4d80a494a50bb0724f2d9df92cedd9ed70746743ca8eaa1026f",
+   "verify/valid/amc12a_2015_p10.jsonl": "5369159826465ffd072b01b3b5ef928d91b58b484c40237f4f78a194115eb6c2",
+   "gen/valid/amc12a_2019_p21.jsonl": "f5a5ecbeff38f6eb3bfaee07fd2b9383872185d2e084c13c1d36521daab9ff67",
+   "verify/valid/amc12a_2019_p21.jsonl": "7f52bb2c75eb964030a439b76121da5aff4d6461f391530bde6bb0a2ff798d13",
+   "gen/valid/amc12a_2019_p9.jsonl": "ab03cc2109754ba8efaf20aaebbbff70433b3eaeae890aeadef79c159242fe99",
+   "verify/valid/amc12a_2019_p9.jsonl": "181b56cd1e3dbf8d9890464bcfdfb10f776a60d73032b44e99386314973f239e",
+   "gen/valid/amc12b_2002_p11.jsonl": "ccdb90c6bbbfd633d530edb21591b20e3bec793611fe09fe8b93874026ead4ed",
+   "verify/valid/amc12b_2002_p11.jsonl": "bc0b7bfe0d346da9908b7afd9ccb06fa8e12de3cce57b15633ef62672027502e",
+   "gen/valid/imo_1962_p4.jsonl": "5a68712cde028716b6135affe6eb508050ac4850b2c25302ff881cb13b3cbebe",
+   "verify/valid/imo_1962_p4.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/imo_1964_p1_2.jsonl": "3ce999542fc3c337c8a87425a3b31a3985c3a56a8b20bb348f8187a643d1a0d2",
+   "verify/valid/imo_1964_p1_2.jsonl": "3d2812ec4c4088e302e4cc37491456b58b1cab77880f2256aca96cd276db4c55",
+   "gen/valid/imo_1965_p1.jsonl": "6a888a18e35af85b26754a3220c618cd4cc061aae3a090547906fbd048e0c333",
+   "verify/valid/imo_1965_p1.jsonl": "d9968b982c76ba52698a7c703c65d564b5b870eae3c875e93225b17161033ebb",
+   "gen/valid/imo_1984_p2.jsonl": "a337ebdde7e87ce31588f259c1b06a335bdba923ee04d6f62f98df696c0995aa",
+   "verify/valid/imo_1984_p2.jsonl": "5f523a35a08b618ce7bc7b5833627ec162be4d7c829846041cb2d432d6b42c98",
+   "gen/valid/imo_1987_p4.jsonl": "6bb9cadcece8545d743e8682fb2ea058954b89ccaa6ae6673ff4eadb6ebb3f1e",
+   "verify/valid/imo_1987_p4.jsonl": "87b2f0eefc0c1f3b91c14a3982c9989a011e8b2e9b559f810fa2716801551cbe",
+   "gen/valid/imo_2006_p3.jsonl": "0f5f5f358210076d84be78f45b8516a8244f9ba9a7f1662065d8a63021eb23bd",
+   "verify/valid/imo_2006_p3.jsonl": "09c49fe52078a29d3e8febd3d0fd023a1e8e0a58820e457c7b21f0c2923940fc",
+   "gen/valid/induction_divisibility_3divnto3m2n.jsonl": "b58fa1001d326f06e7ba98e528236f77f7e9620902add1082e294fa2087a84d5",
+   "verify/valid/induction_divisibility_3divnto3m2n.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/induction_sum2kp1npqsqm1.jsonl": "dd64e8fd7f177b379a8ee33a8d78f2fe1cd6e4a83fff61dafca3215cf1b853c0",
+   "verify/valid/induction_sum2kp1npqsqm1.jsonl": "b30df263fa19546848fb8553c31a0d755ac0b15dec57702c3bfce188ceccf489",
+   "gen/valid/induction_sum_1oktkp1.jsonl": "e7033868b4e92297abd5018814313cbf5eb577a7131fe5d4a8c34a6f38b5b1fa",
+   "verify/valid/induction_sum_1oktkp1.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/mathd_algebra_116.jsonl": "a5a88943f3a7331c9185325b47d1a48cb25c5cc3ff7fd4db2ee6b277e70748b3",
+   "verify/valid/mathd_algebra_116.jsonl": "578f80e9ba53873a971d47f54079e2c00f4d532687ca9ff62445a5c9af514fed",
+   "gen/valid/mathd_algebra_13.jsonl": "d0f998a153d355453db3974997ad308ca4a87257b14c7a1f19d5fce6ab14e6e8",
+   "verify/valid/mathd_algebra_13.jsonl": "d48e3deed41aa1d99e7d6a7764c2c8f058a1f3a41d95e7a9ae108ca709dafe0e",
+   "gen/valid/mathd_algebra_182.jsonl": "39b70acbd29a2ee93f00e1cb0c88e0dfa0bbd764a20696966d87dbb579fd91ea",
+   "verify/valid/mathd_algebra_182.jsonl": "b311052e3155ac909a78170d617b9f7551aa62f2f7da299e394d40956b12d618",
+   "gen/valid/mathd_algebra_224.jsonl": "f92762f62745aa797404eb6dd352a138c24416e49238c437ef612931b240ecdf",
+   "verify/valid/mathd_algebra_224.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/mathd_algebra_422.jsonl": "5b32907804c95d3af10d6eedf5878c95590ed5430b7b049c799d391cdbafff97",
+   "verify/valid/mathd_algebra_422.jsonl": "c104e613aebe0be4825a96118d163ea469555fc691a987b66e440a18f2beb3f8",
+   "gen/valid/mathd_algebra_462.jsonl": "6d67cba2f7dfe20a9ead8602175743b931fbecd88299ad8257c0d8d80bb1491d",
+   "verify/valid/mathd_algebra_462.jsonl": "b46744428fc64611cbc813d89b56053b319804d51a2ff013df484f6e939a22d1",
+   "gen/valid/mathd_algebra_48.jsonl": "f25e44c9dd58ea0d3b8453ede001b099f8e106d7a3f8772d7c3883899e169122",
+   "verify/valid/mathd_algebra_48.jsonl": "35a49a1f26c383e1c63c8de52b9ccaa2d24759317d82791b1327a75b0993dbaa",
+   "gen/valid/mathd_algebra_73.jsonl": "4154cf6f3b911f90e918bd6d5227bc86c822f36a768e9c9f59f65f60038a1717",
+   "verify/valid/mathd_algebra_73.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/mathd_numbertheory_109.jsonl": "de0a0ed98ede33cfeefe8484e0f80705fbf317bc249595415444ab82be52b654",
+   "verify/valid/mathd_numbertheory_109.jsonl": "582391f80d725b4c47469b55a69e8320cd50d1da93997633de8354c5e3e9d63d",
+   "gen/valid/mathd_numbertheory_13.jsonl": "a8414e8f27384ddccf08db6665abf00a959044a46baf4d0dae65165eda0ca132",
+   "verify/valid/mathd_numbertheory_13.jsonl": "6b8cec0bb034658fa5acb8096b9a960109b8329e1b4317ce04b4f2e95db54413",
+   "gen/valid/mathd_numbertheory_132.jsonl": "f97668813d1f62771cfe5025a41a0848d295817b60992e0b04e4bf80ccb33fe4",
+   "verify/valid/mathd_numbertheory_132.jsonl": "f532f0da7423010f754b00670ad0c106aafd69e443532567c1bef8842d52d798",
+   "gen/valid/mathd_numbertheory_149.jsonl": "6a1a17fdfb47d4c2a49de8ac7e5214d0249668875f038f5237f1663113019f42",
+   "verify/valid/mathd_numbertheory_149.jsonl": "6538b660457a30520a86dc7e3a5f97a2527d9a7d1100040cbd84c3d2c5cecf0a",
+   "gen/valid/mathd_numbertheory_169.jsonl": "4ddca2f47757871b7f2b6f0c8c64f7797b87672852b59e2db8af0ed49cee3bb3",
+   "verify/valid/mathd_numbertheory_169.jsonl": "d4bac3fa1e1915cab7383b1ba5a4c0dcad21e338a1b596016adfd51bc7e6f488",
+   "gen/valid/mathd_numbertheory_188.jsonl": "b6d24cd79ee39b7ef355c3e54b62c767aa632f100820d46d554b4bff91ba83f2",
+   "verify/valid/mathd_numbertheory_188.jsonl": "c198026ec6efb7e3ac449a6a6fd931aeb7acf6ac912bb7e3a2c860fd883cc63d",
+   "gen/valid/mathd_numbertheory_221.jsonl": "9e06f03765fccf42c6280f3eb051e0093126d1b264c97cf372f0e0e6d622b7d1",
+   "verify/valid/mathd_numbertheory_221.jsonl": "cf4586058326abbe8121c12544e8617801f89d6e9566c744b2c0188ee97235c5",
+   "gen/valid/mathd_numbertheory_236.jsonl": "a1e3ec18a9f0d013afd2fd2393a86e612329340d59a5a14c41b9249feba1da0f",
+   "verify/valid/mathd_numbertheory_236.jsonl": "74bd8fdd001a5eec3106469da13ac65d71eedc9fe7493fc15d8b6628c1fd941e",
+   "gen/valid/mathd_numbertheory_24.jsonl": "8dad1300c823b5555cb4de297f2e51b613808de04cc7e36ad38b36cf42fbd4bc",
+   "verify/valid/mathd_numbertheory_24.jsonl": "2ba9ca1e1357220077aaf7c6cd6688a36718ea6a9ba85e1ba57e5e71b4ac7559",
+   "gen/valid/mathd_numbertheory_32.jsonl": "53d1a16a1dbe3a3f4d1acc6ba5c156bfb055b7ce64a97af851577aed68d58cd4",
+   "verify/valid/mathd_numbertheory_32.jsonl": "bc0b7bfe0d346da9908b7afd9ccb06fa8e12de3cce57b15633ef62672027502e",
+   "gen/valid/mathd_numbertheory_33.jsonl": "7d4cb66e62c8c5021b4eee983c81463a4435ac355aa2fa39d127561ee6b29adc",
+   "verify/valid/mathd_numbertheory_33.jsonl": "23c2e154570665dad26c09c08965a1644ab93e3c9033bfd9ea2d3f3fb0bc1575",
+   "gen/valid/mathd_numbertheory_466.jsonl": "b6f492d50481fb7c2d85eb8094ef60544b5263afbece8b90ae1fc9d8ad5ff4c8",
+   "verify/valid/mathd_numbertheory_466.jsonl": "a115934fbad3df79aa87821270419297d9884ecf2b79413a0c08d790c24d9fe9",
+   "gen/valid/mathd_numbertheory_48.jsonl": "8487849874bc2cd1bcbb246387e028cf0c78ff5c48c3170a63be9f54435727b1",
+   "verify/valid/mathd_numbertheory_48.jsonl": "00c64450295003266565783b0b61cc493544595f3c95dd5baa93e54f8da8e2b8",
+   "gen/valid/mathd_numbertheory_64.jsonl": "82803370e86caf71e77885b128ccce163ee0d354f5ba4e733a421efd03260301",
+   "verify/valid/mathd_numbertheory_64.jsonl": "2db1d3aed00af5846251dbdde211a28979f8ad8ccc1581013c3bed42d196f501",
+   "gen/valid/mathd_numbertheory_780.jsonl": "1ced472206c56e64609b1703432424ec91d972d3f2447ea04157c42b706531d4",
+   "verify/valid/mathd_numbertheory_780.jsonl": "e6b639b8d03d9fa05ad4a58c9b28432dc7ed3caf48e8e4dca19d48393dfe10ee",
+   "gen/valid/numbertheory_sqmod4in01d.jsonl": "29a58bd72a7eb9b4a08a29d355696daa4fe1db545c051ddc9cc4c2531aac5d77",
+   "verify/valid/numbertheory_sqmod4in01d.jsonl": "6552c21fcb51e7576111ee45c93ace1ee300eba8721e6ff954d755143aaa0742"
+  },
+  "unverified_excluded": [
+   "algebra_amgm_prod1toneq1_sum1tongeqn"
+  ]
+ },
+ "simulation": {
+  "prefix": 4096,
+  "reference": {
+   "s_max": 23,
+   "target_solved": 22,
+   "best_cap": 6144,
+   "best_cap_tokens": 963304.0,
+   "oracle_tokens": 686847.0,
+   "oracle_headroom": 0.2869883235198857
+  },
+  "at_risk_samples": 469,
+  "at_risk_successes": 34,
+  "headroom": {
+   "tau_1.0": {
+    "0.50": {
+     "mean_headroom": -0.2695709765556875,
+     "median": -0.3099810651673822,
+     "q10": -0.6691003047843671,
+     "q90": 0.2689512345012582,
+     "unreached": 0,
+     "realized_within_mean": 0.4763522012578617,
+     "with_cap": {
+      "mean_headroom": 0.1026937430741083,
+      "median": 0.060291974288490424,
+      "q10": 0.0,
+      "q90": 0.25450885701709974
+     }
+    },
+    "0.55": {
+     "mean_headroom": -0.12067319350900649,
+     "median": -0.10666518565271188,
+     "q10": -0.6670962645229336,
+     "q90": 0.27416360774999377,
+     "unreached": 0,
+     "realized_within_mean": 0.5457232704402517,
+     "with_cap": {
+      "mean_headroom": 0.11260600926492172,
+      "median": 0.10568522501723238,
+      "q10": 0.0,
+      "q90": 0.26277052726865036
+     }
+    },
+    "0.60": {
+     "mean_headroom": -0.1611215774044331,
+     "median": -0.2886134595101858,
+     "q10": -0.6310998397183027,
+     "q90": 0.2698013295906588,
+     "unreached": 0,
+     "realized_within_mean": 0.5983018867924529,
+     "with_cap": {
+      "mean_headroom": 0.10191157701746702,
+      "median": 0.05928969463430028,
+      "q10": 0.0009093702507204648,
+      "q90": 0.26798861003380037
+     }
+    },
+    "0.65": {
+     "mean_headroom": 0.0009641297036034291,
+     "median": 0.15146101334573508,
+     "q10": -0.33134555654289816,
+     "q90": 0.2814044164666606,
+     "unreached": 0,
+     "realized_within_mean": 0.6615723270440251,
+     "with_cap": {
+      "mean_headroom": 0.14437223030193533,
+      "median": 0.15598554558062672,
+      "q10": 0.004252032587843457,
+      "q90": 0.26953578517269733
+     }
+    },
+    "0.70": {
+     "mean_headroom": -0.04503000091352261,
+     "median": -0.013521692009998865,
+     "q10": -0.4387306603107637,
+     "q90": 0.28348371853537413,
+     "unreached": 0,
+     "realized_within_mean": 0.7164150943396226,
+     "with_cap": {
+      "mean_headroom": 0.1512714916471755,
+      "median": 0.1655604046074759,
+      "q10": 0.004252032587843457,
+      "q90": 0.2708007025819471
+     }
+    },
+    "0.75": {
+     "mean_headroom": 0.10667307516630264,
+     "median": 0.26272235971199126,
+     "q10": -0.3026809812893956,
+     "q90": 0.28369881159011073,
+     "unreached": 0,
+     "realized_within_mean": 0.7601257861635219,
+     "with_cap": {
+      "mean_headroom": 0.15768972350799065,
+      "median": 0.1665912318437378,
+      "q10": 0.005192130417811991,
+      "q90": 0.27136023519055247
+     }
+    },
+    "0.80": {
+     "mean_headroom": 0.13576003006319917,
+     "median": 0.2710930298223614,
+     "q10": -0.3228772017971481,
+     "q90": 0.2838335561774892,
+     "unreached": 0,
+     "realized_within_mean": 0.8007547169811321,
+     "with_cap": {
+      "mean_headroom": 0.17526859641400847,
+      "median": 0.21472764568609704,
+      "q10": 0.004252032587843457,
+      "q90": 0.27078077117919164
+     }
+    },
+    "0.85": {
+     "mean_headroom": 0.19163861044903796,
+     "median": 0.27540008138656125,
+     "q10": -0.20424590783387173,
+     "q90": 0.2860789532691653,
+     "unreached": 0,
+     "realized_within_mean": 0.848805031446541,
+     "with_cap": {
+      "mean_headroom": 0.19660078230755812,
+      "median": 0.2612160854724988,
+      "q10": 0.008052286713228596,
+      "q90": 0.2736571217393471
+     }
+    },
+    "0.90": {
+     "mean_headroom": 0.20940618953103068,
+     "median": 0.27693957463064617,
+     "q10": -0.02274764767923736,
+     "q90": 0.28615514936094943,
+     "unreached": 0,
+     "realized_within_mean": 0.9031446540880502,
+     "with_cap": {
+      "mean_headroom": 0.1990820343318412,
+      "median": 0.2216112462940048,
+      "q10": 0.056750516970758946,
+      "q90": 0.2729095903266259
+     }
+    },
+    "0.95": {
+     "mean_headroom": 0.2400038098045892,
+     "median": 0.2777534402431631,
+     "q10": 0.2545737378854443,
+     "q90": 0.2869883235198857,
+     "unreached": 0,
+     "realized_within_mean": 0.9506918238993711,
+     "with_cap": {
+      "mean_headroom": 0.21951693338759104,
+      "median": 0.26604737445292453,
+      "q10": 0.06214279189124102,
+      "q90": 0.2739259880577678
+     }
+    }
+   },
+   "tau_0.0": {
+    "0.50": {
+     "mean_headroom": -0.12086157640786295,
+     "median": -0.031625011419032845,
+     "q10": -0.6681909345336468,
+     "q90": 0.2628357195651633,
+     "unreached": 0,
+     "realized_within_mean": 0.5023899371069183,
+     "with_cap": {
+      "mean_headroom": 0.11142295972579676,
+      "median": 0.10704824229941945,
+      "q10": 0.001861925207411175,
+      "q90": 0.21714951873967092
+     }
+    },
+    "0.55": {
+     "mean_headroom": -0.01459180071919144,
+     "median": 0.13177875312466264,
+     "q10": -0.482857228870637,
+     "q90": 0.27282664662453393,
+     "unreached": 0,
+     "realized_within_mean": 0.550062893081761,
+     "with_cap": {
+      "mean_headroom": 0.1321170833855325,
+      "median": 0.1321145764992152,
+      "q10": 0.0021260162939217286,
+      "q90": 0.259694343633993
+     }
+    },
+    "0.60": {
+     "mean_headroom": -0.029123827991994214,
+     "median": 0.0666845564847649,
+     "q10": -0.5155220989428052,
+     "q90": 0.27563873917268067,
+     "unreached": 0,
+     "realized_within_mean": 0.5855345911949685,
+     "with_cap": {
+      "mean_headroom": 0.11988749350237966,
+      "median": 0.10963776751679638,
+      "q10": 0.0,
+      "q90": 0.22050671439130332
+     }
+    },
+    "0.65": {
+     "mean_headroom": 0.07385796176492572,
+     "median": 0.2445583118101866,
+     "q10": -0.367975218622574,
+     "q90": 0.27563873917268067,
+     "unreached": 0,
+     "realized_within_mean": 0.6754716981132074,
+     "with_cap": {
+      "mean_headroom": 0.1716087756305382,
+      "median": 0.2032852557448116,
+      "q10": 0.0547281024474102,
+      "q90": 0.269641982178004
+     }
+    },
+    "0.70": {
+     "mean_headroom": 0.13814527916420982,
+     "median": 0.25617354438474255,
+     "q10": -0.28856072434039515,
+     "q90": 0.28055162233313685,
+     "unreached": 0,
+     "realized_within_mean": 0.6987421383647798,
+     "with_cap": {
+      "mean_headroom": 0.1696702393035015,
+      "median": 0.16640852731847888,
+      "q10": 0.05527642364196561,
+      "q90": 0.2666819612500312
+     }
+    },
+    "0.75": {
+     "mean_headroom": 0.1863169466751929,
+     "median": 0.2682351573335105,
+     "q10": -0.04409916288108419,
+     "q90": 0.28349845946866203,
+     "unreached": 0,
+     "realized_within_mean": 0.7385534591194969,
+     "with_cap": {
+      "mean_headroom": 0.18313535519630375,
+      "median": 0.21336670459169693,
+      "q10": 0.05527642364196561,
+      "q90": 0.27288830940180875
+     }
+    },
+    "0.80": {
+     "mean_headroom": 0.20140147866094193,
+     "median": 0.2735823789790139,
+     "q10": -0.025831617018096074,
+     "q90": 0.2836840706568228,
+     "unreached": 0,
+     "realized_within_mean": 0.8015094339622643,
+     "with_cap": {
+      "mean_headroom": 0.20583353749179906,
+      "median": 0.21845440276382116,
+      "q10": 0.11144747660136364,
+      "q90": 0.27360947322963464
+     }
+    },
+    "0.85": {
+     "mean_headroom": 0.20329270925896703,
+     "median": 0.2736041789507777,
+     "q10": -0.01092656108559706,
+     "q90": 0.2869883235198857,
+     "unreached": 0,
+     "realized_within_mean": 0.8428301886792451,
+     "with_cap": {
+      "mean_headroom": 0.21443579596887374,
+      "median": 0.21955893466652276,
+      "q10": 0.11226009650120834,
+      "q90": 0.27483535830848826
+     }
+    },
+    "0.90": {
+     "mean_headroom": 0.26166626527036113,
+     "median": 0.27934068580634985,
+     "q10": 0.26249896190610644,
+     "q90": 0.2869883235198857,
+     "unreached": 0,
+     "realized_within_mean": 0.899559748427673,
+     "with_cap": {
+      "mean_headroom": 0.22861334531985744,
+      "median": 0.26589944607309846,
+      "q10": 0.1172975509288864,
+      "q90": 0.27516547216662657
+     }
+    },
+    "0.95": {
+     "mean_headroom": 0.28064596430617955,
+     "median": 0.28383147998970215,
+     "q10": 0.2712845581457151,
+     "q90": 0.2869883235198857,
+     "unreached": 0,
+     "realized_within_mean": 0.9472955974842766,
+     "with_cap": {
+      "mean_headroom": 0.2562692358798469,
+      "median": 0.2716785147783046,
+      "q10": 0.21894666688812667,
+      "q90": 0.27483535830848826
+     }
+    }
+   }
+  },
+  "power": {
+   "0.50": {
+    "6": {
+     "power": 0.045,
+     "median_low": 0.32845633305259214
+    },
+    "18": {
+     "power": 0.03,
+     "median_low": 0.3922470417264784
+    },
+    "50": {
+     "power": 0.025,
+     "median_low": 0.4323284072666702
+    },
+    "100": {
+     "power": 0.01,
+     "median_low": 0.44872715755507553
+    }
+   },
+   "0.55": {
+    "6": {
+     "power": 0.13,
+     "median_low": 0.3767677275489776
+    },
+    "18": {
+     "power": 0.16,
+     "median_low": 0.44137610907020963
+    },
+    "50": {
+     "power": 0.32,
+     "median_low": 0.4817300830904685
+    },
+    "100": {
+     "power": 0.48,
+     "median_low": 0.4990323967660981
+    }
+   },
+   "0.60": {
+    "6": {
+     "power": 0.34,
+     "median_low": 0.45579271331738436
+    },
+    "18": {
+     "power": 0.46,
+     "median_low": 0.49412185468603215
+    },
+    "50": {
+     "power": 0.88,
+     "median_low": 0.5373770904841817
+    },
+    "100": {
+     "power": 0.99,
+     "median_low": 0.5538614467120007
+    }
+   },
+   "0.65": {
+    "6": {
+     "power": 0.44,
+     "median_low": 0.4818497219980271
+    },
+    "18": {
+     "power": 0.79,
+     "median_low": 0.5584946865816305
+    },
+    "50": {
+     "power": 0.985,
+     "median_low": 0.5877140474285614
+    },
+    "100": {
+     "power": 1.0,
+     "median_low": 0.6062821950830832
+    }
+   },
+   "0.70": {
+    "6": {
+     "power": 0.645,
+     "median_low": 0.5345336069983859
+    },
+    "18": {
+     "power": 0.95,
+     "median_low": 0.5997090429813778
+    },
+    "50": {
+     "power": 1.0,
+     "median_low": 0.6402364270299203
+    },
+    "100": {
+     "power": 1.0,
+     "median_low": 0.6583179525652575
+    }
+   },
+   "0.75": {
+    "6": {
+     "power": 0.775,
+     "median_low": 0.5989562914403848
+    },
+    "18": {
+     "power": 0.99,
+     "median_low": 0.6509277819576069
+    },
+    "50": {
+     "power": 1.0,
+     "median_low": 0.6994343391022271
+    },
+    "100": {
+     "power": 1.0,
+     "median_low": 0.708610912176183
+    }
+   },
+   "0.80": {
+    "6": {
+     "power": 0.895,
+     "median_low": 0.6780821124398746
+    },
+    "18": {
+     "power": 1.0,
+     "median_low": 0.72198928763751
+    },
+    "50": {
+     "power": 1.0,
+     "median_low": 0.7507738176662461
+    },
+    "100": {
+     "power": 1.0,
+     "median_low": 0.7629480849902224
+    }
+   },
+   "0.85": {
+    "6": {
+     "power": 0.955,
+     "median_low": 0.7432804490395315
+    },
+    "18": {
+     "power": 1.0,
+     "median_low": 0.7720503705177837
+    },
+    "50": {
+     "power": 1.0,
+     "median_low": 0.8051715291133501
+    },
+    "100": {
+     "power": 1.0,
+     "median_low": 0.8191928263508678
+    }
+   },
+   "0.90": {
+    "6": {
+     "power": 0.99,
+     "median_low": 0.8183587928464978
+    },
+    "18": {
+     "power": 1.0,
+     "median_low": 0.8446225212248648
+    },
+    "50": {
+     "power": 1.0,
+     "median_low": 0.8600025886579263
+    },
+    "100": {
+     "power": 1.0,
+     "median_low": 0.8731873120022398
+    }
+   },
+   "0.95": {
+    "6": {
+     "power": 1.0,
+     "median_low": 0.9086348684210526
+    },
+    "18": {
+     "power": 1.0,
+     "median_low": 0.9154831382512546
+    },
+    "50": {
+     "power": 1.0,
+     "median_low": 0.9246427492462249
+    },
+    "100": {
+     "power": 1.0,
+     "median_low": 0.9329189126493989
+    }
+   }
+  },
+  "reps_headroom": 100,
+  "reps_power": 200,
+  "boot": 500,
+  "seed": 0,
+  "floor": {
+   "auroc": 0.85,
+   "rule": "smallest planted within-theorem AUROC whose mean realized headroom (in-sample best threshold, tau=1.0) is >= 0.15",
+   "null_mean_headroom": -0.2695709765556875
+  },
+  "pool_mixed_theorems": 6
+ },
+ "compute": {
+  "host": "login-1",
+  "wall_seconds": 182.69121747091413,
+  "cpu_seconds": 46.121104736,
+  "peak_rss_mb": 63.9453125,
+  "gpu_seconds": 0,
+  "api_calls": 0,
+  "lean_processes": 0
+ }
+}

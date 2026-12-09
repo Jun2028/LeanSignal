@@ -1,0 +1,40 @@
+{
+ "banks": {
+  "deepseek-minif2f": {
+   "digest": "df31da372019bc93a7b6c73f90e7986a0f8ab34a120ac99fecca364c729a6a04",
+   "files": 488
+  },
+  "deepseek-minif2f-test": {
+   "digest": "7c334a51e6b274b3aab44bcd39160ab6499e16a4e16b8b0f023fa771428859f3",
+   "files": 488
+  },
+  "goedel-minif2f": {
+   "digest": "0a0080c8de0b66a9ebafda4d2a8e9ec8573b3646342f64332bfc3a5874abf8a7",
+   "files": 488
+  },
+  "goedel-minif2f-test": {
+   "digest": "50069367e4d5f9279886ce108615292e8d1a30a385a45c52fead5228243d1983",
+   "files": 488
+  }
+ },
+ "module": "leansignal/analysis/band_unpaired.py",
+ "module_sha": "baf9995821d0efd29bca6e4c46bfdee43ced4978e74bbe24b1a4eb21da153045",
+ "plan": "experiments/386h-band-unpaired/PLAN.md",
+ "plan_sha": "1f2d84a42ea98e9133005c8c7d94b25ada356ab8016747b703c69c53609abdba",
+ "rule": {
+  "band": 0.1,
+  "boot": 4000,
+  "families": [
+   "logprob",
+   "entropy",
+   "top20_mean_logprob",
+   "mass_above"
+  ],
+  "placebo_shift": 0.05,
+  "primary": "logprob",
+  "seed": 386,
+  "statistic": "near_percentile (error_localisation)",
+  "stride": 4,
+  "window": 16
+ }
+}

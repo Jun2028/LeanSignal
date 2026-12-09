@@ -1,0 +1,259 @@
+{
+ "analysis": "368-resample-population",
+ "issue": 368,
+ "created": "2026-11-27T13:25:40+0800",
+ "inputs": {
+  "module": "dc88856784180bc34f1a17a98d7ca6e0ffd939cc0299a9dad1ff6e3769ec926b",
+  "plan": "082472e1219256713f0940ee518ddfaa51dd2e17465915be1ec4ce17d9c31b5e",
+  "bank": "02e2a49b6695faa272ecfb9508bf064da2f0f3d6bf03799f07a643d2e88dc3bd",
+  "protocol": "32439146293c0aae9365ddeac6f87521f2b75d196e1ccb18d3777acdec551e5b",
+  "freeze": "615a59616bc2566e05d759ad7c8799203a64ef2134c4a166cedd6102b0e1adad"
+ },
+ "population": {
+  "true_hard": 188,
+  "valid": 93,
+  "test": 95,
+  "by_split": {
+   "valid": 93,
+   "test": 95
+  }
+ },
+ "primary": {
+  "hits": 1,
+  "n": 188,
+  "q8": 0.005319148936170213,
+  "ci": [
+   0.0001346601239173295,
+   0.029278561887899623
+  ],
+  "q8_upper_zero": null,
+  "break_even": 0.038363171355498715,
+  "break_even_at_p": 0.03225806451612903,
+  "conservative": {
+   "p": 0.19480519480519481,
+   "q8": 0.005319148936170213,
+   "ci": [
+    0.0001346601239173295,
+    0.029278561887899623
+   ],
+   "negate_threshold": 0.014362360331941255,
+   "resample_threshold": 0.05949731156381126,
+   "verdict": "unresolved",
+   "statements_for_negation": 255
+  },
+  "posterior_negation": 0.9692
+ },
+ "combined": null,
+ "secondary": {
+  "per_split": {
+   "valid": {
+    "hits": 1,
+    "n": 93,
+    "q8": 0.010752688172043012,
+    "ci": [
+     0.00027219744200718266,
+     0.058458164514380406
+    ],
+    "q8_upper_zero": null,
+    "break_even": 0.0746268656716418,
+    "break_even_at_p": 0.03225806451612903,
+    "conservative": {
+     "p": 0.19480519480519481,
+     "q8": 0.010752688172043012,
+     "ci": [
+      0.00027219744200718266,
+      0.058458164514380406
+     ],
+     "negate_threshold": 0.014362360331941255,
+     "resample_threshold": 0.05949731156381126,
+     "verdict": "unresolved",
+     "statements_for_negation": 255
+    },
+    "posterior_negation": 0.8057
+   },
+   "test": {
+    "hits": 0,
+    "n": 95,
+    "q8": 0.0,
+    "ci": [
+     0.0,
+     0.038086077570010535
+    ],
+    "q8_upper_zero": 0.03808607757001048,
+    "break_even": 0.0,
+    "break_even_at_p": 0.03225806451612903,
+    "conservative": {
+     "p": 0.19480519480519481,
+     "q8": 0.0,
+     "ci": [
+      0.0,
+      0.038086077570010535
+     ],
+     "negate_threshold": 0.014362360331941255,
+     "resample_threshold": 0.05949731156381126,
+     "verdict": "unresolved",
+     "statements_for_negation": 255
+    },
+    "posterior_negation": 0.9431
+   }
+  },
+  "no_code_draws": 220,
+  "outcome_map": [
+   {
+    "hits": 0,
+    "n": 248,
+    "rate": 0.0,
+    "ci": [
+     0.0,
+     1.4764434812554572
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.99755
+   },
+   {
+    "hits": 1,
+    "n": 248,
+    "rate": 0.4032258064516129,
+    "ci": [
+     0.01020827246245859,
+     2.226032144202156
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.9892
+   },
+   {
+    "hits": 2,
+    "n": 248,
+    "rate": 0.8064516129032258,
+    "ci": [
+     0.09781468081033196,
+     2.882654975062299
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.9658
+   },
+   {
+    "hits": 3,
+    "n": 248,
+    "rate": 1.2096774193548387,
+    "ci": [
+     0.2501626941778079,
+     3.4942928632532952
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.92265
+   },
+   {
+    "hits": 4,
+    "n": 248,
+    "rate": 1.6129032258064515,
+    "ci": [
+     0.4411655864830666,
+     4.077953179657095
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.8606
+   },
+   {
+    "hits": 5,
+    "n": 248,
+    "rate": 2.0161290322580645,
+    "ci": [
+     0.6577946702923942,
+     4.641996077435167
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.7793
+   },
+   {
+    "hits": 6,
+    "n": 248,
+    "rate": 2.4193548387096775,
+    "ci": [
+     0.8929200443523355,
+     5.191266135886346
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.68325
+   },
+   {
+    "hits": 7,
+    "n": 248,
+    "rate": 2.8225806451612905,
+    "ci": [
+     1.1421981732202824,
+     5.728869607174486
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.5828
+   },
+   {
+    "hits": 8,
+    "n": 248,
+    "rate": 3.225806451612903,
+    "ci": [
+     1.4027644119393001,
+     6.256940447664111
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.48415
+   },
+   {
+    "hits": 9,
+    "n": 248,
+    "rate": 3.629032258064516,
+    "ci": [
+     1.6726154582778319,
+     6.777020195464761
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.39245
+   },
+   {
+    "hits": 10,
+    "n": 248,
+    "rate": 4.032258064516129,
+    "ci": [
+     1.9502865499286648,
+     7.290265893159304
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.3135
+   },
+   {
+    "hits": 11,
+    "n": 248,
+    "rate": 4.435483870967742,
+    "ci": [
+     2.234668698369341,
+     7.797572590765306
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.2416
+   },
+   {
+    "hits": 12,
+    "n": 248,
+    "rate": 4.838709677419355,
+    "ci": [
+     2.5248984599996414,
+     8.299649774064328
+    ],
+    "conservative": "unresolved",
+    "posterior_negation": 0.18235
+   }
+  ],
+  "zero_statements_needed_for_conservative_certification": 255,
+  "audited_true_population": 248
+ },
+ "cost": {
+  "draws": 1504,
+  "output_tokens": 19282521,
+  "gpu_hours": 62.954583192955596,
+  "lean_cpu_hours": 4.516861824722223,
+  "shards": 4,
+  "records": 8
+ },
+ "bounds": "One prover (Goedel-ProVer-V2-8B), one audited ProofNet# population, one decoding configuration and 8 further checks per statement, conditioned on the 16/16 failure. It estimates P(verified in 8 further draws | 0/16), not a general resample rate, not a proving queue and not another prover. The conservative rule cannot certify negation at the audited 19.5% false share even with all 248 statements: a zero result bounds q8 at 1.48% against a 1.44% threshold. The pre-declared posterior reading is the decision the paper can state; the measured rate is the primary.",
+ "reading": "NEGATION AHEAD"
+}

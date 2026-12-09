@@ -1,0 +1,40 @@
+{
+ "sha256": {
+  "scripts/dissociation_test.py": "d6e3b247fcacf3ff989c720b6b65206775c481ead2aaf79bbb33e6406e89486e",
+  "scripts/internal_signals.py": "c3680fcc49d06da6f7267f8852610dace609966e0aca940695fcb77bd16ed107",
+  "scripts/allocation.py": "aee81c637f1ac40cb7ba0e921f8195a5c1242c860fb6f7b186f0bbddce4ceab9",
+  "scripts/early_abort.py": "424031bcedf7bcb9d9a96ee2b4d702924d00d626533d0ce9738f51f6dac583b6",
+  "scripts/dissociation.py": "5610538ec7af0a47b962c4f3f2de998689356fbdd4ad23620d03f797e0bcba06",
+  "experiments/107-deepseek-test/ds_extension.py": "68bdc9edaa4771218e9cfe4190c47e05c405092f11fedc95b0838f4599d0ae66",
+  "experiments/107-deepseek-test/ds_screen.py": "491dcc0f093a868f9b5fa0ac66515bcae5c1990eeb21dcb9e31a484cdc5fc5c6",
+  "experiments/051-test-confirmation/loop_rule.py": "214666cf7cda51a320087f50dab131a43c6351272e6c01dc2c3bacd0011c05cb",
+  "experiments/005-valid-bank/bank_report.py": "0dfbafd50b22dbae03ca1e9c62f633e6f1483baa011f126b8cab601f3551ec60"
+ },
+ "encoder_sha256": {
+  "REVISION": "9d73db3316b1ee7a5b46683908230341a0e9c5bf26d88af2f26aec590b10fb57",
+  "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+  "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+  "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+  "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+ },
+ "exclude_sha256": "ac38e7735381a097963486d5205ce59923f7875ef7d2ae93e567b84841c15ecb",
+ "foreign_sha256": {
+  "goedel_valid_bank": "f27137e5713d57fdbeb47caccf4b269445f7bf25d8e1c529b150e35b8d24f7dc",
+  "goedel_test_bank": "749930ddfc4609ecda2f1a7c3399a8dc68d4b433dc7a2fa92ca37cd27526fce1",
+  "goedel_features_index": {
+   "valid": "e0dc29bedd977befc956a3aa0d908a6929c5177225e5b60631a8bd159285b0f2",
+   "test": "70776332c2ce96bdba56ac8d7a58dc700bf35bf918df2b440f84b89f096c5094"
+  },
+  "qwen": {
+   "valid": "76d3b3a7893531337648f91df889bd937483f1790e866dfb85c19a945cfc78dd",
+   "test": "cc30e81e35372de827fd8cf054b5393348a9c5d0396a496e9fbe6ed5b7aa8bc2"
+  }
+ },
+ "recorded_not_checked": {
+  "scripts/rollouts.py": "42b1d9378221399bf85907e2a93310b2defb716c401b33a433e8e6e29d1304d8",
+  "scripts/prefill_features.py": "ec6b67448baf4e3e959aa765f4c071cf85ab4e846f12e112477d1d9336babcf7",
+  "experiments/036-clean-valid-health/health.py": "b4cba6a21f60c11ba0d73aaf75371788d6a224cb591e449d09ced2d92b9c027a"
+ }
+}

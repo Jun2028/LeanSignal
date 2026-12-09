@@ -1,0 +1,214 @@
+{
+ "audit_contradictions": [
+  "valid/proofnet_Ireland_Rosen_exercise_2_21"
+ ],
+ "bar": 0.7,
+ "compute": {
+  "api_calls": 0,
+  "cpu_seconds_main": 4.1,
+  "gpu_seconds": 0,
+  "host": "login-2",
+  "lean_processes": 0,
+  "peak_rss_mb": 199.5,
+  "wall_seconds": 7.5
+ },
+ "inputs": {
+  "bank_run": "data/197-misformalisation/bank-20261124b",
+  "bank_sha256": "d1b96aefc635c6e638ea2899fb2f3c0c70675c1a5885f3051cbe3d9881cc0347",
+  "labels": "experiments/197-misformalisation/labels.json",
+  "labels_sha256": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "module_sha256": "74bfe673805626d9c23819acc072cfe9756b0cb72e52620ac938e36c18de2f46",
+  "test_run": "data/145-proofnet-test",
+  "valid_run": "data/038-proofnet-valid-20261114"
+ },
+ "n_features": 18,
+ "population": {
+  "test": {
+   "false": 29,
+   "hard_true": 125,
+   "theorems": 154
+  },
+  "valid": {
+   "false": 31,
+   "hard_true": 123,
+   "theorems": 154
+  }
+ },
+ "primary": {
+  "C": 0.01,
+  "auroc_se": 0.059692699644132347,
+  "contrasts": {
+   "class_only": {
+    "high95": 0.6462744240303294,
+    "low95": 0.42749008014715545,
+    "point": 0.5398620689655172
+   },
+   "kind_only": {
+    "high95": 0.7271029412445796,
+    "low95": 0.5261195341078444,
+    "point": 0.6284137931034482
+   },
+   "signature": {
+    "high95": 0.6471189843954891,
+    "low95": 0.4148756888179765,
+    "point": 0.5343448275862069
+   },
+   "signature - class_only": {
+    "high95": 0.0807062693498452,
+    "low95": -0.09136289384174723,
+    "point": -0.0055172413793103114
+   },
+   "signature - kind_only": {
+    "high95": 0.009656330416881104,
+    "low95": -0.2082025730965463,
+    "point": -0.09406896551724131
+   },
+   "signature - text_length": {
+    "high95": 0.09817619055172679,
+    "low95": -0.18069693193369304,
+    "point": -0.03434482758620683
+   },
+   "signature - text_tfidf_length": {
+    "high95": 0.0792067863074944,
+    "low95": -0.24033974054738172,
+    "point": -0.08248275862068966
+   },
+   "signature - textbook": {
+    "high95": 0.08460946878751498,
+    "low95": -0.2427964743589744,
+    "point": -0.08124137931034481
+   },
+   "text_length": {
+    "high95": 0.6863608995195024,
+    "low95": 0.43921785317018913,
+    "point": 0.5686896551724138
+   },
+   "text_tfidf": {
+    "high95": 0.7232227097026273,
+    "low95": 0.5102384100123392,
+    "point": 0.6217931034482759
+   },
+   "text_tfidf_length": {
+    "high95": 0.7168393700455389,
+    "low95": 0.5045069343507752,
+    "point": 0.6168275862068966
+   },
+   "textbook": {
+    "high95": 0.7162066055930568,
+    "low95": 0.5038259368460208,
+    "point": 0.6155862068965517
+   }
+  },
+  "detection_floor": 0.6484557440149572,
+  "rows": 154,
+  "split": "test",
+  "train": "valid"
+ },
+ "secondary": {
+  "per_split": {
+   "test": {
+    "high95": 0.6844146428663955,
+    "low95": 0.45692084277889367,
+    "point": 0.5751724137931035
+   },
+   "valid": {
+    "high95": 0.6433995058088942,
+    "low95": 0.43250640501893184,
+    "point": 0.5428796223446105
+   }
+  },
+  "pooled_oof": {
+   "high95": 0.6336920586882422,
+   "low95": 0.4781114505955829,
+   "point": 0.5577284946236559
+  },
+  "reverse": {
+   "high95": 0.6182137422785206,
+   "low95": 0.41187115021998744,
+   "point": 0.5153422501966956
+  }
+ },
+ "signature_table": {
+  "test/false": {
+   "class:elaboration": 0.028,
+   "class:heartbeat_timeout": 0.0172,
+   "class:invalid_access": 0.0862,
+   "class:no_goals": 0.0043,
+   "class:none": 0.0022,
+   "class:other": 0.0366,
+   "class:parse_error": 0.0194,
+   "class:tactic_failure": 0.1379,
+   "class:type_mismatch": 0.2112,
+   "class:unknown_identifier": 0.1121,
+   "class:unsolved_goals": 0.1466,
+   "kind:cpu_limit": 0.0,
+   "kind:lean_error": 0.8017,
+   "kind:other": 0.0,
+   "kind:silence": 0.0022,
+   "kind:timeout": 0.0,
+   "kind:truncated": 0.1961,
+   "mean_errors": 5.5737
+  },
+  "test/hard_true": {
+   "class:elaboration": 0.015,
+   "class:heartbeat_timeout": 0.01,
+   "class:invalid_access": 0.0865,
+   "class:no_goals": 0.0005,
+   "class:none": 0.0035,
+   "class:other": 0.016,
+   "class:parse_error": 0.0245,
+   "class:tactic_failure": 0.131,
+   "class:type_mismatch": 0.2375,
+   "class:unknown_identifier": 0.2275,
+   "class:unsolved_goals": 0.1005,
+   "kind:cpu_limit": 0.0,
+   "kind:lean_error": 0.8525,
+   "kind:other": 0.0,
+   "kind:silence": 0.0,
+   "kind:timeout": 0.0,
+   "kind:truncated": 0.1475,
+   "mean_errors": 6.1239
+  },
+  "valid/false": {
+   "class:elaboration": 0.0222,
+   "class:heartbeat_timeout": 0.0101,
+   "class:invalid_access": 0.0544,
+   "class:no_goals": 0.0,
+   "class:none": 0.0081,
+   "class:other": 0.0121,
+   "class:parse_error": 0.0202,
+   "class:tactic_failure": 0.1573,
+   "class:type_mismatch": 0.2863,
+   "class:unknown_identifier": 0.1391,
+   "class:unsolved_goals": 0.1069,
+   "kind:cpu_limit": 0.0,
+   "kind:lean_error": 0.8165,
+   "kind:other": 0.0,
+   "kind:silence": 0.0,
+   "kind:timeout": 0.0,
+   "kind:truncated": 0.1633,
+   "mean_errors": 7.3426
+  },
+  "valid/hard_true": {
+   "class:elaboration": 0.0198,
+   "class:heartbeat_timeout": 0.0127,
+   "class:invalid_access": 0.0752,
+   "class:no_goals": 0.002,
+   "class:none": 0.003,
+   "class:other": 0.0218,
+   "class:parse_error": 0.0295,
+   "class:tactic_failure": 0.1362,
+   "class:type_mismatch": 0.2414,
+   "class:unknown_identifier": 0.2221,
+   "class:unsolved_goals": 0.0884,
+   "kind:cpu_limit": 0.0041,
+   "kind:lean_error": 0.8521,
+   "kind:other": 0.0,
+   "kind:silence": 0.0,
+   "kind:timeout": 0.0,
+   "kind:truncated": 0.1438,
+   "mean_errors": 6.1797
+  }
+ },
+ "verdict": "NO DETECTABLE SEPARATION"
+}

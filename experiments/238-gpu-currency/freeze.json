@@ -1,0 +1,73 @@
+{
+ "issue": 238,
+ "created_utc": "2026-11-23T15:58:46Z",
+ "post_hoc": true,
+ "question": "measured generator currency: seconds = a*generated + b*prefilled + c; charge b/a; replay at equal measured GPU-seconds",
+ "timing": {
+  "module": "leansignal/features/engine_timing.py",
+  "sha256": "8300db934cb24afdb49c192a39c80e8e8fc1b367ce8a7b5eec279bf60769c696",
+  "grid_prompt_tokens": [
+   1024,
+   4096,
+   8192
+  ],
+  "grid_output_tokens": [
+   8,
+   256,
+   2048
+  ],
+  "reps": 3,
+  "protocols": {
+   "goedel": {
+    "max_model_len": 40960,
+    "max_num_seqs": 18
+   },
+   "deepseek": {
+    "max_model_len": 32768,
+    "max_num_seqs": 7
+   }
+  },
+  "prefix_caching": false,
+  "forced_lengths": true,
+  "warmup": [
+   1024,
+   64
+  ],
+  "models": {
+   "goedel": "models/Goedel-LM__Goedel-Prover-V2-8B",
+   "deepseek": "models/DeepSeek-Prover-V2-7B"
+  },
+  "one_job": "one GPU job runs both models sequentially: --model goedel=<path> --model deepseek=<path>"
+ },
+ "replay": {
+  "module": "leansignal/studies/gpu_currency.py",
+  "sha256": "643e4261193f18204e147561ff66129e48234e03a06221e2bfd20865ae216baf",
+  "budget": 16,
+  "replicates": 200,
+  "arms": [
+   "fresh",
+   "R",
+   "U"
+  ],
+  "charge_bootstrap_seed": 20261123,
+  "fallback": "R2 < 0.99 or b <= 0 -> charge not identified; do not change the abstract",
+  "prompt_tokens_from": "bank gen rows (att[s][\"prompt_tokens\"]); input_tokens == prompt + prefix checked on every block row",
+  "post_freeze_fix": "two crash/bookkeeping fixes and the batch share of c in the anchor, all before a valid replay; no replay rule changed. The join check against F1 (via C 224) is required to pass.",
+  "revision": "revision 2 (2026-11-24): sequences now consumes F1's exact U4/C draws so the RNG stream matches reformalise_f1.sequences; fixes the 0.31-theorem residual against F1's totals and matches C 224 rev 2. No replay rule changed."
+ },
+ "inputs": {
+  "experiments/176-f1-replication/freeze.json": "d4c48355a1f2337af9344455c0187b52075b60aa5d3cb390fe6a157c05f94e48",
+  "experiments/176-f1-replication/analysis.json": "2a0a5bb912415b412f72bd52a42a4d71b918c5c9335a2db74c4c4ba29a77cd39"
+ },
+ "blocks": {
+  "work/f1/blocks/blocks-goedel-proofnet-test.jsonl": "a7b2583467b2812d96d5820dc0b788918900ee19700555f10a33274c3f9f5450",
+  "work/f1/blocks/blocks-goedel-minif2f-test.jsonl": "fe39449b7b448a9c1934da16758f2a6741419b2316e7159be7c06efa71fdba7e",
+  "work/f1/blocks/blocks-deepseek-minif2f-test.jsonl": "bc0e36526d6304e2b7c507f9db770cf8cda53f9270b24828c3e9f39379d77588"
+ },
+ "banks": {
+  "goedel-proofnet-test": "data/145-proofnet-test",
+  "goedel-minif2f-test": "data/002-rollouts-v2-20261114",
+  "deepseek-minif2f-test": "data/054-second-prover-test-20261114"
+ },
+ "note": "the bank gen/test rows are pinned by F1 freeze.json (sha above); this record reads them unchanged; block rows carry input_tokens == gen prompt_tokens + prefix_tokens (dry-run check)"
+}

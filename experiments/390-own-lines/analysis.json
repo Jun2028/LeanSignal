@@ -1,0 +1,811 @@
+{
+ "cells": {
+  "delta_line": {
+   "failure|all|all": {
+    "hi": -0.022597937829148124,
+    "lo": -0.04945615792630528,
+    "mde80": 0.019184442926540826,
+    "mean": -0.03604670182520179,
+    "n_attempts": 1714,
+    "n_theorems": 264
+   },
+   "failure|band|all": {
+    "hi": -0.02099090059113384,
+    "lo": -0.11808363879671203,
+    "mde80": 0.06935195586112727,
+    "mean": -0.055913962156271584,
+    "n_attempts": 55,
+    "n_theorems": 30
+   },
+   "failure|band|other": {
+    "hi": 0.045860267331590876,
+    "lo": -0.3267996274342764,
+    "mde80": 0.2661856391184766,
+    "mean": -0.10728123190060757,
+    "n_attempts": 4,
+    "n_theorems": 4
+   },
+   "failure|band|tactic-failed": {
+    "hi": 0.006304818297065375,
+    "lo": -0.14980006736962673,
+    "mde80": 0.11150348976192291,
+    "mean": -0.049084236751637735,
+    "n_attempts": 31,
+    "n_theorems": 22
+   },
+   "failure|band|type-mismatch": {
+    "hi": 0.022894654569900336,
+    "lo": -0.24206946115307768,
+    "mde80": 0.18926008265927,
+    "mean": -0.10304739811697768,
+    "n_attempts": 5,
+    "n_theorems": 5
+   },
+   "failure|band|unknown-name": {
+    "hi": -0.0896039145688216,
+    "lo": -0.0896039145688216,
+    "mde80": 0.0,
+    "mean": -0.0896039145688216,
+    "n_attempts": 3,
+    "n_theorems": 1
+   },
+   "failure|band|unsolved-goals": {
+    "hi": 0.024579772757066885,
+    "lo": -0.09468331234377728,
+    "mde80": 0.0851879179291744,
+    "mean": -0.028373576450032027,
+    "n_attempts": 12,
+    "n_theorems": 9
+   },
+   "failure|in-map|all": {
+    "hi": -0.015086845521835571,
+    "lo": -0.04310540082697807,
+    "mde80": 0.0200132537893875,
+    "mean": -0.028897577941475454,
+    "n_attempts": 748,
+    "n_theorems": 178
+   },
+   "failure|in-map|other": {
+    "hi": -0.0029532017777924207,
+    "lo": -0.0863092525083192,
+    "mde80": 0.05954003623609055,
+    "mean": -0.04038471746186559,
+    "n_attempts": 108,
+    "n_theorems": 55
+   },
+   "failure|in-map|parse": {
+    "hi": -0.10643983632326126,
+    "lo": -0.10643983632326126,
+    "mde80": 0.0,
+    "mean": -0.10643983632326126,
+    "n_attempts": 1,
+    "n_theorems": 1
+   },
+   "failure|in-map|tactic-failed": {
+    "hi": -0.008200514835436126,
+    "lo": -0.04873009917239367,
+    "mde80": 0.028949703097826813,
+    "mean": -0.027607696209821408,
+    "n_attempts": 449,
+    "n_theorems": 150
+   },
+   "failure|in-map|type-mismatch": {
+    "hi": -0.02655121120201961,
+    "lo": -0.08743976598648909,
+    "mde80": 0.043491824846049625,
+    "mean": -0.05549347882793431,
+    "n_attempts": 54,
+    "n_theorems": 30
+   },
+   "failure|in-map|unknown-name": {
+    "hi": 0.07068281536256615,
+    "lo": -0.053099337447773516,
+    "mde80": 0.0884158234359569,
+    "mean": 0.01054562437223337,
+    "n_attempts": 7,
+    "n_theorems": 7
+   },
+   "failure|in-map|unsolved-goals": {
+    "hi": 0.0026016717999781717,
+    "lo": -0.029797429928595104,
+    "mde80": 0.023142215520409484,
+    "mean": -0.014176084447335351,
+    "n_attempts": 129,
+    "n_theorems": 67
+   },
+   "failure|never-solved|all": {
+    "hi": -0.018434631033161397,
+    "lo": -0.06178570401772358,
+    "mde80": 0.03096505213183013,
+    "mean": -0.04071722361095202,
+    "n_attempts": 911,
+    "n_theorems": 121
+   },
+   "failure|never-solved|other": {
+    "hi": 0.02933539523932649,
+    "lo": -0.03552498455177523,
+    "mde80": 0.0463288427079298,
+    "mean": -0.004856917894933094,
+    "n_attempts": 174,
+    "n_theorems": 73
+   },
+   "failure|never-solved|parse": {
+    "hi": 0.022481506646120884,
+    "lo": -0.08566592410579182,
+    "mde80": 0.0772481648227948,
+    "mean": -0.042406951805026745,
+    "n_attempts": 5,
+    "n_theorems": 4
+   },
+   "failure|never-solved|tactic-failed": {
+    "hi": -0.030121573614153418,
+    "lo": -0.11268153042934623,
+    "mde80": 0.058971397725137716,
+    "mean": -0.07042605495556706,
+    "n_attempts": 429,
+    "n_theorems": 108
+   },
+   "failure|never-solved|type-mismatch": {
+    "hi": 0.02408877137632546,
+    "lo": -0.07626899537129628,
+    "mde80": 0.07168411910544409,
+    "mean": -0.03364652455085638,
+    "n_attempts": 29,
+    "n_theorems": 24
+   },
+   "failure|never-solved|unknown-name": {
+    "hi": -0.0662200502239159,
+    "lo": -0.15069755282057334,
+    "mde80": 0.06034107328332674,
+    "mean": -0.1072502796266578,
+    "n_attempts": 11,
+    "n_theorems": 4
+   },
+   "failure|never-solved|unsolved-goals": {
+    "hi": -0.0018825955631191832,
+    "lo": -0.026457035651735305,
+    "mde80": 0.017553171491868656,
+    "mean": -0.013946663015313571,
+    "n_attempts": 263,
+    "n_theorems": 85
+   },
+   "plant|all|all": {
+    "hi": 0.013556705868505043,
+    "lo": 0.003663484496622147,
+    "mde80": 0.007066586694202069,
+    "mean": 0.008559154508484169,
+    "n_attempts": 1935,
+    "n_theorems": 228
+   },
+   "plant|in-map|all": {
+    "hi": 0.013762295092906291,
+    "lo": 0.00363902977398171,
+    "mde80": 0.0072309037992318425,
+    "mean": 0.008559154508484169,
+    "n_attempts": 1935,
+    "n_theorems": 228
+   },
+   "plant|in-map|none": {
+    "hi": 0.013759745845495852,
+    "lo": 0.0036183333498814455,
+    "mde80": 0.007243866068296003,
+    "mean": 0.008559154508484169,
+    "n_attempts": 1935,
+    "n_theorems": 228
+   }
+  },
+  "delta_word": {
+   "failure|all|all": {
+    "hi": -0.07616668964896436,
+    "lo": -0.1382330487310167,
+    "mde80": 0.04433311363003738,
+    "mean": -0.10615919871626767,
+    "n_attempts": 1714,
+    "n_theorems": 264
+   },
+   "failure|band|all": {
+    "hi": -0.024045821095288557,
+    "lo": -0.30639768152576025,
+    "mde80": 0.20167990030747976,
+    "mean": -0.14556166501386364,
+    "n_attempts": 55,
+    "n_theorems": 30
+   },
+   "failure|band|other": {
+    "hi": 0.0015582587267412389,
+    "lo": -0.34902942798182063,
+    "mde80": 0.25041977622040135,
+    "mean": -0.12035291962703558,
+    "n_attempts": 4,
+    "n_theorems": 4
+   },
+   "failure|band|tactic-failed": {
+    "hi": 0.05264117336137715,
+    "lo": -0.30586176330615455,
+    "mde80": 0.2560735261910941,
+    "mean": -0.09545033189954152,
+    "n_attempts": 31,
+    "n_theorems": 22
+   },
+   "failure|band|type-mismatch": {
+    "hi": 0.20952046391361526,
+    "lo": -1.1469648789513842,
+    "mde80": 0.9689181020464281,
+    "mean": -0.3664757797357554,
+    "n_attempts": 5,
+    "n_theorems": 5
+   },
+   "failure|band|unknown-name": {
+    "hi": -0.8199373334646225,
+    "lo": -0.8199373334646225,
+    "mde80": 0.0,
+    "mean": -0.8199373334646225,
+    "n_attempts": 3,
+    "n_theorems": 1
+   },
+   "failure|band|unsolved-goals": {
+    "hi": 0.1285284426618606,
+    "lo": -0.26732375382315327,
+    "mde80": 0.282751568917867,
+    "mean": -0.02277739244132723,
+    "n_attempts": 12,
+    "n_theorems": 9
+   },
+   "failure|in-map|all": {
+    "hi": -0.04491355875171593,
+    "lo": -0.12927439516370814,
+    "mde80": 0.060257740294280146,
+    "mean": -0.08396535099383015,
+    "n_attempts": 748,
+    "n_theorems": 178
+   },
+   "failure|in-map|other": {
+    "hi": -0.003986724636112339,
+    "lo": -0.21359289197111325,
+    "mde80": 0.14971869095357207,
+    "mean": -0.10098514332627631,
+    "n_attempts": 108,
+    "n_theorems": 55
+   },
+   "failure|in-map|parse": {
+    "hi": 0.0,
+    "lo": 0.0,
+    "mde80": 0.0,
+    "mean": 0.0,
+    "n_attempts": 1,
+    "n_theorems": 1
+   },
+   "failure|in-map|tactic-failed": {
+    "hi": -0.028478819085465623,
+    "lo": -0.1316318652360224,
+    "mde80": 0.07368074725039771,
+    "mean": -0.07917493954717933,
+    "n_attempts": 449,
+    "n_theorems": 150
+   },
+   "failure|in-map|type-mismatch": {
+    "hi": -0.008458593261127937,
+    "lo": -0.3112110557092881,
+    "mde80": 0.21625175889154297,
+    "mean": -0.15778934837330982,
+    "n_attempts": 54,
+    "n_theorems": 30
+   },
+   "failure|in-map|unknown-name": {
+    "hi": 0.4283803019271413,
+    "lo": -0.3779293753967587,
+    "mde80": 0.5759354838027857,
+    "mean": 0.03335409142995819,
+    "n_attempts": 7,
+    "n_theorems": 7
+   },
+   "failure|in-map|unsolved-goals": {
+    "hi": 0.0071017934378993855,
+    "lo": -0.14791974935476102,
+    "mde80": 0.11072967342332886,
+    "mean": -0.06250382197918271,
+    "n_attempts": 129,
+    "n_theorems": 67
+   },
+   "failure|never-solved|all": {
+    "hi": -0.07698813480504621,
+    "lo": -0.16949934922408041,
+    "mde80": 0.06607943887073871,
+    "mean": -0.12200317506096084,
+    "n_attempts": 911,
+    "n_theorems": 121
+   },
+   "failure|never-solved|other": {
+    "hi": 0.03437097838065441,
+    "lo": -0.10872231513814545,
+    "mde80": 0.10220949537057131,
+    "mean": -0.036552286709450835,
+    "n_attempts": 174,
+    "n_theorems": 73
+   },
+   "failure|never-solved|parse": {
+    "hi": 0.05760199800146576,
+    "lo": -0.15425109006130244,
+    "mde80": 0.15132363433054868,
+    "mean": -0.027785634090937632,
+    "n_attempts": 5,
+    "n_theorems": 4
+   },
+   "failure|never-solved|tactic-failed": {
+    "hi": -0.06576542436315753,
+    "lo": -0.2399358242429342,
+    "mde80": 0.12440742848555475,
+    "mean": -0.15288164521094919,
+    "n_attempts": 429,
+    "n_theorems": 108
+   },
+   "failure|never-solved|type-mismatch": {
+    "hi": -0.006366209957328122,
+    "lo": -0.17141995547117453,
+    "mde80": 0.11789553250989028,
+    "mean": -0.08519373934091731,
+    "n_attempts": 29,
+    "n_theorems": 24
+   },
+   "failure|never-solved|unknown-name": {
+    "hi": -0.08026463271436604,
+    "lo": -0.8519051973985674,
+    "mde80": 0.5511718319172867,
+    "mean": -0.4412346970436347,
+    "n_attempts": 11,
+    "n_theorems": 4
+   },
+   "failure|never-solved|unsolved-goals": {
+    "hi": -0.04418204410964432,
+    "lo": -0.20725534938987064,
+    "mde80": 0.11648093234301879,
+    "mean": -0.12066707421586462,
+    "n_attempts": 263,
+    "n_theorems": 85
+   },
+   "plant|all|all": {
+    "hi": 0.0174754119599629,
+    "lo": -0.023217314257772084,
+    "mde80": 0.029066233012667843,
+    "mean": -0.002053004139670041,
+    "n_attempts": 1935,
+    "n_theorems": 228
+   },
+   "plant|in-map|all": {
+    "hi": 0.018056488267512733,
+    "lo": -0.022548388352677688,
+    "mde80": 0.029003483300136017,
+    "mean": -0.002053004139670041,
+    "n_attempts": 1935,
+    "n_theorems": 228
+   },
+   "plant|in-map|none": {
+    "hi": 0.018141112910281386,
+    "lo": -0.02372047640401012,
+    "mde80": 0.029901135224493933,
+    "mean": -0.002053004139670041,
+    "n_attempts": 1935,
+    "n_theorems": 228
+   }
+  }
+ },
+ "counts": {
+  "cls_other_with_pseudo": 115,
+  "cls_other_with_refs": 286,
+  "cls_parse_with_pseudo": 4,
+  "cls_parse_with_refs": 6,
+  "cls_tactic-failed_with_pseudo": 330,
+  "cls_tactic-failed_with_refs": 909,
+  "cls_type-mismatch_with_pseudo": 28,
+  "cls_type-mismatch_with_refs": 88,
+  "cls_unknown-name_with_pseudo": 1,
+  "cls_unknown-name_with_refs": 21,
+  "cls_unsolved-goals_with_pseudo": 185,
+  "cls_unsolved-goals_with_refs": 404,
+  "failure_no_word": 0,
+  "failure_targets": 4509,
+  "failure_with_pseudo": 663,
+  "failure_with_refs": 1714,
+  "plant_no_word": 0,
+  "plant_targets": 3579,
+  "plant_with_pseudo": 771,
+  "plant_with_refs": 1935,
+  "pop_band": 120,
+  "pop_band_with_pseudo": 25,
+  "pop_band_with_refs": 55,
+  "pop_in-map": 1969,
+  "pop_in-map_with_pseudo": 256,
+  "pop_in-map_with_refs": 748,
+  "pop_never-solved": 2420,
+  "pop_never-solved_with_pseudo": 382,
+  "pop_never-solved_with_refs": 911
+ },
+ "tests": {
+  "plant_did_line": {
+   "by_class": {
+    "other": {
+     "hi": 0.008650227448420792,
+     "lo": -0.08164936158780835,
+     "mde80": 0.06449970645444938,
+     "mean": -0.036398336072912985,
+     "n_attempts": 124,
+     "n_theorems": 49
+    },
+    "parse": {
+     "hi": -0.045110946720727796,
+     "lo": -0.045110946720727796,
+     "mde80": 0.0,
+     "mean": -0.045110946720727796,
+     "n_attempts": 1,
+     "n_theorems": 1
+    },
+    "tactic-failed": {
+     "hi": -0.025825645957692385,
+     "lo": -0.0831174557289845,
+     "mde80": 0.040922721265208656,
+     "mean": -0.05397581289421013,
+     "n_attempts": 479,
+     "n_theorems": 134
+    },
+    "type-mismatch": {
+     "hi": -0.045885884894629594,
+     "lo": -0.11632133278566985,
+     "mde80": 0.050311034207885894,
+     "mean": -0.0783731421162309,
+     "n_attempts": 67,
+     "n_theorems": 27
+    },
+    "unknown-name": {
+     "hi": 0.13533873174828337,
+     "lo": -0.05043812241233125,
+     "mde80": 0.1326977529718676,
+     "mean": 0.04095744086186362,
+     "n_attempts": 8,
+     "n_theorems": 6
+    },
+    "unsolved-goals": {
+     "hi": 0.00956327682433704,
+     "lo": -0.041264795665949434,
+     "mde80": 0.03630576606449033,
+     "mean": -0.01665321623768412,
+     "n_attempts": 137,
+     "n_theorems": 60
+    }
+   },
+   "difference": {
+    "hi": -0.027449599672143537,
+    "lo": -0.065894297405978,
+    "mde80": 0.02746049838131033,
+    "mean": -0.04610018457787239,
+    "n_attempts": 816,
+    "n_theorems": 165
+   },
+   "failure": {
+    "hi": -0.017164021889655948,
+    "lo": -0.053187666697344795,
+    "mde80": 0.02573117486263489,
+    "mean": -0.034116665187618696,
+    "n_attempts": 816,
+    "n_theorems": 165
+   },
+   "n_pairs": 816,
+   "plant": {
+    "hi": 0.018645098556157338,
+    "lo": 0.0055107296887205864,
+    "mde80": 0.009381692048169106,
+    "mean": 0.011983519390253702,
+    "n_attempts": 816,
+    "n_theorems": 165
+   }
+  },
+  "plant_did_word": {
+   "by_class": {
+    "other": {
+     "hi": 0.04099891586231283,
+     "lo": -0.18046308443422956,
+     "mde80": 0.15818714306895884,
+     "mean": -0.07920831596346102,
+     "n_attempts": 124,
+     "n_theorems": 49
+    },
+    "parse": {
+     "hi": 0.0,
+     "lo": 0.0,
+     "mde80": 0.0,
+     "mean": 0.0,
+     "n_attempts": 1,
+     "n_theorems": 1
+    },
+    "tactic-failed": {
+     "hi": -0.0471717730149485,
+     "lo": -0.19207846724932948,
+     "mde80": 0.1035047815959864,
+     "mean": -0.11680068835355083,
+     "n_attempts": 479,
+     "n_theorems": 134
+    },
+    "type-mismatch": {
+     "hi": 0.03455594759850898,
+     "lo": -0.2571201784588236,
+     "mde80": 0.20834009004095186,
+     "mean": -0.10114144048021256,
+     "n_attempts": 67,
+     "n_theorems": 27
+    },
+    "unknown-name": {
+     "hi": 0.6130576062801961,
+     "lo": -0.7095348219184375,
+     "mde80": 0.9447088772847383,
+     "mean": -0.03663200912267789,
+     "n_attempts": 8,
+     "n_theorems": 6
+    },
+    "unsolved-goals": {
+     "hi": 0.045232866202885275,
+     "lo": -0.19369369711217843,
+     "mde80": 0.1706618309393312,
+     "mean": -0.06517945679507638,
+     "n_attempts": 137,
+     "n_theorems": 60
+    }
+   },
+   "difference": {
+    "hi": -0.05035732308343239,
+    "lo": -0.15256985576676235,
+    "mde80": 0.07300895191666426,
+    "mean": -0.1002064694447318,
+    "n_attempts": 816,
+    "n_theorems": 165
+   },
+   "failure": {
+    "hi": -0.035711041937562,
+    "lo": -0.13717674421256004,
+    "mde80": 0.0724755016249986,
+    "mean": -0.08516619508877495,
+    "n_attempts": 816,
+    "n_theorems": 165
+   },
+   "n_pairs": 816,
+   "plant": {
+    "hi": 0.03816161285773288,
+    "lo": -0.008711905899656846,
+    "mde80": 0.03348108482670695,
+    "mean": 0.015040274355956841,
+    "n_attempts": 816,
+    "n_theorems": 165
+   }
+  },
+  "within_pseudo_line": {
+   "by_class": {
+    "other": {
+     "hi": -0.007289085984783606,
+     "lo": -0.09392193981774102,
+     "mde80": 0.06188060988068387,
+     "mean": -0.04721563908479171,
+     "n_attempts": 115,
+     "n_theorems": 68
+    },
+    "parse": {
+     "hi": 0.001532759283387956,
+     "lo": -0.10391551287343394,
+     "mde80": 0.07532019439772993,
+     "mean": -0.06231718064833811,
+     "n_attempts": 4,
+     "n_theorems": 3
+    },
+    "tactic-failed": {
+     "hi": -0.06795228439952614,
+     "lo": -0.14637973297322338,
+     "mde80": 0.056019606124069456,
+     "mean": -0.10618223501957226,
+     "n_attempts": 330,
+     "n_theorems": 149
+    },
+    "type-mismatch": {
+     "hi": -0.05099830003646168,
+     "lo": -0.12585332862633794,
+     "mde80": 0.05346787756419733,
+     "mean": -0.086161236146618,
+     "n_attempts": 28,
+     "n_theorems": 24
+    },
+    "unknown-name": {
+     "hi": -0.1113907191902399,
+     "lo": -0.1113907191902399,
+     "mde80": 0.0,
+     "mean": -0.1113907191902399,
+     "n_attempts": 1,
+     "n_theorems": 1
+    },
+    "unsolved-goals": {
+     "hi": 0.0021664734810828506,
+     "lo": -0.023579187787094648,
+     "mde80": 0.01838975804869821,
+     "mean": -0.010115239374430067,
+     "n_attempts": 185,
+     "n_theorems": 80
+    }
+   },
+   "by_population": {
+    "band": {
+     "hi": -0.018281861087903716,
+     "lo": -0.19700374736065598,
+     "mde80": 0.12765849019482306,
+     "mean": -0.08906070170406791,
+     "n_attempts": 25,
+     "n_theorems": 16
+    },
+    "in-map": {
+     "hi": -0.021103823382801375,
+     "lo": -0.0959698140933427,
+     "mde80": 0.05347570765038665,
+     "mean": -0.05860813078332826,
+     "n_attempts": 256,
+     "n_theorems": 115
+    },
+    "never-solved": {
+     "hi": -0.04195493631538352,
+     "lo": -0.10337003158367897,
+     "mde80": 0.043867925191639595,
+     "mean": -0.07299536745087598,
+     "n_attempts": 382,
+     "n_theorems": 100
+    }
+   },
+   "case": {
+    "hi": -0.03185659691644449,
+    "lo": -0.06966202209798476,
+    "mde80": 0.02700387512967162,
+    "mean": -0.050371510207088396,
+    "n_attempts": 663,
+    "n_theorems": 195
+   },
+   "difference": {
+    "hi": -0.04659820949890002,
+    "lo": -0.09171002713296617,
+    "mde80": 0.03222272688147582,
+    "mean": -0.0680458965148844,
+    "n_attempts": 663,
+    "n_theorems": 195
+   },
+   "matched_difference": {
+    "hi": -0.041336589371521966,
+    "lo": -0.08219344813490222,
+    "mde80": 0.029183470545271605,
+    "mean": -0.06189760382557016,
+    "n_attempts": 663,
+    "n_theorems": 195
+   },
+   "pseudo": {
+    "hi": 0.03148395965718232,
+    "lo": 0.003952489744566289,
+    "mde80": 0.019665335651868593,
+    "mean": 0.017674386307796,
+    "n_attempts": 663,
+    "n_theorems": 195
+   }
+  },
+  "within_pseudo_word": {
+   "by_class": {
+    "other": {
+     "hi": 0.10767087037148672,
+     "lo": -0.20844084857507056,
+     "mde80": 0.2257940849618266,
+     "mean": -0.05876902467394233,
+     "n_attempts": 115,
+     "n_theorems": 68
+    },
+    "parse": {
+     "hi": 0.04546389684845353,
+     "lo": -0.00034751831561641045,
+     "mde80": 0.0327224394029071,
+     "mean": 0.011198562859000099,
+     "n_attempts": 4,
+     "n_theorems": 3
+    },
+    "tactic-failed": {
+     "hi": -0.18473094633645706,
+     "lo": -0.33979191522385294,
+     "mde80": 0.11075783491956848,
+     "mean": -0.2621622576128674,
+     "n_attempts": 330,
+     "n_theorems": 149
+    },
+    "type-mismatch": {
+     "hi": -0.1036165462888175,
+     "lo": -0.4574292693014795,
+     "mde80": 0.2527233735804728,
+     "mean": -0.2745850339755601,
+     "n_attempts": 28,
+     "n_theorems": 24
+    },
+    "unknown-name": {
+     "hi": -0.3398329283518251,
+     "lo": -0.3398329283518251,
+     "mde80": 0.0,
+     "mean": -0.3398329283518251,
+     "n_attempts": 1,
+     "n_theorems": 1
+    },
+    "unsolved-goals": {
+     "hi": 0.04976669746418689,
+     "lo": -0.1265106361836847,
+     "mde80": 0.1259123811770511,
+     "mean": -0.03940971923982152,
+     "n_attempts": 185,
+     "n_theorems": 80
+    }
+   },
+   "by_population": {
+    "band": {
+     "hi": 0.09898671069237247,
+     "lo": -0.4897739963292174,
+     "mde80": 0.4205433621582785,
+     "mean": -0.14886853906498618,
+     "n_attempts": 25,
+     "n_theorems": 16
+    },
+    "in-map": {
+     "hi": -0.08653272610346395,
+     "lo": -0.24958975763811853,
+     "mde80": 0.11646930823903896,
+     "mean": -0.16912458195836036,
+     "n_attempts": 256,
+     "n_theorems": 115
+    },
+    "never-solved": {
+     "hi": -0.08149790197014382,
+     "lo": -0.2369065503466905,
+     "mde80": 0.11100617741181903,
+     "mean": -0.16106961800885652,
+     "n_attempts": 382,
+     "n_theorems": 100
+    }
+   },
+   "case": {
+    "hi": -0.0942515896302179,
+    "lo": -0.1924203171415519,
+    "mde80": 0.07012051965095284,
+    "mean": -0.14237552798766923,
+    "n_attempts": 663,
+    "n_theorems": 195
+   },
+   "difference": {
+    "hi": -0.10962694771179693,
+    "lo": -0.21851549137895476,
+    "mde80": 0.07777753119082702,
+    "mean": -0.16371975948317963,
+    "n_attempts": 663,
+    "n_theorems": 195
+   },
+   "matched_difference": {
+    "hi": -0.1056066990150751,
+    "lo": -0.20342792675687196,
+    "mde80": 0.06987230552985489,
+    "mean": -0.15403044133925803,
+    "n_attempts": 663,
+    "n_theorems": 195
+   },
+   "pseudo": {
+    "hi": 0.05983241430216972,
+    "lo": -0.01792611514455353,
+    "mde80": 0.05554180674765946,
+    "mean": 0.02134423149551041,
+    "n_attempts": 663,
+    "n_theorems": 195
+   }
+  }
+ },
+ "vocabulary": {
+  "boot": 2000,
+  "definition": "The refused line's mean per-token log-probability over its first-word tokens, minus the same mean over the earlier lines of the same attempt that wrote the same first word and have a line length within 2 tokens. Reference lines are accepted by Lean by construction (they precede the first printed error, or the whole passing proof checked). A negative delta means the refused line is less likely than the attempt's own accepted same-command lines. Descriptive; the two pre-registered tests are the within-attempt pseudo-target contrast and the plant-controlled difference-in-differences, both on refused tactic steps, both negative under a mark.",
+  "len_tol": 2,
+  "pos_band": 0.02,
+  "primary": "within_pseudo_word",
+  "seed": 390,
+  "windows": [
+   "word",
+   "line"
+  ]
+ }
+}

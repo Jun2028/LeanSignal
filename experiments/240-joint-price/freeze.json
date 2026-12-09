@@ -1,0 +1,42 @@
+{
+ "code": {
+  "price_py": "6c5fe227fdb6529195b90a5fda5f3dad6977d3339eefb9eac6beb519754b1e85"
+ },
+ "frozen": {
+  "amendment": "2026-11-24: re-run on C revision 2. C now prices a call/CPU only for a real compile and replays F1's exact draw stream; the design, price axes, grid, bootstrap and reading are unchanged. The r=0 and r->infinity joins now compare to C rev 2.",
+  "boot": 2000,
+  "date": "2026-11-23",
+  "orderings": 200,
+  "prefix_charge": 0.3,
+  "prices": "0 U geomspace(1, 1e7, 40)",
+  "reading": "stable break-even and evidence prices; joins to C currency.json",
+  "replay": "F1 sequences, seed_of(\"f1-replay\", bank, theorem); C theorem_data loader",
+  "revision": 2
+ },
+ "inputs": {
+  "blocks": {
+   "files": 4,
+   "sha256": "cecf07a88c6dffb3224bf794342599d11ed58ab5a56653613b47b913252cdf30"
+  },
+  "c_code": {
+   "path": "experiments/224-verifier-currency/currency.py",
+   "sha256": "f6faac2c0585ddaddbe42cb5891b784ffeff86d492dbe86cc6ed8d9a73ebc82d"
+  },
+  "c_currency": {
+   "path": "experiments/224-verifier-currency/currency.json",
+   "sha256": "913d7f26dee5745f96779fcc33df7c196582dc3664a52f1ca1b62a79914ef5bd"
+  },
+  "gens_verify": {
+   "files": 1288,
+   "sha256": "e0ca62ad3a389e0fb08e09d360ba32d7fd65151880305753399e4c597195dd18"
+  },
+  "reformalise": {
+   "path": "leansignal/studies/reformalise.py",
+   "sha256": "4528e899b5df85c0e9dca446002753d6afb1f649e6c0b870c2d8fa4265fd8bbe"
+  },
+  "reformalise_f1": {
+   "path": "leansignal/studies/reformalise_f1.py",
+   "sha256": "e4b0695cb5ee56bad4f0c0d427076a629b217a77560e176f775f81c1017496e1"
+  }
+ }
+}

@@ -1,0 +1,2875 @@
+{
+  "definition": "agreement order = text5 descending, ties by the loader row order (sample id lexicographic), which reproduces 340's keep-max tie-break; generation order = sample id numeric; solved(m) = at least one pass among the first m attempts of an order; uniform(m) = 1 - C(n-p,m)/C(n,m), the chance of a pass in m uniform draws without replacement; q_r = pass rate of the rank-r agreement attempt conditional on ranks 1..r-1 failing; u_r = p/(n-r+1), the uniform remaining rate.",
+  "split": "test",
+  "rule": {
+    "P1": "q2-u2 95% theorem-clustered lower bound > 0 on the pooled sealed miniF2F banks",
+    "P2": "mean(A2-E2) 95% lower bound > 0 on the pooled sealed miniF2F banks",
+    "bootstrap": {
+      "replicates": 4000,
+      "seed": 350,
+      "unit": "theorem"
+    },
+    "status": "descriptive re-analysis on already-read banks; not a new sealed confirmation"
+  },
+  "reference": {
+    "goedel-minif2f-test": {
+      "mixed": 121,
+      "solved": 80.0,
+      "expected": 73.549,
+      "reference": {
+        "solved": 80.0,
+        "expected": 73.549,
+        "mixed": 121
+      },
+      "match": true
+    },
+    "deepseek-minif2f-test": {
+      "mixed": 94,
+      "solved": 67.0,
+      "expected": 56.969,
+      "reference": {
+        "solved": 67.0,
+        "expected": 56.969,
+        "mixed": 94
+      },
+      "match": true
+    },
+    "lean-workbook-test": {
+      "mixed": 85,
+      "solved": 52.0,
+      "expected": 44.339,
+      "reference": {
+        "solved": 52.0,
+        "expected": 44.339,
+        "mixed": 85
+      },
+      "match": true
+    },
+    "proofnet-test": {
+      "mixed": 26,
+      "solved": 17.0,
+      "expected": 11.53,
+      "reference": {
+        "solved": 17.0,
+        "expected": 11.53,
+        "mixed": 26
+      },
+      "match": true
+    }
+  },
+  "banks": {
+    "goedel-minif2f-test": {
+      "count": {
+        "theorems": 488,
+        "gen_files": 244,
+        "verify_files": 244,
+        "loaded_attempts": 3813,
+        "skipped": {
+          "finish:length": 91
+        },
+        "theorems_with_pool": 244
+      },
+      "mixed": 121,
+      "sealed": true,
+      "mixed_read": {
+        "n": 121,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": -0.07752613240418119,
+          "ci95": [
+            -0.1827047038327526,
+            0.03328542392566787
+          ],
+          "q": 0.3170731707317073,
+          "u": 0.3945993031358885,
+          "conditional_n": 41,
+          "verdict": "UNRESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": -0.0039021584476129864,
+          "ci95": [
+            -0.05942379590106863,
+            0.049920155601973805
+          ],
+          "verdict": "UNRESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.6611570247933884,
+            "generation": 0.6528925619834711,
+            "uniform": 0.6078459419368509,
+            "solved_agreement": 80.0,
+            "solved_generation": 79.0,
+            "solved_uniform": 73.54935897435897,
+            "agreement_minus_uniform": {
+              "point": 0.05331108285653739,
+              "ci95": [
+                -0.015610629900402625,
+                0.12055454015681291
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.008264462809917356,
+              "ci95": [
+                -0.08264462809917356,
+                0.09917355371900827
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.768595041322314,
+            "generation": 0.7520661157024794,
+            "uniform": 0.7724971997699271,
+            "solved_agreement": 93.0,
+            "solved_generation": 91.0,
+            "solved_uniform": 93.47216117216118,
+            "agreement_minus_uniform": {
+              "point": -0.0039021584476129864,
+              "ci95": [
+                -0.05942379590106863,
+                0.049920155601973805
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.01652892561983471,
+              "ci95": [
+                -0.049586776859504134,
+                0.09090909090909091
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.8181818181818182,
+            "generation": 0.859504132231405,
+            "uniform": 0.840131975462554,
+            "solved_agreement": 99.0,
+            "solved_generation": 104.0,
+            "solved_uniform": 101.65596903096903,
+            "agreement_minus_uniform": {
+              "point": -0.021950157280735794,
+              "ci95": [
+                -0.06985696638072669,
+                0.02189746462215471
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.04132231404958678,
+              "ci95": [
+                -0.09917355371900827,
+                0.01652892561983471
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.8677685950413223,
+            "generation": 0.8925619834710744,
+            "uniform": 0.8782298968249382,
+            "solved_agreement": 105.0,
+            "solved_generation": 108.0,
+            "solved_uniform": 106.26581751581753,
+            "agreement_minus_uniform": {
+              "point": -0.010461301783615838,
+              "ci95": [
+                -0.05474001549414772,
+                0.03189788517267856
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.024793388429752067,
+              "ci95": [
+                -0.08264462809917356,
+                0.03305785123966942
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.9173553719008265,
+            "generation": 0.9256198347107438,
+            "uniform": 0.9035924474974062,
+            "solved_agreement": 111.0,
+            "solved_generation": 112.0,
+            "solved_uniform": 109.33468614718615,
+            "agreement_minus_uniform": {
+              "point": 0.013762924403420267,
+              "ci95": [
+                -0.027946721838767296,
+                0.053918012944355935
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.008264462809917356,
+              "ci95": [
+                -0.0743801652892562,
+                0.05785123966942149
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.9173553719008265,
+            "generation": 0.9504132231404959,
+            "uniform": 0.9222492383649409,
+            "solved_agreement": 111.0,
+            "solved_generation": 115.0,
+            "solved_uniform": 111.59215784215785,
+            "agreement_minus_uniform": {
+              "point": -0.004893866464114395,
+              "ci95": [
+                -0.04695601918742414,
+                0.03469490220523279
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.03305785123966942,
+              "ci95": [
+                -0.09917355371900827,
+                0.024793388429752067
+              ]
+            }
+          },
+          "8": {
+            "agreement": 0.9338842975206612,
+            "generation": 0.9669421487603306,
+            "uniform": 0.9488354620586026,
+            "solved_agreement": 113.0,
+            "solved_generation": 117.0,
+            "solved_uniform": 114.80909090909091,
+            "agreement_minus_uniform": {
+              "point": -0.014951164537941394,
+              "ci95": [
+                -0.05425798031169932,
+                0.01958274737200358
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.03305785123966942,
+              "ci95": [
+                -0.09090909090909091,
+                0.024793388429752067
+              ]
+            }
+          },
+          "12": {
+            "agreement": 0.9834710743801653,
+            "generation": 0.9752066115702479,
+            "uniform": 0.9823903369357915,
+            "solved_agreement": 119.0,
+            "solved_generation": 118.0,
+            "solved_uniform": 118.86923076923077,
+            "agreement_minus_uniform": {
+              "point": 0.001080737444373806,
+              "ci95": [
+                -0.021742007992007987,
+                0.018300108981927164
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.008264462809917356,
+              "ci95": [
+                -0.024793388429752067,
+                0.049586776859504134
+              ]
+            }
+          },
+          "16": {
+            "agreement": 1.0,
+            "generation": 1.0,
+            "uniform": 1.0,
+            "solved_agreement": 121.0,
+            "solved_generation": 121.0,
+            "solved_uniform": 121.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 121,
+            "q": 0.6611570247933884,
+            "u": 0.6078459419368509,
+            "diff": {
+              "point": 0.053311082856537406,
+              "ci95": [
+                -0.015610629900402618,
+                0.12055454015681291
+              ]
+            }
+          },
+          "2": {
+            "n": 41,
+            "q": 0.3170731707317073,
+            "u": 0.3945993031358885,
+            "diff": {
+              "point": -0.07752613240418119,
+              "ci95": [
+                -0.1827047038327526,
+                0.03328542392566787
+              ]
+            }
+          },
+          "3": {
+            "n": 28,
+            "q": 0.21428571428571427,
+            "u": 0.2942771514200086,
+            "diff": {
+              "point": -0.07999143713429428,
+              "ci95": [
+                -0.1965552304838019,
+                0.04384633223918945
+              ]
+            }
+          },
+          "4": {
+            "n": 22,
+            "q": 0.2727272727272727,
+            "u": 0.24067599067599066,
+            "diff": {
+              "point": 0.03205128205128204,
+              "ci95": [
+                -0.1255827505827506,
+                0.2101107226107227
+              ]
+            }
+          },
+          "5": {
+            "n": 16,
+            "q": 0.375,
+            "u": 0.2078598484848485,
+            "diff": {
+              "point": 0.1671401515151515,
+              "ci95": [
+                -0.06724668560606062,
+                0.4138257575757575
+              ]
+            }
+          },
+          "6": {
+            "n": 10,
+            "q": 0.0,
+            "u": 0.21545454545454548,
+            "diff": {
+              "point": -0.21545454545454548,
+              "ci95": [
+                -0.32727272727272727,
+                -0.13363636363636364
+              ]
+            }
+          },
+          "8": {
+            "n": 8,
+            "q": 0.0,
+            "u": 0.24305555555555552,
+            "diff": {
+              "point": -0.24305555555555552,
+              "ci95": [
+                -0.40625,
+                -0.1371527777777778
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 41,
+          "solved_by_rank2": 13,
+          "solved_by_rank3": 19,
+          "share_by_rank2": 0.3170731707317073
+        }
+      },
+      "all_read": {
+        "n": 244,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": -0.03696013289036545,
+          "ci95": [
+            -0.09157322812846067,
+            0.015007613510520497
+          ],
+          "q": 0.1511627906976744,
+          "u": 0.18812292358803984,
+          "conditional_n": 86,
+          "verdict": "UNRESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": -0.0019350867711523452,
+          "ci95": [
+            -0.029927077703717046,
+            0.023019632348525793
+          ],
+          "verdict": "UNRESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.6475409836065574,
+            "generation": 0.6434426229508197,
+            "uniform": 0.6211039302227827,
+            "solved_agreement": 158.0,
+            "solved_generation": 157.0,
+            "solved_uniform": 151.54935897435897,
+            "agreement_minus_uniform": {
+              "point": 0.026437053383774695,
+              "ci95": [
+                -0.008439273329129885,
+                0.05910719446195881
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.004098360655737705,
+              "ci95": [
+                -0.040983606557377046,
+                0.04918032786885246
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.7008196721311475,
+            "generation": 0.6926229508196722,
+            "uniform": 0.7027547589022999,
+            "solved_agreement": 171.0,
+            "solved_generation": 169.0,
+            "solved_uniform": 171.47216117216118,
+            "agreement_minus_uniform": {
+              "point": -0.0019350867711523452,
+              "ci95": [
+                -0.029927077703717046,
+                0.023019632348525793
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.00819672131147541,
+              "ci95": [
+                -0.028688524590163935,
+                0.045081967213114756
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.7254098360655737,
+            "generation": 0.7459016393442623,
+            "uniform": 0.7362949550449549,
+            "solved_agreement": 177.0,
+            "solved_generation": 182.0,
+            "solved_uniform": 179.655969030969,
+            "agreement_minus_uniform": {
+              "point": -0.010885118979381273,
+              "ci95": [
+                -0.03574742240341626,
+                0.010846023853196
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.020491803278688523,
+              "ci95": [
+                -0.04918032786885246,
+                0.00819672131147541
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.75,
+            "generation": 0.7622950819672131,
+            "uniform": 0.7551877767041701,
+            "solved_agreement": 183.0,
+            "solved_generation": 186.0,
+            "solved_uniform": 184.2658175158175,
+            "agreement_minus_uniform": {
+              "point": -0.005187776704170149,
+              "ci95": [
+                -0.02719122578241431,
+                0.015799200799200802
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.012295081967213115,
+              "ci95": [
+                -0.045081967213114756,
+                0.01639344262295082
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.7745901639344263,
+            "generation": 0.7786885245901639,
+            "uniform": 0.7677651071605991,
+            "solved_agreement": 189.0,
+            "solved_generation": 190.0,
+            "solved_uniform": 187.33468614718618,
+            "agreement_minus_uniform": {
+              "point": 0.006825056773827261,
+              "ci95": [
+                -0.013736240279529218,
+                0.027355224608042232
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.004098360655737705,
+              "ci95": [
+                -0.036885245901639344,
+                0.028688524590163935
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.7745901639344263,
+            "generation": 0.7909836065573771,
+            "uniform": 0.7770170403367126,
+            "solved_agreement": 189.0,
+            "solved_generation": 193.0,
+            "solved_uniform": 189.59215784215786,
+            "agreement_minus_uniform": {
+              "point": -0.0024268764022862366,
+              "ci95": [
+                -0.023126796359378327,
+                0.017354366944530884
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.01639344262295082,
+              "ci95": [
+                -0.04918032786885246,
+                0.012295081967213115
+              ]
+            }
+          },
+          "8": {
+            "agreement": 0.7827868852459017,
+            "generation": 0.7991803278688525,
+            "uniform": 0.7902011922503726,
+            "solved_agreement": 191.0,
+            "solved_generation": 195.0,
+            "solved_uniform": 192.8090909090909,
+            "agreement_minus_uniform": {
+              "point": -0.0074143070044709386,
+              "ci95": [
+                -0.026775287553976075,
+                0.009825119097660085
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.01639344262295082,
+              "ci95": [
+                -0.045081967213114756,
+                0.008299180327869226
+              ]
+            }
+          },
+          "12": {
+            "agreement": 0.8073770491803278,
+            "generation": 0.8032786885245902,
+            "uniform": 0.8068411097099623,
+            "solved_agreement": 197.0,
+            "solved_generation": 196.0,
+            "solved_uniform": 196.8692307692308,
+            "agreement_minus_uniform": {
+              "point": 0.0005359394703656993,
+              "ci95": [
+                -0.010779814447847235,
+                0.009216864078544405
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.004098360655737705,
+              "ci95": [
+                -0.012295081967213115,
+                0.02459016393442623
+              ]
+            }
+          },
+          "16": {
+            "agreement": 0.8155737704918032,
+            "generation": 0.8155737704918032,
+            "uniform": 0.8155737704918032,
+            "solved_agreement": 199.0,
+            "solved_generation": 199.0,
+            "solved_uniform": 199.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 244,
+            "q": 0.6475409836065574,
+            "u": 0.6211039302227827,
+            "diff": {
+              "point": 0.026437053383774698,
+              "ci95": [
+                -0.008439273329129882,
+                0.05910719446195881
+              ]
+            }
+          },
+          "2": {
+            "n": 86,
+            "q": 0.1511627906976744,
+            "u": 0.18812292358803984,
+            "diff": {
+              "point": -0.03696013289036545,
+              "ci95": [
+                -0.09157322812846067,
+                0.015007613510520497
+              ]
+            }
+          },
+          "3": {
+            "n": 73,
+            "q": 0.0821917808219178,
+            "u": 0.11287342794192111,
+            "diff": {
+              "point": -0.03068164712000328,
+              "ci95": [
+                -0.07873564791373013,
+                0.016510886373900073
+              ]
+            }
+          },
+          "4": {
+            "n": 67,
+            "q": 0.08955223880597014,
+            "u": 0.07902793723689247,
+            "diff": {
+              "point": 0.010524301569077688,
+              "ci95": [
+                -0.044108783008036744,
+                0.07156525066972827
+              ]
+            }
+          },
+          "5": {
+            "n": 61,
+            "q": 0.09836065573770492,
+            "u": 0.05452061599602583,
+            "diff": {
+              "point": 0.04384003974167908,
+              "ci95": [
+                -0.0156544957774466,
+                0.11227024341778438
+              ]
+            }
+          },
+          "6": {
+            "n": 55,
+            "q": 0.0,
+            "u": 0.03917355371900826,
+            "diff": {
+              "point": -0.03917355371900826,
+              "ci95": [
+                -0.07009090909090908,
+                -0.013884297520661157
+              ]
+            }
+          },
+          "8": {
+            "n": 53,
+            "q": 0.0,
+            "u": 0.03668763102725366,
+            "diff": {
+              "point": -0.03668763102725366,
+              "ci95": [
+                -0.07416142557651992,
+                -0.010744234800838574
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 86,
+          "solved_by_rank2": 13,
+          "solved_by_rank3": 19,
+          "share_by_rank2": 0.1511627906976744
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "count": {
+        "theorems": 488,
+        "gen_files": 244,
+        "verify_files": 244,
+        "loaded_attempts": 3875,
+        "skipped": {
+          "finish:length": 2,
+          "search_tactic": 27
+        },
+        "theorems_with_pool": 244
+      },
+      "mixed": 94,
+      "sealed": true,
+      "mixed_read": {
+        "n": 94,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": -0.06236602903269571,
+          "ci95": [
+            -0.17815527065527065,
+            0.06063559896893232
+          ],
+          "q": 0.25925925925925924,
+          "u": 0.3216252882919549,
+          "conditional_n": 27,
+          "verdict": "UNRESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": 0.017330098979035154,
+          "ci95": [
+            -0.037327639116202946,
+            0.06852944041773833
+          ],
+          "verdict": "UNRESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.7127659574468085,
+            "generation": 0.5957446808510638,
+            "uniform": 0.6060536980749747,
+            "solved_agreement": 67.0,
+            "solved_generation": 56.0,
+            "solved_uniform": 56.96904761904762,
+            "agreement_minus_uniform": {
+              "point": 0.10671225937183385,
+              "ci95": [
+                0.03564795466058764,
+                0.17524284447821684
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.11702127659574468,
+              "ci95": [
+                0.0,
+                0.23404255319148937
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.7872340425531915,
+            "generation": 0.776595744680851,
+            "uniform": 0.7699039435741564,
+            "solved_agreement": 74.0,
+            "solved_generation": 73.0,
+            "solved_uniform": 72.3709706959707,
+            "agreement_minus_uniform": {
+              "point": 0.017330098979035154,
+              "ci95": [
+                -0.037327639116202946,
+                0.06852944041773833
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.010638297872340425,
+              "ci95": [
+                -0.0851063829787234,
+                0.10638297872340426
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.851063829787234,
+            "generation": 0.8829787234042553,
+            "uniform": 0.838600362403554,
+            "solved_agreement": 80.0,
+            "solved_generation": 83.0,
+            "solved_uniform": 78.82843406593408,
+            "agreement_minus_uniform": {
+              "point": 0.012463467383680146,
+              "ci95": [
+                -0.03603021978021978,
+                0.061556143324760344
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.031914893617021274,
+              "ci95": [
+                -0.10638297872340426,
+                0.0425531914893617
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.8723404255319149,
+            "generation": 0.8936170212765957,
+            "uniform": 0.877890549167145,
+            "solved_agreement": 82.0,
+            "solved_generation": 84.0,
+            "solved_uniform": 82.52171162171163,
+            "agreement_minus_uniform": {
+              "point": -0.005550123635230023,
+              "ci95": [
+                -0.04682601086856407,
+                0.03635981483055951
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.02127659574468085,
+              "ci95": [
+                -0.09574468085106383,
+                0.05319148936170213
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.8829787234042553,
+            "generation": 0.9468085106382979,
+            "uniform": 0.9043582747040194,
+            "solved_agreement": 83.0,
+            "solved_generation": 89.0,
+            "solved_uniform": 85.00967782217782,
+            "agreement_minus_uniform": {
+              "point": -0.02137955129976407,
+              "ci95": [
+                -0.06605445751057452,
+                0.01932607507740487
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.06382978723404255,
+              "ci95": [
+                -0.1276595744680851,
+                0.0
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.8829787234042553,
+            "generation": 0.9468085106382979,
+            "uniform": 0.9239720385996982,
+            "solved_agreement": 83.0,
+            "solved_generation": 89.0,
+            "solved_uniform": 86.85337162837163,
+            "agreement_minus_uniform": {
+              "point": -0.040993315195442845,
+              "ci95": [
+                -0.08778886671838798,
+                0.0006189289433970358
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.06382978723404255,
+              "ci95": [
+                -0.1276595744680851,
+                0.0
+              ]
+            }
+          },
+          "8": {
+            "agreement": 0.9361702127659575,
+            "generation": 0.9574468085106383,
+            "uniform": 0.9514458354883887,
+            "solved_agreement": 88.0,
+            "solved_generation": 90.0,
+            "solved_uniform": 89.43590853590854,
+            "agreement_minus_uniform": {
+              "point": -0.015275622722431234,
+              "ci95": [
+                -0.05306675593909636,
+                0.01906881534541111
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.02127659574468085,
+              "ci95": [
+                -0.07446808510638298,
+                0.031914893617021274
+              ]
+            }
+          },
+          "12": {
+            "agreement": 0.9787234042553191,
+            "generation": 0.9787234042553191,
+            "uniform": 0.9826923076923075,
+            "solved_agreement": 92.0,
+            "solved_generation": 92.0,
+            "solved_uniform": 92.37307692307691,
+            "agreement_minus_uniform": {
+              "point": -0.003968903436988544,
+              "ci95": [
+                -0.0338968611176058,
+                0.019576952303016135
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                -0.0425531914893617,
+                0.0425531914893617
+              ]
+            }
+          },
+          "16": {
+            "agreement": 1.0,
+            "generation": 1.0,
+            "uniform": 1.0,
+            "solved_agreement": 94.0,
+            "solved_generation": 94.0,
+            "solved_uniform": 94.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 94,
+            "q": 0.7127659574468085,
+            "u": 0.6060536980749747,
+            "diff": {
+              "point": 0.10671225937183385,
+              "ci95": [
+                0.03564795466058764,
+                0.17524284447821684
+              ]
+            }
+          },
+          "2": {
+            "n": 27,
+            "q": 0.25925925925925924,
+            "u": 0.3216252882919549,
+            "diff": {
+              "point": -0.06236602903269571,
+              "ci95": [
+                -0.17815527065527065,
+                0.06063559896893232
+              ]
+            }
+          },
+          "3": {
+            "n": 20,
+            "q": 0.3,
+            "u": 0.23736263736263732,
+            "diff": {
+              "point": 0.06263736263736264,
+              "ci95": [
+                -0.11239010989010989,
+                0.25659340659340657
+              ]
+            }
+          },
+          "4": {
+            "n": 14,
+            "q": 0.14285714285714285,
+            "u": 0.20604395604395606,
+            "diff": {
+              "point": -0.06318681318681318,
+              "ci95": [
+                -0.17719780219780218,
+                0.0815132783882784
+              ]
+            }
+          },
+          "5": {
+            "n": 12,
+            "q": 0.08333333333333333,
+            "u": 0.16792929292929293,
+            "diff": {
+              "point": -0.0845959595959596,
+              "ci95": [
+                -0.2102272727272727,
+                0.10353535353535355
+              ]
+            }
+          },
+          "6": {
+            "n": 11,
+            "q": 0.0,
+            "u": 0.18347107438016527,
+            "diff": {
+              "point": -0.18347107438016527,
+              "ci95": [
+                -0.24958677685950412,
+                -0.1256198347107438
+              ]
+            }
+          },
+          "8": {
+            "n": 8,
+            "q": 0.25,
+            "u": 0.18229166666666666,
+            "diff": {
+              "point": 0.06770833333333334,
+              "ci95": [
+                -0.19444444444444445,
+                0.3343750000000038
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 27,
+          "solved_by_rank2": 7,
+          "solved_by_rank3": 13,
+          "share_by_rank2": 0.25925925925925924
+        }
+      },
+      "all_read": {
+        "n": 244,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": -0.01830307373785635,
+          "ci95": [
+            -0.05372670807453416,
+            0.01948001274088234
+          ],
+          "q": 0.07608695652173914,
+          "u": 0.09439003025959547,
+          "conditional_n": 92,
+          "verdict": "UNRESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": 0.006676349606677477,
+          "ci95": [
+            -0.014281079234972672,
+            0.02800497658079626
+          ],
+          "verdict": "UNRESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.6229508196721312,
+            "generation": 0.5778688524590164,
+            "uniform": 0.5818403590944574,
+            "solved_agreement": 152.0,
+            "solved_generation": 141.0,
+            "solved_uniform": 141.96904761904761,
+            "agreement_minus_uniform": {
+              "point": 0.04111046057767369,
+              "ci95": [
+                0.013427741998438717,
+                0.06835724043715848
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.045081967213114756,
+              "ci95": [
+                0.0,
+                0.09016393442622951
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.6516393442622951,
+            "generation": 0.6475409836065574,
+            "uniform": 0.6449629946556176,
+            "solved_agreement": 159.0,
+            "solved_generation": 158.0,
+            "solved_uniform": 157.3709706959707,
+            "agreement_minus_uniform": {
+              "point": 0.006676349606677477,
+              "ci95": [
+                -0.014281079234972672,
+                0.02800497658079626
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.004098360655737705,
+              "ci95": [
+                -0.03278688524590164,
+                0.045081967213114756
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.6762295081967213,
+            "generation": 0.6885245901639344,
+            "uniform": 0.671428008466943,
+            "solved_agreement": 165.0,
+            "solved_generation": 168.0,
+            "solved_uniform": 163.8284340659341,
+            "agreement_minus_uniform": {
+              "point": 0.004801499729778418,
+              "ci95": [
+                -0.014547097369843276,
+                0.02330967956224104
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.012295081967213115,
+              "ci95": [
+                -0.045081967213114756,
+                0.016495901639344637
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.6844262295081968,
+            "generation": 0.6926229508196722,
+            "uniform": 0.6865643918922608,
+            "solved_agreement": 167.0,
+            "solved_generation": 169.0,
+            "solved_uniform": 167.52171162171163,
+            "agreement_minus_uniform": {
+              "point": -0.002138162384064026,
+              "ci95": [
+                -0.01915466193642423,
+                0.013838857522259157
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.00819672131147541,
+              "ci95": [
+                -0.040983606557377046,
+                0.020491803278688523
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.6885245901639344,
+            "generation": 0.7131147540983607,
+            "uniform": 0.6967609746810567,
+            "solved_agreement": 168.0,
+            "solved_generation": 174.0,
+            "solved_uniform": 170.00967782217782,
+            "agreement_minus_uniform": {
+              "point": -0.008236384517122225,
+              "ci95": [
+                -0.026314523932351806,
+                0.008230560849669458
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.02459016393442623,
+              "ci95": [
+                -0.05327868852459016,
+                0.0
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.6885245901639344,
+            "generation": 0.7131147540983607,
+            "uniform": 0.7043170968375887,
+            "solved_agreement": 168.0,
+            "solved_generation": 174.0,
+            "solved_uniform": 171.85337162837163,
+            "agreement_minus_uniform": {
+              "point": -0.015792506673654214,
+              "ci95": [
+                -0.034886895890994245,
+                0.0010173765783396947
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.02459016393442623,
+              "ci95": [
+                -0.05327868852459016,
+                0.0
+              ]
+            }
+          },
+          "8": {
+            "agreement": 0.7090163934426229,
+            "generation": 0.7172131147540983,
+            "uniform": 0.7149012644914284,
+            "solved_agreement": 173.0,
+            "solved_generation": 175.0,
+            "solved_uniform": 174.43590853590854,
+            "agreement_minus_uniform": {
+              "point": -0.005884871048805475,
+              "ci95": [
+                -0.0210099588480736,
+                0.007478447099348743
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.00819672131147541,
+              "ci95": [
+                -0.028688524590163935,
+                0.012295081967213115
+              ]
+            }
+          },
+          "12": {
+            "agreement": 0.7254098360655737,
+            "generation": 0.7254098360655737,
+            "uniform": 0.7269388398486759,
+            "solved_agreement": 177.0,
+            "solved_generation": 177.0,
+            "solved_uniform": 177.37307692307692,
+            "agreement_minus_uniform": {
+              "point": -0.0015290037831021438,
+              "ci95": [
+                -0.013864956764546929,
+                0.00751446811385336
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                -0.01639344262295082,
+                0.01639344262295082
+              ]
+            }
+          },
+          "16": {
+            "agreement": 0.7336065573770492,
+            "generation": 0.7336065573770492,
+            "uniform": 0.7336065573770492,
+            "solved_agreement": 179.0,
+            "solved_generation": 179.0,
+            "solved_uniform": 179.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 244,
+            "q": 0.6229508196721312,
+            "u": 0.5818403590944574,
+            "diff": {
+              "point": 0.041110460577673695,
+              "ci95": [
+                0.013427741998438724,
+                0.06835724043715848
+              ]
+            }
+          },
+          "2": {
+            "n": 92,
+            "q": 0.07608695652173914,
+            "u": 0.09439003025959547,
+            "diff": {
+              "point": -0.01830307373785635,
+              "ci95": [
+                -0.05372670807453416,
+                0.01948001274088234
+              ]
+            }
+          },
+          "3": {
+            "n": 85,
+            "q": 0.07058823529411765,
+            "u": 0.05585003232062056,
+            "diff": {
+              "point": 0.01473820297349709,
+              "ci95": [
+                -0.02553652230122818,
+                0.06076276664511958
+              ]
+            }
+          },
+          "4": {
+            "n": 79,
+            "q": 0.02531645569620253,
+            "u": 0.0365141187925998,
+            "diff": {
+              "point": -0.011197663096397274,
+              "ci95": [
+                -0.03318727685816294,
+                0.014445391106783518
+              ]
+            }
+          },
+          "5": {
+            "n": 77,
+            "q": 0.012987012987012988,
+            "u": 0.026170798898071626,
+            "diff": {
+              "point": -0.013183785911058638,
+              "ci95": [
+                -0.0379771743408107,
+                0.01505312868949233
+              ]
+            }
+          },
+          "6": {
+            "n": 76,
+            "q": 0.0,
+            "u": 0.02655502392344498,
+            "diff": {
+              "point": -0.02655502392344498,
+              "ci95": [
+                -0.045813397129186605,
+                -0.011004784688995215
+              ]
+            }
+          },
+          "8": {
+            "n": 73,
+            "q": 0.0273972602739726,
+            "u": 0.01997716894977169,
+            "diff": {
+              "point": 0.0074200913242009146,
+              "ci95": [
+                -0.01921613394216134,
+                0.04242770167427702
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 92,
+          "solved_by_rank2": 7,
+          "solved_by_rank3": 13,
+          "share_by_rank2": 0.07608695652173914
+        }
+      }
+    },
+    "lean-workbook-test": {
+      "count": {
+        "theorems": 650,
+        "gen_files": 448,
+        "verify_files": 448,
+        "loaded_attempts": 3453,
+        "skipped": {
+          "finish:length": 131
+        },
+        "theorems_with_pool": 448
+      },
+      "mixed": 85,
+      "sealed": true,
+      "mixed_read": {
+        "n": 85,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": 0.20562770562770563,
+          "ci95": [
+            0.039682539682539715,
+            0.37012987012987
+          ],
+          "q": 0.5454545454545454,
+          "u": 0.33982683982683987,
+          "conditional_n": 33,
+          "verdict": "RESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": 0.09495798319327733,
+          "ci95": [
+            0.028011204481792732,
+            0.16204831932773112
+          ],
+          "verdict": "RESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.611764705882353,
+            "generation": 0.6,
+            "uniform": 0.5216386554621849,
+            "solved_agreement": 52.0,
+            "solved_generation": 51.0,
+            "solved_uniform": 44.339285714285715,
+            "agreement_minus_uniform": {
+              "point": 0.09012605042016807,
+              "ci95": [
+                0.01112394957983193,
+                0.16681197478991597
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.011764705882352941,
+              "ci95": [
+                -0.10617647058823519,
+                0.12941176470588237
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.8235294117647058,
+            "generation": 0.8117647058823529,
+            "uniform": 0.7285714285714286,
+            "solved_agreement": 70.0,
+            "solved_generation": 69.0,
+            "solved_uniform": 61.92857142857144,
+            "agreement_minus_uniform": {
+              "point": 0.09495798319327733,
+              "ci95": [
+                0.028011204481792732,
+                0.16204831932773112
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.011764705882352941,
+              "ci95": [
+                -0.08235294117647059,
+                0.10617647058823636
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.8470588235294118,
+            "generation": 0.8705882352941177,
+            "uniform": 0.824453781512605,
+            "solved_agreement": 72.0,
+            "solved_generation": 74.0,
+            "solved_uniform": 70.07857142857142,
+            "agreement_minus_uniform": {
+              "point": 0.022605042016806725,
+              "ci95": [
+                -0.0403361344537815,
+                0.08298319327731092
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.023529411764705882,
+              "ci95": [
+                -0.10588235294117647,
+                0.058823529411764705
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.8823529411764706,
+            "generation": 0.9176470588235294,
+            "uniform": 0.880168067226891,
+            "solved_agreement": 75.0,
+            "solved_generation": 78.0,
+            "solved_uniform": 74.81428571428573,
+            "agreement_minus_uniform": {
+              "point": 0.0021848739495798214,
+              "ci95": [
+                -0.050588235294117656,
+                0.05361344537815125
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.03529411764705882,
+              "ci95": [
+                -0.09411764705882353,
+                0.023529411764705882
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.8941176470588236,
+            "generation": 0.9411764705882353,
+            "uniform": 0.9187675070028011,
+            "solved_agreement": 76.0,
+            "solved_generation": 80.0,
+            "solved_uniform": 78.09523809523809,
+            "agreement_minus_uniform": {
+              "point": -0.024649859943977587,
+              "ci95": [
+                -0.076890756302521,
+                0.024649859943977594
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.047058823529411764,
+              "ci95": [
+                -0.10588235294117647,
+                0.011764705882352941
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.9294117647058824,
+            "generation": 0.9411764705882353,
+            "uniform": 0.95,
+            "solved_agreement": 79.0,
+            "solved_generation": 80.0,
+            "solved_uniform": 80.75,
+            "agreement_minus_uniform": {
+              "point": -0.020588235294117654,
+              "ci95": [
+                -0.06806722689075631,
+                0.021008403361344536
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.011764705882352941,
+              "ci95": [
+                -0.07058823529411765,
+                0.047058823529411764
+              ]
+            }
+          },
+          "8": {
+            "agreement": 1.0,
+            "generation": 1.0,
+            "uniform": 1.0,
+            "solved_agreement": 85.0,
+            "solved_generation": 85.0,
+            "solved_uniform": 85.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 85,
+            "q": 0.611764705882353,
+            "u": 0.5216386554621849,
+            "diff": {
+              "point": 0.09012605042016807,
+              "ci95": [
+                0.011123949579831932,
+                0.16681197478991597
+              ]
+            }
+          },
+          "2": {
+            "n": 33,
+            "q": 0.5454545454545454,
+            "u": 0.33982683982683987,
+            "diff": {
+              "point": 0.20562770562770563,
+              "ci95": [
+                0.039682539682539715,
+                0.37012987012987
+              ]
+            }
+          },
+          "3": {
+            "n": 15,
+            "q": 0.13333333333333333,
+            "u": 0.3088888888888889,
+            "diff": {
+              "point": -0.17555555555555555,
+              "ci95": [
+                -0.32222222222222224,
+                -0.006666666666666672
+              ]
+            }
+          },
+          "4": {
+            "n": 13,
+            "q": 0.23076923076923078,
+            "u": 0.3230769230769231,
+            "diff": {
+              "point": -0.09230769230769229,
+              "ci95": [
+                -0.24615384615384617,
+                0.09230769230769234
+              ]
+            }
+          },
+          "5": {
+            "n": 10,
+            "q": 0.1,
+            "u": 0.3,
+            "diff": {
+              "point": -0.2,
+              "ci95": [
+                -0.4,
+                0.05
+              ]
+            }
+          },
+          "6": {
+            "n": 9,
+            "q": 0.3333333333333333,
+            "u": 0.4074074074074074,
+            "diff": {
+              "point": -0.07407407407407403,
+              "ci95": [
+                -0.2962962962962963,
+                0.22222222222222227
+              ]
+            }
+          },
+          "8": {
+            "n": 3,
+            "q": 1.0,
+            "u": 1.0,
+            "diff": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 33,
+          "solved_by_rank2": 18,
+          "solved_by_rank3": 20,
+          "share_by_rank2": 0.5454545454545454
+        }
+      },
+      "all_read": {
+        "n": 448,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": 0.02007607776838546,
+          "ci95": [
+            0.0030994646379261786,
+            0.037545787545787544
+          ],
+          "q": 0.05325443786982249,
+          "u": 0.03317836010143703,
+          "conditional_n": 338,
+          "verdict": "RESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": 0.018016581632653066,
+          "ci95": [
+            0.004888127125850339,
+            0.031863839285714304
+          ],
+          "verdict": "RESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.24553571428571427,
+            "generation": 0.24330357142857142,
+            "uniform": 0.22843590561224492,
+            "solved_agreement": 110.0,
+            "solved_generation": 109.0,
+            "solved_uniform": 102.33928571428572,
+            "agreement_minus_uniform": {
+              "point": 0.01709980867346939,
+              "ci95": [
+                0.0021524234693877553,
+                0.03264508928571429
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.002232142857142857,
+              "ci95": [
+                -0.020089285714285716,
+                0.024553571428571428
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.2857142857142857,
+            "generation": 0.28348214285714285,
+            "uniform": 0.2676977040816327,
+            "solved_agreement": 128.0,
+            "solved_generation": 127.0,
+            "solved_uniform": 119.92857142857143,
+            "agreement_minus_uniform": {
+              "point": 0.018016581632653066,
+              "ci95": [
+                0.004888127125850339,
+                0.031863839285714304
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.002232142857142857,
+              "ci95": [
+                -0.017857142857142856,
+                0.02014508928571449
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.29017857142857145,
+            "generation": 0.29464285714285715,
+            "uniform": 0.2858896683673469,
+            "solved_agreement": 130.0,
+            "solved_generation": 132.0,
+            "solved_uniform": 128.07857142857142,
+            "agreement_minus_uniform": {
+              "point": 0.004288903061224491,
+              "ci95": [
+                -0.0076450892857142854,
+                0.01591238839285715
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.004464285714285714,
+              "ci95": [
+                -0.020089285714285716,
+                0.011160714285714286
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.296875,
+            "generation": 0.30357142857142855,
+            "uniform": 0.2964604591836735,
+            "solved_agreement": 133.0,
+            "solved_generation": 136.0,
+            "solved_uniform": 132.81428571428572,
+            "agreement_minus_uniform": {
+              "point": 0.00041454081632652864,
+              "ci95": [
+                -0.009917889030612248,
+                0.010428093112244899
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.006696428571428571,
+              "ci95": [
+                -0.017857142857142856,
+                0.004464285714285714
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.29910714285714285,
+            "generation": 0.3080357142857143,
+            "uniform": 0.3037840136054421,
+            "solved_agreement": 134.0,
+            "solved_generation": 138.0,
+            "solved_uniform": 136.09523809523807,
+            "agreement_minus_uniform": {
+              "point": -0.004676870748299319,
+              "ci95": [
+                -0.01524068611819728,
+                0.005009367028061226
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.008928571428571428,
+              "ci95": [
+                -0.022321428571428572,
+                0.002232142857142857
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.30580357142857145,
+            "generation": 0.3080357142857143,
+            "uniform": 0.30970982142857145,
+            "solved_agreement": 137.0,
+            "solved_generation": 138.0,
+            "solved_uniform": 138.75,
+            "agreement_minus_uniform": {
+              "point": -0.003906250000000001,
+              "ci95": [
+                -0.013552295918367348,
+                0.004225127551020408
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.002232142857142857,
+              "ci95": [
+                -0.013392857142857142,
+                0.008928571428571428
+              ]
+            }
+          },
+          "8": {
+            "agreement": 0.31919642857142855,
+            "generation": 0.31919642857142855,
+            "uniform": 0.31919642857142855,
+            "solved_agreement": 143.0,
+            "solved_generation": 143.0,
+            "solved_uniform": 143.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 448,
+            "q": 0.24553571428571427,
+            "u": 0.22843590561224492,
+            "diff": {
+              "point": 0.01709980867346939,
+              "ci95": [
+                0.0021524234693877553,
+                0.03264508928571429
+              ]
+            }
+          },
+          "2": {
+            "n": 338,
+            "q": 0.05325443786982249,
+            "u": 0.03317836010143703,
+            "diff": {
+              "point": 0.02007607776838546,
+              "ci95": [
+                0.0030994646379261786,
+                0.037545787545787544
+              ]
+            }
+          },
+          "3": {
+            "n": 319,
+            "q": 0.006269592476489028,
+            "u": 0.014524555903866247,
+            "diff": {
+              "point": -0.00825496342737722,
+              "ci95": [
+                -0.01713949843260188,
+                0.0002089864158829679
+              ]
+            }
+          },
+          "4": {
+            "n": 317,
+            "q": 0.00946372239747634,
+            "u": 0.013249211356466875,
+            "diff": {
+              "point": -0.0037854889589905363,
+              "ci95": [
+                -0.011356466876971607,
+                0.0037854889589905368
+              ]
+            }
+          },
+          "5": {
+            "n": 314,
+            "q": 0.0031847133757961785,
+            "u": 0.009554140127388535,
+            "diff": {
+              "point": -0.006369426751592357,
+              "ci95": [
+                -0.014331210191082803,
+                0.0015923566878980893
+              ]
+            }
+          },
+          "6": {
+            "n": 307,
+            "q": 0.009771986970684038,
+            "u": 0.011943539630836046,
+            "diff": {
+              "point": -0.0021715526601520075,
+              "ci95": [
+                -0.009771986970684038,
+                0.006514657980456026
+              ]
+            }
+          },
+          "8": {
+            "n": 219,
+            "q": 0.0136986301369863,
+            "u": 0.0136986301369863,
+            "diff": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 338,
+          "solved_by_rank2": 18,
+          "solved_by_rank3": 20,
+          "share_by_rank2": 0.05325443786982249
+        }
+      }
+    },
+    "proofnet-test": {
+      "count": {
+        "theorems": 661,
+        "gen_files": 156,
+        "verify_files": 156,
+        "loaded_attempts": 2190,
+        "skipped": {
+          "finish:length": 306
+        },
+        "theorems_with_pool": 156
+      },
+      "mixed": 26,
+      "sealed": false,
+      "mixed_read": {
+        "n": 26,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": 0.03968253968253969,
+          "ci95": [
+            -0.19523809523809524,
+            0.32390211640211675
+          ],
+          "q": 0.2222222222222222,
+          "u": 0.18253968253968256,
+          "conditional_n": 9,
+          "verdict": "UNRESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": 0.10695970695970697,
+          "ci95": [
+            -0.019369276556776546,
+            0.2322802197802198
+          ],
+          "verdict": "UNRESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.6538461538461539,
+            "generation": 0.3076923076923077,
+            "uniform": 0.443452380952381,
+            "solved_agreement": 17.0,
+            "solved_generation": 8.0,
+            "solved_uniform": 11.529761904761905,
+            "agreement_minus_uniform": {
+              "point": 0.21039377289377287,
+              "ci95": [
+                0.0786595695970696,
+                0.33874370421245426
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.34615384615384615,
+              "ci95": [
+                0.15384615384615385,
+                0.5384615384615384
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.7307692307692307,
+            "generation": 0.5,
+            "uniform": 0.6238095238095238,
+            "solved_agreement": 19.0,
+            "solved_generation": 13.0,
+            "solved_uniform": 16.21904761904762,
+            "agreement_minus_uniform": {
+              "point": 0.10695970695970697,
+              "ci95": [
+                -0.019369276556776546,
+                0.2322802197802198
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.23076923076923078,
+              "ci95": [
+                0.0,
+                0.46153846153846156
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.7692307692307693,
+            "generation": 0.6923076923076923,
+            "uniform": 0.7219833051563822,
+            "solved_agreement": 20.0,
+            "solved_generation": 18.0,
+            "solved_uniform": 18.771565934065936,
+            "agreement_minus_uniform": {
+              "point": 0.04724746407438715,
+              "ci95": [
+                -0.06905774513947589,
+                0.16112901521555376
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.07692307692307693,
+              "ci95": [
+                -0.15384615384615385,
+                0.3076923076923077
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.7692307692307693,
+            "generation": 0.8076923076923077,
+            "uniform": 0.784249084249084,
+            "solved_agreement": 20.0,
+            "solved_generation": 21.0,
+            "solved_uniform": 20.390476190476186,
+            "agreement_minus_uniform": {
+              "point": -0.01501831501831503,
+              "ci95": [
+                -0.1331575795998873,
+                0.09693786982248519
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.038461538461538464,
+              "ci95": [
+                -0.23076923076923078,
+                0.15384615384615385
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.8461538461538461,
+            "generation": 0.8461538461538461,
+            "uniform": 0.8278756499910345,
+            "solved_agreement": 22.0,
+            "solved_generation": 22.0,
+            "solved_uniform": 21.524766899766895,
+            "agreement_minus_uniform": {
+              "point": 0.018278196162811542,
+              "ci95": [
+                -0.09167383097671561,
+                0.12277592199467204
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                -0.15384615384615385,
+                0.15384615384615385
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.8846153846153846,
+            "generation": 0.8461538461538461,
+            "uniform": 0.860713325136402,
+            "solved_agreement": 23.0,
+            "solved_generation": 22.0,
+            "solved_uniform": 22.378546453546452,
+            "agreement_minus_uniform": {
+              "point": 0.02390205947898256,
+              "ci95": [
+                -0.06973658552985475,
+                0.11825347729193886
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.038461538461538464,
+              "ci95": [
+                -0.07692307692307693,
+                0.19230769230769232
+              ]
+            }
+          },
+          "8": {
+            "agreement": 0.9615384615384616,
+            "generation": 0.9615384615384616,
+            "uniform": 0.9078395963011349,
+            "solved_agreement": 25.0,
+            "solved_generation": 25.0,
+            "solved_uniform": 23.603829503829505,
+            "agreement_minus_uniform": {
+              "point": 0.05369886523732677,
+              "ci95": [
+                -0.013644902106440582,
+                0.1264970819778512
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "12": {
+            "agreement": 1.0,
+            "generation": 0.9615384615384616,
+            "uniform": 0.9671808960270499,
+            "solved_agreement": 26.0,
+            "solved_generation": 25.0,
+            "solved_uniform": 25.146703296703297,
+            "agreement_minus_uniform": {
+              "point": 0.03281910397295012,
+              "ci95": [
+                0.008093829247675398,
+                0.06348478444632291
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.038461538461538464,
+              "ci95": [
+                0.0,
+                0.11538461538461539
+              ]
+            }
+          },
+          "16": {
+            "agreement": 1.0,
+            "generation": 1.0,
+            "uniform": 1.0,
+            "solved_agreement": 26.0,
+            "solved_generation": 26.0,
+            "solved_uniform": 26.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 26,
+            "q": 0.6538461538461539,
+            "u": 0.443452380952381,
+            "diff": {
+              "point": 0.21039377289377292,
+              "ci95": [
+                0.0786595695970696,
+                0.33874370421245426
+              ]
+            }
+          },
+          "2": {
+            "n": 9,
+            "q": 0.2222222222222222,
+            "u": 0.18253968253968256,
+            "diff": {
+              "point": 0.03968253968253969,
+              "ci95": [
+                -0.19523809523809524,
+                0.32390211640211675
+              ]
+            }
+          },
+          "3": {
+            "n": 7,
+            "q": 0.14285714285714285,
+            "u": 0.1781789638932496,
+            "diff": {
+              "point": -0.03532182103610676,
+              "ci95": [
+                -0.21585557299843014,
+                0.2339285714285715
+              ]
+            }
+          },
+          "4": {
+            "n": 6,
+            "q": 0.0,
+            "u": 0.16880341880341884,
+            "diff": {
+              "point": -0.16880341880341884,
+              "ci95": [
+                -0.2692307692307693,
+                -0.09294871794871795
+              ]
+            }
+          },
+          "5": {
+            "n": 6,
+            "q": 0.3333333333333333,
+            "u": 0.18308080808080807,
+            "diff": {
+              "point": 0.15025252525252522,
+              "ci95": [
+                -0.16792929292929293,
+                0.5252525252525252
+              ]
+            }
+          },
+          "6": {
+            "n": 4,
+            "q": 0.25,
+            "u": 0.16136363636363635,
+            "diff": {
+              "point": 0.08863636363636362,
+              "ci95": [
+                -0.1590909090909091,
+                0.5204545454545454
+              ]
+            }
+          },
+          "8": {
+            "n": 3,
+            "q": 0.6666666666666666,
+            "u": 0.15277777777777776,
+            "diff": {
+              "point": 0.513888888888889,
+              "ci95": [
+                -0.1111111111111111,
+                0.875
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 9,
+          "solved_by_rank2": 2,
+          "solved_by_rank3": 3,
+          "share_by_rank2": 0.2222222222222222
+        }
+      },
+      "all_read": {
+        "n": 156,
+        "P1": {
+          "estimand": "q2 - u2",
+          "point": 0.0026455026455026467,
+          "ci95": [
+            -0.01245326278659612,
+            0.02173192239858908
+          ],
+          "q": 0.014814814814814815,
+          "u": 0.012169312169312168,
+          "conditional_n": 135,
+          "verdict": "UNRESOLVED"
+        },
+        "P2": {
+          "estimand": "mean(A2 - E2)",
+          "point": 0.01782661782661783,
+          "ci95": [
+            -0.0030460164835164768,
+            0.04057711385836387
+          ],
+          "verdict": "UNRESOLVED"
+        },
+        "curves": {
+          "1": {
+            "agreement": 0.1346153846153846,
+            "generation": 0.07692307692307693,
+            "uniform": 0.0995497557997558,
+            "solved_agreement": 21.0,
+            "solved_generation": 12.0,
+            "solved_uniform": 15.529761904761907,
+            "agreement_minus_uniform": {
+              "point": 0.035065628815628816,
+              "ci95": [
+                0.011667620573870574,
+                0.061990613553113555
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.057692307692307696,
+              "ci95": [
+                0.02564102564102564,
+                0.09615384615384616
+              ]
+            }
+          },
+          "2": {
+            "agreement": 0.14743589743589744,
+            "generation": 0.10897435897435898,
+            "uniform": 0.1296092796092796,
+            "solved_agreement": 23.0,
+            "solved_generation": 17.0,
+            "solved_uniform": 20.21904761904762,
+            "agreement_minus_uniform": {
+              "point": 0.01782661782661783,
+              "ci95": [
+                -0.0030460164835164768,
+                0.04057711385836387
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.038461538461538464,
+              "ci95": [
+                0.0,
+                0.07692307692307693
+              ]
+            }
+          },
+          "3": {
+            "agreement": 0.15384615384615385,
+            "generation": 0.14102564102564102,
+            "uniform": 0.14597157650042264,
+            "solved_agreement": 24.0,
+            "solved_generation": 22.0,
+            "solved_uniform": 22.771565934065933,
+            "agreement_minus_uniform": {
+              "point": 0.007874577345731193,
+              "ci95": [
+                -0.011358283143138912,
+                0.027576584072978305
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.01282051282051282,
+              "ci95": [
+                -0.02564102564102564,
+                0.05128205128205128
+              ]
+            }
+          },
+          "4": {
+            "agreement": 0.15384615384615385,
+            "generation": 0.16025641025641027,
+            "uniform": 0.15634920634920638,
+            "solved_agreement": 24.0,
+            "solved_generation": 25.0,
+            "solved_uniform": 24.390476190476193,
+            "agreement_minus_uniform": {
+              "point": -0.002503052503052503,
+              "ci95": [
+                -0.021854072743495823,
+                0.016023146191415438
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": -0.00641025641025641,
+              "ci95": [
+                -0.038461538461538464,
+                0.02564102564102564
+              ]
+            }
+          },
+          "5": {
+            "agreement": 0.16666666666666666,
+            "generation": 0.16666666666666666,
+            "uniform": 0.1636203006395314,
+            "solved_agreement": 26.0,
+            "solved_generation": 26.0,
+            "solved_uniform": 25.5247668997669,
+            "agreement_minus_uniform": {
+              "point": 0.0030463660271352567,
+              "ci95": [
+                -0.014652581659793199,
+                0.02124607163669664
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                -0.02564102564102564,
+                0.02564102564102564
+              ]
+            }
+          },
+          "6": {
+            "agreement": 0.17307692307692307,
+            "generation": 0.16666666666666666,
+            "uniform": 0.16909324649709268,
+            "solved_agreement": 27.0,
+            "solved_generation": 26.0,
+            "solved_uniform": 26.378546453546456,
+            "agreement_minus_uniform": {
+              "point": 0.003983676579830427,
+              "ci95": [
+                -0.011257140295601833,
+                0.01985769038653654
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.00641025641025641,
+              "ci95": [
+                -0.01282051282051282,
+                0.02564102564102564
+              ]
+            }
+          },
+          "8": {
+            "agreement": 0.1858974358974359,
+            "generation": 0.1858974358974359,
+            "uniform": 0.1769476250245481,
+            "solved_agreement": 29.0,
+            "solved_generation": 29.0,
+            "solved_uniform": 27.603829503829505,
+            "agreement_minus_uniform": {
+              "point": 0.008949810872887794,
+              "ci95": [
+                -0.0025535824574286115,
+                0.02164990814029276
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "12": {
+            "agreement": 0.19230769230769232,
+            "generation": 0.1858974358974359,
+            "uniform": 0.18683784164553396,
+            "solved_agreement": 30.0,
+            "solved_generation": 29.0,
+            "solved_uniform": 29.146703296703297,
+            "agreement_minus_uniform": {
+              "point": 0.005469850662158353,
+              "ci95": [
+                0.0010458051563820789,
+                0.011200338123415044
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.00641025641025641,
+              "ci95": [
+                0.0,
+                0.019230769230769232
+              ]
+            }
+          },
+          "16": {
+            "agreement": 0.19230769230769232,
+            "generation": 0.19230769230769232,
+            "uniform": 0.19230769230769232,
+            "solved_agreement": 30.0,
+            "solved_generation": 30.0,
+            "solved_uniform": 30.0,
+            "agreement_minus_uniform": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "agreement_minus_generation": {
+              "point": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "conditional": {
+          "1": {
+            "n": 156,
+            "q": 0.1346153846153846,
+            "u": 0.0995497557997558,
+            "diff": {
+              "point": 0.035065628815628816,
+              "ci95": [
+                0.011667620573870574,
+                0.06199061355311356
+              ]
+            }
+          },
+          "2": {
+            "n": 135,
+            "q": 0.014814814814814815,
+            "u": 0.012169312169312168,
+            "diff": {
+              "point": 0.0026455026455026467,
+              "ci95": [
+                -0.01245326278659612,
+                0.02173192239858908
+              ]
+            }
+          },
+          "3": {
+            "n": 133,
+            "q": 0.007518796992481203,
+            "u": 0.009377840204907874,
+            "diff": {
+              "point": -0.0018590432124266703,
+              "ci95": [
+                -0.012889366272824918,
+                0.011773940345368916
+              ]
+            }
+          },
+          "4": {
+            "n": 132,
+            "q": 0.0,
+            "u": 0.007672882672882672,
+            "diff": {
+              "point": -0.007672882672882672,
+              "ci95": [
+                -0.015831390831390832,
+                -0.0017968142968142968
+              ]
+            }
+          },
+          "5": {
+            "n": 132,
+            "q": 0.015151515151515152,
+            "u": 0.008321854912764003,
+            "diff": {
+              "point": 0.006829660238751147,
+              "ci95": [
+                -0.007001836547291093,
+                0.02634297520661157
+              ]
+            }
+          },
+          "6": {
+            "n": 129,
+            "q": 0.007751937984496124,
+            "u": 0.00500352360817477,
+            "diff": {
+              "point": 0.002748414376321353,
+              "ci95": [
+                -0.0057100070472163485,
+                0.01613812544045102
+              ]
+            }
+          },
+          "8": {
+            "n": 128,
+            "q": 0.015625,
+            "u": 0.0035807291666666665,
+            "diff": {
+              "point": 0.012044270833333332,
+              "ci95": [
+                -0.001736111111111111,
+                0.03190104166666667
+              ]
+            }
+          }
+        },
+        "headroom": {
+          "first_pick_failed": 135,
+          "solved_by_rank2": 2,
+          "solved_by_rank3": 3,
+          "share_by_rank2": 0.014814814814814815
+        }
+      }
+    }
+  },
+  "pooled": {
+    "n": 215,
+    "P1": {
+      "estimand": "q2 - u2",
+      "point": -0.07150667959491486,
+      "ci95": [
+        -0.15222514005602242,
+        0.011446751777634169
+      ],
+      "q": 0.29411764705882354,
+      "u": 0.36562432665373845,
+      "conditional_n": 68,
+      "verdict": "UNRESOLVED"
+    },
+    "P2": {
+      "estimand": "mean(A2 - E2)",
+      "point": 0.005380782008688991,
+      "ci95": [
+        -0.033660682340914884,
+        0.04523288823579521
+      ],
+      "verdict": "UNRESOLVED"
+    },
+    "curves": {
+      "1": {
+        "agreement": 0.6837209302325581,
+        "generation": 0.627906976744186,
+        "uniform": 0.6070623562484029,
+        "solved_agreement": 147.0,
+        "solved_generation": 135.0,
+        "solved_uniform": 130.5184065934066,
+        "agreement_minus_uniform": {
+          "point": 0.07665857398415538,
+          "ci95": [
+            0.026629839637107085,
+            0.12616431339977852
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": 0.05581395348837209,
+          "ci95": [
+            -0.018604651162790697,
+            0.13023255813953488
+          ]
+        }
+      },
+      "2": {
+        "agreement": 0.7767441860465116,
+        "generation": 0.7627906976744186,
+        "uniform": 0.7713634040378227,
+        "solved_agreement": 167.0,
+        "solved_generation": 164.0,
+        "solved_uniform": 165.84313186813188,
+        "agreement_minus_uniform": {
+          "point": 0.005380782008688991,
+          "ci95": [
+            -0.033660682340914884,
+            0.04523288823579521
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": 0.013953488372093023,
+          "ci95": [
+            -0.046511627906976744,
+            0.07441860465116279
+          ]
+        }
+      },
+      "3": {
+        "agreement": 0.8325581395348837,
+        "generation": 0.8697674418604651,
+        "uniform": 0.8394623399855959,
+        "solved_agreement": 179.0,
+        "solved_generation": 187.0,
+        "solved_uniform": 180.48440309690312,
+        "agreement_minus_uniform": {
+          "point": -0.0069042004507120815,
+          "ci95": [
+            -0.04075263108984038,
+            0.027708236530910958
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": -0.037209302325581395,
+          "ci95": [
+            -0.08383720930232554,
+            0.009302325581395349
+          ]
+        }
+      },
+      "4": {
+        "agreement": 0.8697674418604651,
+        "generation": 0.8930232558139535,
+        "uniform": 0.8780815308722285,
+        "solved_agreement": 187.0,
+        "solved_generation": 192.0,
+        "solved_uniform": 188.78752913752913,
+        "agreement_minus_uniform": {
+          "point": -0.008314089011763432,
+          "ci95": [
+            -0.03875012003500377,
+            0.02049505920436152
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": -0.023255813953488372,
+          "ci95": [
+            -0.06976744186046512,
+            0.023255813953488372
+          ]
+        }
+      },
+      "5": {
+        "agreement": 0.9023255813953488,
+        "generation": 0.9348837209302325,
+        "uniform": 0.9039272742761115,
+        "solved_agreement": 194.0,
+        "solved_generation": 201.0,
+        "solved_uniform": 194.34436396936397,
+        "agreement_minus_uniform": {
+          "point": -0.001601692880762652,
+          "ci95": [
+            -0.031635440625266215,
+            0.027414247574131294
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": -0.03255813953488372,
+          "ci95": [
+            -0.07906976744186046,
+            0.009302325581395349
+          ]
+        }
+      },
+      "6": {
+        "agreement": 0.9023255813953488,
+        "generation": 0.9488372093023256,
+        "uniform": 0.9230024626536255,
+        "solved_agreement": 194.0,
+        "solved_generation": 204.0,
+        "solved_uniform": 198.4455294705295,
+        "agreement_minus_uniform": {
+          "point": -0.020676881258276603,
+          "ci95": [
+            -0.051303156146179404,
+            0.0080559411518714
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": -0.046511627906976744,
+          "ci95": [
+            -0.09302325581395349,
+            -0.004651162790697674
+          ]
+        }
+      },
+      "8": {
+        "agreement": 0.9348837209302325,
+        "generation": 0.9627906976744186,
+        "uniform": 0.9499767416046486,
+        "solved_agreement": 201.0,
+        "solved_generation": 207.0,
+        "solved_uniform": 204.24499944499945,
+        "agreement_minus_uniform": {
+          "point": -0.015093020674416025,
+          "ci95": [
+            -0.041992040259482125,
+            0.009563479156502408
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": -0.027906976744186046,
+          "ci95": [
+            -0.06511627906976744,
+            0.009302325581395349
+          ]
+        }
+      },
+      "12": {
+        "agreement": 0.9813953488372092,
+        "generation": 0.9767441860465116,
+        "uniform": 0.9825223613595706,
+        "solved_agreement": 211.0,
+        "solved_generation": 210.0,
+        "solved_uniform": 211.2423076923077,
+        "agreement_minus_uniform": {
+          "point": -0.0011270125223613607,
+          "ci95": [
+            -0.01867052133912599,
+            0.013314911832353692
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": 0.004651162790697674,
+          "ci95": [
+            -0.023255813953488372,
+            0.03255813953488372
+          ]
+        }
+      },
+      "16": {
+        "agreement": 1.0,
+        "generation": 1.0,
+        "uniform": 1.0,
+        "solved_agreement": 215.0,
+        "solved_generation": 215.0,
+        "solved_uniform": 215.0,
+        "agreement_minus_uniform": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "agreement_minus_generation": {
+          "point": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "conditional": {
+      "1": {
+        "n": 215,
+        "q": 0.6837209302325581,
+        "u": 0.6070623562484027,
+        "diff": {
+          "point": 0.07665857398415538,
+          "ci95": [
+            0.02662983963710708,
+            0.12616431339977852
+          ]
+        }
+      },
+      "2": {
+        "n": 68,
+        "q": 0.29411764705882354,
+        "u": 0.36562432665373845,
+        "diff": {
+          "point": -0.07150667959491486,
+          "ci95": [
+            -0.15222514005602242,
+            0.011446751777634169
+          ]
+        }
+      },
+      "3": {
+        "n": 48,
+        "q": 0.25,
+        "u": 0.2705627705627705,
+        "diff": {
+          "point": -0.02056277056277055,
+          "ci95": [
+            -0.12603204087579087,
+            0.08521062271062273
+          ]
+        }
+      },
+      "4": {
+        "n": 36,
+        "q": 0.2222222222222222,
+        "u": 0.22720797720797725,
+        "diff": {
+          "point": -0.004985754985754982,
+          "ci95": [
+            -0.1132523148148148,
+            0.12304131054131053
+          ]
+        }
+      },
+      "5": {
+        "n": 28,
+        "q": 0.25,
+        "u": 0.19074675324675325,
+        "diff": {
+          "point": 0.059253246753246745,
+          "ci95": [
+            -0.08875135281385284,
+            0.22377570346320352
+          ]
+        }
+      },
+      "6": {
+        "n": 21,
+        "q": 0.0,
+        "u": 0.19870129870129866,
+        "diff": {
+          "point": -0.19870129870129866,
+          "ci95": [
+            -0.2619047619047619,
+            -0.14675324675324677
+          ]
+        }
+      },
+      "8": {
+        "n": 16,
+        "q": 0.125,
+        "u": 0.2126736111111111,
+        "diff": {
+          "point": -0.08767361111111109,
+          "ci95": [
+            -0.25,
+            0.10763888888888888
+          ]
+        }
+      }
+    },
+    "headroom": {
+      "first_pick_failed": 68,
+      "solved_by_rank2": 20,
+      "solved_by_rank3": 32,
+      "share_by_rank2": 0.29411764705882354
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "analysis": "335-charge-curve",
+ "created": "2026-11-24T22:13:57+08:00",
+ "extract": "bb44a0bfab7c561e6e22b8ab7e0e66b792ec109891b9f06fb87260056d4c552a",
+ "frozen": {
+  "bootstrap_replicates": 2000,
+  "budgets": [
+   4,
+   16
+  ],
+  "charges": [
+   0.0,
+   0.1,
+   0.3,
+   1.0
+  ],
+  "gate": "32 published U-fresh cells: points < 1e-9 pp, intervals < 1e-6 pp",
+  "labels": [
+   "goedel",
+   "goedel-proofnet-test",
+   "goedel-minif2f-test",
+   "deepseek-minif2f-test"
+  ],
+  "orderings": 200,
+  "readings": [
+   "curves",
+   "monotone",
+   "heterogeneity (Q, I2, p), sealed-minus-read",
+   "crossing (piecewise linear, censored shares)",
+   "halves (k in {0,1} vs k in {2,3})"
+  ]
+ },
+ "halves": {
+  "01": "eb14d7db8ac2f1a616fec9222e20b79c6a9a0f75eb6b48f03331f3312053286a",
+  "23": "639b6ce7030dc4f9d98dacce33b56a827db29d22114efa4428d3556fe315978c"
+ },
+ "issue": 335,
+ "module": "93803d4b0372c084d8420c1db113facb877fb83d756d599071dabe88c8352e60",
+ "per_theorem": "61a47ba70edde76e0750955b5e62c78ea107c3ee162e1bae906e4715bd1953f8",
+ "plan": "6fd4de62debdb60c82ef1947ecea25aac6b59022b41b2075c593c288bf42c816",
+ "reference": {
+  "analysis": "2a0a5bb912415b412f72bd52a42a4d71b918c5c9335a2db74c4c4ba29a77cd39",
+  "record": "experiments/176-f1-replication/analysis.json",
+  "replay_check": "f156a33ed33813bf4fe7d98948d7b0acab180ffed62010ee96fdb04da87c8410",
+  "replay_code": "e4b0695cb5ee56bad4f0c0d427076a629b217a77560e176f775f81c1017496e1"
+ }
+}

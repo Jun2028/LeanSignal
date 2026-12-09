@@ -1,0 +1,390 @@
+{
+  "script": "leansignal/analysis/retry_loop.py",
+  "mode": "run",
+  "definition": "Policies walk the frozen allocation order under a check budget B = round(b * n). ONE checks the rank-1 agreement attempt once per theorem; RETRY spends a second check on the same theorem after a failure before moving on; RETRY2 allows a third. solved(B) counts theorems passed within B checks; every contrast is at equal checks. The primary is the pooled miniF2F RETRY - ONE at b = 0.5 with a statement-clustered paired bootstrap (one shared draw of the unique statements; each bank re-ranks and rescales its budget per replicate).",
+  "split": "test",
+  "budgets": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "primary": 0.5,
+  "policies": [
+    "ONE",
+    "RETRY",
+    "RETRY2"
+  ],
+  "boot": 2000,
+  "status": "descriptive re-analysis on already-read banks; not a new sealed confirmation",
+  "banks": {
+    "goedel-minif2f-test": {
+      "n": 244,
+      "budget_checks": {
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183
+      },
+      "solved": {
+        "ONE": {
+          "0.25": 61,
+          "0.5": 113,
+          "0.75": 146
+        },
+        "RETRY": {
+          "0.25": 61,
+          "0.5": 114,
+          "0.75": 144
+        },
+        "RETRY2": {
+          "0.25": 61,
+          "0.5": 113,
+          "0.75": 144
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "n": 244,
+      "budget_checks": {
+        "0.25": 61,
+        "0.5": 122,
+        "0.75": 183
+      },
+      "solved": {
+        "ONE": {
+          "0.25": 59,
+          "0.5": 109,
+          "0.75": 146
+        },
+        "RETRY": {
+          "0.25": 60,
+          "0.5": 106,
+          "0.75": 135
+        },
+        "RETRY2": {
+          "0.25": 60,
+          "0.5": 105,
+          "0.75": 133
+        }
+      }
+    }
+  },
+  "reference": {
+    "goedel-minif2f-test": {
+      "one_at_primary": 113.0,
+      "reference": 113.0,
+      "match": true
+    },
+    "deepseek-minif2f-test": {
+      "one_at_primary": 109.0,
+      "reference": 109.0,
+      "match": true
+    },
+    "lean-workbook-test": {
+      "one_at_primary": 74.0,
+      "reference": 74.0,
+      "match": true
+    }
+  },
+  "pooled": {
+    "unique_statements": 244,
+    "replicates": 2000,
+    "seed_rule": "sha256('checkboot-pooled', n_unique)[:63] (the 346 draw)",
+    "solved": {
+      "ONE": {
+        "0.25": 120.0,
+        "0.5": 222.0,
+        "0.75": 292.0
+      },
+      "RETRY": {
+        "0.25": 121.0,
+        "0.5": 220.0,
+        "0.75": 279.0
+      },
+      "RETRY2": {
+        "0.25": 121.0,
+        "0.5": 218.0,
+        "0.75": 277.0
+      }
+    },
+    "contrasts": {
+      "RETRY_minus_ONE": {
+        "0.25": {
+          "point": 1.0,
+          "low95": 0.0,
+          "high95": 1.0,
+          "se": 0.43149634360823225,
+          "mde": 1.2088736838076695,
+          "replicates": 2000,
+          "verdict": "UNRESOLVED"
+        },
+        "0.5": {
+          "point": -2.0,
+          "low95": -10.0,
+          "high95": 4.0,
+          "se": 3.5724289880188267,
+          "mde": 10.008463466398725,
+          "replicates": 2000,
+          "verdict": "UNRESOLVED"
+        },
+        "0.75": {
+          "point": -13.0,
+          "low95": -20.0,
+          "high95": 2.0,
+          "se": 6.056173574889064,
+          "mde": 16.96688504480558,
+          "replicates": 2000,
+          "verdict": "UNRESOLVED"
+        }
+      },
+      "RETRY2_minus_ONE": {
+        "0.25": {
+          "point": 1.0,
+          "low95": 0.0,
+          "high95": 1.0,
+          "se": 0.43149634360823225,
+          "mde": 1.2088736838076695,
+          "replicates": 2000,
+          "verdict": "UNRESOLVED"
+        },
+        "0.5": {
+          "point": -4.0,
+          "low95": -15.0,
+          "high95": 3.0,
+          "se": 4.527393581998716,
+          "mde": 12.683877948423874,
+          "replicates": 2000,
+          "verdict": "UNRESOLVED"
+        },
+        "0.75": {
+          "point": -15.0,
+          "low95": -28.0,
+          "high95": -1.0,
+          "se": 6.832200174878865,
+          "mde": 19.140989526938007,
+          "replicates": 2000,
+          "verdict": "SEPARABLE_NEGATIVE"
+        }
+      }
+    },
+    "per_bank": {
+      "goedel-minif2f-test": {
+        "RETRY_minus_ONE": {
+          "0.25": {
+            "point": 0.0,
+            "low95": 0.0,
+            "high95": 1.0,
+            "se": 0.2507572323878165,
+            "mde": 0.7025177008992209,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.5": {
+            "point": 1.0,
+            "low95": -4.0,
+            "high95": 4.0,
+            "se": 2.1095812182654234,
+            "mde": 5.910171097374136,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.75": {
+            "point": -2.0,
+            "low95": -8.0,
+            "high95": 7.0,
+            "se": 3.928119755354488,
+            "mde": 11.004961384804805,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          }
+        },
+        "RETRY2_minus_ONE": {
+          "0.25": {
+            "point": 0.0,
+            "low95": 0.0,
+            "high95": 1.0,
+            "se": 0.2507572323878165,
+            "mde": 0.7025177008992209,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.5": {
+            "point": 0.0,
+            "low95": -6.0,
+            "high95": 4.0,
+            "se": 2.485253355720712,
+            "mde": 6.962648522586812,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.75": {
+            "point": -2.0,
+            "low95": -12.0,
+            "high95": 6.0,
+            "se": 4.670030443388039,
+            "mde": 13.083487239739279,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          }
+        }
+      },
+      "deepseek-minif2f-test": {
+        "RETRY_minus_ONE": {
+          "0.25": {
+            "point": 1.0,
+            "low95": 0.0,
+            "high95": 1.0,
+            "se": 0.34676775215836964,
+            "mde": 0.9714993329306061,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.5": {
+            "point": -3.0,
+            "low95": -8.0,
+            "high95": 2.0,
+            "se": 2.6158693366055377,
+            "mde": 7.328580295394026,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.75": {
+            "point": -11.0,
+            "low95": -16.0,
+            "high95": 0.0,
+            "se": 4.092328014014412,
+            "mde": 11.465004779142568,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          }
+        },
+        "RETRY2_minus_ONE": {
+          "0.25": {
+            "point": 1.0,
+            "low95": 0.0,
+            "high95": 1.0,
+            "se": 0.34676775215836964,
+            "mde": 0.9714993329306061,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.5": {
+            "point": -4.0,
+            "low95": -11.0,
+            "high95": 2.0,
+            "se": 3.2765139663804184,
+            "mde": 9.179432380501884,
+            "replicates": 2000,
+            "verdict": "UNRESOLVED"
+          },
+          "0.75": {
+            "point": -13.0,
+            "low95": -21.0,
+            "high95": -3.0,
+            "se": 4.5574976019956495,
+            "mde": 12.768216919286983,
+            "replicates": 2000,
+            "verdict": "SEPARABLE_NEGATIVE"
+          }
+        }
+      }
+    }
+  },
+  "lean_workbook": {
+    "n": 448,
+    "budget_checks": {
+      "0.25": 112,
+      "0.5": 224,
+      "0.75": 336
+    },
+    "solved": {
+      "ONE": {
+        "0.25": 47,
+        "0.5": 74,
+        "0.75": 100
+      },
+      "RETRY": {
+        "0.25": 37,
+        "0.5": 58,
+        "0.75": 81
+      },
+      "RETRY2": {
+        "0.25": 28,
+        "0.5": 49,
+        "0.75": 65
+      }
+    },
+    "replicates": 2000,
+    "seed_rule": "sha256('lenboot-pooled', n)[:63] (the 349 draw)",
+    "contrasts": {
+      "RETRY_minus_ONE": {
+        "0.25": {
+          "point": -10.0,
+          "low95": -18.0,
+          "high95": -4.0,
+          "se": 3.816568366615293,
+          "mde": 10.692440687383906,
+          "replicates": 2000,
+          "verdict": "SEPARABLE_NEGATIVE"
+        },
+        "0.5": {
+          "point": -16.0,
+          "low95": -25.0,
+          "high95": -6.0,
+          "se": 4.810778683931832,
+          "mde": 13.477805399223163,
+          "replicates": 2000,
+          "verdict": "SEPARABLE_NEGATIVE"
+        },
+        "0.75": {
+          "point": -19.0,
+          "low95": -32.0,
+          "high95": -10.0,
+          "se": 5.635155498186751,
+          "mde": 15.787367116387529,
+          "replicates": 2000,
+          "verdict": "SEPARABLE_NEGATIVE"
+        }
+      },
+      "RETRY2_minus_ONE": {
+        "0.25": {
+          "point": -19.0,
+          "low95": -28.0,
+          "high95": -11.0,
+          "se": 4.503514246706137,
+          "mde": 12.616977960858215,
+          "replicates": 2000,
+          "verdict": "SEPARABLE_NEGATIVE"
+        },
+        "0.5": {
+          "point": -25.0,
+          "low95": -36.0,
+          "high95": -15.0,
+          "se": 5.12163592783484,
+          "mde": 14.34869839088317,
+          "replicates": 2000,
+          "verdict": "SEPARABLE_NEGATIVE"
+        },
+        "0.75": {
+          "point": -35.0,
+          "low95": -48.0,
+          "high95": -23.0,
+          "se": 6.397196402402028,
+          "mde": 17.922289483023487,
+          "replicates": 2000,
+          "verdict": "SEPARABLE_NEGATIVE"
+        }
+      }
+    }
+  },
+  "compute": {
+    "host": "gpu-login",
+    "wall_seconds": 26.63988332101144,
+    "cpu_seconds": 24.911440501999998,
+    "peak_rss_mb": NaN,
+    "gpu_seconds": 0,
+    "lean_processes": 0,
+    "api_calls": 0,
+    "gpu": false,
+    "lean": false
+  }
+}

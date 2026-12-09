@@ -1,0 +1,62 @@
+{
+ "created": "2026-11-26T03:58:53+0800",
+ "analysis": "362-resample-vs-refute",
+ "issue": 362,
+ "module": "4558eea54468e1b88f745dd571a324ec532655e3f259c5d36a93c794dd4478a9",
+ "plan": "96da926f747a1b440b16c0c5706562eb098350a8de43d49d6602c29d9817de9f",
+ "samples_per_theorem": 8,
+ "fresh_sample_indices": [
+  16,
+  24
+ ],
+ "draws": 960,
+ "classes": {
+  "false": 60,
+  "true_hard": 60,
+  "valid": 61,
+  "test": 59
+ },
+ "known_audit_error": "proofnet_Ireland_Rosen_exercise_2_21",
+ "negation_arm": {
+  "samples": 8,
+  "source_sha256": "2983ea24256d46e1c34865a31eeebd0405eccb23c1d0d463c13b80db2be209cb",
+  "rows_sha256": "f6f8678ad0e8f5ec908fafca8f9ad91f077fcde242027ea934c30e066e5a3b35"
+ },
+ "lean_archive_sha256": "d48db361bccb3696799de620aec8588fb0afc33308ee34ec76541deb5406985e",
+ "policy": {
+  "wall_limit": 3600.0,
+  "cpu_limit": 300,
+  "heartbeats": 400000,
+  "silence": 300.0
+ },
+ "inputs": {
+  "plan": "96da926f747a1b440b16c0c5706562eb098350a8de43d49d6602c29d9817de9f",
+  "module": "4558eea54468e1b88f745dd571a324ec532655e3f259c5d36a93c794dd4478a9",
+  "negation_module": "f985fa67d517ac888820bc514851772a0e1fbce9369dfc3ef7df88b9463d75ba",
+  "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "bank_197": "d1b96aefc635c6e638ea2899fb2f3c0c70675c1a5885f3051cbe3d9881cc0347",
+  "bank_009": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+  "bank": "075dc692b169aabf6e1954c56a2f9705dd98bd55ac0194f1cf8e22e16fbf0b0d",
+  "protocol": "28f01409e9e2c501d69cbff282a0eb88c218fb7cb0bdeb1297c25598a65c86f8",
+  "negation_read": "38ec77b7d28969ec70d23fadc03fdcd5223132729222911cf9c35fa9c33e04c6",
+  "bank_summary": "bfa6f03cd989019c4911977e04612041662f0ec622ee9a4ecd6ab0fb0552fbaa",
+  "bank_check": "dbf5f7b89a11df267e094eb9d415e2433130e4aad3d0739bf2f89e3a583e74b3",
+  "neg_bank_false": "16d52f510dace72e0ace9c304fd9de61892ae949e169b0512151e42ecadc5674",
+  "neg_bank_guard": "aeb3cdc754c5177981030c27e9b215d3cb3224e5b1dd9094bd0f232e7892d46b",
+  "neg_guard": "49043410e2aaae88742860d7a8356f2ffa7080f4247b0bfc55934d2a871465e0",
+  "neg_freeze": "18f79b41a966ea60697a21826912e5d97ccbfd867714620e2844940b081af7be"
+ },
+ "compile_gate": {
+  "passed": 120,
+  "total": 120
+ },
+ "expected": {
+  "statements": 120,
+  "gen_rows": 960,
+  "verify_rows": 960,
+  "gen_rows_by_split": {
+   "valid": 488,
+   "test": 472
+  }
+ }
+}

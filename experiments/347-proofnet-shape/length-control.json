@@ -1,0 +1,38 @@
+{
+  "goedel-proofnet-test": {
+    "mixed": 26,
+    "attempts": 408,
+    "lpm_pp_per_sd": {
+      "text5": 7.7,
+      "log_body": -5.2
+    },
+    "ci95_pp": {
+      "text5": [
+        2.2,
+        13.1
+      ],
+      "log_body": [
+        -11.1,
+        0.3
+      ]
+    }
+  },
+  "goedel-minif2f-test": {
+    "mixed": 121,
+    "attempts": 1914,
+    "lpm_pp_per_sd": {
+      "text5": 6.2,
+      "log_body": -2.5
+    },
+    "ci95_pp": {
+      "text5": [
+        3.5,
+        8.9
+      ],
+      "log_body": [
+        -5.3,
+        0.2
+      ]
+    }
+  }
+}

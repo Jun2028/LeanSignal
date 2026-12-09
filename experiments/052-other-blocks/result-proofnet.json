@@ -1,0 +1,89 @@
+{
+ "summary": {
+  "by_class": {
+   "always": {
+    "samples": 16,
+    "failed_samples": 0,
+    "candidates_total": 32,
+    "samples_with_other": 16,
+    "samples_with_other_no_placeholder": 0
+   },
+   "mixed": {
+    "samples": 432,
+    "failed_samples": 215,
+    "candidates_total": 858,
+    "samples_with_other": 420,
+    "samples_with_other_no_placeholder": 9,
+    "failed_with_other": 203,
+    "failed_with_other_no_placeholder": 4,
+    "failed_other_candidates": 218,
+    "failed_other_no_placeholder": 8,
+    "failed_other_known_verified": 0,
+    "failed_other_before_extracted": 8,
+    "failed_other_after_extracted": 0,
+    "failed_other_truncated_trace": 0
+   },
+   "never": {
+    "samples": 2016,
+    "failed_samples": 2016,
+    "candidates_total": 3761,
+    "samples_with_other": 1817,
+    "samples_with_other_no_placeholder": 29,
+    "failed_with_other": 1817,
+    "failed_with_other_no_placeholder": 29,
+    "failed_other_candidates": 2041,
+    "failed_other_no_placeholder": 30,
+    "failed_other_known_verified": 0,
+    "failed_other_before_extracted": 25,
+    "failed_other_after_extracted": 0,
+    "failed_other_truncated_trace": 5
+   }
+  },
+  "candidates_per_sample": {
+   "0": 209,
+   "1": 97,
+   "2": 1951,
+   "3": 183,
+   "4": 19,
+   "5+": 5
+  },
+  "theorems": {
+   "never": 126,
+   "mixed": 27,
+   "always": 1
+  }
+ },
+ "selection": {
+  "pool": 37,
+  "cap": 400,
+  "chosen": 37,
+  "sampled": false,
+  "checked": 37,
+  "kinds": {
+   "lean_error": 37
+  }
+ },
+ "extra_verified_candidates": [],
+ "failed_samples": 2231,
+ "flipped_samples": 0,
+ "flipped_fraction_of_failed": 0.0,
+ "flipped_by_class": {},
+ "flips": [],
+ "never_to_solved": [],
+ "lean": {
+  "checks": 37,
+  "cpu_seconds": 108.312904,
+  "check_wall_seconds": 127.36947714560665,
+  "passes": [
+   {
+    "checked": 37,
+    "workers": 2,
+    "host": "login-2",
+    "wall_seconds": 64.4568687910214,
+    "children_cpu_seconds": 108.434592,
+    "gpu_seconds": 0
+   }
+  ]
+ },
+ "material": false
+}

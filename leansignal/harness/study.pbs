@@ -1,0 +1,22 @@
+#!/bin/bash
+# Cluster example: the PBS job script the study used on its own GPU cluster
+# (project, queue, image and bind mounts are that cluster's). Adapt to your scheduler.
+#PBS -P <project>
+#PBS -q auto_free
+#PBS -N leansignal
+#PBS -l select=1:ngpus=1:ncpus=12:mem=200GB
+set -eo pipefail
+umask 027
+source /etc/profile.d/modules.sh
+module load singularity
+set -u
+export APPTAINERENV_CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:?GPU mask missing}"
+export APPTAINERENV_PYTHONNOUSERSITE=1
+export APPTAINERENV_PYTHONUNBUFFERED=1
+export APPTAINERENV_HF_HUB_OFFLINE=1
+export APPTAINERENV_VLLM_USE_V1=0
+export APPTAINERENV_TMPDIR="${TMPDIR:-/tmp}"
+export APPTAINERENV_PBS_JOBID="${PBS_JOBID:?job id missing}"
+cd "${LEANSIGNAL_SOURCE}"
+singularity exec --nv --cleanenv --bind /scratch --pwd "${LEANSIGNAL_SOURCE}" "${LEANSIGNAL_IMAGE}" "${LEANSIGNAL_PYTHON}" \
+  -m "${LEANSIGNAL_MODULE}" ${LEANSIGNAL_ARGS//;/ }

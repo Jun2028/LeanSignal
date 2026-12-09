@@ -1,0 +1,584 @@
+{
+ "status": "post-hoc descriptive sensitivity to the 2x2 in read.py; linearity assumed, no threshold, bar or verdict",
+ "provenance": {
+  "pairs_sha256": "6f0b673ee1426500b5215ba4ed691a7e95e98f3679a2da649c2f7fc481b23b18",
+  "table": {
+   "path": "work/leansignal-386-printed/table.csv",
+   "sha256": "4ca042a91da95df85c32f4f28f6dfa26c89dda252b587222ada1f9367ba702c7"
+  },
+  "record_script_sha": "2020729e47c1e323c244519379d3ad33f2365dfc7782f3d7cec7d7c37520a54d",
+  "sensitivity_script_sha": "0c31c967aa492994e65b4b03b64a1f4bcbb42a959ee36eed28e1f57719c056d5",
+  "analysis_module_sha": "359f3b8996e89ac4d1c3af3981823cca20751c9c04f828e87eec4b430d6951c2",
+  "record": "386o-joint-control"
+ },
+ "design": "OLS on pair gaps: gap ~ 1 + dlp + dlen; intercept read at equal surprise and equal line length; theorem-clustered bootstrap, 2000 reps, seed 386",
+ "coverage": {
+  "paired_rows": 3527,
+  "missing": {
+   "plant": 42,
+   "failure": 5
+  }
+ },
+ "banks": {
+  "deepseek-minif2f": {
+   "all": {
+    "n_pairs": 646,
+    "n_theorems": 88,
+    "mean_plant_shift_l4": 228.48304569504646,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       19.675977835591038,
+       18.418673612190013,
+       -0.22226702481908317
+      ],
+      "intercept_ci": [
+       6.68580495650853,
+       31.636233622677334
+      ],
+      "mean_gap": 19.072485543343653,
+      "controlled_ratio": 1.0861157018269632
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.030718746836708413,
+       -0.39420345042709737,
+       -0.0010219041805159704
+      ],
+      "intercept_ci": [
+       0.0182677172500718,
+       0.0427812607523586
+      ],
+      "mean_gap": 0.06521204099049185,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.0038255191691538423,
+       -0.3557028708887536,
+       0.00017109710792098282
+      ],
+      "intercept_ci": [
+       -0.007030610098885733,
+       -0.0007211001595370341
+      ],
+      "mean_gap": 0.023217212840157604,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "tactic-failed": {
+    "n_pairs": 438,
+    "n_theorems": 68,
+    "mean_plant_shift_l4": 228.14814098401826,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       25.15423947703406,
+       13.999848332579305,
+       0.015951256134934644
+      ],
+      "intercept_ci": [
+       7.901927193006637,
+       39.89547700965849
+      ],
+      "mean_gap": 23.821719301369864,
+      "controlled_ratio": 1.1102539751958624
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.04298486145044055,
+       -0.3737040215467376,
+       -0.0011132223604111188
+      ],
+      "intercept_ci": [
+       0.02719881276059543,
+       0.059973944041357335
+      ],
+      "mean_gap": 0.08144222800762649,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.005816868499368416,
+       -0.3588283907408443,
+       0.0001429559210251839
+      ],
+      "intercept_ci": [
+       -0.01019415314805718,
+       -0.0014858708329485845
+      ],
+      "mean_gap": 0.026018725764471794,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "unsolved-goals": {
+    "n_pairs": 68,
+    "n_theorems": 25,
+    "mean_plant_shift_l4": 234.1758025,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       16.673938522702326,
+       -8.466482945022586,
+       -0.454699588831755
+      ],
+      "intercept_ci": [
+       -12.280895181175818,
+       49.60428493980677
+      ],
+      "mean_gap": 18.679322779411763,
+      "controlled_ratio": 1.0712026534966281
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       -0.011253069574756613,
+       -0.5228289160114006,
+       -0.0005409526049659607
+      ],
+      "intercept_ci": [
+       -0.02897143567706077,
+       0.004797229205492554
+      ],
+      "mean_gap": -0.019435482773190495,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       0.004568948405714733,
+       -0.407300114831954,
+       0.00025779454531159085
+      ],
+      "intercept_ci": [
+       0.00115052997482835,
+       0.007609184176496943
+      ],
+      "mean_gap": -0.005061637791610824,
+      "controlled_ratio": null
+     }
+    }
+   }
+  },
+  "deepseek-minif2f-test": {
+   "all": {
+    "n_pairs": 956,
+    "n_theorems": 92,
+    "mean_plant_shift_l4": 232.14885542050206,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       19.987495815717693,
+       18.17606347997423,
+       0.16902874177792904
+      ],
+      "intercept_ci": [
+       11.184052124637988,
+       29.47485279634197
+      ],
+      "mean_gap": 18.90168944665272,
+      "controlled_ratio": 1.0860977573183095
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.03306259047608731,
+       -0.45940325104385765,
+       -0.0006303092828194316
+      ],
+      "intercept_ci": [
+       0.02128367619911363,
+       0.0436736327328263
+      ],
+      "mean_gap": 0.06596180485126218,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.005441431220036565,
+       -0.3449381088191725,
+       0.00012357447404845608
+      ],
+      "intercept_ci": [
+       -0.009228004023571067,
+       -0.002284195147838434
+      ],
+      "mean_gap": 0.020154603324039674,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "tactic-failed": {
+    "n_pairs": 635,
+    "n_theorems": 82,
+    "mean_plant_shift_l4": 230.69314781417324,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       29.466289310362953,
+       10.301529458392235,
+       0.15241450350443375
+      ],
+      "intercept_ci": [
+       17.225141603645515,
+       39.77438022232599
+      ],
+      "mean_gap": 28.839576886614175,
+      "controlled_ratio": 1.1277293651309421
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.045660816617581895,
+       -0.4074201425076078,
+       -0.0005367752869999697
+      ],
+      "intercept_ci": [
+       0.026704751220805397,
+       0.06434328686941318
+      ],
+      "mean_gap": 0.08027048597782412,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.007335255758324897,
+       -0.3486438155450694,
+       9.491682174006096e-05
+      ],
+      "intercept_ci": [
+       -0.011992000798730714,
+       -0.003154359488290125
+      ],
+      "mean_gap": 0.0232730095758246,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "unsolved-goals": {
+    "n_pairs": 122,
+    "n_theorems": 38,
+    "mean_plant_shift_l4": 237.51354033606555,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       0.5225167782859016,
+       168.28064340751496,
+       0.008252803346329204
+      ],
+      "intercept_ci": [
+       -14.256943581552994,
+       14.674879920419231
+      ],
+      "mean_gap": 4.543415008196721,
+      "controlled_ratio": 1.0021999452222663
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       -0.004259472810714462,
+       -0.8386277565099812,
+       -0.0003736853200152305
+      ],
+      "intercept_ci": [
+       -0.012175644459069435,
+       0.004977150071574823
+      ],
+      "mean_gap": -0.026505610277050607,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       0.001120631335891219,
+       -0.3275526239022489,
+       7.436366896182821e-05
+      ],
+      "intercept_ci": [
+       -0.0013716951723148692,
+       0.003294051646186773
+      ],
+      "mean_gap": -0.006105532975164451,
+      "controlled_ratio": null
+     }
+    }
+   }
+  },
+  "goedel-minif2f": {
+   "all": {
+    "n_pairs": 775,
+    "n_theorems": 93,
+    "mean_plant_shift_l4": 846.4410807135484,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       47.62494757979878,
+       -378.8746619615384,
+       -0.837558338127718
+      ],
+      "intercept_ci": [
+       -17.438170561708457,
+       114.53591612821533
+      ],
+      "mean_gap": 90.0282671135484,
+      "controlled_ratio": 1.0562649293198896
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.035937049684970274,
+       -0.5023677352062716,
+       -0.0008604270835030684
+      ],
+      "intercept_ci": [
+       0.025088536160262173,
+       0.046172355750871516
+      ],
+      "mean_gap": 0.09092773396903553,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.006427203095712072,
+       -0.36063147579413096,
+       0.00014328508893646626
+      ],
+      "intercept_ci": [
+       -0.009837684794789484,
+       -0.0028329081734867357
+      ],
+      "mean_gap": 0.02929488966332234,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "tactic-failed": {
+    "n_pairs": 427,
+    "n_theorems": 66,
+    "mean_plant_shift_l4": 863.9760247751756,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       135.10181127398405,
+       -217.9350134428647,
+       1.235821834090404
+      ],
+      "intercept_ci": [
+       39.758629969198,
+       221.2531046280364
+      ],
+      "mean_gap": 152.7336792529274,
+      "controlled_ratio": 1.1563721763102632
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.05008805353719095,
+       -0.4472732001266105,
+       -0.0007499682113898212
+      ],
+      "intercept_ci": [
+       0.03482901046915289,
+       0.06590178993655525
+      ],
+      "mean_gap": 0.11328799435394935,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.007818961001197645,
+       -0.3626752982259178,
+       0.00013355949061373022
+      ],
+      "intercept_ci": [
+       -0.012442205843074441,
+       -0.0035030828074570507
+      ],
+      "mean_gap": 0.03733055702220161,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "unsolved-goals": {
+    "n_pairs": 102,
+    "n_theorems": 30,
+    "mean_plant_shift_l4": 838.8446912647057,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       70.07455295871972,
+       -477.3345735638427,
+       -2.8986460684773694
+      ],
+      "intercept_ci": [
+       -13.006645745401764,
+       171.8222324833525
+      ],
+      "mean_gap": 60.30870557843135,
+      "controlled_ratio": 1.0835369809077173
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       6.590613984305246e-05,
+       -0.861643177141258,
+       -0.0001137750041759612
+      ],
+      "intercept_ci": [
+       -0.012018298776978943,
+       0.00998478347190723
+      ],
+      "mean_gap": -0.007827161878742458,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.0036032901582956525,
+       -0.44024615712826004,
+       -3.4002779950312937e-05
+      ],
+      "intercept_ci": [
+       -0.009284956598062388,
+       0.003048826432788622
+      ],
+      "mean_gap": -0.007590265013515463,
+      "controlled_ratio": null
+     }
+    }
+   }
+  },
+  "goedel-minif2f-test": {
+   "all": {
+    "n_pairs": 1150,
+    "n_theorems": 120,
+    "mean_plant_shift_l4": 838.2998573130434,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       107.94343848092015,
+       -259.8157399861389,
+       -1.1240258181058367
+      ],
+      "intercept_ci": [
+       62.15180481237864,
+       153.01146756198634
+      ],
+      "mean_gap": 131.95564385652176,
+      "controlled_ratio": 1.1287647105498806
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.027003075215388205,
+       -0.542752213317056,
+       -0.0006922085039895951
+      ],
+      "intercept_ci": [
+       0.01815521680678904,
+       0.03580241758762727
+      ],
+      "mean_gap": 0.07351995548904429,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.00554778824272286,
+       -0.3803368257603844,
+       7.923489409366875e-05
+      ],
+      "intercept_ci": [
+       -0.00902245450654577,
+       -0.0025227061646761802
+      ],
+      "mean_gap": 0.02580723119971619,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "tactic-failed": {
+    "n_pairs": 710,
+    "n_theorems": 99,
+    "mean_plant_shift_l4": 810.215372315493,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       137.2642800750074,
+       -278.20666417934086,
+       -0.34699874393045366
+      ],
+      "intercept_ci": [
+       77.71876626095381,
+       195.53249579324452
+      ],
+      "mean_gap": 167.6142115746479,
+      "controlled_ratio": 1.1694170275771534
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       0.04006008934066995,
+       -0.5360683679786379,
+       -0.0007756470504191341
+      ],
+      "intercept_ci": [
+       0.029865764203134512,
+       0.05052981234823631
+      ],
+      "mean_gap": 0.09890015882927941,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       -0.008564098099630468,
+       -0.3978730511064716,
+       0.00011984316327316103
+      ],
+      "intercept_ci": [
+       -0.012889797185806899,
+       -0.004700684306653794
+      ],
+      "mean_gap": 0.03276996025981035,
+      "controlled_ratio": null
+     }
+    }
+   },
+   "unsolved-goals": {
+    "n_pairs": 185,
+    "n_theorems": 45,
+    "mean_plant_shift_l4": 848.5419109405406,
+    "fits": {
+     "hs_l4": {
+      "coef_intercept_dlp_dlen": [
+       125.80091284568525,
+       -439.44141505078926,
+       -2.9578370367397517
+      ],
+      "intercept_ci": [
+       25.42724817859042,
+       225.32943419150254
+      ],
+      "mean_gap": 115.68624903243243,
+      "controlled_ratio": 1.1482553910698943
+     },
+     "entropy": {
+      "coef_intercept_dlp_dlen": [
+       -0.01322256692022504,
+       -0.719962368387759,
+       -8.607004420212228e-05
+      ],
+      "intercept_ci": [
+       -0.022213819145167815,
+       -0.003992316747786547
+      ],
+      "mean_gap": -0.021431975378551616,
+      "controlled_ratio": null
+     },
+     "mass_above": {
+      "coef_intercept_dlp_dlen": [
+       0.0011105653291542115,
+       -0.3716785873299713,
+       -3.348430155014628e-05
+      ],
+      "intercept_ci": [
+       -0.002602685880636366,
+       0.004260029681134636
+      ],
+      "mean_gap": -0.003108284206354405,
+      "controlled_ratio": null
+     }
+    }
+   }
+  }
+ }
+}

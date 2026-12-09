@@ -1,0 +1,769 @@
+{
+ "per_bank": {
+  "goedel-minif2f": {
+   "attempts": 3816,
+   "passed": 2765,
+   "s1": {
+    "within": 0.49970845481049564,
+    "pairs": 3430,
+    "mixed_theorems": 97,
+    "samples": 3816,
+    "positives": 2765,
+    "low95": 0.4876831283601913,
+    "high95": 0.5138934099805551,
+    "low_bonferroni": 0.4861508550509198,
+    "high_bonferroni": 0.5163017995639617
+   },
+   "s2": {
+    "within": 0.5,
+    "pairs": 3086,
+    "mixed_theorems": 95,
+    "samples": 3603,
+    "positives": 2699,
+    "low95": 0.5,
+    "high95": 0.5,
+    "low_bonferroni": 0.5,
+    "high_bonferroni": 0.5
+   },
+   "s3_proved": {
+    "within": 0.5252754374594945,
+    "pairs": 3086,
+    "mixed_theorems": 95,
+    "samples": 3603,
+    "positives": 2699,
+    "low95": 0.4832012995172233,
+    "high95": 0.566527584011164,
+    "low_bonferroni": 0.4757289999280807,
+    "high_bonferroni": 0.5716033446629221
+   },
+   "s3_refuted": {
+    "within": 0.49773169151004537,
+    "pairs": 3086,
+    "mixed_theorems": 95,
+    "samples": 3603,
+    "positives": 2699,
+    "low95": 0.4921843011887137,
+    "high95": 0.5,
+    "low_bonferroni": 0.49096147159938863,
+    "high_bonferroni": 0.5
+   },
+   "s3_labelled": {
+    "within": 0.5252754374594945,
+    "pairs": 3086,
+    "mixed_theorems": 95,
+    "samples": 3603,
+    "positives": 2699,
+    "low95": 0.4832012995172233,
+    "high95": 0.566527584011164,
+    "low_bonferroni": 0.4757289999280807,
+    "high_bonferroni": 0.5716033446629221
+   },
+   "neg_length": {
+    "within": 0.5491253644314869,
+    "pairs": 3430,
+    "mixed_theorems": 97,
+    "samples": 3816,
+    "positives": 2765,
+    "low95": 0.5015915391925879,
+    "high95": 0.5966274727704437,
+    "low_bonferroni": 0.4967716826644366,
+    "high_bonferroni": 0.6017289724198174
+   },
+   "confidence": {
+    "within": 0.5104956268221574,
+    "pairs": 3430,
+    "mixed_theorems": 97,
+    "samples": 3816,
+    "positives": 2765,
+    "low95": 0.4673769694641594,
+    "high95": 0.55660549825808,
+    "low_bonferroni": 0.460180275562755,
+    "high_bonferroni": 0.5623622745215502
+   },
+   "s1_minus_neg_length": {
+    "diff": -0.04941690962099125,
+    "low95": -0.0945603030229921,
+    "high95": -0.004475776131542714
+   },
+   "s1_minus_confidence": {
+    "diff": -0.010787172011661808,
+    "low95": -0.05502520703033033,
+    "high95": 0.031123362779891233
+   },
+   "s2_minus_neg_length": {
+    "diff": -0.04455605962410888,
+    "low95": -0.09087277492042922,
+    "high95": 0.0019423334770098677
+   },
+   "s2_minus_confidence": {
+    "diff": 0.0,
+    "low95": -0.04634947402356858,
+    "high95": 0.04317928068088217
+   }
+  },
+  "goedel-proofnet": {
+   "attempts": 2149,
+   "passed": 233,
+   "s1": {
+    "within": 0.5408057851239669,
+    "pairs": 968,
+    "mixed_theorems": 27,
+    "samples": 2149,
+    "positives": 233,
+    "low95": 0.4993405118088663,
+    "high95": 0.5846356542617047,
+    "low_bonferroni": 0.49464456227796294,
+    "high_bonferroni": 0.5911966348804572
+   },
+   "s2": {
+    "within": 0.5,
+    "pairs": 799,
+    "mixed_theorems": 27,
+    "samples": 1822,
+    "positives": 213,
+    "low95": 0.5,
+    "high95": 0.5,
+    "low_bonferroni": 0.5,
+    "high_bonferroni": 0.5
+   },
+   "s3_proved": {
+    "within": 0.5638297872340425,
+    "pairs": 799,
+    "mixed_theorems": 27,
+    "samples": 1822,
+    "positives": 213,
+    "low95": 0.5020436728395062,
+    "high95": 0.6387823472328412,
+    "low_bonferroni": 0.4949402999857553,
+    "high_bonferroni": 0.6511237551072523
+   },
+   "s3_refuted": {
+    "within": 0.5,
+    "pairs": 799,
+    "mixed_theorems": 27,
+    "samples": 1822,
+    "positives": 213,
+    "low95": 0.5,
+    "high95": 0.5,
+    "low_bonferroni": 0.5,
+    "high_bonferroni": 0.5
+   },
+   "s3_labelled": {
+    "within": 0.5638297872340425,
+    "pairs": 799,
+    "mixed_theorems": 27,
+    "samples": 1822,
+    "positives": 213,
+    "low95": 0.5020436728395062,
+    "high95": 0.6387823472328412,
+    "low_bonferroni": 0.4949402999857553,
+    "high_bonferroni": 0.6511237551072523
+   },
+   "neg_length": {
+    "within": 0.5640495867768595,
+    "pairs": 968,
+    "mixed_theorems": 27,
+    "samples": 2149,
+    "positives": 233,
+    "low95": 0.49035451121663665,
+    "high95": 0.6430922569751243,
+    "low_bonferroni": 0.4777480292460507,
+    "high_bonferroni": 0.6517542270498891
+   },
+   "confidence": {
+    "within": 0.5495867768595041,
+    "pairs": 968,
+    "mixed_theorems": 27,
+    "samples": 2149,
+    "positives": 233,
+    "low95": 0.47445222381917196,
+    "high95": 0.627832331470467,
+    "low_bonferroni": 0.4652688119542547,
+    "high_bonferroni": 0.6401255997147884
+   },
+   "s1_minus_neg_length": {
+    "diff": -0.02324380165289256,
+    "low95": -0.10529667248553254,
+    "high95": 0.06316021878455018
+   },
+   "s1_minus_confidence": {
+    "diff": -0.00878099173553719,
+    "low95": -0.09323140912201866,
+    "high95": 0.06989437544064908
+   },
+   "s2_minus_neg_length": {
+    "diff": -0.041927409261576974,
+    "low95": -0.11389066951566951,
+    "high95": 0.03261483349700916
+   },
+   "s2_minus_confidence": {
+    "diff": -0.028160200250312892,
+    "low95": -0.10914065231373617,
+    "high95": 0.04091564207481701
+   }
+  },
+  "goedel-leanworkbook": {
+   "attempts": 1546,
+   "passed": 381,
+   "s1": {
+    "within": 0.4938875305623472,
+    "pairs": 409,
+    "mixed_theorems": 37,
+    "samples": 1546,
+    "positives": 381,
+    "low95": 0.47375508868857225,
+    "high95": 0.5135508882866606,
+    "low_bonferroni": 0.47033789221580113,
+    "high_bonferroni": 0.5166082756333181
+   },
+   "s2": {
+    "within": 0.5,
+    "pairs": 363,
+    "mixed_theorems": 36,
+    "samples": 1267,
+    "positives": 364,
+    "low95": 0.5,
+    "high95": 0.5,
+    "low_bonferroni": 0.5,
+    "high_bonferroni": 0.5
+   },
+   "s3_proved": {
+    "within": 0.5743801652892562,
+    "pairs": 363,
+    "mixed_theorems": 36,
+    "samples": 1267,
+    "positives": 364,
+    "low95": 0.4984651690503377,
+    "high95": 0.6468695398951659,
+    "low_bonferroni": 0.48927577906540975,
+    "high_bonferroni": 0.6578947368421053
+   },
+   "s3_refuted": {
+    "within": 0.5,
+    "pairs": 363,
+    "mixed_theorems": 36,
+    "samples": 1267,
+    "positives": 364,
+    "low95": 0.5,
+    "high95": 0.5,
+    "low_bonferroni": 0.5,
+    "high_bonferroni": 0.5
+   },
+   "s3_labelled": {
+    "within": 0.5743801652892562,
+    "pairs": 363,
+    "mixed_theorems": 36,
+    "samples": 1267,
+    "positives": 364,
+    "low95": 0.4984651690503377,
+    "high95": 0.6468695398951659,
+    "low_bonferroni": 0.48927577906540975,
+    "high_bonferroni": 0.6578947368421053
+   },
+   "neg_length": {
+    "within": 0.6674816625916871,
+    "pairs": 409,
+    "mixed_theorems": 37,
+    "samples": 1546,
+    "positives": 381,
+    "low95": 0.5770813013347023,
+    "high95": 0.7526085069444444,
+    "low_bonferroni": 0.5591790302267002,
+    "high_bonferroni": 0.7595027247956404
+   },
+   "confidence": {
+    "within": 0.5036674816625917,
+    "pairs": 409,
+    "mixed_theorems": 37,
+    "samples": 1546,
+    "positives": 381,
+    "low95": 0.40943987115246955,
+    "high95": 0.5920531189269518,
+    "low_bonferroni": 0.39611894622905525,
+    "high_bonferroni": 0.6101739518287244
+   },
+   "s1_minus_neg_length": {
+    "diff": -0.17359413202933985,
+    "low95": -0.2557382341255508,
+    "high95": -0.08739911334665242
+   },
+   "s1_minus_confidence": {
+    "diff": -0.009779951100244499,
+    "low95": -0.10001937984496125,
+    "high95": 0.08833279247732176
+   },
+   "s2_minus_neg_length": {
+    "diff": -0.16391184573002754,
+    "low95": -0.2540994927995653,
+    "high95": -0.06228892700590814
+   },
+   "s2_minus_confidence": {
+    "diff": -0.004132231404958678,
+    "low95": -0.10790300889987099,
+    "high95": 0.09702949217874583
+   }
+  },
+  "deepseek-minif2f": {
+   "attempts": 3904,
+   "passed": 2654,
+   "s1": {
+    "within": 0.503319357092942,
+    "pairs": 2862,
+    "mixed_theorems": 93,
+    "samples": 3904,
+    "positives": 2654,
+    "low95": 0.4895390490818434,
+    "high95": 0.5174248979233788,
+    "low_bonferroni": 0.48767147298667207,
+    "high_bonferroni": 0.5187866080698865
+   },
+   "s2": {
+    "within": 0.49943117178612056,
+    "pairs": 2637,
+    "mixed_theorems": 91,
+    "samples": 3724,
+    "positives": 2591,
+    "low95": 0.4984766543881279,
+    "high95": 0.5,
+    "low_bonferroni": 0.49830169993131596,
+    "high_bonferroni": 0.5
+   },
+   "s3_proved": {
+    "within": 0.5161350844277673,
+    "pairs": 2665,
+    "mixed_theorems": 92,
+    "samples": 3739,
+    "positives": 2591,
+    "low95": 0.47997543285185673,
+    "high95": 0.5533773617034894,
+    "low_bonferroni": 0.4756204566934418,
+    "high_bonferroni": 0.5599412766635208
+   },
+   "s3_refuted": {
+    "within": 0.4973733583489681,
+    "pairs": 2665,
+    "mixed_theorems": 92,
+    "samples": 3739,
+    "positives": 2591,
+    "low95": 0.4917320390504005,
+    "high95": 0.5,
+    "low_bonferroni": 0.4901217851181449,
+    "high_bonferroni": 0.5
+   },
+   "s3_labelled": {
+    "within": 0.5135084427767355,
+    "pairs": 2665,
+    "mixed_theorems": 92,
+    "samples": 3739,
+    "positives": 2591,
+    "low95": 0.4773551499252266,
+    "high95": 0.5516056232218914,
+    "low_bonferroni": 0.47314958701396503,
+    "high_bonferroni": 0.5578325656998718
+   },
+   "neg_length": {
+    "within": 0.5433263452131377,
+    "pairs": 2862,
+    "mixed_theorems": 93,
+    "samples": 3904,
+    "positives": 2654,
+    "low95": 0.4952113822820105,
+    "high95": 0.5952015859153089,
+    "low_bonferroni": 0.48884438574198363,
+    "high_bonferroni": 0.6022302673928142
+   },
+   "confidence": {
+    "within": 0.526554856743536,
+    "pairs": 2862,
+    "mixed_theorems": 93,
+    "samples": 3904,
+    "positives": 2654,
+    "low95": 0.47861552483670056,
+    "high95": 0.5721904156384174,
+    "low_bonferroni": 0.4730955361650583,
+    "high_bonferroni": 0.5789673938862016
+   },
+   "s1_minus_neg_length": {
+    "diff": -0.040006988120195666,
+    "low95": -0.09320406906219063,
+    "high95": 0.010593858131487858
+   },
+   "s1_minus_confidence": {
+    "diff": -0.02323549965059399,
+    "low95": -0.07111866325811252,
+    "high95": 0.026273714382740114
+   },
+   "s2_minus_neg_length": {
+    "diff": -0.03830109973454683,
+    "low95": -0.09135216855179142,
+    "high95": 0.011673416427108814
+   },
+   "s2_minus_confidence": {
+    "diff": -0.021994690936670457,
+    "low95": -0.07006092719251626,
+    "high95": 0.02781813681866254
+   }
+  }
+ },
+ "goedel_pooled": {
+  "attempts": 7511,
+  "passed": 3379,
+  "s1": {
+   "within": 0.5074890784272935,
+   "pairs": 4807,
+   "mixed_theorems": 161,
+   "samples": 7511,
+   "positives": 3379,
+   "low95": 0.4947956439731882,
+   "high95": 0.5203438388385963,
+   "low_bonferroni": 0.49309086807521135,
+   "high_bonferroni": 0.5225519505226358
+  },
+  "s2": {
+   "within": 0.5,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.5,
+   "high95": 0.5,
+   "low_bonferroni": 0.5,
+   "high_bonferroni": 0.5
+  },
+  "s3_proved": {
+   "within": 0.536723163841808,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.5017731066563613,
+   "high95": 0.5678211140068568,
+   "low_bonferroni": 0.4954222500190553,
+   "high_bonferroni": 0.5724830595554589
+  },
+  "s3_refuted": {
+   "within": 0.4983521657250471,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.4945136753021431,
+   "high95": 0.5,
+   "low_bonferroni": 0.49350271956182723,
+   "high_bonferroni": 0.5
+  },
+  "s3_labelled": {
+   "within": 0.536723163841808,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.5017731066563613,
+   "high95": 0.5678211140068568,
+   "low_bonferroni": 0.4954222500190553,
+   "high_bonferroni": 0.5724830595554589
+  },
+  "neg_length": {
+   "within": 0.562200956937799,
+   "pairs": 4807,
+   "mixed_theorems": 161,
+   "samples": 7511,
+   "positives": 3379,
+   "low95": 0.5229680913014251,
+   "high95": 0.5985298560939855,
+   "low_bonferroni": 0.5176387194180466,
+   "high_bonferroni": 0.6041955827461954
+  },
+  "confidence": {
+   "within": 0.5177865612648221,
+   "pairs": 4807,
+   "mixed_theorems": 161,
+   "samples": 7511,
+   "positives": 3379,
+   "low95": 0.4803412079660761,
+   "high95": 0.5540008211927712,
+   "low_bonferroni": 0.4747613485805919,
+   "high_bonferroni": 0.559485684888875
+  },
+  "s1_minus_neg_length": {
+   "diff": -0.05471187851050551,
+   "low95": -0.09034412374868755,
+   "high95": -0.017674349157708956
+  },
+  "s1_minus_confidence": {
+   "diff": -0.010297482837528604,
+   "low95": -0.045677640599099525,
+   "high95": 0.025258676000917614
+  },
+  "s2_minus_neg_length": {
+   "diff": -0.0542608286252354,
+   "low95": -0.09345026636618038,
+   "high95": -0.01648875676519327
+  },
+  "s2_minus_confidence": {
+   "diff": -0.005649717514124294,
+   "low95": -0.04090198447837523,
+   "high95": 0.02990594167414123
+  }
+ },
+ "decision": {
+  "kept": [],
+  "verdict": "SEVENTH CEILING"
+ },
+ "goedel_pooled_restored_only": {
+  "attempts": 7234,
+  "passed": 3333,
+  "s1": {
+   "within": 0.510494097070398,
+   "pairs": 4574,
+   "mixed_theorems": 161,
+   "samples": 7234,
+   "positives": 3333,
+   "low95": 0.5013696918586197,
+   "high95": 0.5210371758771078,
+   "low_bonferroni": 0.500617738728131,
+   "high_bonferroni": 0.5222754742794005
+  },
+  "s2": {
+   "within": 0.5,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.5,
+   "high95": 0.5,
+   "low_bonferroni": 0.5,
+   "high_bonferroni": 0.5
+  },
+  "s3_proved": {
+   "within": 0.536723163841808,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.5017731066563613,
+   "high95": 0.5678211140068568,
+   "low_bonferroni": 0.4954222500190553,
+   "high_bonferroni": 0.5724830595554589
+  },
+  "s3_refuted": {
+   "within": 0.4983521657250471,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.4945136753021431,
+   "high95": 0.5,
+   "low_bonferroni": 0.49350271956182723,
+   "high_bonferroni": 0.5
+  },
+  "s3_labelled": {
+   "within": 0.536723163841808,
+   "pairs": 4248,
+   "mixed_theorems": 158,
+   "samples": 6692,
+   "positives": 3276,
+   "low95": 0.5017731066563613,
+   "high95": 0.5678211140068568,
+   "low_bonferroni": 0.4954222500190553,
+   "high_bonferroni": 0.5724830595554589
+  },
+  "neg_length": {
+   "within": 0.5646042850896371,
+   "pairs": 4574,
+   "mixed_theorems": 161,
+   "samples": 7234,
+   "positives": 3333,
+   "low95": 0.5267164933962004,
+   "high95": 0.6019330138220164,
+   "low_bonferroni": 0.5197295520332609,
+   "high_bonferroni": 0.606106110255305
+  },
+  "confidence": {
+   "within": 0.5161783996501967,
+   "pairs": 4574,
+   "mixed_theorems": 161,
+   "samples": 7234,
+   "positives": 3333,
+   "low95": 0.47909331991070225,
+   "high95": 0.5527039022002751,
+   "low_bonferroni": 0.47471718224866877,
+   "high_bonferroni": 0.5576527939325653
+  },
+  "s1_minus_neg_length": {
+   "diff": -0.054110188019239176,
+   "low95": -0.09000925297630687,
+   "high95": -0.016835985481257212
+  },
+  "s1_minus_confidence": {
+   "diff": -0.005684302579798863,
+   "low95": -0.041092977443894,
+   "high95": 0.031217290268352644
+  },
+  "s2_minus_neg_length": {
+   "diff": -0.0542608286252354,
+   "low95": -0.09345026636618038,
+   "high95": -0.01648875676519327
+  },
+  "s2_minus_confidence": {
+   "diff": -0.005649717514124294,
+   "low95": -0.04090198447837523,
+   "high95": 0.02990594167414123
+  }
+ },
+ "population": {
+  "goedel-minif2f": {
+   "attempts": 3816,
+   "restored": 3744,
+   "compile_kinds": {
+    "elaborates": 3693,
+    "lean_error": 51,
+    "no_theorem": 72
+   },
+   "elaborates": 3693,
+   "sketch_complete": 4,
+   "s2_defined": 3603,
+   "s3_defined": 3603,
+   "confidence_missing": 0
+  },
+  "goedel-proofnet": {
+   "attempts": 2149,
+   "restored": 1995,
+   "compile_kinds": {
+    "lean_error": 157,
+    "elaborates": 1838,
+    "no_theorem": 154
+   },
+   "elaborates": 1838,
+   "sketch_complete": 1,
+   "s2_defined": 1822,
+   "s3_defined": 1822,
+   "confidence_missing": 0
+  },
+  "goedel-leanworkbook": {
+   "attempts": 1546,
+   "restored": 1495,
+   "compile_kinds": {
+    "elaborates": 1432,
+    "no_theorem": 51,
+    "lean_error": 63
+   },
+   "elaborates": 1432,
+   "sketch_complete": 0,
+   "s2_defined": 1267,
+   "s3_defined": 1267,
+   "confidence_missing": 0
+  },
+  "deepseek-minif2f": {
+   "attempts": 3904,
+   "restored": 3843,
+   "compile_kinds": {
+    "elaborates": 3769,
+    "no_theorem": 60,
+    "lean_error": 74,
+    "search_tactic": 1
+   },
+   "elaborates": 3769,
+   "sketch_complete": 1,
+   "s2_defined": 3724,
+   "s3_defined": 3739,
+   "confidence_missing": 0
+  }
+ },
+ "redundancy": {
+  "goedel-minif2f": {
+   "final_norms": {
+    "never": {
+     "theorems": 42,
+     "mean": 0.19033311992864346
+    },
+    "mixed": {
+     "theorems": 69,
+     "mean": 0.3365568484634751
+    }
+   },
+   "sketch_norms": {
+    "never": {
+     "theorems": 42,
+     "mean": 0.32158067891010755
+    },
+    "mixed": {
+     "theorems": 68,
+     "mean": 0.443261653738221
+    }
+   }
+  },
+  "goedel-proofnet": {
+   "final_norms": {
+    "never": {
+     "theorems": 126,
+     "mean": 0.17554874124330969
+    },
+    "mixed": {
+     "theorems": 24,
+     "mean": 0.33649102930738023
+    }
+   },
+   "sketch_norms": {
+    "never": {
+     "theorems": 126,
+     "mean": 0.4123810927403647
+    },
+    "mixed": {
+     "theorems": 24,
+     "mean": 0.5123369557397335
+    }
+   }
+  },
+  "goedel-leanworkbook": {
+   "final_norms": {
+    "never": {
+     "theorems": 137,
+     "mean": 0.25735604005231544
+    },
+    "mixed": {
+     "theorems": 28,
+     "mean": 0.3515077951160948
+    }
+   },
+   "sketch_norms": {
+    "never": {
+     "theorems": 134,
+     "mean": 0.31080711391925053
+    },
+    "mixed": {
+     "theorems": 28,
+     "mean": 0.5219687891029775
+    }
+   }
+  },
+  "deepseek-minif2f": {
+   "final_norms": {
+    "never": {
+     "theorems": 51,
+     "mean": 0.30967419487718145
+    },
+    "mixed": {
+     "theorems": 60,
+     "mean": 0.36856721412448223
+    }
+   },
+   "sketch_norms": {
+    "never": {
+     "theorems": 51,
+     "mean": 0.5651118386838645
+    },
+    "mixed": {
+     "theorems": 61,
+     "mean": 0.5325367227313401
+    }
+   }
+  }
+ },
+ "lean": {
+  "compiles": 6228,
+  "cpu_seconds": 15334.116640000038,
+  "wall_seconds": 20223.47081586742,
+  "retried": 0
+ }
+}

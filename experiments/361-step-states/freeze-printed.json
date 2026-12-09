@@ -1,0 +1,15 @@
+{
+ "module": "c3d91cd285a548d9eec0e1ba40c01417a1c62f9f6f930c79282f3762f2022b63",
+ "plan": "6be9cfa02a16d5d5031fb6aa5e3241fedd4e04dc87431c19061a7b32b323ecf7",
+ "amendment": "ef97762bb0155be49f1dfc127df496c16fe33eec28c3a4f4a04db2f5df30f0e0",
+ "pairs_sha256": "e928073c8ae3a8f2002ea1cff8dad54a0ca4e34bc915e0d67fdccc3f7929fbe6",
+ "banks": [
+  "goedel-minif2f",
+  "deepseek-minif2f",
+  "goedel-minif2f-test",
+  "deepseek-minif2f-test",
+  "proofnet-test"
+ ],
+ "inputs_sha256": "0f4822f34052c89079d9b440d864d20b5e1df72c4f8178fce9c5c9756643da0f",
+ "n_inputs": 2268
+}

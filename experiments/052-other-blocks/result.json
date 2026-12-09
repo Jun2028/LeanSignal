@@ -1,0 +1,122 @@
+{
+ "summary": {
+  "by_class": {
+   "always": {
+    "samples": 1680,
+    "failed_samples": 0,
+    "candidates_total": 3389,
+    "samples_with_other": 1680,
+    "samples_with_other_no_placeholder": 4
+   },
+   "mixed": {
+    "samples": 1552,
+    "failed_samples": 467,
+    "candidates_total": 3157,
+    "samples_with_other": 1547,
+    "samples_with_other_no_placeholder": 10,
+    "failed_with_other": 462,
+    "failed_with_other_no_placeholder": 6,
+    "failed_other_candidates": 500,
+    "failed_other_no_placeholder": 7,
+    "failed_other_known_verified": 0,
+    "failed_other_before_extracted": 7,
+    "failed_other_after_extracted": 0,
+    "failed_other_truncated_trace": 0
+   },
+   "never": {
+    "samples": 672,
+    "failed_samples": 672,
+    "candidates_total": 1344,
+    "samples_with_other": 632,
+    "samples_with_other_no_placeholder": 11,
+    "failed_with_other": 632,
+    "failed_with_other_no_placeholder": 11,
+    "failed_other_candidates": 751,
+    "failed_other_no_placeholder": 13,
+    "failed_other_known_verified": 0,
+    "failed_other_before_extracted": 10,
+    "failed_other_after_extracted": 0,
+    "failed_other_truncated_trace": 3
+   }
+  },
+  "candidates_per_sample": {
+   "0": 45,
+   "1": 37,
+   "2": 3665,
+   "3": 115,
+   "4": 34,
+   "5+": 8
+  },
+  "theorems": {
+   "never": 42,
+   "mixed": 97,
+   "always": 105
+  }
+ },
+ "selection": {
+  "pool": 19,
+  "cap": 400,
+  "chosen": 19,
+  "sampled": false,
+  "checked": 19,
+  "kinds": {
+   "verified": 4,
+   "lean_error": 15
+  }
+ },
+ "extra_verified_candidates": [
+  "061c6afa78124e1644df0dd76ea8ddd5f7b70470ca82ddc20593592ae764a5d7",
+  "8978642a8299e11e4ce30ea4418b5f555b3ff551ab093b14c0c168486bdf8a75",
+  "a2f1f7decc1c28fe9ab546af51d3798748315d040ce48a04322f9847d1d9ca60",
+  "b22b3e4773369e68ed5ba0f003e382452f60d3ee0e75da5e45d7473c0b676af7"
+ ],
+ "failed_samples": 1139,
+ "flipped_samples": 4,
+ "flipped_fraction_of_failed": 0.003511852502194908,
+ "flipped_by_class": {
+  "mixed": 4
+ },
+ "flips": [
+  {
+   "name": "mathd_numbertheory_136",
+   "sample": 14,
+   "kind": "lean_error",
+   "cls": "mixed"
+  },
+  {
+   "name": "mathd_numbertheory_37",
+   "sample": 8,
+   "kind": "lean_error",
+   "cls": "mixed"
+  },
+  {
+   "name": "mathd_numbertheory_37",
+   "sample": 5,
+   "kind": "lean_error",
+   "cls": "mixed"
+  },
+  {
+   "name": "numbertheory_nckeqnm1ckpnm1ckm1",
+   "sample": 8,
+   "kind": "lean_error",
+   "cls": "mixed"
+  }
+ ],
+ "never_to_solved": [],
+ "lean": {
+  "checks": 19,
+  "cpu_seconds": 62.913671,
+  "check_wall_seconds": 79.76905681262724,
+  "passes": [
+   {
+    "checked": 19,
+    "workers": 2,
+    "host": "login-2",
+    "wall_seconds": 40.96603429608513,
+    "children_cpu_seconds": 62.98325,
+    "gpu_seconds": 0
+   }
+  ]
+ },
+ "material": false
+}

@@ -1,0 +1,32 @@
+{
+ "created": "2026-11-26T16:40:01+0800",
+ "analysis": "376-four-current-false",
+ "issue": 580,
+ "module": "0acbbf5392e737dc0619798c1cc42e7ee81a19e6973dbbb6750174cc374a3657",
+ "plan": "5c1712a986614017c7b5c1030e572fc427aa3a175006d2792fc63d55bd053515",
+ "samples_per_statement": 16,
+ "draws": 64,
+ "lean_archive_sha256": "d48db361bccb3696799de620aec8588fb0afc33308ee34ec76541deb5406985e",
+ "inputs": {
+  "plan": "5c1712a986614017c7b5c1030e572fc427aa3a175006d2792fc63d55bd053515",
+  "module": "0acbbf5392e737dc0619798c1cc42e7ee81a19e6973dbbb6750174cc374a3657",
+  "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "bank_197": "d1b96aefc635c6e638ea2899fb2f3c0c70675c1a5885f3051cbe3d9881cc0347",
+  "bank_009": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+  "bank_summary": "1879d5085b2c0058d1c1f15734c35edc04c1c09c35c3eb9e3d33794af8016bb2",
+  "bank": "c7b81e34ae0b1ad1de37264769bff330a158fefaeeeaaf8eaa2eb0b8afef73dd",
+  "protocol": "9fa1e50fbce5e2ac0c755e0e5d5f55d415e64fc1f5167ef7a5daf8b685557ba2"
+ },
+ "compile_gate": {
+  "passed": 4,
+  "total": 4
+ },
+ "expected": {
+  "statements": 4,
+  "draws": 64,
+  "splits": {
+   "valid": 1,
+   "test": 3
+  }
+ }
+}

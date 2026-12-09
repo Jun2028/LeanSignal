@@ -1,0 +1,45 @@
+{
+  "created": "2026-11-26T05:55:40+08:00",
+  "module": {
+    "path": "leansignal/analysis/resample_forecast.py",
+    "sha": "1ca07138bf876f90a707c689a8ff4ce43341d825c2eafb6f7c470175569b55d8"
+  },
+  "plan": {
+    "path": "experiments/367-resample-forecast/PLAN.md",
+    "sha": "81e808fc01e497f3120d4092d5926b0502d335e0abf1ff5204bfc5f5ef38aa35"
+  },
+  "decision": {
+    "path": "experiments/362-resample-vs-refute/DECISION.md",
+    "sha": "d60416e334fb2eac21a883c47b55daa44d415890902c9180498a41d91c4fcf1f"
+  },
+  "input": {
+    "path": "experiments/197-misformalisation/labels.json",
+    "sha": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e"
+  },
+  "design": {
+    "n_trials": 16,
+    "fresh": 8,
+    "guards": 60,
+    "bf": [
+      8,
+      60
+    ],
+    "audited": [
+      60,
+      308
+    ],
+    "alpha": 0.05,
+    "posterior_grid": {
+      "log10a": [
+        -5.0,
+        1.0,
+        241
+      ],
+      "log10b": [
+        -3.0,
+        2.0,
+        241
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+ "code": {
+  "allocation": "44462e8af6ab2c319d8a6778708f2428068c13bdddef330396fb246aba544038",
+  "allocation_currency": "6d1f12492894570f778a2094ffdd554b46ea4861aa9b8aa51d4ad0bfe6e2b25f",
+  "check_allocation": "1807714a786ae4bacd36454330da87c1b15ef72b664e63e28fdff823104655fb",
+  "early_abort": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+  "generation_cap": "226b92d6735e35de4a63ea2488098948428f7b940508fbdca28c3a2755fff0cf",
+  "internal_signals": "ba55e5adcc2f5172d0420d0bf24ce5c7759a8414afef8e3e3733ad232b6928e4"
+ },
+ "frozen": {
+  "boot": 2000,
+  "budget": "B = b*n*mean(capped attempt cost)",
+  "budgets": [
+   0.1,
+   0.25,
+   0.5,
+   0.75,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "caps": [
+   "inf",
+   "8192",
+   "4096",
+   "2048"
+  ],
+  "currency": "token: cost = min(length, cap) + 0.3*prompt_tokens; a pass over the cap fails",
+  "date": "2026-11-24",
+  "decision": "no POSITIVE/NULL verdict: a measured surviving fraction, not a new test",
+  "exact_gate": "the cap=inf arm must reproduce 265's pooled +157.125 to <1e-6",
+  "mde_z": 2.801585,
+  "min_gain": 5.0,
+  "orders": 200,
+  "policies": [
+   "RR",
+   "RANK",
+   "S_len",
+   "CHEAP",
+   "ORACLE"
+  ],
+  "prefix_charge": 0.3,
+  "primary": 0.5,
+  "primary_cap": "4096",
+  "primary_reading": "pooled RANK - RR at cap 4096, b = 0.5, as the fraction of 265's +157.125 that survives the standard generation cap; statement-clustered bootstrap",
+  "score": "prompt_last, layer 27 (Goedel) / 23 (DeepSeek), mean over 16 attempts; PCA-32 + L2=1.0 logistic on s_cap/16, outer 5 folds with inner cross-fit (refitted per cap)",
+  "seeds": "sha256 of labelled tuples (check-attempt, check-order, capboot (cap, n))",
+  "split": "valid",
+  "task": "271"
+ },
+ "inputs": {
+  "deepseek-minif2f": {
+   "attempts_per_theorem": 16,
+   "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "costs": {
+    "lean_cpu_seconds": 42638.330065,
+    "max_cpu_seconds": 303.54243900000006,
+    "output_tokens": 13430422.0,
+    "prompt_tokens": 986176.0,
+    "zero_cpu_rows": 16
+   },
+   "dropped": 0,
+   "feature_files": 3904,
+   "features_dir": "data/054-features-20261114/valid/bank/valid",
+   "features_hash": "025d7bea884110f0378c6a9a71584bb878cf537ae891062912c6298c16140c19",
+   "features_json_sha": "a536f3e293bbf87fc78c387806eef9893e497accfa2e7b752eb437aef57aa22f",
+   "gen_manifest": "662a8e309e204496bae9f80c68c9580a2f7ca94eb12c5b5d12a1948c10099fc3",
+   "index_sha": "524784897dce99c409dd8373bbeacf8d37ac91c0ddb2e9c46cea84c5ce2e62f5",
+   "label_cache_verified": true,
+   "layer": 23,
+   "npz_manifest_sha256": "9d3227805428641f212a83c4214ea7598a14e339b66a54f5333d6d9db2ddb567",
+   "protocol_json": "309a4b37b84c96a03036185e7ed89f2fb18544666ff642ef0d78569552097a41",
+   "runs": "data/054-second-prover-valid-20261114",
+   "theorems": 244,
+   "verify_manifest": "115ff8da524e7a91a836533ee03e7ec4b96590c5d3e07ea2aab88132b89f0825"
+  },
+  "goedel-minif2f": {
+   "attempts_per_theorem": 16,
+   "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+   "costs": {
+    "lean_cpu_seconds": 31899.141535999996,
+    "max_cpu_seconds": 302.54479100000003,
+    "output_tokens": 18535773.0,
+    "prompt_tokens": 947872.0,
+    "zero_cpu_rows": 88
+   },
+   "dropped": 0,
+   "feature_files": 3904,
+   "features_dir": "data/002-features-v2-20261114/bank/valid",
+   "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+   "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+   "gen_manifest": "555ab77ab6cec3631854142da6251c591065d10cb2e37c469790f950d17b9c2d",
+   "index_sha": "e0dc29bedd977befc956a3aa0d908a6929c5177225e5b60631a8bd159285b0f2",
+   "label_cache_verified": true,
+   "layer": 27,
+   "npz_manifest_sha256": "226dafaf620a308c4b6e620b6c738802c67e5c600607856cbf6f4facf2ff8214",
+   "protocol_json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+   "runs": "data/002-rollouts-v2-20261114",
+   "theorems": 244,
+   "verify_manifest": "df29a726a062017baa7cce4f1dc1e8debbdab3bbd3af2affee7030e0e2af26f3"
+  },
+  "goedel-proofnet": {
+   "attempts_per_theorem": 16,
+   "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+   "costs": {
+    "lean_cpu_seconds": 14875.875244000003,
+    "max_cpu_seconds": 300.731889,
+    "output_tokens": 27591730.0,
+    "prompt_tokens": 563776.0,
+    "zero_cpu_rows": 313
+   },
+   "dropped": 171,
+   "feature_files": 2464,
+   "features_dir": "data/038-features-20261114/bank/valid",
+   "features_hash": "3b05d7f2f5a41ee6f68856af48666e4fde8baa36c01aa81f57f0b6c384ab8003",
+   "features_json_sha": "c776e6889fb93ba8e7aea09650a12b9186aa21faf647be11b5d9b72569b5083a",
+   "gen_manifest": "e196bd4ede623b88c9de3f2fbee823efd325a73a569abc63228add0f195ec46d",
+   "index_sha": "01f7d9e9bb9e8af92913e57eef5943c8cac0717215dfc6d4d8e1a7c6338ca01f",
+   "label_cache_verified": true,
+   "layer": 27,
+   "npz_manifest_sha256": "1917fcc47bfcef425d997992be2c63a89eedecf806459f5029cad5622f27f968",
+   "protocol_json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+   "runs": "data/038-proofnet-valid-20261114",
+   "theorems": 154,
+   "verify_manifest": "8e51846d3c6cb48516df5f7d3f0b985e6efeeaabc8d612c637cad8011e19c8f3"
+  }
+ },
+ "inputs_json_sha256": "fb1de6f01ce90e447013afddd29b461df5f1b1b327dce8acf12601cebdebda33",
+ "output": "experiments/271-generation-cap/analysis.json"
+}

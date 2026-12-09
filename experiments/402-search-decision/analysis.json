@@ -1,0 +1,188 @@
+{
+ "record": "402-search-decision",
+ "note": "Same assortment as the synthesis; Attempt and Search-decision rows. Development banks only (miniF2F validation theorems previously exposed; final test unopened). All numbers re-checked against the data files listed in sources.",
+ "sources": {
+  "historical_measurement.json": {
+   "sha256": "cfa3130a4bf7b04013b195249bc47dbbfac1ea5248eb833db9b59efe9ed2f902"
+  },
+  "tactic_search.json": {
+   "sha256": "2acf5bb8976776015dacad21ea89d0e467504b58861d0694df5eac2106ea427e"
+  },
+  "validation_selection.json": {
+   "sha256": "cdb9add454955da277b89a12a7571e0b9bfa5a1aa06f328ea0e411d3d70958d6"
+  },
+  "recipe_validation.json": {
+   "sha256": "2fd4749dae5a71dc4d424fea5410869eabee12170102d074853e6c5ff4bb82af"
+  },
+  "repeated_selection.json": {
+   "sha256": "8b8efd22ec6a4e6e20ae09ba69a3945d792db246cddb87b3eab1560a73f4dbfa"
+  },
+  "initial_correctness.json": {
+   "sha256": "422aaafce5219c446de6cb78cf19c740b9b1212ad0a96d09705f70b10401fee4"
+  }
+ },
+ "historical_trace_audit": {
+  "rows": 1356,
+  "saturated_confidence_rows": 1356,
+  "top_head_entries": 29252260,
+  "sentinel_entries": 25202475,
+  "sentinel_pct": 86.16,
+  "reading": "Copied historical traces: every stored normalized confidence equals one and 86.16% of reported top-head entries are censored sentinels. Observation audit only; not a test of whether a valid confidence score helps search."
+ },
+ "confidence_variants": {
+  "definition": "C(k,t) = -(1/k) * sum_j log p(t,j) over the reported top-k head (k=20); decomposition C = log k + KL(uniform || renormalized head) - log Z, with Z the head mass.",
+  "summaries": [
+   "mean",
+   "minimum 64-token window mean",
+   "mean of lowest decile of window means",
+   "final-window mean"
+  ],
+  "censoring_rule": "Require exactly k finite, nonpositive, non-sentinel head values; missing positions stay missing.",
+  "tactic_score": "ell(y;S) = mean logprob over tactic-body tokens; state score s(S) = max over first observation of each distinct tactic body among 4 base samples."
+ },
+ "initial_correctness_diagnostic": {
+  "scope": "Post-hoc diagnostic on already-generated initial responses; not an online search gain.",
+  "validation": {
+   "theorems": 180,
+   "candidates": 714,
+   "mixed_theorems": 48,
+   "within_theorem_concordance": {
+    "mean_concentration": 0.46,
+    "sampled_likelihood": 0.552,
+    "lower_head_entropy": 0.556,
+    "fewer_proof_tokens": 0.554
+   },
+   "selection_delta_pp_vs_uniform": {
+    "mean_concentration": -0.83,
+    "sampled_likelihood": 1.39,
+    "lower_head_entropy": 1.94,
+    "fewer_proof_tokens": 1.39
+   }
+  },
+  "reading": "Within-theorem concordance near chance for concentration/likelihood/entropy; pooled AUROC differs by weighting and is not the within-theorem claim."
+ },
+ "repair_parent_selection": {
+  "design": "Predictors fitted on 123 failed parents from 64 validation theorems, frozen before fresh repairs on the other 180; 67 still-unsolved theorems with >=2 eligible parents; 304 parents, 3 fresh repairs each (912 requests). Utility = selected parents' mean fresh repair success, theorems weighted equally; uniform is the reference.",
+  "frozen_validation": {
+   "theorems": 67,
+   "uniform_success_pct": 6.38,
+   "higher_mean_concentration_pp": {
+    "delta": 1.08,
+    "interval_95": [
+     -2.74,
+     4.93
+    ]
+   },
+   "higher_sampled_likelihood_pp": {
+    "delta": 3.57,
+    "interval_95": [
+     -0.33,
+     7.96
+    ]
+   },
+   "fewer_errors_pp": {
+    "delta": 1.45,
+    "interval_95": [
+     -1.29,
+     4.81
+    ]
+   },
+   "shorter_proof_pp": {
+    "delta": 2.07,
+    "interval_95": [
+     -1.49,
+     6.51
+    ]
+   }
+  },
+  "attention_vs_matched_rescoring_pp": {
+   "goedel_heads": {
+    "delta": -1.99,
+    "interval_95": [
+     -4.98,
+     0.0
+    ]
+   },
+   "deepseek_prover_heads": {
+    "delta": -0.5,
+    "interval_95": [
+     -1.49,
+     0.0
+    ]
+   },
+   "note": "Two scorers of the same bank, not independent replications; neither beat its matched rescoring baseline."
+  },
+  "earlier_repeated_repairs": {
+   "theorems_complete_groups": 27,
+   "higher_mean_concentration_pp": {
+    "delta": -1.67,
+    "interval_95": [
+     -6.67,
+     3.52
+    ]
+   },
+   "reading": "Development cohort; same direction of no established gain."
+  },
+  "recipe_replication": {
+   "theorems": 67,
+   "pro_concentration_minus_uniform_pp": {
+    "delta": 2.53,
+    "marginal_95": [
+     -2.82,
+     8.04
+    ],
+    "family_95": [
+     -3.52,
+     8.79
+    ]
+   },
+   "pro_minus_flash_concentration_benefit_pp": {
+    "delta": 2.61,
+    "family_95": [
+     -4.64,
+     9.99
+    ]
+   },
+   "decision": "Inconclusive; neither a selection gain nor equivalence to zero. New repair targets on previously seen theorems; 1,824 requests (3 per parent per recipe)."
+  }
+ },
+ "online_tactic_search_allocation": {
+  "design": "1,888 searches (236 miniF2F validation theorems x 4 policies x 2 repetitions); each policy allocates the same 4-sample extra quota within a common likelihood-ordered frontier, 64 calls / 4,096 output tokens / depth 8 caps; verified solve rate averaged within theorem, theorems weighted equally; family 95% via 20,000 paired theorem bootstraps.",
+  "solve": {
+   "random": {
+    "verified": 251,
+    "pct": 53.18
+   },
+   "uniform": {
+    "verified": 249,
+    "pct": 52.75
+   },
+   "lower_likelihood": {
+    "verified": 242,
+    "pct": 51.27
+   },
+   "higher_likelihood": {
+    "verified": 257,
+    "pct": 54.45
+   }
+  },
+  "vs_random_pp": {
+   "higher_likelihood": {
+    "delta": 1.27,
+    "interval_97_5": [
+     -1.69,
+     4.45
+    ]
+   },
+   "lower_likelihood": {
+    "delta": -1.91,
+    "interval_97_5": [
+     -4.87,
+     0.85
+    ]
+   }
+  },
+  "bar_pp": 5.0,
+  "decision": "Both adjusted upper bounds below the 5-point advancement bar; stop this intervention in this setting. Bound relative to the chosen bar, not proof of zero effect."
+ }
+}

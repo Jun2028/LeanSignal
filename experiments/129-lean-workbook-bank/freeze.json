@@ -1,0 +1,77 @@
+{
+ "sha256": {
+  "scripts/within_reader.py": "c772d60c4c5dc45bb8bf62e70832c29ce22f299e3d0ec4f89b8587f9de3d11ab",
+  "scripts/early_abort.py": "424031bcedf7bcb9d9a96ee2b4d702924d00d626533d0ce9738f51f6dac583b6",
+  "scripts/internal_signals.py": "c3680fcc49d06da6f7267f8852610dace609966e0aca940695fcb77bd16ed107",
+  "scripts/dissociation_test.py": "d6e3b247fcacf3ff989c720b6b65206775c481ead2aaf79bbb33e6406e89486e",
+  "scripts/allocation.py": "aee81c637f1ac40cb7ba0e921f8195a5c1242c860fb6f7b186f0bbddce4ceab9",
+  "scripts/dissociation.py": "5610538ec7af0a47b962c4f3f2de998689356fbdd4ad23620d03f797e0bcba06",
+  "scripts/prefill_lean_start.py": "e9280eed22d5f7e85c11b4643ac727ac1895bbde9ddf6f8cccb1f765916e9890",
+  "scripts/prefill_features.py": "ec6b67448baf4e3e959aa765f4c071cf85ab4e846f12e112477d1d9336babcf7",
+  "scripts/lean_workbook.py": "b960357f2ee7f630c7747e9384debf2523de5c67e45862b24507a10b2d79ee86",
+  "scripts/rollouts.py": "42b1d9378221399bf85907e2a93310b2defb716c401b33a433e8e6e29d1304d8"
+ },
+ "bank_sha256": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1",
+ "protocol_sha256": "9f838ed997fecc1f02154555146945a9ed89ce799bd62effa5dc1a7a208a91aa",
+ "constants": {
+  "GRID": [
+   {
+    "dim": 64,
+    "alpha": 1.0
+   },
+   {
+    "dim": 64,
+    "alpha": 0.01
+   },
+   {
+    "dim": 64,
+    "alpha": 0.0001
+   },
+   {
+    "dim": 256,
+    "alpha": 1.0
+   },
+   {
+    "dim": 256,
+    "alpha": 0.01
+   },
+   {
+    "dim": 256,
+    "alpha": 0.0001
+   }
+  ],
+  "MLP": {
+   "hidden_layer_sizes": [
+    256
+   ],
+   "activation": "relu",
+   "solver": "adam",
+   "learning_rate_init": 0.001,
+   "batch_size": 256,
+   "max_iter": 200,
+   "early_stopping": false,
+   "tol": 1e-06,
+   "n_iter_no_change": 1000
+  },
+  "SEEDS": [
+   0,
+   1,
+   2
+  ],
+  "INNER_FOLDS": 5,
+  "BOOT": 2000,
+  "MARGIN": 0.1,
+  "LAYERS": [
+   9,
+   18,
+   27,
+   36
+  ],
+  "CONDITIONS": [
+   "p4096",
+   "p1024",
+   "lean",
+   "end"
+  ]
+ }
+}

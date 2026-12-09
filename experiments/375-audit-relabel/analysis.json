@@ -1,0 +1,298 @@
+{
+ "record": "375-audit-relabel",
+ "scope": "label-version sensitivity of the 197/323/paper counts; descriptive, no new sample",
+ "sources": {
+  "pinned_label_table": {
+   "path": "experiments/197-misformalisation/labels.json",
+   "sha": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+   "audit_commit": "marcusm117/ProofNet-Verified@1604143 (Lean 4.28 snapshot)"
+  },
+  "current_taxonomy": {
+   "path": "work/audit-relabel/error_taxonomy_results.jsonl",
+   "sha": "bdba70f88217b34d45ece1f461ee9a8fa8d118e74bab5910ec1a902a2ebb3247",
+   "repository": "marcusm117/ProofNet-Verified",
+   "commit": "57c4e00534b242138713909050dcaf2162e34c4b",
+   "file": "error_taxonomy/proofnet#/results.jsonl"
+  },
+  "name_index": {
+   "path": "work/audit-relabel/pnv428.jsonl",
+   "sha": "ad946fa920627959308cb07fdb9551991e8e2e275124b777ee22520b66732cb1",
+   "file": "data/archive/proofnet-verified-4.28.jsonl"
+  }
+ },
+ "populations": {
+  "primary": 60,
+  "hard_true": 248,
+  "true_solved": 57,
+  "guard": 60,
+  "guard_clean": 51,
+  "failure_stream": 308,
+  "curve": 365
+ },
+ "label_flips": {
+  "n": 7,
+  "of": 366,
+  "to_false": [
+   {
+    "name": "proofnet_Axler_exercise_5_24",
+    "split": "test",
+    "pinned_q3": "true",
+    "current_q3": "false",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean",
+    "current_reasoning": "The original is false because finrank U is partially applied: Module.finrank takes a coefficient ring and a module as explicit type arguments. Here U is incorrectly used as the coefficient-ring type, so finrank U is a function of a further module and its algebraic instances, not the real dimension of U. Even is interpreted pointwise on that function. GT's exact Axler_exercise_5_24_neg uses a real space modelled on \u2102 with T multiplication by i and U=\u22a4, then evaluates the alleged evenness at a transported one-dimensional module to obtain Even 1, a contradiction; its proof has no sorryAx dependency. The corrected conclusion is Even (finrank \u211d U), and its invariance premise is now Submodule.map T U \u2264 U, exactly matching the verified statement. The original uses = instead. The unrelated rank expression and changed premise make this incomparable to the intended statement, not merely a weaker invariance theorem. The decisive root cause is missing a Lean function argument and silently obtaining a function-valued rank expression. Consistency audit: the ProofNet# original declaration and informal statement match ProofNet item 205, ignoring theorem names, comments and whitespace; its four labels are aligned with that reviewed record."
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_6",
+    "split": "valid",
+    "pinned_q3": "true",
+    "current_q3": "false",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean",
+    "current_reasoning": "In Munkres 13.6, Lean evaluates `1 / 0` as 0, so K contains the positive reciprocals and their limit point 0. This K is closed in the usual topology. Removing it from an open interval leaves a usual open set, and every usual open set is lower-limit-open. This contradicts the theorem's second noncontainment claim. The intended K contains only positive reciprocals."
+   },
+   {
+    "name": "proofnet_Munkres_exercise_21_6b",
+    "split": "test",
+    "pinned_q3": "true",
+    "current_q3": "false",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean",
+    "current_reasoning": "In Munkres 21.6(b), Lean infers `Icc 0 1` as a subset of \u2115. On {0, 1}, x\u207f = x for every n \u2265 1, so the sequence is eventually the identity function and converges uniformly. The exercise asks about powers on the real unit interval."
+   },
+   {
+    "name": "proofnet_Munkres_exercise_24_3a",
+    "split": "test",
+    "pinned_q3": "true",
+    "current_q3": "false",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean",
+    "current_reasoning": "In Munkres 24.3(a), Lean infers `Icc 0 1` as a subset of \u2115. The two-point interval has the discrete topology, so swapping 0 and 1 gives a continuous map with no fixed point. The exercise asks about continuous self-maps of the real unit interval."
+   }
+  ],
+  "to_true": [
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_2_21",
+    "split": "valid",
+    "pinned_q3": "false",
+    "current_q3": "true",
+    "pinned_q4": "missing_implicit_premise",
+    "current_q4": "missing_implicit_premise",
+    "current_reasoning": "The informal statement concerns the von Mangoldt function \u039b(n), a standard number-theoretic construct where \"power of p\" conventionally means p^k with k \u2265 1. The identity \u039b(n) = \u2211_{d|n} \u03bc(n/d) log d is a well-known true identity.\n\nKey semantic difference: The ORIGINAL's hypothesis `hl : \u2200 p n : \u2115, p.Prime \u2192 l (p^n) = log p` applies for ALL n including n = 0. The CORRECTED correctly requires `0 < n`. \n\nThe ORIGINAL's hypotheses are inconsistent: setting n = 0 gives l(p^0) = l(1) = log p for every prime p, forcing log 2 = log 3 (false). Additionally, since 1 is not a prime power in Mathlib (confirmed: `not_isPrimePow_one` in Mathlib/Algebra/IsPrimePow.lean:52), `hl1` gives l(1) = 0, contradicting l(1) = log p.\n\nSince no function l satisfies the ORIGINAL's hypotheses, the theorem is vacuously true \u2014 hence provable but semantically weaker than the informal claim (which is a nontrivial assertion about the actual von Mangoldt function).\n\nOther differences are equivalent: `\u2211 d : Nat.divisors n` (subtype sum) is semantically equivalent to `\u2211 d \u2208 Nat.divisors n` (Finset sum); `log p` = `Real.log p` via `open Real`; and the \u2124 \u2192 \u211d coercion for moebius is inserted implicitly.\n\nThe error is a missing implicit premise (`0 < n`) which is conventionally part of \"power of p\" in number theory. Consistency audit: the ProofNet# original declaration and informal statement match ProofNet item 96, ignoring theorem names, comments and whitespace; its four labels are aligned with that reviewed record."
+   },
+   {
+    "name": "proofnet_Rudin_exercise_4_8a",
+    "split": "test",
+    "pinned_q3": "false",
+    "current_q3": "true",
+    "pinned_q4": "nl_wrong",
+    "current_q4": "none",
+    "current_reasoning": "ProofNet# formalization matches the corrected ground truth."
+   },
+   {
+    "name": "proofnet_Rudin_exercise_5_3",
+    "split": "test",
+    "pinned_q3": "false",
+    "current_q3": "true",
+    "pinned_q4": "missing_implicit_premise",
+    "current_q4": "misunderstanding_of_informal_statement",
+    "current_reasoning": "The informal statement asserts that for some positive threshold of \u03b5, f(x) = x + \u03b5g(x) is injective. The corrected formalization properly encodes this with `\u2203 N > 0, \u2200 \u03b5 > 0, \u03b5 < N \u2192 Function.Injective ...`. The original drops the `N > 0` constraint, writing just `\u2203 N, ...`. This makes the statement trivially provable by taking `N = 0` (or any N \u2264 0), because then `\u2200 \u03b5 > 0, \u03b5 < N \u2192 ...` is vacuously true (no such \u03b5 exists). Thus the original is strictly weaker than the informal claim \u2014 it fails to assert the existence of a genuine positive threshold. Additionally, the hypothesis `Continuous g` instead of `Differentiable \u211d g` is inappropriate (since g' doesn't make sense for merely continuous functions, and Mathlib's `deriv` returns 0 at non-differentiable points, making `|deriv g x| \u2264 M` trivially satisfied). However, the primary semantic weakening is the missing `N > 0`. The original is provable (trivially by N=0), so Q3 is \"true\". The root error is a misreading of \"small enough \u03b5\" which implicitly requires a positive threshold. Consistency audit: the ProofNet# original declaration and informal statement match ProofNet item 356, ignoring theorem names, comments and whitespace; its four labels are aligned with that reviewed record."
+   }
+  ]
+ },
+ "primary": {
+  "n": 60,
+  "later_false": 58,
+  "later_true": [
+   "Ireland_Rosen_exercise_2_21",
+   "Rudin_exercise_5_3"
+  ],
+  "recall_pinned": {
+   "hits": 10,
+   "n": 60,
+   "rate": 16.67,
+   "low95": 8.29,
+   "high95": 28.52
+  },
+  "recall_later": {
+   "hits": 10,
+   "n": 58,
+   "rate": 17.24,
+   "low95": 8.59,
+   "high95": 29.43
+  },
+  "recall_later_all_known_false": {
+   "hits": 10,
+   "n": 62,
+   "rate": 16.13,
+   "low95": 8.02,
+   "high95": 27.67
+  }
+ },
+ "guard": {
+  "n": 60,
+  "later_false": [
+   "Munkres_exercise_13_6"
+  ],
+  "pinned_true": {
+   "hits": 0,
+   "n": 60,
+   "rate": 0.0,
+   "low95": 0.0,
+   "high95": 5.96
+  },
+  "later_true": {
+   "hits": 0,
+   "n": 59,
+   "rate": 0.0,
+   "low95": 0.0,
+   "high95": 6.06
+  },
+  "clean_n": 51,
+  "clean_later_false": [
+   "Munkres_exercise_13_6"
+  ],
+  "later_false_note": "Munkres_exercise_13_6 was in the 8-check control arm with no verified disproof (record 323); the other three current-false rows were never asked",
+  "clean_pinned": {
+   "hits": 0,
+   "n": 51,
+   "rate": 0.0,
+   "low95": 0.0,
+   "high95": 6.98
+  },
+  "clean_later_true": {
+   "hits": 0,
+   "n": 50,
+   "rate": 0.0,
+   "low95": 0.0,
+   "high95": 7.11
+  }
+ },
+ "failure_stream": {
+  "n": 308,
+  "false_pinned": 60,
+  "false_later": 62,
+  "share_pinned": {
+   "hits": 60,
+   "n": 308,
+   "rate": 19.48,
+   "low95": 15.21,
+   "high95": 24.35
+  },
+  "share_later": {
+   "hits": 62,
+   "n": 308,
+   "rate": 20.13,
+   "low95": 15.8,
+   "high95": 25.05
+  }
+ },
+ "hard_true": {
+  "n": 248,
+  "later_false": 4,
+  "later_false_rows": [
+   {
+    "name": "proofnet_Axler_exercise_5_24",
+    "split": "test",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_21_6b",
+    "split": "test",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_24_3a",
+    "split": "test",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean"
+   },
+   {
+    "name": "proofnet_Munkres_exercise_13_6",
+    "split": "valid",
+    "pinned_q4": "none",
+    "current_q4": "misunderstanding_of_lean"
+   }
+  ],
+  "valid_false_split": 1,
+  "test_false_split": 3
+ },
+ "class_shift": {
+  "note": "the 197 valid/test classes under the current labels",
+  "false_false": [
+   30,
+   28
+  ],
+  "false_true": [
+   122,
+   122
+  ],
+  "pinned_false": [
+   31,
+   29
+  ],
+  "pinned_true": [
+   123,
+   125
+  ]
+ },
+ "curve_population": {
+  "n_all": 365,
+  "false_pinned": 60,
+  "false_later": 62,
+  "p0_pinned": {
+   "hits": 60,
+   "n": 365,
+   "rate": 16.44,
+   "low95": 12.78,
+   "high95": 20.65
+  },
+  "p0_later": {
+   "hits": 62,
+   "n": 365,
+   "rate": 16.99,
+   "low95": 13.28,
+   "high95": 21.24
+  },
+  "n_measured": 361,
+  "false_later_measured": 58,
+  "p0_later_measured": {
+   "hits": 58,
+   "n": 361,
+   "rate": 16.07,
+   "low95": 12.43,
+   "high95": 20.27
+  },
+  "note": "the four current-false hard-true rows have no 16-check negation arm (one was asked 8 times in the control arm); the measured-arm curve leaves them out, the all-label count includes them as false"
+ },
+ "certificate": {
+  "hits": 10,
+  "all_current_false": true,
+  "statements": [
+   "proofnet_Artin_exercise_13_4_10",
+   "proofnet_Axler_exercise_4_4",
+   "proofnet_Ireland_Rosen_exercise_18_4",
+   "proofnet_Ireland_Rosen_exercise_1_30",
+   "proofnet_Ireland_Rosen_exercise_4_6",
+   "proofnet_Ireland_Rosen_exercise_4_8",
+   "proofnet_Ireland_Rosen_exercise_5_13",
+   "proofnet_Munkres_exercise_29_4",
+   "proofnet_Pugh_exercise_3_63b",
+   "proofnet_Rudin_exercise_5_2"
+  ],
+  "q4_changes": [
+   {
+    "name": "proofnet_Ireland_Rosen_exercise_5_13",
+    "pinned": "missing_implicit_premise",
+    "current": "misunderstanding_of_mathlib"
+   }
+  ]
+ },
+ "what_this_does_not_show": [
+  "no new sample: one current-false hard-true row was asked 8 negation checks in the control arm and not refuted; the other three were never asked (record 323)",
+  "the current taxonomy is a later audit by the same project, not an independent one; its per-row Lean proofs are cited but not re-verified here",
+  "the depth curve (369) is not re-estimated: b_f for the four new false rows is unmeasured"
+ ]
+}

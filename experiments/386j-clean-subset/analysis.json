@@ -1,0 +1,108 @@
+{
+ "audit": {
+  "clean_n": 72,
+  "file": "experiments/131-test-bank-audit/overlap.json",
+  "flagged_n": 172
+ },
+ "banks": {
+  "deepseek-minif2f-test": {
+   "clean": {
+    "fail_mean": 0.5875401817379865,
+    "hi": 0.1560039935466527,
+    "lo": 0.00027361091277203057,
+    "n_failed": 111,
+    "n_sib": 222,
+    "point": 0.08240005819087459,
+    "sib_mean": 0.5051401235471119
+   },
+   "clean_theorems": 21,
+   "flagged": {
+    "fail_mean": 0.6340301638998521,
+    "hi": 0.16982402926765508,
+    "lo": 0.11558934018781894,
+    "n_failed": 442,
+    "n_sib": 801,
+    "point": 0.14253775576387834,
+    "sib_mean": 0.4914924081359738
+   },
+   "flagged_theorems": 73,
+   "full": {
+    "fail_mean": 0.6246985399939441,
+    "hi": 0.15679575541065002,
+    "lo": 0.10346083983654203,
+    "n_failed": 553,
+    "n_sib": 1023,
+    "point": 0.13024445754587582,
+    "sib_mean": 0.49445408244806827
+   },
+   "theorems": 94
+  },
+  "goedel-minif2f-test": {
+   "clean": {
+    "fail_mean": 0.6242188034856966,
+    "hi": 0.17700734904720358,
+    "lo": 0.050591505476639244,
+    "n_failed": 173,
+    "n_sib": 310,
+    "point": 0.1144865214664722,
+    "sib_mean": 0.5097322820192244
+   },
+   "clean_theorems": 30,
+   "flagged": {
+    "fail_mean": 0.6536663293096013,
+    "hi": 0.1697833568008185,
+    "lo": 0.10502550698888505,
+    "n_failed": 521,
+    "n_sib": 961,
+    "point": 0.14008816395830914,
+    "sib_mean": 0.5135781653512922
+   },
+   "flagged_theorems": 90,
+   "full": {
+    "fail_mean": 0.6463256636503282,
+    "hi": 0.16188142469314332,
+    "lo": 0.1032579464529072,
+    "n_failed": 694,
+    "n_sib": 1271,
+    "point": 0.13368551862393063,
+    "sib_mean": 0.5126401450263975
+   },
+   "theorems": 120
+  }
+ },
+ "definition": "Post-hoc sensitivity of 359\u2019s sealed paired mark to benchmark exposure: 359\u2019s exact statistic (near-band percentile gap, failed minus sibling plant at the same relative position, theorem-clustered bootstrap, 4000 replicates, seed 359) restricted to the 72 miniF2F-test theorems with no near-duplicate in any public corpus (131\u2019s outcome-blind flags) versus the 172 flagged. Descriptive; no bar, no verdict.",
+ "pooled": {
+  "clean": {
+   "fail_mean": 0.6098831449857113,
+   "hi": 0.14839458370306532,
+   "lo": 0.05054003036209865,
+   "n_failed": 284,
+   "n_sib": 532,
+   "point": 0.10206713962214287,
+   "sib_mean": 0.5078160053635684
+  },
+  "flagged": {
+   "fail_mean": 0.6446536760270373,
+   "hi": 0.16209512622419406,
+   "lo": 0.11799886481087386,
+   "n_failed": 963,
+   "n_sib": 1762,
+   "point": 0.14111563072652267,
+   "sib_mean": 0.5035380453005146
+  },
+  "full": {
+   "fail_mean": 0.6367348060865909,
+   "hi": 0.15163716310588748,
+   "lo": 0.11130963525196126,
+   "n_failed": 1247,
+   "n_sib": 2294,
+   "point": 0.13220466193971858,
+   "sib_mean": 0.5045301441468724
+  }
+ },
+ "theorems_pooled": {
+  "clean": 51,
+  "flagged": 163,
+  "n": 141
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "created": "2026-11-26T19:12:32+0800",
+ "analysis": "319-rloop",
+ "arms": [
+  "Own",
+  "Proof",
+  "Cue",
+  "Filler",
+  "Sibling",
+  "Foreign"
+ ],
+ "rounds": 3,
+ "lambda_": 0.3,
+ "budget_units": 3,
+ "module": "9ac3b8ac3bcdbeb0c7afa944025536b231c73688b92f18c9991f9cc1dd9dc14a",
+ "plan": "ab44d1fa37a02a4364443d6d3a2a132c480d07c6e0ce8e2ead68fc53e461f2e8",
+ "inputs": {
+  "plan": "ab44d1fa37a02a4364443d6d3a2a132c480d07c6e0ce8e2ead68fc53e461f2e8",
+  "g4_population_digest": "7436f99bafcac2190b47f735bbfb3501c0d487ca876c0f4cfb96d46c1ca55211",
+  "filler_corpus": "f1b6422b97637bc00118b5e659683d865dd53a0110126f6531f5dadff54e8bd9",
+  "goedel-minif2f/sibling_213b": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+  "goedel-minif2f/protocol.json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+  "goedel-minif2f/gen/valid": "88d870089c6a7db5349e4dc789a642c85576cf716b3a96d224cc8f762a140f65",
+  "goedel-minif2f/verify/valid": "80840183aed6480b5a78abce6a58dbd78dd7d3d8a8c40851a813e840220eb278",
+  "goedel-minif2f/r1-blocks": "621bb8ae46c2fc1a0977705292650cc7217fd68cd2a5938cbd81bdbc3263395c",
+  "goedel-proofnet/sibling_213b": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a",
+  "goedel-proofnet/protocol.json": "759b7a17a03d7a1b79e1de140247694b562a65ff186999f42d021f7da161a7bb",
+  "goedel-proofnet/gen/valid": "2079e99431d36eb3dca6fdceca60bfbd356fb36d694aeb58700dc47f96473854",
+  "goedel-proofnet/verify/valid": "63453683a4a46e0d97509a14553ae137f10d3c053d1f510faeddd5575b2fefef",
+  "goedel-proofnet/r1-blocks": "bddd43131fc98794347b9112d34bdee9e73029ed87c2d93bc3b6d5d6c3661cdb",
+  "p237/sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+  "p237/diag-goedel-minif2f.jsonl": "41d90aa6e306a3dd4ddd876a9de50a7d795ba53ca48a30e42f15794aa3f6578d",
+  "p237/diag-goedel-proofnet.jsonl": "8c3a682e55af7da2a4a36f9a0faa3a845a444980c77974b248e5c251961cffba",
+  "p237/sibling-goedel-minif2f.jsonl": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+  "p237/sibling-goedel-proofnet.jsonl": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a"
+ },
+ "work_inputs": {
+  "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+  "diag-goedel-minif2f.jsonl": "41d90aa6e306a3dd4ddd876a9de50a7d795ba53ca48a30e42f15794aa3f6578d",
+  "diag-goedel-proofnet.jsonl": "8c3a682e55af7da2a4a36f9a0faa3a845a444980c77974b248e5c251961cffba",
+  "sibling-goedel-minif2f.jsonl": "bc674cb099093d376a7572c9f143f021fd1e9d77908e96dcc4928ca7df1d6df5",
+  "sibling-goedel-proofnet.jsonl": "5b80cfe927bbab1430eaba6de0cf81aa7699986eea78bd1559940d4a4b21c34a",
+  "foreign-goedel-minif2f.jsonl": "b128ec0083d61af3511ad4e5697a5300a831bbf03c9d4268ee8b6629c368b54b",
+  "foreign-goedel-proofnet.jsonl": "029eb11de72119e20b4c775d60d97aff98c9b96a812a6a6688e71019f0eebdd8",
+  "population.json": "d049808c652eb660a89cae801a347dff825f173b76c095fbb4ad4d23353fe832"
+ },
+ "sample_sha256": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+ "population": {
+  "attempts": 826,
+  "digest": "cdfdd12be554123b9c43e8b976646cefe0068a9afc54730d63638a4b4b583aa8",
+  "counts": {
+   "attempts": 826,
+   "theorems": 248,
+   "minif2f_attempts": 278,
+   "minif2f_theorems": 101,
+   "proofnet_attempts": 548,
+   "proofnet_theorems": 147,
+   "empty_capture": 7
+  },
+  "subset788": {
+   "attempts": 788,
+   "digest": "7436f99bafcac2190b47f735bbfb3501c0d487ca876c0f4cfb96d46c1ca55211",
+   "counts": {
+    "attempts": 788,
+    "theorems": 210,
+    "minif2f_attempts": 246,
+    "minif2f_theorems": 69,
+    "proofnet_attempts": 542,
+    "proofnet_theorems": 141,
+    "empty_capture": 7,
+    "single_theorems": 38,
+    "blocks": 1576
+   }
+  }
+ },
+ "matching": {
+  "goedel-minif2f": {
+   "rows": 278,
+   "same_class": 276,
+   "fallback": 2,
+   "sha256": "b128ec0083d61af3511ad4e5697a5300a831bbf03c9d4268ee8b6629c368b54b"
+  },
+  "goedel-proofnet": {
+   "rows": 548,
+   "same_class": 548,
+   "fallback": 0,
+   "sha256": "029eb11de72119e20b4c775d60d97aff98c9b96a812a6a6688e71019f0eebdd8"
+  }
+ },
+ "units": {
+  "goedel-minif2f": {
+   "mean_output_tokens": 4747.892674180328,
+   "rows": 3904,
+   "sha256_gen_dir": "88d870089c6a7db5349e4dc789a642c85576cf716b3a96d224cc8f762a140f65"
+  },
+  "goedel-proofnet": {
+   "mean_output_tokens": 11197.94237012987,
+   "rows": 2464,
+   "sha256_gen_dir": "2079e99431d36eb3dca6fdceca60bfbd356fb36d694aeb58700dc47f96473854"
+  }
+ },
+ "pilot": "100 seeded attempts, pilot-* files, outside the primary",
+ "expected_round1_blocks": 4918,
+ "expected_max_blocks": 14754,
+ "seeds": {
+  "generation": "rloop/<bank>/<theorem>/<sample>/<arm>/<round>",
+  "order": "rloop-order/<bank>/<theorem>",
+  "pilot": "rloop-pilot/<bank>/<theorem>/<sample>",
+  "foreign": "rloop-foreign/<bank>/<theorem>/<sample>/<src>",
+  "bootstrap": "rloop-boot/<label>",
+  "mde": "rloop-mde/<a>/<b>"
+ },
+ "commands": [
+  "python3 -m leansignal.studies.rloop prepare --work <work>",
+  "python3 -m leansignal.studies.rloop populate --work <work>",
+  "python3 -m leansignal.studies.rloop freeze --work <work>",
+  "python3 -m leansignal.studies.rloop generate --work <work> --round 0 --pilot",
+  "python3 -m leansignal.harness.submit ... --module leansignal.studies.rloop -- generate --work <work> --round <r> --banks <bank>",
+  "python3 -m leansignal.studies.rloop verify --work <work> --project <cache> --workers 6 --follow",
+  "python3 -m leansignal.studies.rloop analyse --work <work> --out <record>/analysis.json"
+ ],
+ "compute": {
+  "gpu_hours_cap": 30,
+  "lean_cpu_hours_cap": 45,
+  "lean_workers": 6
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "analysis": "374-refutation-census",
+ "created": "2026-11-26T20:28:58+0800",
+ "cued_false": {
+  "census": {
+   "goals": 112,
+   "other": 0,
+   "syntax": 94,
+   "timeout": 5,
+   "type": 383,
+   "unknown": 99
+  },
+  "certified_split": {
+   "certified": {
+    "draws": 160,
+    "elaboration_share": 0.6326530612244898,
+    "failing_checks": 98,
+    "goals_share": 0.3673469387755102,
+    "statements": 10,
+    "truncated_share": 0.08125
+   },
+   "uncertified": {
+    "draws": 800,
+    "elaboration_share": 0.8638655462184874,
+    "failing_checks": 595,
+    "goals_share": 0.12773109243697478,
+    "statements": 50,
+    "truncated_share": 0.175
+   }
+  },
+  "certified_statements": 10,
+  "draws": 960,
+  "elaboration_checks": 576,
+  "elaboration_share": 0.8311688311688312,
+  "goal_checks": 112,
+  "goal_share": 0.16161616161616163,
+  "header_diagnostics": {
+   "goal_anywhere": {
+    "count": 455,
+    "share": 0.6565656565656566
+   },
+   "goal_earlier": {
+    "count": 252,
+    "share": 0.36363636363636365
+   },
+   "multi_header": {
+    "count": 592,
+    "share": 0.8542568542568543
+   },
+   "unsolved_anywhere": {
+    "count": 370,
+    "share": 0.5339105339105339
+   }
+  },
+  "known_failing_checks": 693,
+  "shares": {
+   "goals": 0.16161616161616163,
+   "other": 0.0,
+   "syntax": 0.13564213564213565,
+   "timeout": 0.007215007215007215,
+   "type": 0.5526695526695526,
+   "unknown": 0.14285714285714285
+  },
+  "statuses": {
+   "goals": 112,
+   "message_cut": 66,
+   "silence": 5,
+   "syntax": 94,
+   "timeout": 5,
+   "truncated": 153,
+   "type": 383,
+   "unknown": 99,
+   "verified": 43
+  },
+  "uncertified_statements": 50
+ },
+ "cued_true": {
+  "census": {
+   "goals": 94,
+   "other": 0,
+   "syntax": 36,
+   "timeout": 2,
+   "type": 157,
+   "unknown": 46
+  },
+  "certified_split": {
+   "certified": {
+    "draws": 0,
+    "elaboration_share": null,
+    "failing_checks": 0,
+    "goals_share": null,
+    "statements": 0,
+    "truncated_share": null
+   },
+   "uncertified": {
+    "draws": 480,
+    "elaboration_share": 0.7134328358208956,
+    "failing_checks": 335,
+    "goals_share": 0.28059701492537314,
+    "statements": 60,
+    "truncated_share": 0.24583333333333332
+   }
+  },
+  "certified_statements": 0,
+  "clean_split": {
+   "clean": {
+    "draws": 408,
+    "elaboration_share": 0.7288732394366197,
+    "goal_share": 0.2640845070422535,
+    "known_failing_checks": 284,
+    "statements": 51
+   },
+   "flagged": {
+    "draws": 72,
+    "elaboration_share": 0.6274509803921569,
+    "goal_share": 0.37254901960784315,
+    "known_failing_checks": 51,
+    "statements": 9
+   }
+  },
+  "draws": 480,
+  "elaboration_checks": 239,
+  "elaboration_share": 0.7134328358208956,
+  "goal_checks": 94,
+  "goal_share": 0.28059701492537314,
+  "header_diagnostics": {
+   "goal_anywhere": {
+    "count": 235,
+    "share": 0.7014925373134329
+   },
+   "goal_earlier": {
+    "count": 122,
+    "share": 0.3641791044776119
+   },
+   "multi_header": {
+    "count": 296,
+    "share": 0.8835820895522388
+   },
+   "unsolved_anywhere": {
+    "count": 194,
+    "share": 0.5791044776119403
+   }
+  },
+  "known_failing_checks": 335,
+  "shares": {
+   "goals": 0.28059701492537314,
+   "other": 0.0,
+   "syntax": 0.10746268656716418,
+   "timeout": 0.005970149253731343,
+   "type": 0.46865671641791046,
+   "unknown": 0.1373134328358209
+  },
+  "statuses": {
+   "goals": 94,
+   "message_cut": 23,
+   "no_error_line": 1,
+   "silence": 3,
+   "syntax": 36,
+   "timeout": 2,
+   "truncated": 118,
+   "type": 157,
+   "unknown": 46
+  },
+  "uncertified_statements": 60
+ },
+ "issue": 553,
+ "plain_false": {
+  "census": {
+   "goals": 70,
+   "other": 1,
+   "syntax": 38,
+   "timeout": 4,
+   "type": 191,
+   "unknown": 42
+  },
+  "certified_split": {
+   "certified": {
+    "draws": 72,
+    "elaboration_share": 0.5238095238095238,
+    "failing_checks": 42,
+    "goals_share": 0.47619047619047616,
+    "statements": 9,
+    "truncated_share": 0.041666666666666664
+   },
+   "uncertified": {
+    "draws": 408,
+    "elaboration_share": 0.819078947368421,
+    "failing_checks": 304,
+    "goals_share": 0.16447368421052633,
+    "statements": 51,
+    "truncated_share": 0.2034313725490196
+   }
+  },
+  "certified_statements": 9,
+  "draws": 480,
+  "elaboration_checks": 271,
+  "elaboration_share": 0.7832369942196532,
+  "goal_checks": 70,
+  "goal_share": 0.2023121387283237,
+  "header_diagnostics": {
+   "goal_anywhere": {
+    "count": 230,
+    "share": 0.6647398843930635
+   },
+   "goal_earlier": {
+    "count": 113,
+    "share": 0.3265895953757225
+   },
+   "multi_header": {
+    "count": 292,
+    "share": 0.8439306358381503
+   },
+   "unsolved_anywhere": {
+    "count": 182,
+    "share": 0.5260115606936416
+   }
+  },
+  "known_failing_checks": 346,
+  "shares": {
+   "goals": 0.2023121387283237,
+   "other": 0.002890173410404624,
+   "syntax": 0.10982658959537572,
+   "timeout": 0.011560693641618497,
+   "type": 0.5520231213872833,
+   "unknown": 0.12138728323699421
+  },
+  "statuses": {
+   "goals": 70,
+   "message_cut": 21,
+   "other": 1,
+   "silence": 3,
+   "syntax": 38,
+   "timeout": 4,
+   "truncated": 86,
+   "type": 191,
+   "unknown": 42,
+   "verified": 24
+  },
+  "uncertified_statements": 51
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "task": "325",
+ "date": "2026-11-24",
+ "question": "does the 293 ranking advantage survive when every check is priced by its measured wall seconds, and what is the measured wall/CPU conversion on the production verifier?",
+ "code": {
+  "wall_price": "2b4d27ee093f497d07b53c7c5d4bb17079d14164e0581f739994c4e65c4c8ceb",
+  "check_price": "934bb9747508fb87840d572eb121cbcf67a30a71f5730da5201c12daef0cab86",
+  "probe": "458be38ef5d551a4921971abeef14d919953ddbde6545d7741b2e8dffcd12abb",
+  "make_probe_sample": "9c5e42d7d3549187ba06ea25307a28aa70b9354b8c8eda819a6a636a0efb45b1",
+  "check_allocation": "1807714a786ae4bacd36454330da87c1b15ef72b664e63e28fdff823104655fb",
+  "allocation_currency": "6d1f12492894570f778a2094ffdd554b46ea4861aa9b8aa51d4ad0bfe6e2b25f",
+  "sealed_ranking": "8369c19bf63ec4859e6afa420a7ed1de9027ca3c04d70008b5edba00b82c320d",
+  "allocation": "44462e8af6ab2c319d8a6778708f2428068c13bdddef330396fb246aba544038",
+  "early_abort": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+  "internal_signals": "ba55e5adcc2f5172d0420d0bf24ce5c7759a8414afef8e3e3733ad232b6928e4"
+ },
+ "plan_sha256": "396ea66ca9e31946558b8d84820896f52ffc950eca3c6c3e7fa2ac18576ba248",
+ "probe_sample_sha256": "811637ef6c0ed3270fe04fb162860ac43c8ef5d51de01c2605f62a3468e3c6dc",
+ "reference_293": {
+  "analysis_sha256": "cd81b6db5086d851344722ae03d890733dbcf459e287ef720a2728a663a46a73",
+  "freeze_sha256": "72b5bef52c9ba1f0c7ed86732c3288d5bc33d8fb0ef27a441842a5548e16134f",
+  "check_freeze": "experiments/293-check-price/check_freeze.py"
+ },
+ "frozen": {
+  "dev_banks": [
+   "goedel-minif2f",
+   "goedel-proofnet",
+   "deepseek-minif2f"
+  ],
+  "sealed_banks": [
+   "goedel-minif2f-test",
+   "goedel-proofnet-test",
+   "deepseek-minif2f-test"
+  ],
+  "modes": [
+   "within",
+   "transfer"
+  ],
+  "primary": 0.5,
+  "budgets": [
+   0.1,
+   0.25,
+   0.5,
+   0.75,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "orders": 200,
+  "boot": 2000,
+  "policies": [
+   "RR",
+   "S_len",
+   "RANK"
+  ],
+  "frontier": [
+   0.25,
+   0.5,
+   1.0,
+   2.0,
+   4.0
+  ],
+  "tolerance": 1e-06,
+  "prices": [
+   "cpu_seconds",
+   "wall_seconds"
+  ],
+  "wall_price": "the bank verify row's wall_seconds under the 016 policy: run_lean's timer, which starts when the Lean slot is held and excludes the wait for a slot (254's 0-cost row convention for rows that never reached Lean)",
+  "gate": "priced at 1, the replay must equal 236 primary.point 71.42 and 268 within/transfer 71.31 to < 1e-6 before any wall number is written (293 gate rerun)",
+  "probe": "36 dev-bank checks, 12 per bank, 4 per saved-CPU tercile; re-verified at workers 1 and 6 on login-2 under 254 policy",
+  "reading": "post hoc and descriptive; the sealed split is already open, no new confirmatory gate"
+ },
+ "note": "the probe sample is selected from existing timed rows and frozen here; the recorded analysis reads saved rows only and edits no paper text"
+}

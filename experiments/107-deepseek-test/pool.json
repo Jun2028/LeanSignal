@@ -1,0 +1,14 @@
+{
+ "pool": 16,
+ "theorems": 244,
+ "theorems_short_of_16": {
+  "gen": 0,
+  "verify": 0,
+  "features": 0
+ },
+ "rule": "16 if every valid theorem has samples 0-15 generated, verified and featurized, else 8",
+ "valid_run": "data/054-second-prover-valid-20261114",
+ "valid_features": "data/054-features-20261114/valid/bank/valid",
+ "checked_at": 1794718971.2072394,
+ "script_sha256": "68bdc9edaa4771218e9cfe4190c47e05c405092f11fedc95b0838f4599d0ae66"
+}

@@ -1,0 +1,176 @@
+{
+ "snapshot": {
+  "taken": "2026-11-13 22:41 +08",
+  "samples": 754,
+  "theorems": 48,
+  "files": 95,
+  "bank_sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+  "count_script_sha256": "414d4a23c04bcb3b8fcb98664a0be5148383294e434894da3ac846ba0b844413",
+  "snapshot_json_sha256": "de29cb9558053d205d07539d8d2562e77223ccc0e6e5215f2293c32f5c3b9a3c",
+  "blocks_jsonl_sha256": "ea00a716b03d41fd9739868f70bffe4444853a6b9e1bba1a1500a4f0c6911f1d",
+  "checks_jsonl_sha256": "02a885ad3ce30f25887b641008e137e8af0668cae854aec1286586a9e029df65"
+ },
+ "counts": {
+  "truncated": 295,
+  "truncated_no_closed_block": 271,
+  "truncated_with_closed_block": 24,
+  "no_theorem": 11,
+  "candidates": 13,
+  "candidates_unique": 11,
+  "candidates_with_sorry": 13,
+  "stop": 459,
+  "stop_chosen_not_last_fenced": 2
+ },
+ "lean": {
+  "policy": {
+   "wall_limit": 3600,
+   "cpu_limit": 300,
+   "heartbeats": 400000
+  },
+  "rollouts_py_commit": "9863237 (origin/exp/16-verifier-timeouts)",
+  "checks": [
+   {
+    "code_sha256": "09d609b2243e",
+    "name": "mathd_algebra_422",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.4,
+    "wall_seconds": 11.4
+   },
+   {
+    "code_sha256": "21d66b280370",
+    "name": "mathd_numbertheory_188",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.3,
+    "wall_seconds": 11.9
+   },
+   {
+    "code_sha256": "533c4517d972",
+    "name": "numbertheory_sqmod4in01d",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.3,
+    "wall_seconds": 11.2
+   },
+   {
+    "code_sha256": "83a871f0ba77",
+    "name": "mathd_algebra_422",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.5,
+    "wall_seconds": 14.7
+   },
+   {
+    "code_sha256": "a32aafa71c12",
+    "name": "mathd_algebra_422",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.4,
+    "wall_seconds": 12.6
+   },
+   {
+    "code_sha256": "a411e7f07cde",
+    "name": "numbertheory_sqmod4in01d",
+    "kind": "lean_error",
+    "returncode": 1,
+    "sorryAx": true,
+    "cpu_seconds": 2.4,
+    "wall_seconds": 17.0
+   },
+   {
+    "code_sha256": "a78bfe63a1fc",
+    "name": "numbertheory_sqmod4in01d",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.3,
+    "wall_seconds": 16.0
+   },
+   {
+    "code_sha256": "b58c0cdcca2b",
+    "name": "aime_1984_p5",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.8,
+    "wall_seconds": 19.7
+   },
+   {
+    "code_sha256": "c206e76ac51d",
+    "name": "numbertheory_sqmod4in01d",
+    "kind": "lean_error",
+    "returncode": 0,
+    "sorryAx": true,
+    "cpu_seconds": 2.3,
+    "wall_seconds": 13.8
+   },
+   {
+    "code_sha256": "f2b75f6e2e2b",
+    "name": "mathd_algebra_422",
+    "kind": "lean_error",
+    "returncode": 1,
+    "sorryAx": true,
+    "cpu_seconds": 2.5,
+    "wall_seconds": 14.5
+   },
+   {
+    "code_sha256": "f6c180464b58",
+    "name": "numbertheory_sqmod4in01d",
+    "kind": "lean_error",
+    "returncode": 1,
+    "sorryAx": true,
+    "cpu_seconds": 2.4,
+    "wall_seconds": 16.1
+   }
+  ]
+ },
+ "by_class": {
+  "always": {
+   "theorems": 5,
+   "truncated": 0,
+   "candidates": 0,
+   "verified": 0
+  },
+  "mixed": {
+   "theorems": 18,
+   "truncated": 26,
+   "candidates": 11,
+   "verified": 0
+  },
+  "never": {
+   "theorems": 25,
+   "truncated": 269,
+   "candidates": 2,
+   "verified": 0,
+   "newly_solved": 0
+  }
+ },
+ "compute": {
+  "gpu_seconds": 0,
+  "api_cost": 0,
+  "count": {
+   "wall_s": 13.1,
+   "user_cpu_s": 3.0
+  },
+  "verify_failed_attempt": {
+   "wall_s": 64.5,
+   "user_cpu_s": 8.2,
+   "sys_cpu_s": 2.9,
+   "note": "crashed writing its first result; that check was rerun"
+  },
+  "verify": {
+   "wall_s": 164.4,
+   "lean_children_cpu_s": 26.6,
+   "user_cpu_s": 20.5,
+   "sys_cpu_s": 7.3,
+   "workers": 1
+  },
+  "storage_bytes_outside_git": 310053
+ }
+}

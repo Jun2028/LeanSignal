@@ -1,0 +1,61 @@
+{
+ "analysis": "377-check-cost",
+ "created": "2026-11-26T13:02:35+0800",
+ "depth_module": {
+  "path": "leansignal/analysis/depth_curve.py",
+  "sha": "6cafdca152f9272dacd14a8a1c822773380bf506c1f62382ec08114f58da2b81"
+ },
+ "design": {
+  "fresh": 8,
+  "negation_samples": 8,
+  "population": 365,
+  "primary_k": 8,
+  "reps": 2000,
+  "samples": 16,
+  "seed": 377
+ },
+ "module": {
+  "path": "leansignal/analysis/check_cost.py",
+  "sha": "303a2ed61e2fb6bb4bd39eba5f95abab03ef17dba032d214d7d11585337815a9"
+ },
+ "plan": {
+  "path": "experiments/377-check-cost/PLAN.md",
+  "sha": "eeff35455ddd349adadeaef35f53b9ddeb8bb8b194163a49ceddf17f1ebe6553"
+ },
+ "source_digest": "2a3b9b9e06c13cfb23ab3cb0dcacf094f5355473ed13d1e20bcad7d8789afaef",
+ "source_files": 982,
+ "sources": {
+  "false_gen": {
+   "digest": "c85e0e31eaf696c204d0293000b7af96b5eea96c46b15e1ce6a2b623f29aae5e",
+   "files": 61
+  },
+  "false_verify": {
+   "digest": "e43396d42368a03865fd30d69c23fc7fd09c3af636de6d1492441fa56f362ce0",
+   "files": 61
+  },
+  "guard_gen": {
+   "digest": "544497e24df86534f5f2f7f2705080fc8d2e0af05f192220d7f5eab85f49a57f",
+   "files": 60
+  },
+  "guard_verify": {
+   "digest": "4cf79ebb0b7122e5d97380b68eb24b39dbfa397371824b88d7eb10d5b990726c",
+   "files": 60
+  },
+  "negation_gen": {
+   "digest": "5f9529857770518e35a5682ae01030de358c5529b885a40176e8b6e69fc1773d",
+   "files": 60
+  },
+  "negation_verify": {
+   "digest": "ddfef622ddae238a395a786bdb902fb83307d52cb5b44e6f5a091cd77470457a",
+   "files": 60
+  },
+  "true_gen": {
+   "digest": "e1c6b53c43a3741221cebfc484fd38c8e11ca5351400afebc3ed0fffe07b0505",
+   "files": 310
+  },
+  "true_verify": {
+   "digest": "13f2f4876cba412b1d1931290c83ebf9f69d376a5675694a87797951edd89ba2",
+   "files": 310
+  }
+ }
+}

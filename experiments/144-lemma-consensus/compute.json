@@ -1,0 +1,59 @@
+{
+ "deepseek-minif2f": {
+  "check_seconds": 32740.36400000578,
+  "checks": 65568,
+  "skipped": 18,
+  "contexts": 5510,
+  "ambiguous": 4,
+  "done_keys": 5097,
+  "batch_runs": 298,
+  "batch_wall_seconds": 64378.45020772773,
+  "batch_cpu_seconds": 63624.177931,
+  "timeouts": 58,
+  "main_timeouts": 47,
+  "instrument_failed": 0
+ },
+ "goedel-leanworkbook": {
+  "check_seconds": 49613.220999988276,
+  "checks": 99770,
+  "skipped": 59,
+  "contexts": 8612,
+  "ambiguous": 3,
+  "done_keys": 8121,
+  "batch_runs": 213,
+  "batch_wall_seconds": 63695.485742918565,
+  "batch_cpu_seconds": 62876.571250000015,
+  "timeouts": 22,
+  "main_timeouts": 14,
+  "instrument_failed": 0
+ },
+ "goedel-minif2f": {
+  "check_seconds": 48329.569999987696,
+  "checks": 133087,
+  "skipped": 68,
+  "contexts": 11511,
+  "ambiguous": 5,
+  "done_keys": 9448,
+  "batch_runs": 289,
+  "batch_wall_seconds": 87629.88007893029,
+  "batch_cpu_seconds": 86512.45798200008,
+  "timeouts": 23,
+  "main_timeouts": 0,
+  "instrument_failed": 0
+ },
+ "goedel-proofnet": {
+  "check_seconds": 46149.89899998472,
+  "checks": 129976,
+  "skipped": 87,
+  "contexts": 9385,
+  "ambiguous": 45,
+  "done_keys": 8830,
+  "batch_runs": 262,
+  "batch_wall_seconds": 58923.04641767475,
+  "batch_cpu_seconds": 57916.189441,
+  "timeouts": 28,
+  "main_timeouts": 6,
+  "instrument_failed": 2
+ },
+ "note": "batch_* sums cover only the last run of each theorem file (a resumed theorem overwrote its meta file), so they are lower bounds; check_seconds covers every check line written."
+}

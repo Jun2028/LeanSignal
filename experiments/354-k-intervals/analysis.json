@@ -1,0 +1,508 @@
+{
+  "definition": "exact enumeration of all C(n,k) subsets per theorem (n<=16); vote = best-agreeing attempt in the subset (first-argmax ties); first = generation-order member of the subset; gain vs the theorem pass rate; single-run intervals resample theorems and draw one fresh subset per resampled copy; descriptive, no GO",
+  "split": "test",
+  "ks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    12,
+    16
+  ],
+  "boot": 4000,
+  "seed": 354,
+  "banks": {
+    "goedel-minif2f-test": {
+      "mixed_theorems": 121,
+      "curve": {
+        "2": {
+          "theorems": 121,
+          "subsets_enumerated_max": 120,
+          "solved": 73.382,
+          "expected": 73.549,
+          "gain": -0.0013819513819513798,
+          "expectation_ci95": [
+            -0.011375963052099411,
+            0.008695982048254778
+          ],
+          "single_run_ci95": [
+            -0.07157753231616866,
+            0.06716505085823267
+          ],
+          "single_run_p_le_zero": 0.50925,
+          "single_run_sd_pp": 3.5158934865185913,
+          "theorem_sd_pp": 0.522044203479618,
+          "vote_minus_first": {
+            "gain": 0.0,
+            "expectation_ci95": [
+              0.0,
+              0.0
+            ],
+            "single_run_ci95": [
+              0.0,
+              0.0
+            ],
+            "single_run_p_le_zero": 1.0
+          }
+        },
+        "3": {
+          "theorems": 121,
+          "subsets_enumerated_max": 560,
+          "solved": 77.151,
+          "expected": 73.549,
+          "gain": 0.029769541753012833,
+          "expectation_ci95": [
+            0.01893208977661457,
+            0.04112783222287354
+          ],
+          "single_run_ci95": [
+            -0.036500715193897006,
+            0.09629993112947657
+          ],
+          "single_run_p_le_zero": 0.1865,
+          "single_run_sd_pp": 3.363938456581083,
+          "theorem_sd_pp": 0.5692770217968551,
+          "vote_minus_first": {
+            "gain": 0.029135946697930168,
+            "expectation_ci95": [
+              0.009171788954846808,
+              0.04886296554684984
+            ],
+            "single_run_ci95": [
+              -0.049586776859504134,
+              0.10743801652892562
+            ],
+            "single_run_p_le_zero": 0.26275
+          }
+        },
+        "4": {
+          "theorems": 121,
+          "subsets_enumerated_max": 1820,
+          "solved": 79.009,
+          "expected": 73.549,
+          "gain": 0.045122714750813926,
+          "expectation_ci95": [
+            0.02855760630554019,
+            0.06213706231784746
+          ],
+          "single_run_ci95": [
+            -0.02059798156389065,
+            0.11004443473193477
+          ],
+          "single_run_p_le_zero": 0.08875,
+          "single_run_sd_pp": 3.2318287619285235,
+          "theorem_sd_pp": 0.8638298964498174,
+          "vote_minus_first": {
+            "gain": 0.042270264171090616,
+            "expectation_ci95": [
+              0.014177355014131874,
+              0.0706457179184452
+            ],
+            "single_run_ci95": [
+              -0.04132231404958678,
+              0.1322314049586777
+            ],
+            "single_run_p_le_zero": 0.18475
+          }
+        },
+        "5": {
+          "theorems": 121,
+          "subsets_enumerated_max": 4368,
+          "solved": 80.257,
+          "expected": 73.549,
+          "gain": 0.05543309995789335,
+          "expectation_ci95": [
+            0.03459265424657987,
+            0.0769785379909347
+          ],
+          "single_run_ci95": [
+            -0.010639634986225896,
+            0.11877099226531045
+          ],
+          "single_run_p_le_zero": 0.05075,
+          "single_run_sd_pp": 3.1176438087593095,
+          "theorem_sd_pp": 1.090979531215203,
+          "vote_minus_first": {
+            "gain": 0.05020719638488233,
+            "expectation_ci95": [
+              0.016342438553182365,
+              0.08462257869540929
+            ],
+            "single_run_ci95": [
+              -0.03305785123966942,
+              0.14049586776859505
+            ],
+            "single_run_p_le_zero": 0.13975
+          }
+        },
+        "6": {
+          "theorems": 121,
+          "subsets_enumerated_max": 8008,
+          "solved": 81.169,
+          "expected": 73.549,
+          "gain": 0.06297435347022125,
+          "expectation_ci95": [
+            0.038606976700984966,
+            0.08794360684081759
+          ],
+          "single_run_ci95": [
+            -0.0008449221233312104,
+            0.12782375768171222
+          ],
+          "single_run_p_le_zero": 0.0265,
+          "single_run_sd_pp": 3.0154949948381433,
+          "theorem_sd_pp": 1.2661391401391209,
+          "vote_minus_first": {
+            "gain": 0.05524372321892981,
+            "expectation_ci95": [
+              0.01623998418936435,
+              0.09523277858505133
+            ],
+            "single_run_ci95": [
+              -0.03305785123966942,
+              0.1487603305785124
+            ],
+            "single_run_p_le_zero": 0.122
+          }
+        },
+        "8": {
+          "theorems": 121,
+          "subsets_enumerated_max": 12870,
+          "solved": 82.13,
+          "expected": 73.549,
+          "gain": 0.07091817732313599,
+          "expectation_ci95": [
+            0.04039683629043134,
+            0.1017834214683388
+          ],
+          "single_run_ci95": [
+            0.006078684573002757,
+            0.13275283428692522
+          ],
+          "single_run_p_le_zero": 0.01775,
+          "single_run_sd_pp": 2.808218231157408,
+          "theorem_sd_pp": 1.5884905394064401,
+          "vote_minus_first": {
+            "gain": 0.05799700758378445,
+            "expectation_ci95": [
+              0.01019696327547567,
+              0.10751995479268207
+            ],
+            "single_run_ci95": [
+              -0.024793388429752067,
+              0.1487603305785124
+            ],
+            "single_run_p_le_zero": 0.11225
+          }
+        },
+        "12": {
+          "theorems": 121,
+          "subsets_enumerated_max": 1820,
+          "solved": 81.916,
+          "expected": 73.549,
+          "gain": 0.06914524869070324,
+          "expectation_ci95": [
+            0.0251726777010868,
+            0.11306614786728422
+          ],
+          "single_run_ci95": [
+            0.0049903316380589145,
+            0.13160859027336305
+          ],
+          "single_run_p_le_zero": 0.01875,
+          "single_run_sd_pp": 2.3570431380258294,
+          "theorem_sd_pp": 2.2965199667098446,
+          "vote_minus_first": {
+            "gain": 0.043529198074652616,
+            "expectation_ci95": [
+              -0.021813527381709205,
+              0.11277438470620288
+            ],
+            "single_run_ci95": [
+              -0.049586776859504134,
+              0.1322314049586777
+            ],
+            "single_run_p_le_zero": 0.1975
+          }
+        },
+        "16": {
+          "theorems": 121,
+          "subsets_enumerated_max": 1,
+          "solved": 80.0,
+          "expected": 73.549,
+          "gain": 0.053311082856537406,
+          "expectation_ci95": [
+            -0.013414587306632761,
+            0.12235676255562618
+          ],
+          "single_run_ci95": [
+            -0.013974690082644625,
+            0.12086187486755673
+          ],
+          "single_run_p_le_zero": 0.064,
+          "single_run_sd_pp": 0.0,
+          "theorem_sd_pp": 3.496871831893037,
+          "vote_minus_first": {
+            "gain": 0.008264462809917356,
+            "expectation_ci95": [
+              -0.08264462809917356,
+              0.09917355371900827
+            ],
+            "single_run_ci95": [
+              -0.08264462809917356,
+              0.09917355371900827
+            ],
+            "single_run_p_le_zero": 0.46125
+          }
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "mixed_theorems": 94,
+      "curve": {
+        "2": {
+          "theorems": 94,
+          "subsets_enumerated_max": 120,
+          "solved": 56.393,
+          "expected": 56.969,
+          "gain": -0.006126763307614365,
+          "expectation_ci95": [
+            -0.020163690476190467,
+            0.008284245674538242
+          ],
+          "single_run_ci95": [
+            -0.08560188703140831,
+            0.07093908308004054
+          ],
+          "single_run_p_le_zero": 0.552,
+          "single_run_sd_pp": 3.9660794516582096,
+          "theorem_sd_pp": 0.736339866656497,
+          "vote_minus_first": {
+            "gain": 0.0,
+            "expectation_ci95": [
+              0.0,
+              0.0
+            ],
+            "single_run_ci95": [
+              0.0,
+              0.0
+            ],
+            "single_run_p_le_zero": 1.0
+          }
+        },
+        "3": {
+          "theorems": 94,
+          "subsets_enumerated_max": 560,
+          "solved": 60.58,
+          "expected": 56.969,
+          "gain": 0.03841526381419998,
+          "expectation_ci95": [
+            0.025740698795884972,
+            0.05075498304886604
+          ],
+          "single_run_ci95": [
+            -0.0383314336372847,
+            0.11108187689969609
+          ],
+          "single_run_p_le_zero": 0.15975,
+          "single_run_sd_pp": 3.7793785404110665,
+          "theorem_sd_pp": 0.6370793501349811,
+          "vote_minus_first": {
+            "gain": 0.04890694411971006,
+            "expectation_ci95": [
+              0.023387815641805,
+              0.0747690042670096
+            ],
+            "single_run_ci95": [
+              -0.0425531914893617,
+              0.13829787234042554
+            ],
+            "single_run_p_le_zero": 0.179
+          }
+        },
+        "4": {
+          "theorems": 94,
+          "subsets_enumerated_max": 1820,
+          "solved": 62.798,
+          "expected": 56.969,
+          "gain": 0.06201369552433384,
+          "expectation_ci95": [
+            0.04398068465222721,
+            0.08003750681942172
+          ],
+          "single_run_ci95": [
+            -0.009274316109422486,
+            0.13164941109422493
+          ],
+          "single_run_p_le_zero": 0.04775,
+          "single_run_sd_pp": 3.575448670845685,
+          "theorem_sd_pp": 0.9291138761268285,
+          "vote_minus_first": {
+            "gain": 0.07425198914560617,
+            "expectation_ci95": [
+              0.039350011690437225,
+              0.10952640444661721
+            ],
+            "single_run_ci95": [
+              -0.02127659574468085,
+              0.1702127659574468
+            ],
+            "single_run_p_le_zero": 0.0835
+          }
+        },
+        "5": {
+          "theorems": 94,
+          "subsets_enumerated_max": 4368,
+          "solved": 64.179,
+          "expected": 56.969,
+          "gain": 0.0767019328189541,
+          "expectation_ci95": [
+            0.05347236097236097,
+            0.10048404609574822
+          ],
+          "single_run_ci95": [
+            0.0053747150455927106,
+            0.1442866641337386
+          ],
+          "single_run_p_le_zero": 0.02,
+          "single_run_sd_pp": 3.3943560504737493,
+          "theorem_sd_pp": 1.2038226802533252,
+          "vote_minus_first": {
+            "gain": 0.08958594596892472,
+            "expectation_ci95": [
+              0.04687697054718332,
+              0.13160801410468964
+            ],
+            "single_run_ci95": [
+              -0.010904255319148844,
+              0.18085106382978725
+            ],
+            "single_run_p_le_zero": 0.05075
+          }
+        },
+        "6": {
+          "theorems": 94,
+          "subsets_enumerated_max": 8008,
+          "solved": 65.084,
+          "expected": 56.969,
+          "gain": 0.08632626239009218,
+          "expectation_ci95": [
+            0.05868997248319058,
+            0.11467357443088826
+          ],
+          "single_run_ci95": [
+            0.014486765450861205,
+            0.1555350810536981
+          ],
+          "single_run_p_le_zero": 0.00925,
+          "single_run_sd_pp": 3.2322493017055165,
+          "theorem_sd_pp": 1.4227786883807072,
+          "vote_minus_first": {
+            "gain": 0.09923613620422131,
+            "expectation_ci95": [
+              0.05003635327438518,
+              0.1467568535188216
+            ],
+            "single_run_ci95": [
+              0.0,
+              0.20212765957446807
+            ],
+            "single_run_p_le_zero": 0.0355
+          }
+        },
+        "8": {
+          "theorems": 94,
+          "subsets_enumerated_max": 12870,
+          "solved": 66.317,
+          "expected": 56.969,
+          "gain": 0.09944789253299892,
+          "expectation_ci95": [
+            0.064076590888426,
+            0.13533226082428212
+          ],
+          "single_run_ci95": [
+            0.03298442249240122,
+            0.1654731826241135
+          ],
+          "single_run_p_le_zero": 0.0025,
+          "single_run_sd_pp": 2.9215056449307117,
+          "theorem_sd_pp": 1.7961615587361122,
+          "vote_minus_first": {
+            "gain": 0.11146501252884232,
+            "expectation_ci95": [
+              0.05018716803291273,
+              0.17048483431462155
+            ],
+            "single_run_ci95": [
+              0.010638297872340425,
+              0.2127659574468085
+            ],
+            "single_run_p_le_zero": 0.019
+          }
+        },
+        "12": {
+          "theorems": 94,
+          "subsets_enumerated_max": 1820,
+          "solved": 66.713,
+          "expected": 56.969,
+          "gain": 0.10366105525679994,
+          "expectation_ci95": [
+            0.05414290828852,
+            0.15292885638297873
+          ],
+          "single_run_ci95": [
+            0.035458618287740634,
+            0.1690799138804458
+          ],
+          "single_run_p_le_zero": 0.001,
+          "single_run_sd_pp": 2.3180449412598225,
+          "theorem_sd_pp": 2.5040840358242997,
+          "vote_minus_first": {
+            "gain": 0.1130640635959785,
+            "expectation_ci95": [
+              0.02740662263268646,
+              0.19632160392798692
+            ],
+            "single_run_ci95": [
+              0.010638297872340425,
+              0.22340425531914893
+            ],
+            "single_run_p_le_zero": 0.02425
+          }
+        },
+        "16": {
+          "theorems": 94,
+          "subsets_enumerated_max": 1,
+          "solved": 67.0,
+          "expected": 56.969,
+          "gain": 0.10671225937183385,
+          "expectation_ci95": [
+            0.03723293439716312,
+            0.17429837892603853
+          ],
+          "single_run_ci95": [
+            0.037559998733535965,
+            0.17411395010131714
+          ],
+          "single_run_p_le_zero": 0.00125,
+          "single_run_sd_pp": 0.0,
+          "theorem_sd_pp": 3.5146426688571735,
+          "vote_minus_first": {
+            "gain": 0.11702127659574468,
+            "expectation_ci95": [
+              0.0,
+              0.23404255319148937
+            ],
+            "single_run_ci95": [
+              0.0,
+              0.23404255319148937
+            ],
+            "single_run_p_le_zero": 0.03175
+          }
+        }
+      }
+    }
+  }
+}

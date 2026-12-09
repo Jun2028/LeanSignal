@@ -1,0 +1,24 @@
+{
+ "module": "39b0d21f2edfb346fdf765feea9149f4ea20439de14fe2371de43c7f1995ee24",
+ "plan": "91e796a4aa74faa27d88ac9a636b18d4301cf739b146bfe314763b6337970911",
+ "helpers": {
+  "leansignal/analysis/eight_pool.py": "bf2cde16cbe246e79805a46bb46437d2b7e40736a750ff52ac7dbffc1f70c8d1",
+  "leansignal/analysis/two_level.py": "0cbbbeaa8132a11c046595012362f40a46ebde7c814012206c62d46e932ae75c",
+  "leansignal/analysis/check_allocation.py": "f2adc72216c8afe0555d8f579a55e46c5ec13802942cf476094de9dc6befd56b",
+  "leansignal/analysis/sealed_ranking.py": "41a47654220a970634be778f6621fe026c67cdb518c677eb555671d9a764afeb",
+  "leansignal/analysis/early_abort.py": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+  "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+  "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363"
+ },
+ "inputs": {
+  "bank/bank.json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+  "bank/protocol.json": "bdd61120384dfb374a02d3276ac7b020a5d61ff09d33650e322d55080d316d67",
+  "gen/test/manifest": "a1bc2dae3a6cbb2b322b6987c1a95f14bbc3f21150917c7debaa99020f7ec39d",
+  "gen/test/files": 244,
+  "verify/test/manifest": "d7e4845f5981475b000acad216d59303bc440562fab51172a1b7de8cf579b205",
+  "verify/test/files": 244,
+  "base/test": "cc30e81e35372de827fd8cf054b5393348a9c5d0396a496e9fbe6ed5b7aa8bc2",
+  "base/valid": "76d3b3a7893531337648f91df889bd937483f1790e866dfb85c19a945cfc78dd",
+  "base/layer": 27
+ }
+}

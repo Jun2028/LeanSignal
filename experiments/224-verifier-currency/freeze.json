@@ -1,0 +1,43 @@
+{
+ "code": {
+  "path": "experiments/224-verifier-currency/currency.py",
+  "sha256": "f6faac2c0585ddaddbe42cb5891b784ffeff86d492dbe86cc6ed8d9a73ebc82d"
+ },
+ "frozen": {
+  "amendment": "2026-11-24: no-code rows cost no Lean call or CPU (carry kind), and the replay consumes F1's full draw stream including the U4/C arms. The frozen primary, bars and bootstrap are unchanged.",
+  "bootstrap": "theorem-clustered paired, 2000 replicates, 95% percentile",
+  "call_budgets": [
+   4,
+   8,
+   16
+  ],
+  "cpu_budgets": [
+   16
+  ],
+  "date": "2026-11-23",
+  "orderings": 200,
+  "replay_seeds": "leansignal.studies.reformalise.seed_of(\"f1-replay\", bank, theorem)",
+  "revision": 2,
+  "token_budget": 16,
+  "token_charge": 0.3
+ },
+ "inputs": {
+  "blocks": {
+   "files": 4,
+   "sha256": "cecf07a88c6dffb3224bf794342599d11ed58ab5a56653613b47b913252cdf30"
+  },
+  "f1_analysis": {
+   "path": "experiments/176-f1-replication/analysis.json",
+   "sha256": "2a0a5bb912415b412f72bd52a42a4d71b918c5c9335a2db74c4c4ba29a77cd39"
+  },
+  "gens_verify": {
+   "files": 1288,
+   "runs": {
+    "deepseek-minif2f-test": "054-second-prover-test-20261114",
+    "goedel-minif2f-test": "002-rollouts-v2-20261114",
+    "goedel-proofnet-test": "145-proofnet-test"
+   },
+   "sha256": "e0ca62ad3a389e0fb08e09d360ba32d7fd65151880305753399e4c597195dd18"
+  }
+ }
+}

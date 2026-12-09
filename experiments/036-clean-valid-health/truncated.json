@@ -1,0 +1,35 @@
+{
+ "command": "experiments/026-truncated-proofs/truncated.py count/verify/report (unchanged), snapshot outside Git: work/leansignal-agents/036-truncated",
+ "by_outcome_class": {
+  "always": {
+   "theorems": 105,
+   "samples": 1680,
+   "truncated": 0,
+   "truncated_candidates": 0,
+   "checked": 0,
+   "truncated_verified": 0,
+   "newly_solved": 0
+  },
+  "mixed": {
+   "theorems": 97,
+   "samples": 1552,
+   "truncated": 9,
+   "truncated_candidates": 4,
+   "checked": 4,
+   "truncated_verified": 0,
+   "newly_solved": 0
+  },
+  "never": {
+   "theorems": 42,
+   "samples": 672,
+   "truncated": 79,
+   "truncated_candidates": 39,
+   "checked": 39,
+   "truncated_verified": 0,
+   "newly_solved": 0
+  }
+ },
+ "verdict_kinds": {
+  "lean_error": 35
+ }
+}

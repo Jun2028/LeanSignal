@@ -1,0 +1,36 @@
+{
+ "created": "2026-11-26T06:13:47+0800",
+ "analysis": "368-resample-population",
+ "issue": 368,
+ "module": "dc88856784180bc34f1a17a98d7ca6e0ffd939cc0299a9dad1ff6e3769ec926b",
+ "plan": "082472e1219256713f0940ee518ddfaa51dd2e17465915be1ec4ce17d9c31b5e",
+ "samples_per_theorem": 8,
+ "fresh_sample_indices": [
+  16,
+  24
+ ],
+ "draws": 1504,
+ "shards": 4,
+ "classes": {
+  "true_hard": 188,
+  "valid": 93,
+  "test": 95
+ },
+ "inputs": {
+  "plan": "082472e1219256713f0940ee518ddfaa51dd2e17465915be1ec4ce17d9c31b5e",
+  "module": "dc88856784180bc34f1a17a98d7ca6e0ffd939cc0299a9dad1ff6e3769ec926b",
+  "negation_module": "f985fa67d517ac888820bc514851772a0e1fbce9369dfc3ef7df88b9463d75ba",
+  "labels": "3808a3077af6b49325f7606b5411f82ef5aa1e802806ccd7b8c87540d5796b0e",
+  "bank_009": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885",
+  "bank": "02e2a49b6695faa272ecfb9508bf064da2f0f3d6bf03799f07a643d2e88dc3bd",
+  "protocol": "32439146293c0aae9365ddeac6f87521f2b75d196e1ccb18d3777acdec551e5b",
+  "bank_summary": "71dc7fafe9aae495de5154b8d1ea3326302adbfcbbc8f945b42bc91cc622d694",
+  "bank_check": "efc4fd8de1ab52f4bd1b12d62b443c137ee4744e61f70de46a1fcbdd7a35ed0e"
+ },
+ "expected": {
+  "statements": 188,
+  "gen_rows": 1504,
+  "verify_rows": 1504
+ },
+ "read": "q8 = share of the 188 statements with at least one verified result in 8 fresh draws; exact Clopper-Pearson 95%; combined with 362's frozen 60-statement arm by the pre-declared rule in PLAN.md"
+}

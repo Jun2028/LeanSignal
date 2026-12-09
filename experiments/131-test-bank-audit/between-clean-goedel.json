@@ -1,0 +1,124 @@
+{
+ "script": "experiments/131-test-bank-audit/posthoc.py between",
+ "frozen_sha256": {
+  "scripts/dissociation_test.py": "d6e3b247fcacf3ff989c720b6b65206775c481ead2aaf79bbb33e6406e89486e",
+  "scripts/internal_signals.py": "c3680fcc49d06da6f7267f8852610dace609966e0aca940695fcb77bd16ed107",
+  "scripts/allocation.py": "aee81c637f1ac40cb7ba0e921f8195a5c1242c860fb6f7b186f0bbddce4ceab9",
+  "scripts/early_abort.py": "424031bcedf7bcb9d9a96ee2b4d702924d00d626533d0ce9738f51f6dac583b6",
+  "scripts/dissociation.py": "5610538ec7af0a47b962c4f3f2de998689356fbdd4ad23620d03f797e0bcba06",
+  "experiments/107-deepseek-test/ds_extension.py": "68bdc9edaa4771218e9cfe4190c47e05c405092f11fedc95b0838f4599d0ae66",
+  "experiments/107-deepseek-test/ds_screen.py": "491dcc0f093a868f9b5fa0ac66515bcae5c1990eeb21dcb9e31a484cdc5fc5c6",
+  "experiments/051-test-confirmation/loop_rule.py": "214666cf7cda51a320087f50dab131a43c6351272e6c01dc2c3bacd0011c05cb",
+  "experiments/005-valid-bank/bank_report.py": "0dfbafd50b22dbae03ca1e9c62f633e6f1483baa011f126b8cab601f3551ec60"
+ },
+ "freeze": "work/leansignal-wt/131/experiments/107-deepseek-test/freeze.json",
+ "encoder_sha256": {
+  "REVISION": "9d73db3316b1ee7a5b46683908230341a0e9c5bf26d88af2f26aec590b10fb57",
+  "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+  "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+  "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+  "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+ },
+ "layer": 27,
+ "train_pool": 16,
+ "train_bank": {
+  "theorems": 244
+ },
+ "eval_bank": {
+  "theorems": 244
+ },
+ "statement_text_model": {
+  "C": 0.1,
+  "tfidf_vocab": 2348,
+  "train_theorems": 244
+ },
+ "overlap": "work/leansignal-wt/131/experiments/131-test-bank-audit/overlap.json",
+ "overlap_sha256": "42b911ecf5930e35aee5fd49b4dfd03a18ced4a7e9da8499f60f903165557ee3",
+ "full_bank_check": {
+  "never": 45,
+  "solvable": 199,
+  "always": 76,
+  "prompt": {
+   "point": 0.9195979899497487,
+   "low95": 0.8805676182398154,
+   "high95": 0.9523736130184458
+  },
+  "statement": {
+   "point": 0.8282523729759911,
+   "low95": 0.7630987504338772,
+   "high95": 0.8840386844392929
+  },
+  "statement_text": {
+   "point": 0.8585147962032385,
+   "low95": 0.80569196836455,
+   "high95": 0.90636450148833
+  },
+  "prompt_minus_statement": {
+   "point": 0.09134561697375765,
+   "low95": 0.03207399697986863,
+   "high95": 0.156832884142897
+  },
+  "prompt_minus_statement_text": {
+   "point": 0.06108319374651028,
+   "low95": 0.010942688319046276,
+   "high95": 0.11319973377884626
+  },
+  "decision": {
+   "B1_strong_between_signal": true,
+   "B2_beyond_statement": true,
+   "B3_beyond_statement_text": true,
+   "rule": "B1: lower 95% bound of the prompt AUROC (never vs solvable) > 0.75; B2, tested only if B1 holds (fixed sequence): lower 95% bound of prompt minus statement AUROC > 0",
+   "rule_B3": "B3 (amendment), tested only if B1 and B2 hold (fixed sequence): lower 95% bound of prompt minus statement-text (053 STE:cv, fitted on all training theorems) AUROC > 0; within_family is reported, not tested"
+  }
+ },
+ "clean": {
+  "theorems": 72,
+  "never": 12,
+  "solvable": 60,
+  "always": 30,
+  "prompt": {
+   "point": 0.9361111111111111,
+   "low95": 0.872208110516934,
+   "high95": 0.9824762100563909
+  },
+  "statement": {
+   "point": 0.8138888888888889,
+   "low95": 0.6561161524500908,
+   "high95": 0.9469767732267732
+  },
+  "statement_text": {
+   "point": 0.8819444444444444,
+   "low95": 0.7805555555555556,
+   "high95": 0.9609375
+  },
+  "prompt_minus_statement": {
+   "point": 0.12222222222222223,
+   "low95": -0.006529543314500909,
+   "high95": 0.28038110813757516
+  },
+  "prompt_minus_statement_text": {
+   "point": 0.054166666666666696,
+   "low95": -0.021189027544959747,
+   "high95": 0.148641036651595
+  },
+  "decision": {
+   "B1_strong_between_signal": true,
+   "B2_beyond_statement": false,
+   "B3_beyond_statement_text": false,
+   "rule": "B1: lower 95% bound of the prompt AUROC (never vs solvable) > 0.75; B2, tested only if B1 holds (fixed sequence): lower 95% bound of prompt minus statement AUROC > 0",
+   "rule_B3": "B3 (amendment), tested only if B1 and B2 hold (fixed sequence): lower 95% bound of prompt minus statement-text (053 STE:cv, fitted on all training theorems) AUROC > 0; within_family is reported, not tested"
+  }
+ },
+ "label": "post hoc, descriptive, computed after the sealed analyses; B1-B3 only",
+ "compute": {
+  "host": "login-2",
+  "wall_seconds": 40.5,
+  "cpu_seconds": 61.5,
+  "peak_rss_mb": 2322,
+  "gpu_seconds": 0,
+  "api_calls": 0,
+  "lean_processes": 0
+ }
+}

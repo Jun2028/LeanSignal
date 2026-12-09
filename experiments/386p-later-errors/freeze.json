@@ -1,0 +1,39 @@
+{
+ "amendment": "experiments/386p-later-errors/AMENDMENT.md",
+ "amendment_sha": "77ac52effb604f11924ee719d5217c16e3112df3b1e26567c4a8049b441aa75a",
+ "analysis_module": "leansignal/analysis/failure_later_errors.py",
+ "arrays": {
+  "attempts": 2786,
+  "digest": "668ebbd7380ed336bc4370734f244372d0af6e195b65ffc7aa4260629ad97d1e"
+ },
+ "banks": {
+  "deepseek-minif2f": {
+   "digest": "40adf1909255b4d97d1f3e385d5900adaa26f9667984b63f0a1e45767c38b195",
+   "files": 489
+  },
+  "deepseek-minif2f-test": {
+   "digest": "74000791675430af0b4f7e026716bc90a3e9f079a5f0b7678b88c76a8941947d",
+   "files": 489
+  },
+  "goedel-minif2f": {
+   "digest": "6ca5cae67efd8feec46ef5fd26ba5b4c100644eb57b5840c7fd476d9d1a9fc0e",
+   "files": 489
+  },
+  "goedel-minif2f-test": {
+   "digest": "741107c0d49eb71028fd96e67f582c76dec12ac7af58c19dbbe6fa6ad008e72d",
+   "files": 489
+  }
+ },
+ "boot": 2000,
+ "class_convention": "printed",
+ "len_tol": 2,
+ "module_sha": "f413c11e2085503f1f0bc530d8113e4b3bdef2bc9fd5eb115ff24d3293ce8b2c",
+ "plan": "experiments/386p-later-errors/PLAN.md",
+ "plan_sha": "f0cebc3be87fc4c3bb1220f40cfe076d2261132ac1f00fec34ae57cce4795303",
+ "population": "work/leansignal-386p/population.json",
+ "population_sha": "7836e6234c8c30254b7ef8549a1fe6e76a5fb1a27720f355bf738d475385955c",
+ "pos_band": 0.02,
+ "primary_class": "tactic-failed",
+ "seed": 3861,
+ "site_gap": 3
+}

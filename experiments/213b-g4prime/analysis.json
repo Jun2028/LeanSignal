@@ -1,0 +1,1423 @@
+{
+ "analysis": "213b-g4prime",
+ "date": "2026-11-24T12:27:26+0800",
+ "status": "DONE",
+ "verdict": "NO DETECTABLE EFFECT",
+ "arm": "G4P",
+ "m": 2,
+ "blocks": 1576,
+ "theorems": 210,
+ "primary": {
+  "point_pp": 0.38071065989847713,
+  "lo_pp": -0.5646350478868621,
+  "hi_pp": 1.2707289634911252,
+  "blocks": 1576,
+  "theorems": 210,
+  "banks": [
+   "goedel-minif2f",
+   "goedel-proofnet"
+  ],
+  "seed": 3785347980
+ },
+ "mde": {
+  "reps": 2000,
+  "null_sd_pp": 0.49201949054582883,
+  "mde80_pp": 1.3784345317366675,
+  "method": "theorem-level sign-flip of the paired per-block differences, 2000 replicates; prospective MDE80 = 2.802 x null SD (not the observed interval)"
+ },
+ "reading": {
+  "primary": "E4 - G4P per-candidate pass rate on the fixed 788 attempts",
+  "point_pp": 0.38071065989847713,
+  "lo_pp": -0.5646350478868621,
+  "hi_pp": 1.2707289634911252,
+  "interval": "theorem-clustered paired bootstrap, stratified by bank, 2000 reps, 95% percentile",
+  "rule": "HELPS if the 95% interval is entirely above 0; HURTS if entirely below 0; otherwise NO DETECTABLE EFFECT (never \"no effect\")",
+  "mde80_pp": 1.3784345317366675,
+  "mde_label": "prospective, sign-flip null on this population; not the observed interval"
+ },
+ "rates": {
+  "goedel-minif2f": {
+   "F4": {
+    "blocks": 492,
+    "passed": 51,
+    "pass_rate": 0.10365853658536585
+   },
+   "E4": {
+    "blocks": 492,
+    "passed": 51,
+    "pass_rate": 0.10365853658536585
+   },
+   "G4": {
+    "blocks": 492,
+    "passed": 25,
+    "pass_rate": 0.0508130081300813
+   },
+   "G4P": {
+    "blocks": 492,
+    "passed": 44,
+    "pass_rate": 0.08943089430894309
+   }
+  },
+  "goedel-proofnet": {
+   "F4": {
+    "blocks": 1084,
+    "passed": 19,
+    "pass_rate": 0.017527675276752766
+   },
+   "E4": {
+    "blocks": 1084,
+    "passed": 16,
+    "pass_rate": 0.014760147601476014
+   },
+   "G4": {
+    "blocks": 1084,
+    "passed": 11,
+    "pass_rate": 0.01014760147601476
+   },
+   "G4P": {
+    "blocks": 1084,
+    "passed": 17,
+    "pass_rate": 0.015682656826568265
+   }
+  },
+  "goedel": {
+   "F4": {
+    "blocks": 1576,
+    "passed": 70,
+    "pass_rate": 0.044416243654822336
+   },
+   "E4": {
+    "blocks": 1576,
+    "passed": 67,
+    "pass_rate": 0.04251269035532995
+   },
+   "G4": {
+    "blocks": 1576,
+    "passed": 36,
+    "pass_rate": 0.02284263959390863
+   },
+   "G4P": {
+    "blocks": 1576,
+    "passed": 61,
+    "pass_rate": 0.038705583756345176
+   }
+  }
+ },
+ "contrasts": {
+  "E4-G4P|goedel": {
+   "point_pp": 0.38071065989847713,
+   "lo_pp": -0.5646350478868621,
+   "hi_pp": 1.2707289634911252,
+   "blocks": 1576,
+   "theorems": 210,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ],
+   "seed": 3785347980
+  },
+  "E4-G4P|goedel-minif2f": {
+   "point_pp": 1.4227642276422765,
+   "lo_pp": -1.3176169590643274,
+   "hi_pp": 4.286596119929448,
+   "blocks": 492,
+   "theorems": 69,
+   "banks": [
+    "goedel-minif2f"
+   ],
+   "seed": 1676568116
+  },
+  "E4-G4|goedel-minif2f": {
+   "point_pp": 5.284552845528455,
+   "lo_pp": 1.95293500729572,
+   "hi_pp": 8.88464770976327,
+   "blocks": 492,
+   "theorems": 69,
+   "banks": [
+    "goedel-minif2f"
+   ],
+   "seed": 113291900
+  },
+  "G4P-F4|goedel-minif2f": {
+   "point_pp": -1.4227642276422765,
+   "lo_pp": -3.6327597840755734,
+   "hi_pp": 0.6172839506172839,
+   "blocks": 492,
+   "theorems": 69,
+   "banks": [
+    "goedel-minif2f"
+   ],
+   "seed": 2279479026
+  },
+  "E4-F4|goedel-minif2f": {
+   "point_pp": 0.0,
+   "lo_pp": -2.109704641350211,
+   "hi_pp": 2.1153846153846154,
+   "blocks": 492,
+   "theorems": 69,
+   "banks": [
+    "goedel-minif2f"
+   ],
+   "seed": 348387829
+  },
+  "G4P-G4|goedel-minif2f": {
+   "point_pp": 3.861788617886179,
+   "lo_pp": 1.4459846226798538,
+   "hi_pp": 6.762729230341759,
+   "blocks": 492,
+   "theorems": 69,
+   "banks": [
+    "goedel-minif2f"
+   ],
+   "seed": 1930343839
+  },
+  "E4-G4P|goedel-proofnet": {
+   "point_pp": -0.09225092250922509,
+   "lo_pp": -0.7380073800738007,
+   "hi_pp": 0.45955882352941174,
+   "blocks": 1084,
+   "theorems": 141,
+   "banks": [
+    "goedel-proofnet"
+   ],
+   "seed": 2852621260
+  },
+  "E4-G4|goedel-proofnet": {
+   "point_pp": 0.4612546125461255,
+   "lo_pp": -0.27176383399209486,
+   "hi_pp": 1.3011152416356877,
+   "blocks": 1084,
+   "theorems": 141,
+   "banks": [
+    "goedel-proofnet"
+   ],
+   "seed": 683717503
+  },
+  "G4P-F4|goedel-proofnet": {
+   "point_pp": -0.18450184501845018,
+   "lo_pp": -1.227689023550475,
+   "hi_pp": 0.8365092520668032,
+   "blocks": 1084,
+   "theorems": 141,
+   "banks": [
+    "goedel-proofnet"
+   ],
+   "seed": 3614664852
+  },
+  "E4-F4|goedel-proofnet": {
+   "point_pp": -0.2767527675276753,
+   "lo_pp": -1.10502334305111,
+   "hi_pp": 0.5464730166327628,
+   "blocks": 1084,
+   "theorems": 141,
+   "banks": [
+    "goedel-proofnet"
+   ],
+   "seed": 1455295517
+  },
+  "G4P-G4|goedel-proofnet": {
+   "point_pp": 0.5535055350553506,
+   "lo_pp": -0.18692463859428052,
+   "hi_pp": 1.4295543905635595,
+   "blocks": 1084,
+   "theorems": 141,
+   "banks": [
+    "goedel-proofnet"
+   ],
+   "seed": 2728577620
+  },
+  "E4-G4|goedel": {
+   "point_pp": 1.967005076142132,
+   "lo_pp": 0.770168918752332,
+   "hi_pp": 3.1971778297023326,
+   "blocks": 1576,
+   "theorems": 210,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ],
+   "seed": 1493491590
+  },
+  "G4P-F4|goedel": {
+   "point_pp": -0.5710659898477157,
+   "lo_pp": -1.5426658729551674,
+   "hi_pp": 0.4396984924623116,
+   "blocks": 1576,
+   "theorems": 210,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ],
+   "seed": 2250747718
+  },
+  "E4-F4|goedel": {
+   "point_pp": -0.19035532994923857,
+   "lo_pp": -1.0842529946761312,
+   "hi_pp": 0.693678746775401,
+   "blocks": 1576,
+   "theorems": 210,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ],
+   "seed": 3577743780
+  },
+  "G4P-G4|goedel": {
+   "point_pp": 1.5862944162436547,
+   "lo_pp": 0.6401436214690741,
+   "hi_pp": 2.584007839917104,
+   "blocks": 1576,
+   "theorems": 210,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ],
+   "seed": 1743575988
+  },
+  "E4-G4P|same_class": {
+   "point_pp": 0.28735632183908044,
+   "lo_pp": -0.6592273369286081,
+   "hi_pp": 1.3059701492537314,
+   "blocks": 1044,
+   "theorems": 185,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ],
+   "seed": 2694555511
+  },
+  "E4-G4P|fallback": {
+   "point_pp": 0.5639097744360902,
+   "lo_pp": -1.2247417485512724,
+   "hi_pp": 2.2306913388448084,
+   "blocks": 532,
+   "theorems": 154,
+   "banks": [
+    "goedel-minif2f",
+    "goedel-proofnet"
+   ],
+   "seed": 2402504632
+  }
+ },
+ "class_tables": {
+  "classes": {
+   "heartbeat_timeout": {
+    "split": "semantic",
+    "E4": {
+     "blocks": 44,
+     "passed": 3,
+     "pass_rate": 0.06818181818181818
+    },
+    "G4P": {
+     "blocks": 44,
+     "passed": 4,
+     "pass_rate": 0.09090909090909091
+    },
+    "E4_minus_G4P_pp": -2.2727272727272734
+   },
+   "no_goals": {
+    "split": "shallow",
+    "E4": {
+     "blocks": 4,
+     "passed": 3,
+     "pass_rate": 0.75
+    },
+    "G4P": {
+     "blocks": 4,
+     "passed": 4,
+     "pass_rate": 1.0
+    },
+    "E4_minus_G4P_pp": -25.0
+   },
+   "other": {
+    "split": "semantic",
+    "E4": {
+     "blocks": 466,
+     "passed": 17,
+     "pass_rate": 0.03648068669527897
+    },
+    "G4P": {
+     "blocks": 466,
+     "passed": 15,
+     "pass_rate": 0.032188841201716736
+    },
+    "E4_minus_G4P_pp": 0.4291845493562235
+   },
+   "parse_error": {
+    "split": "shallow",
+    "E4": {
+     "blocks": 44,
+     "passed": 1,
+     "pass_rate": 0.022727272727272728
+    },
+    "G4P": {
+     "blocks": 44,
+     "passed": 0,
+     "pass_rate": 0.0
+    },
+    "E4_minus_G4P_pp": 2.272727272727273
+   },
+   "tactic_failure": {
+    "split": "shallow",
+    "E4": {
+     "blocks": 232,
+     "passed": 17,
+     "pass_rate": 0.07327586206896551
+    },
+    "G4P": {
+     "blocks": 232,
+     "passed": 13,
+     "pass_rate": 0.05603448275862069
+    },
+    "E4_minus_G4P_pp": 1.724137931034482
+   },
+   "type_mismatch": {
+    "split": "semantic",
+    "E4": {
+     "blocks": 324,
+     "passed": 11,
+     "pass_rate": 0.033950617283950615
+    },
+    "G4P": {
+     "blocks": 324,
+     "passed": 9,
+     "pass_rate": 0.027777777777777776
+    },
+    "E4_minus_G4P_pp": 0.6172839506172839
+   },
+   "unknown_identifier": {
+    "split": "shallow",
+    "E4": {
+     "blocks": 282,
+     "passed": 4,
+     "pass_rate": 0.014184397163120567
+    },
+    "G4P": {
+     "blocks": 282,
+     "passed": 7,
+     "pass_rate": 0.024822695035460994
+    },
+    "E4_minus_G4P_pp": -1.0638297872340428
+   },
+   "unsolved_goals": {
+    "split": "semantic",
+    "E4": {
+     "blocks": 180,
+     "passed": 11,
+     "pass_rate": 0.06111111111111111
+    },
+    "G4P": {
+     "blocks": 180,
+     "passed": 9,
+     "pass_rate": 0.05
+    },
+    "E4_minus_G4P_pp": 1.1111111111111107
+   }
+  },
+  "split": {
+   "shallow": {
+    "E4": {
+     "blocks": 562,
+     "passed": 25,
+     "pass_rate": 0.04448398576512456
+    },
+    "G4P": {
+     "blocks": 562,
+     "passed": 24,
+     "pass_rate": 0.042704626334519574
+    },
+    "E4_minus_G4P_pp": 0.17793594306049834
+   },
+   "semantic": {
+    "E4": {
+     "blocks": 1014,
+     "passed": 42,
+     "pass_rate": 0.04142011834319527
+    },
+    "G4P": {
+     "blocks": 1014,
+     "passed": 37,
+     "pass_rate": 0.03648915187376726
+    },
+    "E4_minus_G4P_pp": 0.4930966469428012
+   }
+  }
+ },
+ "recurrence": {
+  "computability": {
+   "E4": {
+    "failed": 1476,
+    "computable": 0,
+    "share": 0.0
+   },
+   "G4P": {
+    "failed": 1463,
+    "computable": 1457,
+    "share": 0.9958988380041012
+   }
+  },
+  "rates": {
+   "E4": {
+    "rows": 0,
+    "recurs": null,
+    "recurs_own": null,
+    "per_bank": {
+     "goedel-minif2f": {
+      "rows": 0,
+      "recurs": null
+     },
+     "goedel-proofnet": {
+      "rows": 0,
+      "recurs": null
+     }
+    }
+   },
+   "G4P": {
+    "rows": 1457,
+    "recurs": 0.48661633493479756,
+    "recurs_own": 0.4886753603294441,
+    "per_bank": {
+     "goedel-minif2f": {
+      "rows": 434,
+      "recurs": 0.49539170506912444
+     },
+     "goedel-proofnet": {
+      "rows": 1023,
+      "recurs": 0.48289345063538613
+     }
+    }
+   }
+  },
+  "contrast": null,
+  "unavailable": "E4 verify rows carry no `messages` after the 2026-11-24 text-free reduction of E's work folder (AMENDMENT.md); the paired recurrence contrast is not computable, and G4P rows alone are not a contrast"
+ },
+ "matching": {
+  "goedel-minif2f": {
+   "draws": 246,
+   "class_match": 168,
+   "fallback": 78,
+   "distinct_sources": 182,
+   "max_source_reuse": 3,
+   "class_pairs": {
+    "heartbeat_timeout>heartbeat_timeout": 8,
+    "heartbeat_timeout>other": 3,
+    "heartbeat_timeout>tactic_failure": 2,
+    "heartbeat_timeout>unsolved_goals": 2,
+    "no_goals>no_goals": 2,
+    "other>heartbeat_timeout": 4,
+    "other>other": 33,
+    "other>tactic_failure": 9,
+    "other>unknown_identifier": 1,
+    "other>unsolved_goals": 13,
+    "parse_error>tactic_failure": 2,
+    "parse_error>unsolved_goals": 1,
+    "tactic_failure>heartbeat_timeout": 2,
+    "tactic_failure>other": 2,
+    "tactic_failure>parse_error": 1,
+    "tactic_failure>tactic_failure": 71,
+    "tactic_failure>type_mismatch": 1,
+    "tactic_failure>unknown_identifier": 1,
+    "tactic_failure>unsolved_goals": 6,
+    "type_mismatch>other": 2,
+    "type_mismatch>tactic_failure": 3,
+    "type_mismatch>type_mismatch": 12,
+    "type_mismatch>unsolved_goals": 3,
+    "unknown_identifier>other": 2,
+    "unknown_identifier>tactic_failure": 1,
+    "unknown_identifier>unknown_identifier": 4,
+    "unknown_identifier>unsolved_goals": 1,
+    "unsolved_goals>heartbeat_timeout": 1,
+    "unsolved_goals>other": 8,
+    "unsolved_goals>parse_error": 1,
+    "unsolved_goals>tactic_failure": 6,
+    "unsolved_goals>unsolved_goals": 38
+   },
+   "own_chars": {
+    "mean": 828.8333333333334,
+    "median": 969.0,
+    "min": 112,
+    "max": 1200
+   },
+   "sibling_chars": {
+    "mean": 845.4349593495934,
+    "median": 1039.0,
+    "min": 112,
+    "max": 1200
+   },
+   "mean_abs_delta": 179.71544715447155,
+   "median_rel_delta": 0.10725980126695464,
+   "max_rel_delta": 6.189781021897811,
+   "at_cap": 65,
+   "own_classes": {
+    "tactic_failure": 84,
+    "unsolved_goals": 54,
+    "other": 60,
+    "heartbeat_timeout": 15,
+    "parse_error": 3,
+    "type_mismatch": 20,
+    "unknown_identifier": 8,
+    "no_goals": 2
+   }
+  },
+  "goedel-proofnet": {
+   "draws": 542,
+   "class_match": 354,
+   "fallback": 188,
+   "distinct_sources": 397,
+   "max_source_reuse": 3,
+   "class_pairs": {
+    "heartbeat_timeout>heartbeat_timeout": 2,
+    "heartbeat_timeout>other": 4,
+    "heartbeat_timeout>parse_error": 1,
+    "other>heartbeat_timeout": 3,
+    "other>other": 125,
+    "other>parse_error": 2,
+    "other>tactic_failure": 4,
+    "other>type_mismatch": 25,
+    "other>unknown_identifier": 10,
+    "other>unsolved_goals": 4,
+    "parse_error>other": 4,
+    "parse_error>parse_error": 4,
+    "parse_error>tactic_failure": 2,
+    "parse_error>type_mismatch": 5,
+    "parse_error>unknown_identifier": 4,
+    "tactic_failure>other": 3,
+    "tactic_failure>parse_error": 2,
+    "tactic_failure>tactic_failure": 21,
+    "tactic_failure>type_mismatch": 3,
+    "tactic_failure>unsolved_goals": 3,
+    "type_mismatch>other": 17,
+    "type_mismatch>parse_error": 2,
+    "type_mismatch>tactic_failure": 5,
+    "type_mismatch>type_mismatch": 99,
+    "type_mismatch>unknown_identifier": 17,
+    "type_mismatch>unsolved_goals": 2,
+    "unknown_identifier>heartbeat_timeout": 1,
+    "unknown_identifier>other": 17,
+    "unknown_identifier>parse_error": 3,
+    "unknown_identifier>tactic_failure": 1,
+    "unknown_identifier>type_mismatch": 20,
+    "unknown_identifier>unknown_identifier": 87,
+    "unknown_identifier>unsolved_goals": 4,
+    "unsolved_goals>heartbeat_timeout": 1,
+    "unsolved_goals>other": 7,
+    "unsolved_goals>parse_error": 1,
+    "unsolved_goals>type_mismatch": 8,
+    "unsolved_goals>unknown_identifier": 3,
+    "unsolved_goals>unsolved_goals": 16
+   },
+   "own_chars": {
+    "mean": 701.0645756457565,
+    "median": 709.0,
+    "min": 130,
+    "max": 1200
+   },
+   "sibling_chars": {
+    "mean": 705.630996309963,
+    "median": 748.0,
+    "min": 130,
+    "max": 1200
+   },
+   "mean_abs_delta": 194.429889298893,
+   "median_rel_delta": 0.19192879675529517,
+   "max_rel_delta": 4.932098765432099,
+   "at_cap": 60,
+   "own_classes": {
+    "type_mismatch": 142,
+    "unknown_identifier": 133,
+    "parse_error": 19,
+    "other": 173,
+    "heartbeat_timeout": 7,
+    "tactic_failure": 32,
+    "unsolved_goals": 36
+   }
+  },
+  "goedel": {
+   "draws": 788,
+   "class_match": 522,
+   "fallback": 266,
+   "distinct_sources": 579,
+   "max_source_reuse": 3,
+   "class_pairs": {
+    "heartbeat_timeout>heartbeat_timeout": 10,
+    "heartbeat_timeout>other": 7,
+    "heartbeat_timeout>parse_error": 1,
+    "heartbeat_timeout>tactic_failure": 2,
+    "heartbeat_timeout>unsolved_goals": 2,
+    "no_goals>no_goals": 2,
+    "other>heartbeat_timeout": 7,
+    "other>other": 158,
+    "other>parse_error": 2,
+    "other>tactic_failure": 13,
+    "other>type_mismatch": 25,
+    "other>unknown_identifier": 11,
+    "other>unsolved_goals": 17,
+    "parse_error>other": 4,
+    "parse_error>parse_error": 4,
+    "parse_error>tactic_failure": 4,
+    "parse_error>type_mismatch": 5,
+    "parse_error>unknown_identifier": 4,
+    "parse_error>unsolved_goals": 1,
+    "tactic_failure>heartbeat_timeout": 2,
+    "tactic_failure>other": 5,
+    "tactic_failure>parse_error": 3,
+    "tactic_failure>tactic_failure": 92,
+    "tactic_failure>type_mismatch": 4,
+    "tactic_failure>unknown_identifier": 1,
+    "tactic_failure>unsolved_goals": 9,
+    "type_mismatch>other": 19,
+    "type_mismatch>parse_error": 2,
+    "type_mismatch>tactic_failure": 8,
+    "type_mismatch>type_mismatch": 111,
+    "type_mismatch>unknown_identifier": 17,
+    "type_mismatch>unsolved_goals": 5,
+    "unknown_identifier>heartbeat_timeout": 1,
+    "unknown_identifier>other": 19,
+    "unknown_identifier>parse_error": 3,
+    "unknown_identifier>tactic_failure": 2,
+    "unknown_identifier>type_mismatch": 20,
+    "unknown_identifier>unknown_identifier": 91,
+    "unknown_identifier>unsolved_goals": 5,
+    "unsolved_goals>heartbeat_timeout": 2,
+    "unsolved_goals>other": 15,
+    "unsolved_goals>parse_error": 2,
+    "unsolved_goals>tactic_failure": 6,
+    "unsolved_goals>type_mismatch": 8,
+    "unsolved_goals>unknown_identifier": 3,
+    "unsolved_goals>unsolved_goals": 54
+   },
+   "own_chars": {
+    "mean": 740.9517766497462,
+    "median": 757.5,
+    "min": 112,
+    "max": 1200
+   },
+   "sibling_chars": {
+    "mean": 749.2753807106599,
+    "median": 784.5,
+    "min": 112,
+    "max": 1200
+   },
+   "mean_abs_delta": 189.83629441624365,
+   "median_rel_delta": 0.1684266246810359,
+   "max_rel_delta": 6.189781021897811,
+   "at_cap": 125,
+   "own_classes": {
+    "tactic_failure": 116,
+    "unsolved_goals": 90,
+    "other": 233,
+    "heartbeat_timeout": 22,
+    "parse_error": 22,
+    "type_mismatch": 162,
+    "unknown_identifier": 141,
+    "no_goals": 2
+   }
+  }
+ },
+ "population": {
+  "attempts": 788,
+  "counts": {
+   "pooled_attempts": 833,
+   "pooled_theorems": 248,
+   "population_attempts": 788,
+   "population_theorems": 210,
+   "blocks": 1576,
+   "excluded_attempts": 45,
+   "excluded_theorems": 38
+  },
+  "digest": "7436f99bafcac2190b47f735bbfb3501c0d487ca876c0f4cfb96d46c1ca55211"
+ },
+ "coverage": {
+  "attempts": 788,
+  "blocks_expected": 1576,
+  "blocks_complete": 1576,
+  "missing": [],
+  "missing_count": 0,
+  "attempt_coverage": 1.0
+ },
+ "exclusions": {
+  "attempts": [
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_sumasqdivbsqgeqsumbdiva",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12_2001_p2",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p24",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p25",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2010_p11",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2011_p18",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p7",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p8",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2016_p2",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 0,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 2,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 3,
+    "reason": "empty_capture",
+    "kind": "silence"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2002_p3",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2004_p3",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "imo_1961_p1",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "imo_2006_p3",
+    "sample": 0,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "induction_seq_mul2pnp1",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_13",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_224",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_422",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_451",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_69",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_73",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_13",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_156",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_198",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_252",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_326",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_37",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_403",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_412",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_668",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "numbertheory_prmdvsneqnsqmodpeq0",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Dummit_Foote_exercise_7_1_11",
+    "sample": 3,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Ireland_Rosen_exercise_3_5",
+    "sample": 0,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Munkres_exercise_18_8b",
+    "sample": 1,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Pugh_exercise_2_41",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Putnam_exercise_2010_a4",
+    "sample": 3,
+    "reason": "empty_capture",
+    "kind": "silence"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_19",
+    "sample": 1,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_1a",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_2",
+    "sample": 2,
+    "reason": "no_sibling_capture",
+    "kind": "lean_error"
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Shakarchi_exercise_3_22",
+    "sample": 3,
+    "reason": "empty_capture",
+    "kind": "cpu_limit"
+   }
+  ],
+  "theorems": [
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_2complexrootspoly_xsqp49eqxp7itxpn7i",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_faxinrrp2msqrt2geq2mxm1div2x",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "algebra_amgm_sumasqdivbsqgeqsumbdiva",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12_2001_p2",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p24",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2003_p25",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2010_p11",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2011_p18",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p7",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2013_p8",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2016_p2",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12a_2020_p21",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 4
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2002_p3",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "amc12b_2004_p3",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "imo_1961_p1",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "induction_seq_mul2pnp1",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_13",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_224",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_422",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_451",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_69",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_algebra_73",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_13",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_156",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_198",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_252",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_326",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_37",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_403",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_412",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "mathd_numbertheory_668",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-minif2f",
+    "theorem": "numbertheory_prmdvsneqnsqmodpeq0",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Dummit_Foote_exercise_7_1_11",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Ireland_Rosen_exercise_3_5",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Munkres_exercise_18_8b",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Pugh_exercise_2_41",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_1a",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   },
+   {
+    "bank": "goedel-proofnet",
+    "theorem": "proofnet_Rudin_exercise_1_2",
+    "nonempty_attempts": 1,
+    "pooled_attempts": 1
+   }
+  ]
+ },
+ "compute": {
+  "generation": {
+   "blocks": 1576,
+   "output_tokens": 4814014,
+   "input_tokens": 10333556,
+   "appended_tokens": 574038,
+   "truncated": 48,
+   "jobs": [
+    {
+     "finished": 1576,
+     "output_tokens": 4814014,
+     "input_tokens": 10333556,
+     "model_key": "goedel",
+     "seconds": 8689.033496293006,
+     "gpu": "NVIDIA H200",
+     "job": "redacted",
+     "max_num_seqs": 18,
+     "max_model_len": 40960,
+     "arm": "G4P",
+     "pending_at_start": 1576,
+     "unfinished_at_stop": 0,
+     "blocks": 1576,
+     "versions": {
+      "torch": "2.6.0+cu124",
+      "transformers": "4.51.3",
+      "vllm": "0.8.5.post1"
+     }
+    }
+   ]
+  },
+  "verification": {
+   "rows": 1576,
+   "compiled": 1518,
+   "rows_with_messages": 1514,
+   "cpu_seconds": 14752.418946000038,
+   "wall_seconds": 15307.652975562494,
+   "kinds": {
+    "lean_error": 1463,
+    "verified": 61,
+    "truncated": 48,
+    "cpu_limit": 4
+   }
+  },
+  "storage_bytes": 26917544,
+  "files": {
+   "freeze.json": 8424,
+   "gen-goedel-minif2f.jsonl": 5312798,
+   "gen-goedel-proofnet.jsonl": 16010024,
+   "generate-goedel-1795481782077111167.json": 412,
+   "population.json": 91201,
+   "sibling-goedel-minif2f.jsonl": 326287,
+   "sibling-goedel-proofnet.jsonl": 632001,
+   "verify-goedel-minif2f.jsonl": 1887539,
+   "verify-goedel-proofnet.jsonl": 2648858
+  },
+  "unavailable": [
+   "GPU utilisation",
+   "PBS queue wait",
+   "Lean slot wait",
+   "per-worker CPU"
+  ],
+  "note": "GPU walltime is the generation record seconds; the PBS allocation request was 4 h. Lean CPU/wall sum the compiled rows printed by the harness (unique code hashes)."
+ },
+ "freeze": {
+  "created": "2026-11-24T06:24:57+0800",
+  "module_matches_freeze": true,
+  "inputs": {
+   "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+   "freeze.json": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+   "boundary-goedel-minif2f.jsonl": "39a9bf35a72b3bed23b90b2c935090782476c971b0aaf09257444d154b8cea3d",
+   "diag-goedel-minif2f.jsonl": "278079b62f32cd8cc018fc6a20ff3bed4cd9c074c6e9f1a8be87e10075c24d3d",
+   "gen-goedel-minif2f.jsonl": "78592070c7896297047d09e6e6d8390f28194873e481d71bb8e47df0131ef3a9",
+   "verify-goedel-minif2f.jsonl": "25ebb512882cb6203b68c8bc5d4c1ecacfc34d39bb4fbba5f8276bfee3d881e6",
+   "boundary-goedel-proofnet.jsonl": "baef07622a3e96f6681e4cbcc329613d726ca610267b12b60b5fac110f558298",
+   "diag-goedel-proofnet.jsonl": "e32a05fba3fcce18187eb6d80964f1247b2e2da005ef3994cb76136e663ba33b",
+   "gen-goedel-proofnet.jsonl": "09a92528a6abb4c5333dcbbbd22556849932de004f45113ca8c120536e9bb94e",
+   "verify-goedel-proofnet.jsonl": "14b6262e1dc6c00dbad15851c2fe50505d2b5171ff7846debf96b204d2e32c13"
+  },
+  "amendment": {
+   "date": "2026-11-24T07:59:07+0800",
+   "file": "AMENDMENT.md",
+   "reason": "E work rows were reduced to text-free form after this experiment froze; the reduction removed model text and compiler messages only",
+   "changed": [
+    "diag-goedel-minif2f.jsonl",
+    "diag-goedel-proofnet.jsonl",
+    "gen-goedel-minif2f.jsonl",
+    "gen-goedel-proofnet.jsonl",
+    "verify-goedel-minif2f.jsonl",
+    "verify-goedel-proofnet.jsonl"
+   ],
+   "pre_reduction": {
+    "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+    "freeze.json": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+    "boundary-goedel-minif2f.jsonl": "39a9bf35a72b3bed23b90b2c935090782476c971b0aaf09257444d154b8cea3d",
+    "diag-goedel-minif2f.jsonl": "11e8ee6292dd80185338e006eb7d0251553c27aa9ec513553f46c28b90739aa1",
+    "gen-goedel-minif2f.jsonl": "7312850eafc7787d89915c1aaead39ea32fbf3265e6e44e3a8b73cbd820c30eb",
+    "verify-goedel-minif2f.jsonl": "59677999bbbaf5cf47cb194cb09f8dded18ce635e61a7a05f2b8b406c5ab8bcc",
+    "boundary-goedel-proofnet.jsonl": "baef07622a3e96f6681e4cbcc329613d726ca610267b12b60b5fac110f558298",
+    "diag-goedel-proofnet.jsonl": "a52c890111c93fa13497ef01dff716044d4000dbdc621e262c2884d90e6afab3",
+    "gen-goedel-proofnet.jsonl": "0cf3d06337569c1d035d4ce5eb3b992a6be6d8d39d64a2b80029cdc6ee8394f8",
+    "verify-goedel-proofnet.jsonl": "d05c213c6ff3e8d83d787131e56a1d6cc118b3e4f3c0424da6de1ad0c89e1196"
+   },
+   "current": {
+    "sample.jsonl": "ca511705f0df7174465fa385e20650e61973f0b1de68d2ce1aa3a7b58ace39be",
+    "freeze.json": "60b62f307239507380409413ea6fb19c6b27929fbaff6cb76f8fa20cf9b35091",
+    "boundary-goedel-minif2f.jsonl": "39a9bf35a72b3bed23b90b2c935090782476c971b0aaf09257444d154b8cea3d",
+    "diag-goedel-minif2f.jsonl": "278079b62f32cd8cc018fc6a20ff3bed4cd9c074c6e9f1a8be87e10075c24d3d",
+    "gen-goedel-minif2f.jsonl": "78592070c7896297047d09e6e6d8390f28194873e481d71bb8e47df0131ef3a9",
+    "verify-goedel-minif2f.jsonl": "25ebb512882cb6203b68c8bc5d4c1ecacfc34d39bb4fbba5f8276bfee3d881e6",
+    "boundary-goedel-proofnet.jsonl": "baef07622a3e96f6681e4cbcc329613d726ca610267b12b60b5fac110f558298",
+    "diag-goedel-proofnet.jsonl": "e32a05fba3fcce18187eb6d80964f1247b2e2da005ef3994cb76136e663ba33b",
+    "gen-goedel-proofnet.jsonl": "09a92528a6abb4c5333dcbbbd22556849932de004f45113ca8c120536e9bb94e",
+    "verify-goedel-proofnet.jsonl": "14b6262e1dc6c00dbad15851c2fe50505d2b5171ff7846debf96b204d2e32c13"
+   },
+   "integrity_check": {
+    "goedel-minif2f": {
+     "gen": 1692,
+     "verify": 1692,
+     "diag": 282,
+     "boundary": 282
+    },
+    "goedel-proofnet": {
+     "gen": 3306,
+     "verify": 3306,
+     "diag": 551,
+     "boundary": 551
+    }
+   },
+   "design_changes": "none: population, matching, prompts, gates and reading are unchanged; the analysis reads only the retained verdict, class, token and boundary fields"
+  }
+ },
+ "not_claimed": [
+  "This is not a paper sentence; the number goes to the abstract only after review.",
+  "Development banks only; no test bank.",
+  "The population is conditional on a theorem having two pooled attempts with a non-empty diagnostic (210 of E's 248 pooled theorems)."
+ ]
+}

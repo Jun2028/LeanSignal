@@ -1,0 +1,91 @@
+{
+  "definition": "text5 = mean Jaccard of the attempt proof body's 5-word shingles with each sibling's; policy = keep the max-text5 attempt and count a mixed theorem solved, the random reference is the theorem's own pass rate; auroc = within-theorem pass-vs-fail pair AUROC, ties 1/2.",
+  "split": "test",
+  "bank": "145-proofnet-test",
+  "seal": "unsealed: outcomes read by 176/224/254/268; text5 unread before this read",
+  "rule": {
+    "auroc_bar": 0.6,
+    "auroc_floor": 0.55,
+    "policy_ci_lower": "> 0 (secondary)"
+  },
+  "count": {
+    "theorems": 661,
+    "gen_files": 156,
+    "verify_files": 156,
+    "loaded_attempts": 2190,
+    "skipped": {
+      "finish:length": 306
+    },
+    "mixed_theorems": 26,
+    "solved_theorems": 26
+  },
+  "auroc": {
+    "point": 0.6654445462878094,
+    "ci95": [
+      0.573305870379695,
+      0.7500165198237886
+    ],
+    "pairs": 1091,
+    "theorems": 26,
+    "verdict": "REPLICATES"
+  },
+  "policy": {
+    "key": "text5",
+    "point": 0.21039377289377292,
+    "solved": 17.0,
+    "expected": 11.53,
+    "mixed": 26,
+    "ci95": [
+      0.08137992216117215,
+      0.34192307692307694
+    ],
+    "verdict": "RESOLVED"
+  },
+  "secondary": {
+    "support": {
+      "policy": {
+        "solved": 9.0,
+        "expected": 11.529761904761905
+      },
+      "auroc": {
+        "point": 0.46241979835013747,
+        "ci95": [
+          0.3967248301152262,
+          0.5290617412417621
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      }
+    },
+    "jacc": {
+      "policy": {
+        "solved": 11.0,
+        "expected": 11.529761904761905
+      },
+      "auroc": {
+        "point": 0.47891842346471125,
+        "ci95": [
+          0.41372167540514776,
+          0.5520663162962368
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      }
+    },
+    "body": {
+      "policy": {
+        "solved": 8.0,
+        "expected": 11.529761904761905
+      },
+      "auroc": {
+        "point": 0.6361136571952337,
+        "ci95": [
+          0.5266198963321721,
+          0.7406182714112285
+        ],
+        "pairs": 1091,
+        "theorems": 26
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "module": "leansignal/analysis/attempt_shape_lw.py",
+  "module_sha": "2e89e507e938ccd1ace143e399f44fc29b61c729c09cb076b1e79c27fb32ae4a",
+  "plan": "experiments/344-sealed-leanworkbook-shape/PLAN.md",
+  "plan_sha": "f0e898783070ecdc7ab21217e3a02e4a4484162a4176a307a470a79561c68ecf",
+  "helpers": {
+    "leansignal/analysis/attempt_shape.py": "986062efb1fdc62806a954a5c99568000ba05e7f7955f51a2bb320681db8be05",
+    "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc",
+    "leansignal/harness/rollouts.py": "7b9cb945bb1203896a7c8d839b1e5fc3d6a654446c7d6ce8ef90706bc0f99363"
+  },
+  "split": "test",
+  "bank": {
+    "run": "data/129-lean-workbook/bank",
+    "files": 896,
+    "digest": "dd8c087335cfe322af4b084964d47f688c6c63f680cb362d6831e083f6c64c97",
+    "bank_json": "893f53b78be9f316c8d3a4449d07e4be81eccf4fa35e026837891152065551c1",
+    "protocol": "9f838ed997fecc1f02154555146945a9ed89ce799bd62effa5dc1a7a208a91aa"
+  },
+  "rule": {
+    "auroc_bar": 0.6,
+    "auroc_floor": 0.55,
+    "primary": "auroc",
+    "secondary": "policy"
+  }
+}

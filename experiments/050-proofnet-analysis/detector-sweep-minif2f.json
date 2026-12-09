@@ -1,0 +1,77 @@
+{
+ "bank_sha256": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759",
+ "grid": [
+  {
+   "tail": 2000,
+   "distinct": 100,
+   "start": 2048,
+   "stride": 256,
+   "fired": 312,
+   "fired_verified": 33,
+   "fired_truncated": 77,
+   "tokens_after_fire": 3644066,
+   "saving_095": -0.062343950593443775,
+   "saving_090": -0.0017368382627005463
+  },
+  {
+   "tail": 2000,
+   "distinct": 50,
+   "start": 2048,
+   "stride": 256,
+   "fired": 60,
+   "fired_verified": 3,
+   "fired_truncated": 40,
+   "tokens_after_fire": 1356859,
+   "saving_095": 0.0,
+   "saving_090": 0.0
+  },
+  {
+   "tail": 2000,
+   "distinct": 25,
+   "start": 2048,
+   "stride": 256,
+   "fired": 16,
+   "fired_verified": 1,
+   "fired_truncated": 14,
+   "tokens_after_fire": 451693,
+   "saving_095": 0.0,
+   "saving_090": 0.0
+  },
+  {
+   "tail": 4000,
+   "distinct": 100,
+   "start": 4000,
+   "stride": 256,
+   "fired": 129,
+   "fired_verified": 5,
+   "fired_truncated": 71,
+   "tokens_after_fire": 2440926,
+   "saving_095": 0.0,
+   "saving_090": 0.0
+  },
+  {
+   "tail": 4000,
+   "distinct": 50,
+   "start": 4000,
+   "stride": 256,
+   "fired": 42,
+   "fired_verified": 1,
+   "fired_truncated": 37,
+   "tokens_after_fire": 1150145,
+   "saving_095": 0.0,
+   "saving_090": 0.0
+  },
+  {
+   "tail": 4000,
+   "distinct": 25,
+   "start": 4000,
+   "stride": 256,
+   "fired": 14,
+   "fired_verified": 1,
+   "fired_truncated": 13,
+   "tokens_after_fire": 382617,
+   "saving_095": 0.0,
+   "saving_090": 0.0
+  }
+ ]
+}

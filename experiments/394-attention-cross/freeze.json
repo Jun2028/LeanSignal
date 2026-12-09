@@ -1,0 +1,36 @@
+{
+ "module": "b6eb3fb39818a6c61a8ac2f889b8513fb09704e5b72429ae5297595ae513aa34",
+ "plan": "2a60904c204cbb5906f7db1dfc3c21a256c8e00fe194c291a13f0dd133d4d322",
+ "classifier": "6de5135eec8732a115a9c6f21cb00864af12fad4a19fe1858ff7b7dcdddbb416",
+ "min_class": 20,
+ "tokenizers": {
+  "goedel": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "deepseek": "091b9dadb9845f0e8386c38bdb87e98db8adc7b0aacf36cb9257c00d0a668714"
+ },
+ "pairs": "98a940dc4a9755bf66e3210b9f4d39b81c4296a0dc261df0a6c2d28dd2ac7576",
+ "definition": "the 386 map's corrected first-printed pairs (1,969 failures, 3,579 passing siblings, four miniF2F banks), read by the frozen 386b attention method: per attempt, per query token of the first 16 tokens of the target line and of the two lines before and one after it (the map's compact non-empty line indices; `dec` is the token before the line), per quarter-depth layer and per head, the mass to six contiguous key groups (prompt_pre, statement with binder/type sub-masses, prompt_post, own_far, own_recent, own_line), attention entropy and top-1 mass. No value is read or reported here; this file only pins the population and its query frames.",
+ "max_query": 16,
+ "recent": 20,
+ "groups": [
+  "prompt_pre",
+  "statement",
+  "prompt_post",
+  "own_far",
+  "own_recent",
+  "own_line"
+ ],
+ "subs": [
+  "binders",
+  "type"
+ ],
+ "query_labels": [
+  "dec",
+  "-2",
+  "-1",
+  "0",
+  "+1"
+ ],
+ "record": "394",
+ "record_plan": "140dca1e64227a67d0dc390f9b2fde2005f2214865b9e14a29997525b2a5cc96",
+ "freeze_sha256": "17b060177294a1cc2326c3210f9349cef503a58392a24ed4d8d1c6f0dbf54f63"
+}

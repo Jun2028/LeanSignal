@@ -1,0 +1,29 @@
+{
+  "module": "af4acc747d466329f2a6f2a03e4d9c8e3b4f5cb302615aadb5fc4e6cf9e31601",
+  "plan": "c622ce4f96bcbe0f0d21626b4bd46ce3416e38bf9a4aea68671f006ce1354124",
+  "banks": [
+    "goedel-minif2f",
+    "deepseek-minif2f",
+    "goedel-proofnet"
+  ],
+  "inputs": {
+    "goedel-minif2f": {
+      "run_files": 489,
+      "run_digest": "f9a4f77729b197ffdc1bca7f3d33562c8d3a533a90864c4b39e3c841f8f11abc",
+      "feature_files": 3904,
+      "feature_digest": "7a1f1fc8d93d29e780e4a5016444a9e5800dc64c825c4c2774e44889084743e8"
+    },
+    "deepseek-minif2f": {
+      "run_files": 489,
+      "run_digest": "ecebcaecd173a18b1bfe162fe5fc091eb26226a46b428683b05d3a60019927f4",
+      "feature_files": 3904,
+      "feature_digest": "c4dce6340850d66bdbe87c5abcc7bdfda5b5296ffecf24859bfff6777efd4cc9"
+    },
+    "goedel-proofnet": {
+      "run_files": 309,
+      "run_digest": "521e8fdf1eb493b7f6b72dab42abd25f9aef977299c6dafdfa388a6fc8eb5f0e",
+      "feature_files": 2464,
+      "feature_digest": "56bc24a8372c242fd01bcab73ef4c3a8804a65b1baab562eb8a495478e1f8693"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+ "policy": {
+  "heartbeats": 400000,
+  "cpu_limit": 300,
+  "wall_limit": 3600
+ },
+ "first_pass_rows": 768,
+ "first_pass_kinds": {
+  "lean_error": 83,
+  "no_code_block": 20,
+  "no_theorem": 3,
+  "timeout": 89,
+  "truncated": 308,
+  "verified": 265
+ },
+ "flips": {
+  "timeout": {
+   "timeout -> lean_error": {
+    "hashes": 24,
+    "samples": 24,
+    "cpu_quantiles_0_25_50_75_90_100": [
+     12.8,
+     15.0,
+     22.0,
+     29.7,
+     34.4,
+     76.6
+    ],
+    "wall_quantiles_0_25_50_75_90_100": [
+     36.3,
+     42.8,
+     59.1,
+     155.8,
+     221.4,
+     422.5
+    ]
+   },
+   "timeout -> lean_error (heartbeats)": {
+    "hashes": 13,
+    "samples": 13,
+    "cpu_quantiles_0_25_50_75_90_100": [
+     25.6,
+     32.9,
+     35.7,
+     37.6,
+     38.1,
+     39.0
+    ],
+    "wall_quantiles_0_25_50_75_90_100": [
+     79.0,
+     89.1,
+     97.0,
+     104.7,
+     108.7,
+     402.6
+    ]
+   },
+   "timeout -> cpu_limit": {
+    "hashes": 3,
+    "samples": 3,
+    "cpu_quantiles_0_25_50_75_90_100": [
+     300.0,
+     300.0,
+     300.0,
+     300.0,
+     300.0,
+     300.7
+    ],
+    "wall_quantiles_0_25_50_75_90_100": [
+     949.1,
+     949.1,
+     977.6,
+     977.6,
+     977.6,
+     1005.2
+    ]
+   },
+   "timeout -> verified": {
+    "hashes": 9,
+    "samples": 9,
+    "cpu_quantiles_0_25_50_75_90_100": [
+     11.4,
+     13.7,
+     14.4,
+     19.6,
+     22.7,
+     43.6
+    ],
+    "wall_quantiles_0_25_50_75_90_100": [
+     30.3,
+     37.0,
+     45.6,
+     61.2,
+     62.5,
+     119.1
+    ]
+   }
+  },
+  "stability": {
+   "lean_error -> lean_error": {
+    "hashes": 34,
+    "samples": 34,
+    "cpu_quantiles_0_25_50_75_90_100": [
+     2.3,
+     3.6,
+     4.3,
+     6.3,
+     8.7,
+     15.7
+    ],
+    "wall_quantiles_0_25_50_75_90_100": [
+     6.4,
+     9.5,
+     13.3,
+     18.3,
+     24.2,
+     73.9
+    ]
+   }
+  },
+  "verified": {
+   "verified -> verified": {
+    "hashes": 92,
+    "samples": 93,
+    "cpu_quantiles_0_25_50_75_90_100": [
+     2.5,
+     3.1,
+     3.9,
+     8.0,
+     9.9,
+     13.7
+    ],
+    "wall_quantiles_0_25_50_75_90_100": [
+     7.0,
+     9.5,
+     13.1,
+     22.3,
+     29.3,
+     37.3
+    ]
+   }
+  }
+ },
+ "merged_kinds": {
+  "truncated": 308,
+  "lean_error": 120,
+  "cpu_limit": 3,
+  "verified": 102,
+  "no_code_block": 20,
+  "unrechecked_timeout": 40,
+  "unrechecked_verified": 172,
+  "no_theorem": 3
+ },
+ "compute": {
+  "passes": 1,
+  "wall_seconds": 1070.6,
+  "children_cpu_seconds": 754.5,
+  "checks": 175
+ }
+}

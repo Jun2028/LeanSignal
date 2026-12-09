@@ -1,0 +1,149 @@
+{
+  "definition": "descriptive fixed-window subset read on the 340 population: text5 = mean jaccard of whole-body 5-word shingles with siblings; text5_last128 / text5_first128 = the same on the final / first 128 body tokens; policy = keep the best and count solved vs the theorem pass rate; auroc = within-theorem pass-vs-fail pair AUROC, ties 1/2. No head is selected from this read.",
+  "split": "test",
+  "window": 128,
+  "banks": {
+    "goedel-minif2f-test": {
+      "count": {
+        "loaded_attempts": 3813,
+        "mixed_theorems": 121
+      },
+      "features": {
+        "text5": {
+          "policy": {
+            "point": 0.053311082856537406,
+            "ci95": [
+              -0.013396575015893199,
+              0.12250946969696967
+            ],
+            "solved": 80.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.6230243485689876,
+            "ci95": [
+              0.5786787634944467,
+              0.6737089292131728
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        },
+        "text5_last128": {
+          "policy": {
+            "point": 0.061575545666454755,
+            "ci95": [
+              -0.007181672494172493,
+              0.12583293600339043
+            ],
+            "solved": 81.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.6121315677061085,
+            "ci95": [
+              0.5676436762634756,
+              0.660583980316436
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        },
+        "text5_first128": {
+          "policy": {
+            "point": 0.06984000847637212,
+            "ci95": [
+              0.006775932400932396,
+              0.1340875980080525
+            ],
+            "solved": 82.0,
+            "expected": 73.549,
+            "mixed": 121
+          },
+          "auroc": {
+            "point": 0.5678129004698846,
+            "ci95": [
+              0.5241819459587101,
+              0.6162317477104737
+            ],
+            "pairs": 4682,
+            "theorems": 121
+          }
+        }
+      }
+    },
+    "deepseek-minif2f-test": {
+      "count": {
+        "loaded_attempts": 3875,
+        "mixed_theorems": 94
+      },
+      "features": {
+        "text5": {
+          "policy": {
+            "point": 0.10671225937183385,
+            "ci95": [
+              0.033730369807497475,
+              0.17430075354609922
+            ],
+            "solved": 67.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.6694033935413246,
+            "ci95": [
+              0.620679015825099,
+              0.7187090307943785
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        },
+        "text5_last128": {
+          "policy": {
+            "point": 0.10671225937183385,
+            "ci95": [
+              0.03980211499493415,
+              0.17123939336372845
+            ],
+            "solved": 67.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.6580459770114943,
+            "ci95": [
+              0.6118921223025137,
+              0.701661890433428
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        },
+        "text5_first128": {
+          "policy": {
+            "point": 0.10671225937183385,
+            "ci95": [
+              0.031705135511651474,
+              0.1826296542553191
+            ],
+            "solved": 67.0,
+            "expected": 56.969,
+            "mixed": 94
+          },
+          "auroc": {
+            "point": 0.6406677613574165,
+            "ci95": [
+              0.5905888922124847,
+              0.6911363641500542
+            ],
+            "pairs": 3654,
+            "theorems": 94
+          }
+        }
+      }
+    }
+  }
+}

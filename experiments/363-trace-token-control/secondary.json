@@ -1,0 +1,41 @@
+{
+ "banks": {
+  "deepseek-minif2f": {
+   "matched_boot": {
+    "hi": 0.6104321614623208,
+    "lo": 0.5200054906284433,
+    "point": 0.5665809138797011,
+    "theorems": 140
+   },
+   "unmatched": {
+    "attempts": 1068,
+    "matched": 0.5665809138797011,
+    "pairs_matched": 8163,
+    "pairs_unmatched": 76396,
+    "unmatched": 0.64752081260799
+   },
+   "yield_": {
+    "attempts": 1068
+   }
+  },
+  "goedel-minif2f": {
+   "matched_boot": {
+    "hi": 0.5825517526333294,
+    "lo": 0.47285748536618927,
+    "point": 0.526794828172848,
+    "theorems": 137
+   },
+   "unmatched": {
+    "attempts": 865,
+    "matched": 0.526794828172848,
+    "pairs_matched": 11756,
+    "pairs_unmatched": 87484,
+    "unmatched": 0.6313383018609117
+   },
+   "yield_": {
+    "attempts": 865
+   }
+  }
+ },
+ "definition": "first-error line tactic token vs the attempt's non-error line starts; matched on the same token id; win rate 0.5 is chance; development banks only"
+}

@@ -1,0 +1,144 @@
+{
+ "fitted_unix": 1795451566.176953,
+ "models": {
+  "deepseek": {
+   "a": 0.0015869061005732612,
+   "b": 0.0001309088293928552,
+   "c": -3.344482953630635,
+   "charge": 0.0824931162250653,
+   "charge_lo": 0.04364215991682052,
+   "charge_hi": 0.12224666827337483,
+   "diagnostics": {
+    "rows": 27,
+    "r2": 0.944658192435917,
+    "median_abs_residual_seconds": 1.8810850672915702,
+    "max_abs_residual_seconds": 4.96744991427035,
+    "interaction": {
+     "a": 0.0008456823967843183,
+     "b": 2.726404574115033e-05,
+     "d": 0.13448717601864837,
+     "c": -0.01421434850618339,
+     "r2": 0.9993452039544065,
+     "charge": 0.032239107547728366
+    },
+    "cells": {
+     "1024|8": {
+      "reps": 3,
+      "median_seconds": 0.22595465299673378,
+      "median_generated": 56.0
+     },
+     "1024|256": {
+      "reps": 3,
+      "median_seconds": 2.0648452360183,
+      "median_generated": 1792.0
+     },
+     "1024|2048": {
+      "reps": 3,
+      "median_seconds": 16.50692899292335,
+      "median_generated": 14336.0
+     },
+     "4096|8": {
+      "reps": 3,
+      "median_seconds": 0.7922416529618204,
+      "median_generated": 56.0
+     },
+     "4096|256": {
+      "reps": 3,
+      "median_seconds": 3.2274528490379453,
+      "median_generated": 1792.0
+     },
+     "4096|2048": {
+      "reps": 3,
+      "median_seconds": 22.125124167185277,
+      "median_generated": 14336.0
+     },
+     "8192|8": {
+      "reps": 3,
+      "median_seconds": 1.6589425201527774,
+      "median_generated": 56.0
+     },
+     "8192|256": {
+      "reps": 3,
+      "median_seconds": 5.1250036240089685,
+      "median_generated": 1792.0
+     },
+     "8192|2048": {
+      "reps": 3,
+      "median_seconds": 31.708296368829906,
+      "median_generated": 14336.0
+     }
+    }
+   }
+  },
+  "goedel": {
+   "a": 0.0008865403438698663,
+   "b": 0.00011076210415074527,
+   "c": -6.0729448745768915,
+   "charge": 0.12493746609122602,
+   "charge_lo": 0.07911360481353695,
+   "charge_hi": 0.17488154863096275,
+   "diagnostics": {
+    "rows": 27,
+    "r2": 0.9158858115077773,
+    "median_abs_residual_seconds": 4.428841336739836,
+    "max_abs_residual_seconds": 9.654051047631874,
+    "interaction": {
+     "a": 0.00037095557518029626,
+     "b": 3.866825241369829e-05,
+     "d": 0.09354738547194671,
+     "c": -0.11626160799963049,
+     "r2": 0.9915880266336039,
+     "charge": 0.10423957746127493
+    },
+    "cells": {
+     "1024|8": {
+      "reps": 3,
+      "median_seconds": 0.6702981810085475,
+      "median_generated": 144.0
+     },
+     "1024|256": {
+      "reps": 3,
+      "median_seconds": 3.2072258528787643,
+      "median_generated": 4608.0
+     },
+     "1024|2048": {
+      "reps": 3,
+      "median_seconds": 23.274801306892186,
+      "median_generated": 36864.0
+     },
+     "4096|8": {
+      "reps": 3,
+      "median_seconds": 2.5938207760918885,
+      "median_generated": 144.0
+     },
+     "4096|256": {
+      "reps": 3,
+      "median_seconds": 5.837831577984616,
+      "median_generated": 4608.0
+     },
+     "4096|2048": {
+      "reps": 3,
+      "median_seconds": 30.345905439928174,
+      "median_generated": 36864.0
+     },
+     "8192|8": {
+      "reps": 3,
+      "median_seconds": 5.586963820969686,
+      "median_generated": 144.0
+     },
+     "8192|256": {
+      "reps": 3,
+      "median_seconds": 11.3599089498166,
+      "median_generated": 4608.0
+     },
+     "8192|2048": {
+      "reps": 3,
+      "median_seconds": 52.57816619006917,
+      "median_generated": 36864.0
+     }
+    }
+   }
+  }
+ },
+ "note": "seconds = a*generated + b*prefilled + c per full batch of max_num_seqs; c is per-batch overhead and is never charged to a replay candidate; b/a is the measured prefix charge"
+}

@@ -1,0 +1,43 @@
+{
+  "script": "leansignal/analysis/two_level.py",
+  "mode": "freeze",
+  "split": "test",
+  "primary": 0.5,
+  "budgets": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "orders": 200,
+  "boot": 2000,
+  "score_mode": "transfer",
+  "definition": "At budget B = round(b * n) the policy checks the first B theorems of its order once, using its chosen attempt; solved(B) counts theorems that pass. C = RANK+VOTE - RANK+SEQ, A' = RANK+VOTE - RR+VOTE, S = RR+VOTE - RR+SEQ; the interval is a theorem/statement-clustered paired bootstrap over the unique miniF2F-test statements.",
+  "hashes": {
+    "leansignal/analysis/two_level.py": "0cbbbeaa8132a11c046595012362f40a46ebde7c814012206c62d46e932ae75c",
+    "experiments/346-two-level-loop/PLAN.md": "125fbdcee54445ec60cbbcad5b3eaad53e1234c37506e03c41c2087b055e499c",
+    "leansignal/analysis/check_allocation.py": "f2adc72216c8afe0555d8f579a55e46c5ec13802942cf476094de9dc6befd56b",
+    "leansignal/analysis/sealed_ranking.py": "41a47654220a970634be778f6621fe026c67cdb518c677eb555671d9a764afeb",
+    "leansignal/analysis/early_abort.py": "7b1d8decd94c3de1ecb89df3e64e8e8efa41996f4a832b87d4a0b19b494d6bf1",
+    "leansignal/analysis/attempt_consensus.py": "59665ae0752192c667d431cdea971a4671ad166a359aeb9365d4a561776225cc"
+  },
+  "orders_file": {
+    "file": "orders-test.json",
+    "sha256": "a524daa78e26d757dba5e2162dc2e0aec85db8f187ec67ba117c911e10d59c16"
+  },
+  "banks": {
+    "goedel-minif2f-test": {
+      "bank": "goedel-minif2f-test",
+      "split": "test",
+      "files": 490,
+      "manifest_sha256": "1e83e9b0756700b5e10f11e0a58fcc797b6ea9138041115c2f8cae250cbfd694"
+    },
+    "deepseek-minif2f-test": {
+      "bank": "deepseek-minif2f-test",
+      "split": "test",
+      "files": 490,
+      "manifest_sha256": "fb601b047c3bfa1830de7bf4a1950e9e55eeee4e7ffd7b554a6e58a51faa627c"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "module": "leansignal/analysis/pool_vote_run.py",
+  "module_sha": "72fcce74e5082e14461b5b93c35110fde619a055599c104baafb62dda4f364ab",
+  "plan": "experiments/354-k-intervals/PLAN.md",
+  "plan_sha": "c2fc7847c7cea6a80ca88d60c86eaa75e7d3ff75f1069242bb05e371f0203ecf",
+  "prior": "experiments/341-pool-vote-price/analysis.json",
+  "prior_sha": "440427a5e175d357104e83eeb594f4a6e365fcaadfb4356a97390772a86df650",
+  "split": "test",
+  "ks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    12,
+    16
+  ],
+  "boot": 4000,
+  "seed": 354,
+  "reproduce_solved": {
+    "goedel-minif2f-test": {
+      "2": 73.382,
+      "3": 77.151,
+      "4": 79.009,
+      "5": 80.257,
+      "6": 81.185,
+      "8": 82.141,
+      "12": 81.916,
+      "16": 80.0
+    },
+    "deepseek-minif2f-test": {
+      "2": 56.393,
+      "3": 60.58,
+      "4": 62.798,
+      "5": 64.179,
+      "6": 65.11,
+      "8": 66.302,
+      "12": 66.713,
+      "16": 67.0
+    }
+  },
+  "reproduce_expected": {
+    "goedel-minif2f-test": 73.549,
+    "deepseek-minif2f-test": 56.969
+  },
+  "tol_sved": 0.5,
+  "tol_expected": 0.05,
+  "banks": {
+    "goedel-minif2f-test": {
+      "files": 488,
+      "digest": "7ef3a6e16f4695aa45cf3746ca9c318056cb9ebd88a6d38e05f42220b1baa70d",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    },
+    "deepseek-minif2f-test": {
+      "files": 488,
+      "digest": "65ff82f982a424a5d126f2812a3bf62b5aef0ca16b8e91a355ea9c23f5cc645b",
+      "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+    }
+  }
+}

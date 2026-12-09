@@ -1,0 +1,122 @@
+{
+ "experiment": "231-verdict-allocation",
+ "date": "2026-11-24",
+ "question": "does the failed check allocate re-formalisation retries within a theorem better than verifier-only round-robin at equal generated tokens?",
+ "design": {
+  "banks": [
+   "goedel-minif2f",
+   "goedel-proofnet",
+   "deepseek-minif2f"
+  ],
+  "population": "bank-theorem rows with >=1 failed in-scope sampled attempt (samples 0-7) and its four saved re-formalisation blocks",
+  "fresh_basket": "the theorem's 16 saved attempts, already paid and identical under every policy",
+  "retry_budget_units": "fresh-sample equivalents, additional to the fresh basket",
+  "budgets": [
+   4,
+   16
+  ],
+  "charges": [
+   0.0,
+   0.1,
+   0.3,
+   1.0
+  ],
+  "primary": {
+   "policy": "NERR",
+   "base": "RR",
+   "budget": 16,
+   "charge": 0.3
+  },
+  "policies": [
+   "RR",
+   "NERR",
+   "CLASS",
+   "ORACLE"
+  ],
+  "oracle": "budget-optimal order per block permutation; upper bound only, never a policy",
+  "class_priority": [
+   "tactic",
+   "instance",
+   "heartbeat",
+   "type",
+   "unsolved",
+   "unknown",
+   "cpu_limit",
+   "other",
+   "missing"
+  ],
+  "class_definition": "class of the first visible error site; see PLAN.md \"Signals\"",
+  "nerr": "count of \"error:\" in the saved (4,000-character-truncated) messages; a monotone distance-to-compiling proxy, not an error type",
+  "missing_messages": "7 DeepSeek attempts are unranked and last for NERR/CLASS; dropped in the primary AUROC and zero in the pilot-reproduction sensitivity",
+  "block_orderings": "all 24 within-attempt block orders, exhaustive",
+  "bootstrap": {
+   "replicates": 2000,
+   "seed": 231,
+   "interval": "95% percentile",
+   "cluster": "292 unique theorem names (shared miniF2F statements)",
+   "sensitivity": "388 bank-theorem rows"
+  },
+  "currency": "charge 0 is pure generated tokens; charge 0.3 adds 0.3*prefix (prefill)",
+  "auroc_bootstrap_seed": 232,
+  "effect_pp": 1.0,
+  "reading": "POWERED iff the primary 95% lower bound > 0; NULL otherwise",
+  "secondary_family": "NERR-RR and CLASS-RR at budgets 4/16 x charges 0,0.1,0.3,1.0, minus the primary; Holm at 5%"
+ },
+ "plan": {
+  "path": "experiments/231-verdict-allocation/PLAN.md",
+  "sha256": "fa9b513c2c80f53e7f6177a804449664e196fbb0669400d9008de1d547197d2d"
+ },
+ "inputs": {
+  "banks": {
+   "goedel-minif2f": {
+    "blocks": {
+     "path": "work/r1/blocks/blocks-goedel-minif2f.jsonl",
+     "sha256": "621bb8ae46c2fc1a0977705292650cc7217fd68cd2a5938cbd81bdbc3263395c"
+    },
+    "verify": {
+     "files": 244,
+     "sha256": "949a6dcd42367acaa20ea93ceaf4ad4a5b52a7c225e3d7c5a71f53df38772c64"
+    },
+    "gen": {
+     "files": 244,
+     "sha256": "61174023300339ccefdaab07382ab6bca36a6b4415376417b652fa356fd34779"
+    },
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+   },
+   "goedel-proofnet": {
+    "blocks": {
+     "path": "work/r1/blocks/blocks-goedel-proofnet.jsonl",
+     "sha256": "bddd43131fc98794347b9112d34bdee9e73029ed87c2d93bc3b6d5d6c3661cdb"
+    },
+    "verify": {
+     "files": 154,
+     "sha256": "8f75f55f008a2e20b666b43088b8d460044198690b9347ab3efecf4b65e4b544"
+    },
+    "gen": {
+     "files": 154,
+     "sha256": "a38a06d112b8d19fe6650093c7f6ef28d033c85f9c3a0b73e9ba0f04528719b0"
+    },
+    "bank_json": "9354f3528da3bf73c4dfb9804648d41aa1a6af38cdf7933be3c432c6c0316885"
+   },
+   "deepseek-minif2f": {
+    "blocks": {
+     "path": "work/r1/blocks/blocks-deepseek-minif2f.jsonl",
+     "sha256": "f308242d31cb2f227475515cd108dd1b69542f8b3670d15bcd4ec052785075fd"
+    },
+    "verify": {
+     "files": 244,
+     "sha256": "81f8df671f2c6b9be7754dca3e6af67ddb511dacefe7cc5ea82b34408f5ca2a4"
+    },
+    "gen": {
+     "files": 244,
+     "sha256": "430699fa95285867ae25625538b723ac236a6f4aafbbd1d6dae5e2cb50f5243b"
+    },
+    "bank_json": "43d07030d3aeb5d244b76bb401d7e0e7fcf79cd300bc51e9712b2d2c0a6ec759"
+   }
+  },
+  "module": {
+   "path": "leansignal/analysis/verdict_allocation.py",
+   "sha256": "a464d6ed4264a9f8405e3248460369e2bf839ab950326f21d30c5410c37c256b"
+  }
+ }
+}
